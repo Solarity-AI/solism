@@ -41,16 +41,16 @@
 .quotation--entry cite { color: #4b4740; }
 .quotation--entry cite a { color: inherit; text-decoration-color: #b9ac96; }
 .quotation--entry cite a:hover { color: var(--copper); text-decoration-color: currentColor; }
-.quote-context { font: italic 400 .95rem/1.55 var(--reading); color: var(--muted); margin-top: .35rem; }
+.quote-context { font: italic 400 .95rem/1.55 var(--reading); color: var(--muted); margin-block: .35rem .3rem; }
 .quote-links { display: flex; align-items: center; justify-content: space-between; column-gap: 1.2rem; margin-top: .3rem; }
-.quote-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-decoration: none; }
+.quote-links a { display: inline-block; padding-block: .72rem; line-height: 1.35; font-weight: 500; text-decoration: none; }
 .quote-links a:hover { text-decoration: underline; }
 .quote-chapter { color: var(--copper); }
 .quote-permalink { flex: none; color: var(--muted); font-size: .78rem; }
 .quotation--entry:target { background: linear-gradient(90deg, rgba(140, 81, 30, .07), rgba(140, 81, 30, 0) 75%); box-shadow: inset 2px 0 var(--copper); padding-left: 1rem; }
 
 @media (max-width: 520px) {
-  .quotation--feature { padding-left: 1rem; }
+  .quotation--feature:not(.quotation--inscription) { padding-left: 1rem; }
   .quotation--entry blockquote p { font-size: 1.1rem; }
 }
 
@@ -59,7 +59,7 @@
   .quotation figcaption, .quotation figcaption a, .quotation .quote-mark, .quote-meta, .quote-n { color: black !important; }
   .quotation--entry:target { background: none; box-shadow: none; padding-left: 0; }
   .quote-permalink { display: none !important; }
-  .quote-links a { min-height: 0; }
+  .quote-links a { padding-block: 0; }
   .quotation--entry cite a { text-decoration: none; }
   .quotation--entry cite a::after { content: " (" attr(href) ")"; font: 400 8pt/1.3 var(--sans); word-break: break-all; }
 }

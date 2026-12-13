@@ -31,7 +31,7 @@
 .chapter-list a { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr) 1rem; gap: .6rem; align-items: baseline; padding: 1.12rem .15rem; color: var(--navy); font: 500 clamp(1.6rem, 2.5vw, 2.1rem)/1.08 var(--serif); text-decoration: none; }
 .chapter-list a:hover { color: var(--copper); }
 .chapter-list small { display: block; margin-top: .4rem; color: var(--muted); font: 400 .88rem/1.5 var(--sans); }
-.contents-more { margin: 1.1rem 0 0; font: 500 .88rem/1.4 var(--sans); }
+.contents-more { margin: .9rem 0 0 2.65rem; font: 500 .88rem/1.4 var(--sans); }
 .contents-more a { display: inline-flex; align-items: center; min-height: 44px; }
 .chapter-n, .chapter-arrow { color: var(--copper); font: 500 .83rem/1.4 var(--sans); }
 .chapter-arrow { font-size: 1.12rem; }
@@ -85,7 +85,7 @@
 .edition-refs { list-style: none; padding: 0; margin: 0; }
 .edition-refs li { padding: .65rem 0; border-top: 1px solid var(--line); }
 .edition-refs p { margin: .25rem 0; }
-.edition-refs-more { margin: 1.2rem 0 0; font: 500 .88rem/1.4 var(--sans); }
+.edition-refs-more { margin: 0; padding-top: .5rem; border-top: 1px solid var(--line); font: 500 .88rem/1.4 var(--sans); }
 .edition-refs-more a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 820px) {

@@ -48,7 +48,7 @@ const path = [
   <section class="inscription container" aria-label="Closing inscription">
     <img src="/art/solar-mark.svg" width="40" height="40" alt="" loading="lazy" />
     <Quotation id={featured.home} tone="inscription" />
-    <a class="inscription-more" href="/quotes/">Explore all {quotes.length} quotes</a>
+    <a class="inscription-more" href="/quotes/">Explore all {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a>
   </section>
 </Layout>
 
@@ -77,6 +77,6 @@ const path = [
 }
 .inscription{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:clamp(3.4rem,6.5vw,6rem)}
 .inscription>img{width:2.5rem;height:2.5rem;margin-bottom:1.4rem}
-.inscription-more{display:inline-flex;align-items:center;min-height:44px;margin-top:1.3rem;font:500 .88rem/1.4 var(--sans)}
+.inscription-more{display:inline-flex;align-items:center;min-height:44px;margin-top:1.5rem;font:600 .9rem/1.4 var(--sans)}
 @media print{.inscription{padding-block:1em}.inscription>img{display:none}.opening,.journey{display:block;padding-block:1em}.actions,.frontispiece{display:none}.stages{display:block}.stages li,.stages li+li{border:none;break-inside:avoid}}
 </style>

@@ -98,7 +98,7 @@ test('16 distinct featured quotations appear in place and link to their collecti
   };
   const home = expectFeature('/', '.inscription', featured.home);
   assert.equal(home.$('.inscription a.inscription-more').attr('href'), '/quotes/');
-  assert.equal(home.$('.inscription a.inscription-more').text(), 'Explore all 50 quotes');
+  assert.equal(home.$('.inscription a.inscription-more').text(), 'Explore all 50 quotes\u00a0→');
   assert.ok(home.$('.journey').next().is('.inscription'), 'the inscription follows the journey');
 
   const readAll = document('/codex/read-all/');

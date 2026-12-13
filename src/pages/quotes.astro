@@ -74,6 +74,7 @@ const intros: Record<string, string[]> = {
   .quotes-grid { grid-template-columns: minmax(9rem, 1fr) minmax(0, 41rem) minmax(0, .65fr); }
   .quotes-rail { position: sticky; top: 1.5rem; align-self: start; }
   .quotes-rail a { gap: .5rem; }
+  .quotes-rail a:not(:hover) { text-decoration: none; }
   .rail-count { color: var(--muted); font: 500 .74rem/1 var(--sans); font-variant-numeric: tabular-nums; }
   .quotes-copy { max-width: 66ch; }
   .quote-tools { display: block; margin-bottom: 2.4rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
@@ -92,7 +93,7 @@ const intros: Record<string, string[]> = {
   .quote-section-head { padding-bottom: 1.4rem; }
   .quote-section-head h2 { font-size: clamp(2.35rem, 4vw, 3.4rem); margin: 0 0 .35em; }
   .quote-section-head p { margin: 0 0 .5rem; font: 400 1.02rem/1.6 var(--reading); color: #49464a; max-width: 60ch; }
-  .source-note { margin: -.4rem 0 2rem 1.2rem; padding: .2rem 0 .1rem 1.1rem; border-left: 1px solid #c7bda9; }
+  .source-note { margin: .2rem 0 2.2rem; padding: .3rem 0 .1rem 1.3rem; border-left: 1px solid #c7bda9; }
   .source-note p { margin: 0; }
   .source-note-label { font: 600 .66rem/1.5 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
   .source-note-text { margin-top: .4rem !important; font: 400 1rem/1.6 var(--reading); color: #3d3b41; }
@@ -100,11 +101,10 @@ const intros: Record<string, string[]> = {
   .source-note-link a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (max-width: 820px) {
     .quotes-grid { grid-template-columns: minmax(0, 1fr); }
-    .quotes-rail { position: static; }
+    .quotes-rail { position: static; flex-direction: column; gap: 0; }
   }
   @media (max-width: 560px) {
     .quote-fields { grid-template-columns: minmax(0, 1fr); }
-    .source-note { margin-left: 0; }
   }
   @media print {
     .quote-tools, .quotes-rail { display: none !important; }
