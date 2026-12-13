@@ -12,6 +12,7 @@ if (revision !== main || git('status', '--porcelain')) {
   throw new Error('Deploy from a clean checkout of the published main commit.');
 }
 
+run(process.execPath, ['scripts/check-public-assets.mjs']);
 run('npm', ['run', 'check']);
 run('npm', ['run', 'build']);
 run('npm', ['test']);
