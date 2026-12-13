@@ -1,5 +1,9 @@
 # Solism
 
+<!-- solarity-loc:start -->
+![~1,700 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 Clarity. Mastery. Ascension.
 
 Read [the public edition](https://solism.solarityai.com/), explore [The Solist Codex](https://solism.solarityai.com/codex/) or [begin a five-minute meditation](https://solism.solarityai.com/practice/?session=plan#timer).
