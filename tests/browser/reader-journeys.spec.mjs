@@ -1,0 +1,76 @@
+import { expect, test } from '@playwright/test';
+
+test.describe('the script-free Codex', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('a reader can follow all eight chapters from home and reach the critical examination', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Read the Codex' }).click();
+    const contents = page.getByRole('list').getByRole('link');
+    const addresses = await contents.evaluateAll(links => links.map(link => link.href));
+    expect(addresses).toHaveLength(8);
+    expect(new Set(addresses).size).toBe(8);
+    await page.getByRole('link', { name: /Begin chapter 1/ }).click();
+
+    for (const [index, address] of addresses.entries()) {
+      await expect(page).toHaveURL(address);
+      await expect(page.getByRole('article').getByRole('heading', { level: 1 })).toBeVisible();
+      if (index < addresses.length - 1) await page.getByRole('link', { name: /Next/ }).click();
+    }
+    await page.getByRole('link', { name: /Critical examination/ }).click();
+    await expect(page).toHaveURL(/\/questions\/$/);
+  });
+
+  test('read all opens at the current chapter and links back to its permanent page', async ({ page }) => {
+    const slug = 'the-purpose-of-power';
+    await page.goto('/codex/' + slug + '/');
+    await page.getByRole('link', { name: 'Read all', exact: true }).click();
+    expect(new URL(page.url()).hash).toBe('#' + slug);
+    const chapter = page.locator('article:target');
+    await expect(chapter.getByRole('heading', { level: 2 })).toHaveText('The purpose of power');
+    await chapter.getByRole('link', { name: /Chapter 0?4/ }).click();
+    await expect(page).toHaveURL(/\/codex\/the-purpose-of-power\/$/);
+  });
+});
+
+test('each meditation selection produces a shareable address that restores the ready practice', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Begin 5 minutes' }).click();
+  const selector = page.getByRole('combobox', { name: 'Choose a meditation' });
+  await expect(selector).toHaveValue('plan');
+  for (const [id, name] of [
+    ['plan', 'Plan'], ['see-clearly', 'See clearly'], ['master-yourself', 'Master yourself'],
+    ['act', 'Act'], ['review', 'Review'],
+  ]) {
+    await selector.selectOption(id);
+    const address = new URL(page.url());
+    expect(address.searchParams.get('session')).toBe(id);
+    expect(address.hash).toBe('#timer');
+    await page.reload();
+    await expect(selector).toHaveValue(id);
+    await expect(page.getByRole('heading', { level: 2, name, exact: true })).toBeVisible();
+    await expect(page.getByRole('timer')).toHaveText('05:00');
+    await expect(page.getByRole('button', { name: 'Start', exact: true })).toBeEnabled();
+  }
+});
+
+test('an unknown meditation address still opens a usable practice', async ({ page }) => {
+  await page.goto('/practice/?session=out-of-print#timer');
+  await expect(page.getByRole('combobox', { name: 'Choose a meditation' })).toHaveValue('plan');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible();
+});
+
+test('practice checkmarks synchronize between tabs and clearing one updates both', async ({ page, context }) => {
+  const other = await context.newPage();
+  const day = new Date('2026-04-15T17:00:00Z');
+  await Promise.all([page.clock.setFixedTime(day), other.clock.setFixedTime(day)]);
+  await Promise.all([page.goto('/practice/?session=act'), other.goto('/practice/?session=act')]);
+  const mark = page.getByRole('checkbox');
+  const otherMark = other.getByRole('checkbox');
+  await expect(otherMark).toBeVisible();
+  await mark.check();
+  await expect(otherMark).toBeChecked();
+  await other.getByRole('button', { name: /Clear today/ }).click();
+  await expect(mark).not.toBeChecked();
+});
