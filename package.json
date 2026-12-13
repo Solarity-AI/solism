@@ -23,7 +23,7 @@
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.0",
     "cheerio": "1.2.0",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "wrangler": "4.173.1"
   }
 }
