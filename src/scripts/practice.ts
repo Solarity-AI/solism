@@ -58,21 +58,25 @@ function syncMarks(save = false) {
     : 'Optional checkmarks stay on this device for your local day.';
   renderMarks();
 }
+function setText(element: HTMLElement, text: string) {
+  if (element.textContent !== text) element.textContent = text;
+}
 function render() {
   syncDay();
   const state = timer.sample(performance.now());
   const complete = timer.status === 'complete';
-  clock.textContent = String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0');
+  setText(clock, String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0'));
   const phaseNumber = phases.findIndex(phase => phase.name === state.phase.name) + 1;
   const phaseText = `Phase ${phaseNumber} of ${phases.length} · ${state.phase.name}`;
   const label = complete ? 'Session complete' : timer.status === 'paused' ? `Paused · ${phaseText}` : phaseText;
-  if (phaseLabel.textContent !== label) phaseLabel.textContent = label;
-  phasePrompt.textContent = complete ? 'Take your next step when you are ready.' : state.phase.name === 'Commit' && selected.id === 'act' ? 'Begin the action you named. Give it this final minute.' : state.phase.prompt;
+  setText(phaseLabel, label);
+  setText(phasePrompt, complete ? 'Take your next step when you are ready.' : state.phase.name === 'Commit' && selected.id === 'act' ? 'Begin the action you named. Give it this final minute.' : state.phase.prompt);
   for (const item of phaseItems) {
-    if (!complete && item.dataset.phase === state.phase.name) item.setAttribute('aria-current', 'step');
-    else item.removeAttribute('aria-current');
+    const current = !complete && item.dataset.phase === state.phase.name;
+    if (current && !item.hasAttribute('aria-current')) item.setAttribute('aria-current', 'step');
+    if (!current) item.removeAttribute('aria-current');
   }
-  toggle.textContent = ({ready:'Start', running:'Pause', paused:'Resume', complete:'Start again'})[timer.status];
+  setText(toggle, ({ready:'Start', running:'Pause', paused:'Resume', complete:'Start again'})[timer.status]);
   reset.disabled = timer.status === 'ready';
   if (complete && interval !== undefined) {
     window.clearInterval(interval);

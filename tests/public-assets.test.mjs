@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -35,4 +35,20 @@ test('all visitor routes require secure transport on this hostname', () => {
   const headers = readFileSync(new URL('../dist/_headers', import.meta.url), 'utf8');
   const globalRule = headers.split(/(?=^\S)/m).find(rule => rule.startsWith('/*\n'));
   assert.match(globalRule, /^\s*Strict-Transport-Security: max-age=31536000\s*$/m);
+});
+
+test('only emitted fingerprinted bundles get a long-lived cache rule', () => {
+  const dist = new URL('../dist/', import.meta.url);
+  const headers = readFileSync(new URL('_headers', dist), 'utf8');
+  const rules = headers.trim().split(/\n(?=\/)/);
+  const immutable = rules.filter(rule => rule.includes('immutable'));
+  const targets = immutable.map(rule => rule.split('\n')[0]);
+  const expected = readdirSync(new URL('_astro/', dist)).filter(name => /\.(css|js)$/.test(name));
+  assert.ok(expected.length > 0);
+  assert.deepEqual(targets.sort(), expected.map(name => '/_astro/' + name).sort());
+  for (const rule of immutable) {
+    assert.match(rule, /^\/_astro\/[^\n]+\.[\w-]{8}\.(css|js)\n/);
+    assert.match(rule, /! Cache-Control\n\s+Cache-Control: public, max-age=31536000, immutable, no-transform/);
+  }
+  assert.match(rules[0], /Cache-Control: public, max-age=0, must-revalidate, no-transform/);
 });
