@@ -1,0 +1,21 @@
+name: Suggest an edition improvement
+description: Suggest a change to reading, navigation or practice.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: This suggestion is public. Use a public page path or chapter title and leave out personal information.
+  - type: input
+    id: location
+    attributes:
+      label: Which part of the edition?
+      placeholder: The continuous reading view
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would you like to do more easily?
+      description: Describe the reader’s task and how the change would help.
+    validations:
+      required: true
