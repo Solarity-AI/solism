@@ -9,9 +9,10 @@ test('five-minute practice reaches the proper phases, pauses, resumes, and reset
   await control.focus();
   await page.keyboard.press('Enter');
   await page.clock.fastForward(60000);
-  await expect(page.locator('#phase-name')).toContainText('Observe');
+  await expect(page.locator('#phase-name')).toHaveText('Phase 2 of 4 · Observe');
   await expect(page.locator('#clock')).toHaveText('04:00');
   await page.getByRole('button', { name: 'Pause' }).click();
+  await expect(page.locator('#phase-name')).toHaveText('Paused · Phase 2 of 4 · Observe');
   await page.clock.fastForward(110000);
   await expect(page.locator('#clock')).toHaveText('04:00');
   await page.getByRole('button', { name: 'Resume' }).click();
@@ -25,7 +26,7 @@ test('five-minute practice reaches the proper phases, pauses, resumes, and reset
   await expect(page.locator('#clock')).toHaveText('00:00');
   await page.getByRole('button', { name: 'Start again' }).click();
   await page.clock.fastForward(30500);
-  await page.getByRole('button', { name: 'Reset' }).click();
+  await page.getByRole('button', { name: 'Reset timer', exact: true }).click();
   await expect(page.locator('#clock')).toHaveText('05:00');
   await expect(control).toBeVisible();
 });

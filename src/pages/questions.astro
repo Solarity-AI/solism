@@ -40,7 +40,7 @@ const inquiries = await Promise.all(questions.map(async (question) => {
               <p class="conclusion">Changing the rule changes the winner, even when everyone sees the same evidence.</p>
             </section>}
             {q.reference && <p class="reference"><a href={q.reference.href}>{q.reference.title}</a></p>}
-            <a class="chapter-link" href={chapterUrl(q.chapter)}>Read chapter {q.chapter.data.number} <span aria-hidden="true">→</span></a>
+            <a class="chapter-link" href={chapterUrl(q.chapter)}>Read chapter {q.chapter.data.number} · {q.chapter.data.title} <span aria-hidden="true">→</span></a>
           </div>
         </details>
       </li>)}

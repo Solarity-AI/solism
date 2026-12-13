@@ -64,7 +64,8 @@ function render() {
   const complete = timer.status === 'complete';
   clock.textContent = String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0');
   const phaseNumber = phases.findIndex(phase => phase.name === state.phase.name) + 1;
-  const label = complete ? 'Session complete' : (timer.status === 'paused' ? 'Paused · ' : '') + phaseNumber + ' / 4 · ' + state.phase.name;
+  const phaseText = `Phase ${phaseNumber} of ${phases.length} · ${state.phase.name}`;
+  const label = complete ? 'Session complete' : timer.status === 'paused' ? `Paused · ${phaseText}` : phaseText;
   if (phaseLabel.textContent !== label) phaseLabel.textContent = label;
   phasePrompt.textContent = complete ? 'Take your next step when you are ready.' : state.phase.name === 'Commit' && selected.id === 'act' ? 'Begin the action you named. Give it this final minute.' : state.phase.prompt;
   for (const item of phaseItems) {

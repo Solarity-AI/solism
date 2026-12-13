@@ -19,10 +19,10 @@ import { sessions, phases } from '../lib/practice';
       </div>
       <div class="clock-panel">
         <div class="phase-divider" aria-hidden="true"><span></span>☼<span></span></div>
-        <p id="phase-name" aria-live="polite" aria-atomic="true">1 / 4 · Settle</p>
+        <p id="phase-name" aria-live="polite" aria-atomic="true"></p>
         <div role="timer" aria-label="Time remaining" id="clock">05:00</div>
         <p id="phase-prompt">{phases[0].prompt}</p>
-        <div class="controls"><button type="button" id="timer-toggle">Start</button><button type="button" id="timer-reset" disabled>Reset</button></div>
+        <div class="controls"><button type="button" id="timer-toggle">Start</button><button type="button" id="timer-reset" disabled>Reset timer</button></div>
       </div>
     </section>
     <div class="checkmarks" data-enhanced hidden>
