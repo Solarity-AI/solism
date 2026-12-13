@@ -13,6 +13,6 @@ export default defineConfig({
   webServer: target ? undefined : {
     command: 'npm run preview -- --host 127.0.0.1 --port 4322',
     url: origin,
-    reuseExistingServer: !localCheck,
+    reuseExistingServer: false,
   },
 });

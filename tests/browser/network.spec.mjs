@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
+import { load } from 'cheerio';
 
-test('reading and practice load without external requests or analytics beacons', async ({ page, baseURL }) => {
+test('reading and practice load without external requests or analytics beacons', async ({ page, request, baseURL }) => {
   const origin = new URL(baseURL).origin;
   const unexpected = [];
 
@@ -12,9 +13,23 @@ test('reading and practice load without external requests or analytics beacons',
     }
   });
 
-  for (const route of ['/', '/codex/the-universe-learns/', '/practice/', '/questions/', '/about/']) {
+  const sitemap = await request.get('/sitemap.xml');
+  expect(sitemap.status()).toBe(200);
+  const xml = load(await sitemap.text(), { xmlMode: true });
+  const routes = xml('url > loc').map((_, el) => new URL(xml(el).text()).pathname).get();
+  expect(routes).toEqual(expect.arrayContaining(['/codex/read-all/', '/practice/', '/questions/']));
+
+  for (const route of routes) {
     const response = await page.goto(route, { waitUntil: 'networkidle' });
-    expect(response?.status()).toBe(200);
+    expect(response?.status(), route).toBe(200);
+    if (route === '/practice/') {
+      await page.getByRole('button', { name: 'Start', exact: true }).click();
+      await page.getByRole('checkbox').check();
+    }
+    if (route === '/questions/') {
+      await page.locator('#example-link').click();
+      await page.getByRole('combobox').selectOption('equal');
+    }
   }
 
   await page.goto('about:blank');

@@ -8,7 +8,7 @@ Read [the public edition](https://solism.solarityai.com/), explore [The Solist C
 
 Use Node.js 24 and npm. With nvm, run `nvm install` to select the project’s Node.js version. Run `npm ci`, then `npm run dev` to start the site at `http://localhost:4321`.
 
-Install the Chromium test browser once with `npx playwright install chromium`. Run `npm run verify` for type checks, a fresh static build, edition tests and browser tests. Verification starts its own preview on port 4322, so the development server can stay open.
+Install the Chromium test browser once with `npx playwright install chromium`. Run `npm run verify` for type checks, a fresh static build, edition tests and browser tests. Local browser checks start their own preview on port 4322 and stop if that port is occupied. The development server can stay open on port 4321.
 
 | To check | Command |
 |---|---|
