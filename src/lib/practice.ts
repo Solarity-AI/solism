@@ -58,11 +58,17 @@ export const markKey = 'solism.practice.checkmarks.v1';
 type LocalStore = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export function readMarks(store: LocalStore | null, day: string): Set<string> {
   try {
-    const entry = JSON.parse(store?.getItem(markKey) || 'null');
+    if (!store) return new Set();
+    const raw = store.getItem(markKey);
+    if (raw === null) return new Set();
+    let entry;
+    try { entry = JSON.parse(raw); } catch { /* Discard a damaged entry below. */ }
     if (entry?.day === day && Array.isArray(entry.ids)) {
       return new Set(entry.ids.filter((id: unknown) => sessions.some(session => session.id === id)));
     }
-  } catch { /* Storage may be unavailable or contain an older format. */ }
+    // Keep a fresh replacement from another tab when discarding stale data.
+    if (store.getItem(markKey) === raw) store.removeItem(markKey);
+  } catch { /* The timer and in-memory checkmarks also work without storage. */ }
   return new Set();
 }
 

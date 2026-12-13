@@ -3,7 +3,7 @@
 :root{color-scheme:light;--navy:#10152e;--ivory:#fbf8f1;--gold:#f0c068;--copper:#8c511e;--line:#d9d1c2;--muted:#5e584d;--serif:Cormorant,Baskerville,'Iowan Old Style',Georgia,serif;--sans:'Helvetica Neue',Arial,sans-serif;--reading:Georgia,'Times New Roman',serif;--gutter:clamp(1.25rem,5vw,5.5rem)}
 *{box-sizing:border-box}
 html{background:var(--ivory);scroll-padding-top:1.5rem}
-body{margin:0;color:var(--navy);background:var(--ivory);font-family:var(--reading);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;margin:0;color:var(--navy);background:var(--ivory);font-family:var(--reading);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.07;text-wrap:balance}
 h1{font-size:clamp(3.2rem,7vw,6.5rem);letter-spacing:-.045em}h2{font-size:clamp(2.3rem,4.5vw,4.25rem);letter-spacing:-.035em}h3{font-size:clamp(1.55rem,3vw,2.25rem);letter-spacing:-.022em}
 a{color:var(--copper);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
@@ -22,7 +22,7 @@ img,svg{max-width:100%;height:auto}img{display:block}
 .masthead nav a{display:flex;position:relative;align-items:center;min-height:44px;color:var(--navy);text-decoration:none}
 .masthead nav a[aria-current],.masthead nav a:hover{color:var(--copper)}
 .masthead nav a[aria-current]::after{content:"";position:absolute;inset:auto 0 5px;height:1px;background:var(--copper)}
-#main-content:focus{outline:none}
+#main-content{flex:1 0 auto}#main-content:focus{outline:none}
 .eyebrow{font:600 .7rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--copper)}
 .reading{max-width:68ch}.page-intro{margin-block:clamp(3rem,7vw,6rem) 2.5rem}.page-intro h1{margin-block:.1em .2em}.page-intro>p:not(.eyebrow){max-width:62ch}
 .button{display:inline-flex;justify-content:center;align-items:center;gap:.75rem;min-height:3rem;padding:.75rem 1.25rem;border:1px solid var(--navy);border-radius:2px;background:var(--navy);color:var(--ivory);text-decoration:none;font:600 .88rem/1.35 var(--sans)}

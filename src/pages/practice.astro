@@ -35,7 +35,7 @@ import { sessions, phases } from '../lib/practice';
       <ol>{phases.map(p => <li data-phase={p.name}><span>{p.duration}</span><h3>{p.name}</h3><p>{p.prompt}</p></li>)}</ol>
     </section>
     <section class="reflections" aria-labelledby="reflections-title">
-      <div><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>Use a clock or the timer above. Carry each question into the two minutes of reflection.</p></div>
+      <div><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>With a clock, you can follow the same rhythm anywhere. Carry the question you choose into the two minutes of reflection.</p></div>
       <ol>{sessions.map(s => <li><p class="eyebrow">{s.moment}<span data-session-mark={s.id} hidden> · ✓ Complete today</span></p><h3>{s.name}</h3><p>{s.reflection}</p></li>)}</ol>
     </section>
   </div>
@@ -60,7 +60,7 @@ import { sessions, phases } from '../lib/practice';
   .phase-divider {display:flex;align-items:center;gap:.75rem;color:var(--gold);width:7.5rem;line-height:1}
   .phase-divider span {flex:1;border-bottom:1px solid #9e855d}
   #phase-name {margin:1.25rem 0 .5rem}
-  #clock {font:400 clamp(4rem,8.5vw,7rem)/1 var(--serif);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+  #clock {font:400 clamp(4rem,8.5vw,7rem)/1 var(--serif);letter-spacing:-.045em;font-variant-numeric:lining-nums tabular-nums}
   #phase-prompt {max-width:35ch;font:400 1rem/1.45 var(--reading);min-height:3em;margin:1rem 0;color:var(--ivory)}
   .controls {display:flex;gap:.6rem}
   .controls button {min-width:6rem;min-height:44px;padding:.65rem 1rem;border:1px solid var(--gold);font:600 .85rem var(--sans);cursor:pointer}

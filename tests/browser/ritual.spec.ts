@@ -30,6 +30,18 @@ test('five-minute practice reaches the proper phases, pauses, resumes, and reset
   await expect(control).toBeVisible();
 });
 
+test('a delayed pause after the deadline leaves the session complete', async ({ page }) => {
+  const start = new Date('2026-04-15T10:00:00Z');
+  await page.clock.install({ time: start });
+  await page.clock.pauseAt(start);
+  await page.goto('/practice/');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await page.clock.setSystemTime(new Date(start.getTime() + 301000));
+  await page.locator('#timer-toggle').dispatchEvent('click');
+  await expect(page.locator('#phase-name')).toHaveText('Session complete');
+  await expect(page.getByRole('button', { name: 'Start again' })).toBeVisible();
+});
+
 test.describe('local-day checkmarks', () => {
   test.use({ timezoneId: 'America/Chicago' });
 
@@ -38,6 +50,7 @@ test.describe('local-day checkmarks', () => {
     await page.goto('/practice/');
     const checkbox = page.locator('#mark');
     await checkbox.check();
+    await page.evaluate(() => localStorage.setItem('unrelated-key', 'untouched'));
     await page.reload();
     await expect(checkbox).toBeChecked();
     await page.locator('#session').selectOption('see-clearly');
@@ -47,11 +60,23 @@ test.describe('local-day checkmarks', () => {
     await page.clock.fastForward(181000);
     await expect(checkbox).not.toBeChecked();
     await expect(page.locator('[data-session-mark]:visible')).toHaveCount(0);
+    expect(await page.evaluate(() => localStorage.getItem('solism.practice.checkmarks.v1'))).toBeNull();
+    expect(await page.evaluate(() => localStorage.getItem('unrelated-key'))).toBe('untouched');
     await checkbox.check();
     await page.locator('#clear-marks').click();
     await expect(checkbox).not.toBeChecked();
     await page.reload();
     await expect(checkbox).not.toBeChecked();
+  });
+
+  test('malformed checkmarks are removed on opening practice', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem('solism.practice.checkmarks.v1', '{invalid');
+    });
+    await page.goto('/practice/');
+    await expect(page.locator('#mark')).toBeVisible();
+    await expect(page.locator('#mark')).not.toBeChecked();
+    expect(await page.evaluate(() => localStorage.getItem('solism.practice.checkmarks.v1'))).toBeNull();
   });
 
   test('blocked storage preserves a usable timer and temporary marks', async ({ page }) => {

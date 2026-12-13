@@ -85,7 +85,12 @@ select.addEventListener('change', () => {
   history.replaceState(null, '', url);
 });
 toggle.addEventListener('click', () => {
+  const wasRunning = timer.status === 'running';
   timer.sample(Date.now());
+  if (wasRunning && timer.status === 'complete') {
+    render();
+    return;
+  }
   if (timer.status === 'running') {
     timer.pause(Date.now());
     stopInterval();

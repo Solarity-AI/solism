@@ -18,6 +18,8 @@ The home, practice, questions and about pages live in `src/pages/`. Session prom
 
 ## Deploy and roll back
 
-Cloudflare Pages builds trusted pushes to `main` and publishes `dist/`. Its build command is `npm run check && npm run build && npm test`. Automatic branch previews are disabled. Publishing needs no deployment credentials in this repository. Deploy static files only.
+The public hostname is a Cloudflare Workers custom domain on the static-assets-only Worker named `solism`. Cloudflare manages its DNS and TLS. A separate Pages project automatically checks trusted changes to `main` and builds a preview of the edition. Branch builds are disabled.
 
-To roll back, select a previously verified production deployment in the Pages project's deployment history and choose **Rollback to this deployment**. Revert the corresponding source change on `main` before the next release. Keep the custom hostname attached throughout.
+After the desired revision reaches `main`, run `npm ci` and `npm run deploy` from a trusted machine with Wrangler authorized for the project. The release command verifies the checkout against public `main`, runs checks, builds the site and tags the Worker version with the Git revision. No hosting credentials belong in the repository or a pull-request build.
+
+To restore an earlier release, run `npx wrangler deployments list`, identify the previous known-good **version ID**, then run `npx wrangler rollback <version-id>`. Confirm the homepage, a chapter and the practice timer. Keep the custom domain attached. Revert the source change on `main` before publishing the next edition.
