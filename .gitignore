@@ -9,3 +9,7 @@ dist/
 *.log
 test-results/
 playwright-report/
+
+# Personal coding-agent settings
+/.claude/settings.local.json
+/CLAUDE.local.md
