@@ -13,9 +13,6 @@ if (revision !== main || git('status', '--porcelain')) {
 }
 
 run(process.execPath, ['scripts/check-public-assets.mjs']);
-run('npm', ['run', 'check']);
-run('npm', ['run', 'build']);
-run('npm', ['test']);
-run('npm', ['run', 'test:browser'], { ...process.env, SOLISM_RELEASE_CHECK: '1' });
+run('npm', ['run', 'verify'], { ...process.env, SOLISM_RELEASE_CHECK: '1' });
 run('npm', ['exec', '--', 'wrangler', 'deploy', '--tag', revision.slice(0, 12),
   '--message', `Solism edition ${revision}`]);

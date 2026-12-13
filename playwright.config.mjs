@@ -1,8 +1,8 @@
 import { defineConfig } from '@playwright/test';
 
-const releaseCheck = process.env.SOLISM_RELEASE_CHECK === '1';
-const target = releaseCheck ? undefined : process.env.SOLISM_TEST_URL;
-const origin = target || 'http://127.0.0.1:4321';
+const localCheck = process.env.SOLISM_RELEASE_CHECK === '1' || process.env.npm_lifecycle_event === 'verify';
+const target = localCheck ? undefined : process.env.SOLISM_TEST_URL;
+const origin = target || 'http://127.0.0.1:4322';
 
 export default defineConfig({
   testDir: './tests/browser',
@@ -11,8 +11,8 @@ export default defineConfig({
   retries: 0,
   use: { baseURL: origin, browserName: 'chromium' },
   webServer: target ? undefined : {
-    command: 'npm run preview -- --host 127.0.0.1 --port 4321',
+    command: 'npm run preview -- --host 127.0.0.1 --port 4322',
     url: origin,
-    reuseExistingServer: !releaseCheck,
+    reuseExistingServer: !localCheck,
   },
 });

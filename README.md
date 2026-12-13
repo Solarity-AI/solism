@@ -6,9 +6,18 @@ Read [the public edition](https://solism.solarityai.com/), explore [The Solist C
 
 ## Develop and verify
 
-Use Node.js 24 and npm. Run `npm ci` and `npm run dev` to start the local site. Astro produces static HTML, with small browser scripts for the timer and leadership example.
+Use Node.js 24 and npm. With nvm, run `nvm install` to select the project’s Node.js version. Run `npm ci`, then `npm run dev` to start the site at `http://localhost:4321`.
 
-Run `npm run check && npm run build && npm test` for TypeScript, static routes, links, chapter consistency and interaction logic. Run `npx playwright install chromium` once, then `npm run test:browser` for the browser checks. The tests start a local preview. Set `SOLISM_TEST_URL` to check an existing deployment.
+Install the Chromium test browser once with `npx playwright install chromium`. Run `npm run verify` for type checks, a fresh static build, edition tests and browser tests. Verification starts its own preview on port 4322, so the development server can stay open.
+
+| To check | Command |
+|---|---|
+| Timer and leadership rules, before building | `npm run test:unit` |
+| Types and Astro templates | `npm run check` |
+| Files from an existing build | `npm test` |
+| A browser interaction against the existing build | `npm run test:browser` |
+
+Run `npm run build` after changing the source to refresh the existing build. For browser tests against a published site, set `SOLISM_TEST_URL` when running `npm run test:browser`.
 
 ## Edit the edition
 
