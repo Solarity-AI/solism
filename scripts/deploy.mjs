@@ -15,5 +15,6 @@ if (revision !== main || git('status', '--porcelain')) {
 run('npm', ['run', 'check']);
 run('npm', ['run', 'build']);
 run('npm', ['test']);
+run('npm', ['run', 'test:browser']);
 run('npm', ['exec', '--', 'wrangler', 'deploy', '--tag', revision.slice(0, 12),
   '--message', `Solism edition ${revision}`]);
