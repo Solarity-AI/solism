@@ -1,0 +1,45 @@
+---
+// One quotation, rendered from src/data/quotations.json.
+// "entry" is the collection version with its permanent ID; "feature" places it elsewhere and links back.
+import { aphorismLabel, anchorId, isAphorism, permalink, quoteById, runningNumber, sectionOf } from '../lib/quotes';
+import { chapterNumber, chapterUrl, type Chapter } from '../lib/codex';
+import '../styles/quotations.css';
+
+interface Props {
+  id: string;
+  variant?: 'feature' | 'entry';
+  /** Featured placements only: epigraph (chapters), inscription (home), reading (practice) or coda. */
+  tone?: 'epigraph' | 'inscription' | 'reading' | 'coda';
+  /** Collection entries only: the chapter paired with this quotation. */
+  chapter?: Chapter;
+}
+const { id, variant = 'feature', tone = 'coda', chapter } = Astro.props;
+const quote = quoteById(id);
+const aphorism = isAphorism(quote);
+const scripture = sectionOf(quote).id === 'texts';
+if (variant === 'entry' && chapter?.data.number !== quote.chapter) throw new Error(`${id}: missing chapter ${quote.chapter}`);
+---
+{variant === 'entry' ? (
+  <figure class="quotation quotation--entry" id={anchorId(quote)} data-quote data-chapter={quote.chapter}>
+    <p class="quote-meta"><span class="quote-n">{runningNumber(quote)}</span><span class="quote-theme" data-search>{quote.theme}</span></p>
+    <blockquote><p><span class="quote-mark" aria-hidden="true">“</span><span class="quote-text" data-search>{quote.text}</span><span class="quote-mark" aria-hidden="true">”</span></p></blockquote>
+    <figcaption>
+      {aphorism ? <span class="quote-credit">{aphorismLabel(quote)}</span>
+        : scripture ? <><cite><a href={quote.url} data-search>{quote.work}</a></cite><span class="quote-credit" data-search>{quote.author}</span></>
+        : <><span class="quote-credit" data-search>{quote.author}</span><cite><a href={quote.url} data-search>{quote.work}</a></cite></>}
+      {quote.context && <span class="quote-context">{quote.context}</span>}
+      <span class="quote-links">
+        <a href={chapterUrl(chapter!)} class="quote-chapter">Read chapter {chapterNumber(chapter!)} · {chapter!.data.title}&nbsp;<span aria-hidden="true">→</span></a>
+        <a href={permalink(quote)} class="quote-permalink" aria-label={`Permalink to ${aphorism ? aphorismLabel(quote) : `the quotation from ${quote.author}`}`}>Permalink</a>
+      </span>
+    </figcaption>
+  </figure>
+) : (
+  <figure class:list={['quotation', 'quotation--feature', `quotation--${tone}`]}>
+    <blockquote><p><span class="quote-mark" aria-hidden="true">“</span><span class="quote-text">{quote.text}</span><span class="quote-mark" aria-hidden="true">”</span></p></blockquote>
+    <figcaption>
+      {aphorism ? <a href={permalink(quote)} class="quote-source">{aphorismLabel(quote)}</a>
+        : <><a href={permalink(quote)} class="quote-source">{quote.author}</a>, <cite>{quote.work}</cite></>}
+    </figcaption>
+  </figure>
+)}

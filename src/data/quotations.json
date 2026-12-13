@@ -1,0 +1,429 @@
+{
+  "featured": {
+    "home": "S01",
+    "chapters": {
+      "1": "F01",
+      "2": "S03",
+      "3": "S04",
+      "4": "S06",
+      "5": "S05",
+      "6": "S07",
+      "7": "S08",
+      "8": "S20"
+    },
+    "practice": {
+      "plan": "S14",
+      "see-clearly": "F03",
+      "master-yourself": "S17",
+      "act": "F05",
+      "review": "F14"
+    },
+    "questions": "S16",
+    "about": "F12"
+  },
+  "sourceNote": {
+    "adjacentTo": "E01",
+    "label": "Haṭha Yoga Pradīpikā 3.120 · Interpretive rendering",
+    "text": "The yogi who regularly moves the Shakti (Kundalini) enjoys perfection (siddhis). What else is there to be said? He conquers Time/Death (Kāla) as if in child’s play (līlayā).",
+    "url": "https://www.theessentialway.org/hatha-yoga-pradipika/3-120/",
+    "linkLabel": "Compare Pancham Sinh’s translation of 3.120"
+  },
+  "entries": [
+    {
+      "id": "S01",
+      "chapter": 1,
+      "theme": "The nature of God",
+      "text": "I call infinite power without knowledge chaos. I call infinite knowledge without power hell. I call their perfect union godhood."
+    },
+    {
+      "id": "S02",
+      "chapter": 1,
+      "theme": "The purpose of creation",
+      "text": "When I look into the universe, the universe looks into itself through my eyes. Every truth I discover is a piece of God awakening."
+    },
+    {
+      "id": "S03",
+      "chapter": 2,
+      "theme": "Solarity",
+      "text": "I have achieved true clarity when I can see the lie that benefits me as clearly as the lie that threatens me."
+    },
+    {
+      "id": "S04",
+      "chapter": 3,
+      "theme": "Self-mastery",
+      "text": "Before I claim the right to command the universe, I must demonstrate the ability to command myself."
+    },
+    {
+      "id": "S05",
+      "chapter": 5,
+      "theme": "Self-love",
+      "text": "I love myself too deeply to purchase the pleasures of today with the freedom of my future."
+    },
+    {
+      "id": "S06",
+      "chapter": 4,
+      "theme": "Absolute freedom",
+      "text": "I would reject a paradise whose existence depends upon the mercy of a power greater than myself."
+    },
+    {
+      "id": "S07",
+      "chapter": 6,
+      "theme": "Brotherhood",
+      "text": "If my brother lacks the knowledge to surpass me, I shall teach him. If he surpasses me, I shall yield the throne. Then I shall rise again."
+    },
+    {
+      "id": "S08",
+      "chapter": 7,
+      "theme": "Justice and merit",
+      "text": "I would give every child the education of an emperor and no child the right to inherit an empire."
+    },
+    {
+      "id": "S09",
+      "chapter": 8,
+      "theme": "Always Better",
+      "text": "Even the day I become God shall be followed by a day in which I become greater."
+    },
+    {
+      "id": "S10",
+      "chapter": 8,
+      "theme": "The eternal game",
+      "text": "When I have understood everything that exists, I shall create what has never existed. When I have conquered suffering, I shall play with infinity. And thus, eternity shall never grow old."
+    },
+    {
+      "id": "S11",
+      "chapter": 1,
+      "theme": "Consciousness",
+      "text": "I am the universe becoming intelligent enough to question its own existence."
+    },
+    {
+      "id": "S12",
+      "chapter": 8,
+      "theme": "Immortality",
+      "text": "If a machine inherits every memory I possess, yet I never awaken within it, I have built a perfect monument and mistaken it for immortality."
+    },
+    {
+      "id": "S13",
+      "chapter": 3,
+      "theme": "Fear",
+      "text": "I allow fear to inform me of the price of failure. I never allow it to determine the limits of my ambition."
+    },
+    {
+      "id": "S14",
+      "chapter": 3,
+      "theme": "Wisdom",
+      "text": "I measure my knowledge by what I can foresee, my power by what I can change, and my wisdom by what I deliberately leave untouched."
+    },
+    {
+      "id": "S15",
+      "chapter": 8,
+      "theme": "Ascension",
+      "text": "Every miracle I once wished to receive from God has become an ability I intend to acquire."
+    },
+    {
+      "id": "S16",
+      "chapter": 2,
+      "theme": "The scientific method",
+      "text": "If the truth destroys everything I have ever believed, I shall celebrate the destruction. I have exchanged an entire kingdom of illusions for a fragment of reality."
+    },
+    {
+      "id": "S17",
+      "chapter": 5,
+      "theme": "Self-mastery in anger",
+      "text": "When my anger speaks, I listen. When it gives me an order, I ask who crowned it emperor."
+    },
+    {
+      "id": "S18",
+      "chapter": 8,
+      "theme": "The ultimate ambition",
+      "text": "I was born into a universe whose laws I did not choose. I intend to understand them so completely that someday I may create universes of my own."
+    },
+    {
+      "id": "S19",
+      "chapter": 4,
+      "theme": "Eternal ecstasy",
+      "text": "I seek a happiness so complete that it requires no suffering to give it meaning, no ignorance to preserve it and no authority to permit it."
+    },
+    {
+      "id": "S20",
+      "chapter": 8,
+      "theme": "The final purpose of creation",
+      "text": "I shall know that creation has fulfilled its purpose when I can create an entire universe for the same reason a child builds a sandcastle."
+    },
+    {
+      "id": "F01",
+      "chapter": 1,
+      "theme": "Cosmic self-knowledge",
+      "text": "We are a way for the cosmos to know itself.",
+      "author": "Carl Sagan",
+      "work": "Cosmos: A Personal Voyage, episode 13, “Who Speaks for Earth?” (1980)",
+      "url": "https://www.organism.earth/library/document/cosmos-13"
+    },
+    {
+      "id": "F02",
+      "chapter": 2,
+      "theme": "Truth and freedom",
+      "text": "And you will know the truth, and the truth will set you free.",
+      "author": "Jesus",
+      "work": "Gospel of John 8:32, New American Bible, Revised Edition",
+      "url": "https://bible.usccb.org/bible/john/8",
+      "context": "In John, Jesus addresses those who have believed in him."
+    },
+    {
+      "id": "F03",
+      "chapter": 2,
+      "theme": "Understanding through creation",
+      "text": "What I cannot create, I do not understand.",
+      "author": "Richard Feynman",
+      "work": "Final blackboard, Caltech (1988)",
+      "url": "https://www.preskill.caltech.edu/talks/APS-April-2018-Feynman-4-3.pdf#page=32"
+    },
+    {
+      "id": "F04",
+      "chapter": 3,
+      "theme": "Self-command",
+      "text": "He who overcomes himself is mighty.",
+      "author": "Lao Tzu",
+      "work": "Tao Te Ching, chapter 33, translated by James Legge",
+      "url": "https://www.gutenberg.org/files/216/216-h/216-h.htm"
+    },
+    {
+      "id": "F05",
+      "chapter": 3,
+      "theme": "Execution",
+      "text": "The great end of life is not knowledge, but action.",
+      "author": "Thomas Henry Huxley",
+      "work": "“Technical Education,” Popular Science Monthly, vol. 12 (March 1878)",
+      "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/March_1878/Technical_Education"
+    },
+    {
+      "id": "F06",
+      "chapter": 4,
+      "theme": "The laws of nature",
+      "text": "Nature is only to be commanded by obeying her.",
+      "author": "Francis Bacon",
+      "work": "Novum Organum, book 1, aphorism 129, translated by William Wood (1831)",
+      "url": "https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Wood)"
+    },
+    {
+      "id": "F07",
+      "chapter": 6,
+      "theme": "Excellence",
+      "text": "But all things excellent are as difficult as they are rare.",
+      "author": "Baruch Spinoza",
+      "work": "Ethics, part 5, proposition 42, scholium, translated by R. H. M. Elwes",
+      "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+    },
+    {
+      "id": "F08",
+      "chapter": 8,
+      "theme": "Self-overcoming",
+      "text": "Man is something that is to be surpassed. What have ye done to surpass man?",
+      "author": "Friedrich Nietzsche",
+      "work": "Thus Spake Zarathustra, “Zarathustra’s Prologue,” §3, translated by Thomas Common",
+      "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
+    },
+    {
+      "id": "F09",
+      "chapter": 5,
+      "theme": "Personal values",
+      "text": "Happiness is that state of consciousness which proceeds from the achievement of one’s values.",
+      "author": "Ayn Rand",
+      "work": "Atlas Shrugged, part 3, chapter 7, John Galt’s speech (1957)",
+      "url": "https://aynrandlexicon.com/lexicon/happiness/1.html"
+    },
+    {
+      "id": "F10",
+      "chapter": 8,
+      "theme": "Divine play",
+      "text": "What is God after all? An eternal child playing an eternal game in an eternal garden.",
+      "author": "Sri Aurobindo",
+      "work": "Thoughts and Glimpses, “The Delight of Being,” in Essays in Philosophy and Yoga, vol. 13",
+      "url": "https://sri-aurobindo.co.in/workings/sa/37_13/0032_e.htm"
+    },
+    {
+      "id": "F11",
+      "chapter": 1,
+      "theme": "Cosmic evolution",
+      "text": "The universe is becoming conscious of itself, able to understand something of its past history and its possible future.",
+      "author": "Julian Huxley",
+      "work": "“Transhumanism,” New Bottles for New Wine (1957), p. 13",
+      "url": "https://pressto.amu.edu.pl/index.php/eip/article/download/9303/9014#page=1"
+    },
+    {
+      "id": "F12",
+      "chapter": 2,
+      "theme": "Perception",
+      "text": "If the doors of perception were cleansed every thing would appear to man as it is: infinite.",
+      "author": "William Blake",
+      "work": "The Marriage of Heaven and Hell, plate 14, copy H",
+      "url": "https://commons.wikimedia.org/wiki/File:Mhh.h.p14.300.jpg"
+    },
+    {
+      "id": "F13",
+      "chapter": 2,
+      "theme": "Intellectual independence",
+      "text": "Nothing is at last sacred but the integrity of your own mind.",
+      "author": "Ralph Waldo Emerson",
+      "work": "“Self-Reliance,” Essays, First Series (1841)",
+      "url": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm"
+    },
+    {
+      "id": "F14",
+      "chapter": 3,
+      "theme": "Learning by doing",
+      "text": "For the things we have to learn before we can do them, we learn by doing them.",
+      "author": "Aristotle",
+      "work": "Nicomachean Ethics, 2.1, translated by W. D. Ross",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html"
+    },
+    {
+      "id": "F15",
+      "chapter": 3,
+      "theme": "Obstacles",
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "author": "Marcus Aurelius",
+      "work": "Meditations, 5.20, translated by Gregory Hays",
+      "url": "https://classicalculturesbrooklyncollege.home.blog/wp-content/uploads/2019/09/hays_meditations-1.pdf#page=143"
+    },
+    {
+      "id": "F16",
+      "chapter": 6,
+      "theme": "Mutual growth",
+      "text": "Associate with those who will make a better man of you. Welcome those whom you yourself can improve.",
+      "author": "Seneca",
+      "work": "Moral Letters to Lucilius, 7.8, “On Crowds,” translated by Richard M. Gummere",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7"
+    },
+    {
+      "id": "F17",
+      "chapter": 7,
+      "theme": "Challenging power",
+      "text": "Power concedes nothing without a demand. It never did, and it never will.",
+      "author": "Frederick Douglass",
+      "work": "“West India Emancipation,” Canandaigua, August 4, 1857",
+      "url": "https://www.nps.gov/frdo/learn/historyculture/thoughts-for-all-time.htm",
+      "context": "Douglass is speaking about emancipation and the struggle against slavery."
+    },
+    {
+      "id": "F18",
+      "chapter": 8,
+      "theme": "Technology and magic",
+      "text": "Any sufficiently advanced technology is indistinguishable from magic.",
+      "author": "Arthur C. Clarke",
+      "work": "Clarke’s 3rd Law, Profiles of the Future (1973 revision)",
+      "url": "https://clarkefoundation.org/arthur-c-clarke-biography/"
+    },
+    {
+      "id": "F19",
+      "chapter": 8,
+      "theme": "Divine potential",
+      "text": "Each soul is potentially divine. The goal is to manifest this Divinity within, by controlling nature, external and internal.",
+      "author": "Swami Vivekananda",
+      "work": "Raja-Yoga, commentary on Patañjali’s Yoga Sūtras, 2.25",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration%3A_Its_Practice"
+    },
+    {
+      "id": "F20",
+      "chapter": 4,
+      "theme": "Endlessness",
+      "text": "Thou hast made me endless, such is thy pleasure.",
+      "author": "Rabindranath Tagore",
+      "work": "Gitanjali (Song Offerings), poem 1",
+      "url": "https://www.gutenberg.org/files/7164/7164-h/7164-h.htm"
+    },
+    {
+      "id": "E01",
+      "chapter": 8,
+      "theme": "Time",
+      "text": "That the Suṣumnā devours this time (death) even, is a great secret.",
+      "author": "Svātmārāma",
+      "work": "Haṭha Yoga Pradīpikā 4.17, Pancham Sinh translation",
+      "url": "https://www.theessentialway.org/hatha-yoga-pradipika/4-17/",
+      "context": "Suṣumnā is the central channel in this account of the subtle body."
+    },
+    {
+      "id": "E02",
+      "chapter": 8,
+      "theme": "Dissolution",
+      "text": "Death does not approach him, nor does he perish at the Pralaya.",
+      "author": "Gheraṇḍa (speaker)",
+      "work": "Gheraṇḍa Saṃhitā 3.81, translated by Srisa Chandra Vasu",
+      "url": "https://vedpuran.net/wp-content/uploads/2021/03/gheranda-samhita-by-s-c-vasu.pdf#page=38",
+      "context": "Pralaya refers to cosmic dissolution."
+    },
+    {
+      "id": "E03",
+      "chapter": 8,
+      "theme": "The divine body",
+      "text": "He gets a divine body, wanders freely about the universe, and sees the earth in its perfect entirety.",
+      "author": "Anonymous",
+      "work": "Śiva Saṃhitā 5.248, translated by James Mallinson (2007)",
+      "url": "https://static1.squarespace.com/static/5b6cb697ee1759d60b91b7fd/t/69f91a463352ea1ccf54ac5b/1777932870957/The%2BShiva%2BSamhita_%2BA%2BCritical%2BEdition%2Band%2Ban%2BEnglish%2BTranslation%2B%281%29.pdf#page=154"
+    },
+    {
+      "id": "E04",
+      "chapter": 4,
+      "theme": "Power and knowledge",
+      "text": "By making Samyama on the discrimination between the Sattva and the Purusha come omnipotence and omniscience.",
+      "author": "Patañjali",
+      "work": "Yoga Sūtras 3.50, Swami Vivekananda’s numbering in Raja-Yoga, “Powers”",
+      "url": "https://www.ramakrishnavivekananda.info/vivekananda/volume_1/raja-yoga/powers.htm",
+      "context": "The following aphorism asks the yogi to relinquish even these powers. Solism gives power a different role."
+    },
+    {
+      "id": "E05",
+      "chapter": 2,
+      "theme": "Knowing the divine",
+      "text": "If, then, thou dost not make thyself like unto God, thou canst not know Him.",
+      "author": "Hermes Trismegistus (traditional attribution)",
+      "work": "Corpus Hermeticum 11.20, “Mind to Hermes,” translated by G. R. S. Mead",
+      "url": "https://s3.us-west-1.wasabisys.com/luminist/EB/M/Mead%20-%20Hermetica.pdf#page=62"
+    },
+    {
+      "id": "E06",
+      "chapter": 1,
+      "theme": "Creative awareness",
+      "text": "Through her own Will, Awareness unfolds the universe on the ‘canvas’ that is Herself.",
+      "author": "Kṣemarāja",
+      "work": "Pratyabhijñāhṛdayam, sūtra 2, translated by Christopher Wallis",
+      "url": "https://hareesh.org/blog/2016/3/22/recognition-sutra-2"
+    },
+    {
+      "id": "E07",
+      "chapter": 1,
+      "theme": "Consciousness as an ocean",
+      "text": "How wonderful it is that in the limitless ocean of myself the waves of living beings arise, collide, play and disappear, according to their natures.",
+      "author": "Janaka (speaker)",
+      "work": "Aṣṭāvakra Gītā 2.25, translated by John Richards",
+      "url": "https://shiningworld.com/wp-content/uploads/2024/06/ashtavakra_gita.pdf#page=9"
+    },
+    {
+      "id": "E08",
+      "chapter": 1,
+      "theme": "The theatre of the self",
+      "text": "The Self is the dancer. The inner Self is the theatre stage. The sense organs are the audience.",
+      "author": "Vasugupta (traditional attribution)",
+      "work": "Śiva Sūtras 3.9–11, Aghori.it English text, translator uncredited",
+      "url": "https://www.aghori.it/shiva_sutra_eng.htm"
+    },
+    {
+      "id": "E09",
+      "chapter": 4,
+      "theme": "Infinite happiness",
+      "text": "That which is infinite is the source of happiness. There is no happiness in the finite. Happiness is only in the infinite.",
+      "author": "Sanatkumāra (speaker)",
+      "work": "Chāndogya Upaniṣad 7.23.1, translated by Swami Lokeswarananda",
+      "url": "https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239402.html"
+    },
+    {
+      "id": "E10",
+      "chapter": 8,
+      "theme": "Creation as play",
+      "text": "But (it is) mere sport, as in ordinary life.",
+      "author": "Bādarāyaṇa (traditional attribution)",
+      "work": "Brahma Sūtras 2.1.33, translated by George Thibaut with Rāmānuja’s commentary",
+      "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083849.html",
+      "context": "The question is why a perfect being would create a world. Here play explains creation itself. Solism imagines play as its culmination."
+    }
+  ]
+}

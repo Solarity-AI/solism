@@ -29,6 +29,14 @@ Each Markdown file in `src/content/codex/` holds a chapter. Its filename is its 
 
 The home, practice, questions and about pages live in `src/pages/`. Session prompts and rules for the hypothetical election live in `src/lib/`. Shared typography, navigation and original art live in `src/styles/`, `src/layouts/` and `public/art/`. The locally hosted Cormorant Garamond font files carry their own SIL Open Font License in `public/fonts/OFL.txt`.
 
+## Edit the quotations
+
+The 50 quotations at `/quotes/` and every featured placement come from `src/data/quotations.json`. Each entry keeps its permanent ID: `S` for Solist aphorisms, `F` for other voices and `E` for esoteric texts. Its lowercase ID is its anchor, such as `/quotes/#s03`. Its `chapter` number names the paired chapter, never the source of an outside quotation.
+
+Solist aphorisms stay anonymous and carry no author or source. Every other entry needs an `author`, a `work` and an `https` source `url`. The `featured` map fixes the home inscription, one epigraph per chapter number, one reading per practice session ID, and the questions and about placements.
+
+`src/lib/quotes.ts` validates the file when the site builds. A missing or duplicate ID, repeated text, an absent credit, an invalid chapter or a dangling placement stops the build. `src/components/Quotation.astro` renders each quotation. After an edit, build and run `node --test tests/quotations.test.mjs` and `npm run test:browser -- tests/browser/quotations.spec.mjs`. Check changed source links by hand: the site never fetches them.
+
 ## Deploy and roll back
 
 The public hostname is a Cloudflare Workers custom domain on the static-assets-only Worker named `solism`. Cloudflare manages its DNS and TLS. A separate Pages project automatically checks trusted changes to `main` and builds a preview of the edition. Branch builds are disabled.

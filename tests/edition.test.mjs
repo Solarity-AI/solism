@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { join } from 'node:path/posix';
 import { load } from 'cheerio';
 
 const origin = 'https://solism.solarityai.com';
 const output = new URL('../dist/', import.meta.url);
 const chapters = readdirSync(new URL('../src/content/codex/', import.meta.url))
   .filter(name => name.endsWith('.md')).map(name => name.slice(0, -3));
-const pages = ['/', '/codex/', '/codex/read-all/', '/questions/', '/practice/', '/about/',
+const pages = ['/', '/codex/', '/codex/read-all/', '/questions/', '/practice/', '/about/', '/quotes/',
   ...chapters.map(slug => `/codex/${slug}/`)];
 const file = path => new URL(path.replace(/^\//, ''), output);
 const document = path => load(readFileSync(file(path.endsWith('/') ? path + 'index.html' : path), 'utf8'));
@@ -27,7 +27,7 @@ test('every published page has a distinct title, description, heading and canoni
     descriptions.add(description);
     titles.add($('title').text());
   }
-  assert.equal(pages.length, 14);
+  assert.equal(pages.length, 15);
   assert.equal(titles.size, pages.length);
   assert.equal(descriptions.size, pages.length);
 });
