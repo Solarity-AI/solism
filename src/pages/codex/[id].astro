@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 }
 const { chapter, prev, next } = Astro.props;
 ---
-<Layout title={`${chapter.data.title} · The Solist Codex · Solism`} description={chapter.data.description}>
+<Layout socialType="article" title={`${chapter.data.title} · The Solist Codex · Solism`} description={chapter.data.description}>
   <div class="container chapter-frame">
     <nav class="book-rail" aria-label="Codex navigation">
       <a href="/codex/#contents">← Contents</a>

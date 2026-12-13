@@ -66,7 +66,8 @@
 .continuous-head li::marker { font-family: var(--sans); color: var(--copper); font-size: .8rem; }
 .continuous-head a { padding-block: .2rem; display: inline-block; }
 .continuous-chapter { padding-top: 3.5rem; }
-.back-to-contents { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 1rem; font: 500 .85rem/1.4 var(--sans); }
+.continuous-links { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; }
+.continuous-links a { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 1rem; font: 500 .85rem/1.4 var(--sans); }
 .continuous-chapter + .continuous-chapter { border-top: 1px solid var(--line); }
 .about-edition { padding-bottom: clamp(3rem, 6.8vw, 6.5rem); }
 .about-intro { max-width: 51rem; padding-block: clamp(2.75rem, 6vw, 5.5rem) 2.15rem; border-bottom: 1px solid var(--line); }
@@ -99,7 +100,7 @@
   .edition-front h1 { font-size: 36pt; }
   .edition-front h1 br { display: none; }
   .edition-front :is(h1 em, .eyebrow), .chapter-copy > p:first-of-type::first-letter { color: black; }
-  .edition-actions, .chapter-turn, .book-rail, .chapter-arrow, .back-to-contents { display: none; }
+  .edition-actions, .chapter-turn, .book-rail, .chapter-arrow, .continuous-links { display: none; }
   .chapter-copy { font-size: 11pt; line-height: 1.5; }
   .book-page :is(h1, h2), .continuous h1 { font-size: 31pt; }
   .book-page header { margin-bottom: 1em; }

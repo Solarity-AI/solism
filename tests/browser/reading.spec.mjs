@@ -32,7 +32,8 @@ test('Codex, practice and worked example are readable with JavaScript disabled',
   const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
   await page.goto('/');
   await page.getByRole('link', { name: 'Read the Codex' }).click();
-  await expect(page).toHaveURL(/\/codex\/$/);
+  await expect(page).toHaveURL(/\/codex\/the-universe-learns\/$/);
+  await expect(page.locator('article .chapter-copy p').first()).toBeVisible();
   await page.goto('/codex/read-all/');
   await expect(page.locator('article')).toHaveCount(8);
   await page.goto('/practice/');

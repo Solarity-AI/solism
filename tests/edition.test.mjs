@@ -32,6 +32,17 @@ test('every published page has a distinct title, description, heading and canoni
   assert.equal(descriptions.size, pages.length);
 });
 
+test('share previews identify the complete book, its individual chapters and their permanent addresses', () => {
+  const types = new Map(chapters.map(slug => [`/codex/${slug}/`, 'article']));
+  types.set('/codex/read-all/', 'book');
+  for (const path of pages) {
+    const $ = document(path);
+    assert.equal($('meta[property="og:type"]').attr('content'), types.get(path) ?? 'website', path);
+    assert.equal($('meta[property="og:url"]').attr('content'), origin + path);
+    assert.equal($('meta[property="og:title"]').attr('content'), $('title').text());
+  }
+});
+
 test('every internal link, anchor and page resource resolves in the built edition', () => {
   for (const path of [...pages, '/404.html']) {
     const $ = document(path);

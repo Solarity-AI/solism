@@ -5,8 +5,9 @@ interface Props {
   title: string;
   description: string;
   notFound?: boolean;
+  socialType?: 'website' | 'article' | 'book';
 }
-const { title, description, notFound = false } = Astro.props;
+const { title, description, notFound = false, socialType = 'website' } = Astro.props;
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site ?? 'https://solism.solarityai.com/');
 const social = new URL('/social.png', canonical);
@@ -29,7 +30,7 @@ const items = [
     {!notFound && <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap.xml" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={socialType} />
     <meta property="og:site_name" content="Solism" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

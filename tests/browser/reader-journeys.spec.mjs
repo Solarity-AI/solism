@@ -5,7 +5,7 @@ test.describe('the script-free Codex', () => {
 
   test('a reader can follow all eight chapters from home and reach the critical examination', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: 'Read the Codex' }).click();
+    await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'Codex', exact: true }).click();
     const contents = page.getByRole('list').getByRole('link');
     const addresses = await contents.evaluateAll(links => links.map(link => link.href));
     expect(addresses).toHaveLength(8);
