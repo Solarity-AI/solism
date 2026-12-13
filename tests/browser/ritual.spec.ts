@@ -34,9 +34,13 @@ test('a delayed pause after the deadline leaves the session complete', async ({ 
   const start = new Date('2026-04-15T10:00:00Z');
   await page.clock.install({ time: start });
   await page.clock.pauseAt(start);
+  // A background tab may receive its click before any interval callback.
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'setInterval', { value: () => 0 });
+  });
   await page.goto('/practice/');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
-  await page.clock.setSystemTime(new Date(start.getTime() + 301000));
+  await page.clock.fastForward(301000);
   await page.locator('#timer-toggle').dispatchEvent('click');
   await expect(page.locator('#phase-name')).toHaveText('Session complete');
   await expect(page.getByRole('button', { name: 'Start again' })).toBeVisible();

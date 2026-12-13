@@ -20,9 +20,10 @@ let selected = sessions.find(s => s.id === requested) ?? sessions[0];
 let store: Storage | null = null;
 try { store = window.localStorage; } catch { /* The session remains usable in memory. */ }
 let today = localDay(new Date());
-let marks = readMarks(store, today);
+let marks = new Set<string>();
+const pendingMarks = new Map<string, boolean>();
+let pendingClear = false;
 let interval: number | undefined;
-let volatileMarks = !store;
 
 function renderMarks() {
   mark.checked = marks.has(selected.id);
@@ -33,19 +34,33 @@ function syncDay() {
   const day = localDay(new Date());
   if (day !== today) {
     today = day;
-    marks = readMarks(store, day);
-    renderMarks();
+    marks.clear();
+    pendingMarks.clear();
+    pendingClear = false;
+    syncMarks();
   }
 }
-function persist() {
-  const saved = saveMarks(store, today, marks);
-  volatileMarks = !saved;
-  storageNote.textContent = saved ? 'Optional checkmarks stay on this device for your local day.' : 'Storage is unavailable. Checkmarks last while this page is open.';
+function syncMarks(save = false) {
+  const stored = readMarks(store, today);
+  if (stored !== null) marks = stored;
+  if (pendingClear) marks.clear();
+  for (const [id, checked] of pendingMarks) {
+    if (checked) marks.add(id);
+    else marks.delete(id);
+  }
+  // Apply local edits on top of the latest readable snapshot before saving.
+  if (save && stored !== null && saveMarks(store, today, marks)) {
+    pendingMarks.clear();
+    pendingClear = false;
+  }
+  storageNote.textContent = stored === null || pendingClear || pendingMarks.size
+    ? 'Storage is unavailable. Checkmarks last while this page is open.'
+    : 'Optional checkmarks stay on this device for your local day.';
   renderMarks();
 }
 function render() {
   syncDay();
-  const state = timer.sample(Date.now());
+  const state = timer.sample(performance.now());
   const complete = timer.status === 'complete';
   clock.textContent = String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0');
   const phaseNumber = phases.findIndex(phase => phase.name === state.phase.name) + 1;
@@ -86,17 +101,17 @@ select.addEventListener('change', () => {
 });
 toggle.addEventListener('click', () => {
   const wasRunning = timer.status === 'running';
-  timer.sample(Date.now());
+  timer.sample(performance.now());
   if (wasRunning && timer.status === 'complete') {
     render();
     return;
   }
   if (timer.status === 'running') {
-    timer.pause(Date.now());
+    timer.pause(performance.now());
     stopInterval();
   } else {
     if (timer.status === 'complete') timer.reset();
-    timer.start(Date.now());
+    timer.start(performance.now());
     stopInterval();
     interval = window.setInterval(render, 250);
   }
@@ -106,22 +121,24 @@ reset.addEventListener('click', () => { timer.reset(); stopInterval(); render();
 mark.addEventListener('change', () => {
   const checked = mark.checked;
   syncDay();
-  marks = store && !volatileMarks ? readMarks(store, today) : marks;
-  if (checked) marks.add(selected.id);
-  else marks.delete(selected.id);
-  persist();
+  pendingMarks.set(selected.id, checked);
+  syncMarks(true);
 });
-clear.addEventListener('click', () => { syncDay(); marks.clear(); persist(); });
+clear.addEventListener('click', () => {
+  syncDay();
+  pendingMarks.clear();
+  pendingClear = true;
+  syncMarks(true);
+});
 window.addEventListener('storage', event => {
-  if (event.key === null || event.key === markKey) {
+  if (event.storageArea === store && (event.key === null || event.key === markKey)) {
     syncDay();
-    marks = readMarks(store, today);
-    renderMarks();
+    syncMarks();
   }
 });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
 window.addEventListener('focus', render);
 window.setInterval(syncDay, 1000);
-if (!store) storageNote.textContent = 'Storage is unavailable. Checkmarks last while this page is open.';
+syncMarks();
 selectSession();
 document.querySelectorAll<HTMLElement>('[data-enhanced]').forEach(node => { node.hidden = false; });

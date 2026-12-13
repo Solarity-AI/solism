@@ -56,9 +56,9 @@ export function localDay(date: Date) {
 
 export const markKey = 'solism.practice.checkmarks.v1';
 type LocalStore = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
-export function readMarks(store: LocalStore | null, day: string): Set<string> {
+export function readMarks(store: LocalStore | null, day: string): Set<string> | null {
   try {
-    if (!store) return new Set();
+    if (!store) return null;
     const raw = store.getItem(markKey);
     if (raw === null) return new Set();
     let entry;
@@ -68,7 +68,7 @@ export function readMarks(store: LocalStore | null, day: string): Set<string> {
     }
     // Keep a fresh replacement from another tab when discarding stale data.
     if (store.getItem(markKey) === raw) store.removeItem(markKey);
-  } catch { /* The timer and in-memory checkmarks also work without storage. */ }
+  } catch { return null; }
   return new Set();
 }
 
