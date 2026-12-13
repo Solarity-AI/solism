@@ -1,0 +1,21 @@
+name: Report a reader problem
+description: Report a broken page, link or practice control in the public edition.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Use only public page paths and fictional examples. Please leave out personal details, private reflections and diagnostic logs.
+  - type: input
+    id: page
+    attributes:
+      label: Which page is affected?
+      placeholder: /practice/
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Describe the steps, what you saw and what you expected.
+    validations:
+      required: true
