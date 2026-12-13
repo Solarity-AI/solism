@@ -101,7 +101,7 @@ test('critical questions cite the numbered chapters and resources they discuss',
     const number = Number(chapter('article > header .eyebrow').text().match(/Chapter (\d+)/)?.[1]);
     assert.ok(number > 0);
     const title = chapter('h1').text().trim();
-    assert.equal($(link).text().trim(), `Read chapter ${number} · ${title} →`);
+    assert.equal($(link).text().trim(), `Read chapter ${number} · ${title}\u00a0→`);
   }
 
   const example = $('#leadership-example').closest('details');

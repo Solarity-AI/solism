@@ -16,7 +16,7 @@ const inquiries = await Promise.all(questions.map(async (question) => {
       <p class="eyebrow">Questions on the Codex</p>
       <h1>Critical examination</h1>
       <p>Where would the teaching be hardest to defend? Each question pairs a claim from the Codex with an objection and asks what might settle the matter.</p>
-      <a href="#leadership-example" id="example-link">Explore the leadership example <span aria-hidden="true">↓</span></a>
+      <a href="#leadership-example" id="example-link">Explore the leadership example&nbsp;<span aria-hidden="true">↓</span></a>
     </header>
     <ol class="inquiries">
       {inquiries.map((q,index) => <li>
@@ -40,7 +40,7 @@ const inquiries = await Promise.all(questions.map(async (question) => {
               <p class="conclusion">Changing the rule changes the winner, even when everyone sees the same evidence.</p>
             </section>}
             {q.reference && <p class="reference"><a href={q.reference.href}>{q.reference.title}</a></p>}
-            <a class="chapter-link" href={chapterUrl(q.chapter)}>Read chapter {q.chapter.data.number} · {q.chapter.data.title} <span aria-hidden="true">→</span></a>
+            <a class="chapter-link" href={chapterUrl(q.chapter)}>Read chapter {q.chapter.data.number} · {q.chapter.data.title}&nbsp;<span aria-hidden="true">→</span></a>
           </div>
         </details>
       </li>)}
