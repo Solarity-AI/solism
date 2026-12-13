@@ -1,0 +1,93 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { questions, candidates, rules } from '../lib/questions';
+---
+<Layout title="Critical examination · Solism" description="Ten questions test the Solist Codex, from the meaning of truth to the limits of power. Compare three leadership rules against the same evidence.">
+  <div class="questions container">
+    <header class="q-intro">
+      <p class="eyebrow">Questions on the Codex</p>
+      <h1>Critical examination</h1>
+      <p>Where would the teaching be hardest to defend? Each question pairs a claim from the Codex with an objection and asks what might settle the matter.</p>
+      <a href="#leadership-example" id="example-link">Explore the leadership example <span aria-hidden="true">↓</span></a>
+    </header>
+    <ol class="inquiries">
+      {questions.map((q,index) => <li>
+        <details id={'question-'+(index+1)} open={index === 0 || index === 1}>
+          <summary><span class="q-number" aria-hidden="true">{String(index+1).padStart(2,'0')}</span><h2>{q.title}</h2><span class="expand" aria-hidden="true"></span></summary>
+          <div class="q-body">
+            <dl>
+              <dt>The doctrine</dt><dd>{q.doctrine}</dd>
+              <dt>The challenge</dt><dd>{q.challenge}</dd>
+              <dt>What could resolve it?</dt><dd>{q.test}</dd>
+            </dl>
+            {index === 1 && <section class="comparison" id="leadership-example" aria-labelledby="comparison-title">
+              <p class="eyebrow">A hypothetical election</p>
+              <h3 id="comparison-title">Three candidates, three rules</h3>
+              <p>These invented scores let you change one thing at a time: the rule for choosing a leader.</p>
+              <table><caption>Hypothetical scores out of 100</caption><thead><tr><th scope="col">Candidate</th><th scope="col">Judgment</th><th scope="col">Execution</th><th scope="col">Integrity</th></tr></thead>
+                <tbody>{candidates.map(c => <tr><th scope="row">{c.name}</th><td>{c.judgment}</td><td>{c.execution}</td><td>{c.integrity}</td></tr>)}</tbody>
+              </table>
+              <div class="rule-switch" id="rule-switch" hidden><label for="rule">Choose a rule</label><select id="rule">{rules.map(rule => <option value={rule.id}>{rule.name}</option>)}</select></div>
+              <div id="rule-results" aria-live="polite" aria-atomic="true">{rules.map(rule => <div class="outcome" data-rule={rule.id}><h4>{rule.name}</h4><p class="winner">{rule.outcome}</p><p>{rule.reason}</p></div>)}</div>
+              <p class="conclusion">Changing the rule changes the winner, even when everyone sees the same evidence.</p>
+            </section>}
+            {index === 8 && <p class="reference"><a href="https://plato.stanford.edu/entries/determinism-causal/#Int">Causal Determinism, Stanford Encyclopedia of Philosophy</a></p>}
+            <a class="chapter-link" href={'/codex/'+q.chapter+'/'}>Read chapter {q.number} <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+      </li>)}
+    </ol>
+  </div>
+</Layout>
+<script>
+  const selector = document.querySelector<HTMLSelectElement>('#rule')!;
+  const outcomes = document.querySelectorAll<HTMLElement>('[data-rule]');
+  function showRule() {
+    for (const outcome of outcomes) outcome.hidden = outcome.dataset.rule !== selector.value;
+  }
+  document.getElementById('rule-switch')!.hidden = false;
+  selector.addEventListener('change', showRule);
+  showRule();
+  document.getElementById('example-link')!.addEventListener('click', () => {
+    document.querySelector<HTMLDetailsElement>('#question-2')!.open = true;
+  });
+</script>
+<style>
+  .questions {color:var(--navy);padding-bottom:clamp(3rem,7vw,7rem)}
+  .q-intro {padding:clamp(3rem,7vw,6.5rem) 0 clamp(2.5rem,5vw,4rem)}
+  .q-intro h1 {margin:.4rem 0 1rem;font:400 clamp(3rem,7.2vw,6.1rem)/1 var(--serif);letter-spacing:-.05em}
+  .q-intro >p:not(.eyebrow){max-width:56ch;font:400 1.2rem/1.55 var(--reading);margin:0 0 1rem}
+  .reference {font:400 .9rem/1.4 var(--sans);margin:0 0 1rem}
+  .chapter-link,.q-intro a {font:600 .9rem/1.5 var(--sans);color:var(--copper);text-decoration:underline;text-underline-offset:.25rem}
+  .inquiries{list-style:none;margin:0;padding:0;border-bottom:1px solid #c7bda9}
+  details {border-top:1px solid #c7bda9}
+  summary {display:grid;grid-template-columns:3rem minmax(0,1fr) 2rem;gap:clamp(.75rem,2.5vw,2.5rem);align-items:start;padding:clamp(1.35rem,3vw,2.4rem) 0;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker {display:none}
+  .q-number {font:500 .82rem/1.5 var(--sans);letter-spacing:.1em;color:var(--copper);padding-top:.45rem}
+  summary h2 {font:400 clamp(1.5rem,3.4vw,2.55rem)/1.15 var(--serif);letter-spacing:-.025em;margin:0;max-width:42ch}
+  .expand {height:2.1rem;display:grid;place-items:center;color:var(--copper);font:400 1.65rem/1 var(--sans)}
+  .expand:before {content:'+'} details[open] .expand:before{content:'−'}
+  .q-body {margin:0 0 clamp(2rem,4vw,3.5rem) calc(3rem + clamp(.75rem,2.5vw,2.5rem));max-width:68ch;color:var(--navy)}
+  dl {margin:0}
+  dt,.comparison h4,.comparison label,caption {font:600 .7rem/1.55 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--copper)}
+  dd,.comparison>p:not(.eyebrow),.outcome>p:last-child {font:400 1.08rem/1.6 var(--reading)}
+  dd {margin:.27rem 0 1.3rem}
+  .comparison {background:var(--navy);color:var(--ivory);padding:clamp(1.2rem,3.5vw,2.6rem);margin:1.6rem 0;scroll-margin-top:2rem}
+  .comparison .eyebrow,.comparison h4,.comparison label,.comparison caption {color:var(--gold)}
+  .comparison h3 {font:400 clamp(1.9rem,4vw,2.9rem)/1.05 var(--serif);margin:.5rem 0 .75rem;color:var(--ivory)}
+  .comparison>p {color:var(--ivory)}
+  table {width:100%;margin:1.6rem 0 1.35rem;border-collapse:collapse;font:400 .94rem/1.45 var(--sans);font-variant-numeric:tabular-nums}
+  caption {text-align:left;margin-bottom:.65rem}
+  th,td {text-align:right;border-bottom:1px solid #636475;padding:.6rem .2rem}
+  th:first-child {text-align:left} thead th{font-weight:500} tbody th{color:var(--gold)}
+  .rule-switch {display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+  [hidden]{display:none!important}
+  select {font:500 .9rem/1.4 var(--sans);padding:.55rem .7rem;border:1px solid #aaaab5;color:var(--ivory);background:var(--navy);min-height:44px;max-width:100%;border-radius:0}
+  select:focus-visible {outline:3px solid var(--gold);outline-offset:3px}
+  .outcome {margin:1.3rem 0 0;border-left:2px solid var(--gold);padding-left:1rem}
+  .outcome h4,.outcome p {margin:0 0 .4rem;color:var(--ivory)}
+  .outcome .winner {font:400 1.6rem/1.2 var(--serif)}
+  .comparison .conclusion {margin:1.3rem 0 0;font-style:italic}
+  @media(max-width:600px){summary{grid-template-columns:1.5rem minmax(0,1fr) 1rem;gap:.5rem}.q-body{margin-left:0}.comparison{padding:1.15rem}th,td{font-size:.8rem}.q-number{padding-top:.2rem}}
+  @media print {summary .expand,.rule-switch{display:none}.comparison{color:black;background:transparent;border:1px solid #666}.comparison :global(*){color:black!important}::details-content{display:block!important;content-visibility:visible!important}[data-rule][hidden]{display:block!important}}
+</style>

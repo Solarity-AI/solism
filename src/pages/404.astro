@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout notFound title="Page not found · Solism" description="Find your way back to the home of Solism or the contents of The Solist Codex.">
+  <section class="container missing"><img src="/art/solar-mark.svg" width="58" height="58" alt="" /><p class="eyebrow">404</p><h1>Page not found</h1>
+    <p>This address has no page. The contents list every chapter in the public edition.</p>
+    <div><a class="button" href="/codex/">Read the Codex</a><a href="/">Return home</a></div>
+  </section>
+</Layout>
+<style>.missing{padding-block:5rem 7rem}.missing>img{margin-bottom:2rem}.missing h1{margin:.12em 0 .2em}.missing>p:not(.eyebrow){max-width:49ch}.missing>div{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:2rem}</style>

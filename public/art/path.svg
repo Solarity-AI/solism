@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 45" fill="none" stroke="#8C511E" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<g id="shelter"><path d="M5 35h55M10 31l14-22 8 13 7-8 14 17M17 31l7-12 8 12m7-12 7 12M23 39h19"/><circle cx="46" cy="10" r="4" fill="#d8ad6e" stroke="none"/></g>
+<g id="eye"><path d="M4 23q28-29 57 0-28 26-57 0Zm7 0q21-17 43-1M25 7l-2-4m12 4V2m9 7 3-5M21 40l3-4m10 3v4m10-8 3 4"/><circle cx="33" cy="22" r="8"/><circle cx="33" cy="22" r="3" fill="#bf8c4d"/></g>
+<g id="peak"><path d="M4 37h57M8 33l15-20 6 8L41 5l16 28M18 33l5-9 6 9m2-8 10-13 6 13m-8-11 7 19M18 41h27"/><path d="M35 12l6-7 4 7" fill="#d8ad6e"/></g>
+<g id="flight"><path d="M4 29q14-17 30-7Q40 8 61 6 44 14 39 25l-8 5Q21 23 4 29Zm.5 6q14-9 24-4M15 40q10-5 18-6m7-10 12-6"/><circle cx="15" cy="11" r="4" fill="#d8ad6e" stroke="none"/></g>
+<g id="sun"><circle cx="33" cy="21" r="9" fill="#dfb576"/><circle cx="33" cy="21" r="13" stroke-width=".75"/><path d="M33 1v4m0 32v6M12 21h5m32 0h6M18 6l4 4m23 22 4 4M18 36l4-4M45 10l4-4M6 40h9m35 0h10"/></g>
+</svg>

@@ -1,0 +1,15 @@
+---
+import { render } from 'astro:content';
+import type { Chapter } from '../lib/codex';
+
+interface Props { chapter: Chapter }
+const { chapter } = Astro.props;
+const { Content } = await render(chapter);
+---
+<div class="chapter-copy">
+  <Content />
+  <aside class="closing-question" aria-label="Closing question">
+    <img src="/art/solar-mark.svg" width="34" height="34" alt="" loading="lazy" />
+    <p>{chapter.data.question}</p>
+  </aside>
+</div>

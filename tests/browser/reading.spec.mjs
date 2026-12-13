@@ -1,0 +1,56 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+const pages = ['/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/', '/practice/', '/questions/', '/about/'];
+
+for (const width of [390, 768, 1440]) {
+  test(`reading routes fit the viewport at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const path of pages) {
+      const response = await page.goto(path);
+      expect(response.status(), path).toBe(200);
+      await page.evaluate(() => document.fonts.ready);
+      await expect(page.locator('h1')).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(width);
+    }
+  });
+}
+
+for (const path of pages) {
+  test(`contrast, labels, landmarks and keyboard focus on ${path}`, async ({ page }) => {
+    await page.goto(path);
+    await page.keyboard.press('Tab');
+    await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('main')).toBeFocused();
+    const report = await new AxeBuilder({ page }).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+    expect(report.violations.map(v => [v.id, v.nodes.map(n => n.target)]), path).toEqual([]);
+  });
+}
+
+test('Codex, practice and worked example are readable with JavaScript disabled', async ({ browser, baseURL }) => {
+  const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Read the Codex' }).click();
+  await expect(page).toHaveURL(/\/codex\/$/);
+  await page.goto('/codex/read-all/');
+  await expect(page.locator('article')).toHaveCount(8);
+  await page.goto('/practice/');
+  await expect(page.getByText('Choose tomorrow’s correction.', { exact: false }).last()).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Commit', exact: true })).toBeVisible();
+  await page.goto('/questions/');
+  await expect(page.locator('body')).toContainText('93.0');
+  await page.close();
+});
+
+test('reduced motion keeps the first actions available and usable', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  const motion = await page.evaluate(() => ({
+    reduce: matchMedia('(prefers-reduced-motion: reduce)').matches,
+    animations: document.getAnimations().filter(a => a.playState === 'running').length,
+  }));
+  expect(motion).toEqual({ reduce: true, animations: 0 });
+  await page.getByRole('link', { name: 'Begin 5 minutes' }).click();
+  await expect(page.getByRole('button', { name: 'Start', exact: true })).toBeVisible();
+});

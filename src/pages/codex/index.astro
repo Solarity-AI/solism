@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getChapters, chapterUrl, chapterNumber } from '../../lib/codex';
+import '../../styles/edition.css';
+const chapters = await getChapters();
+---
+<Layout title="The Solist Codex · Solism" description="Read the first public edition of the Solist Codex. Eight chapters trace a path from a universe learning to know itself to creation as a child’s play.">
+  <div class="container edition-contents">
+    <header class="edition-front">
+      <p class="eyebrow">The sacred text · First public edition</p>
+      <h1>The Solist <br /><em>Codex</em></h1>
+      <p>Eight chapters on what a universe might become once it learns what to do with its power.</p>
+      <div class="edition-actions">
+        <a class="button" href={chapterUrl(chapters[0])}>Begin chapter 1 <span aria-hidden="true">→</span></a>
+        <a href="/codex/read-all/">Read all</a>
+      </div>
+    </header>
+    <section class="edition-index" aria-labelledby="contents">
+      <h2 id="contents">Contents</h2>
+      <ol class="chapter-list">
+        {chapters.map(chapter => <li>
+          <a href={chapterUrl(chapter)}>
+            <span class="chapter-n" aria-hidden="true">{chapterNumber(chapter)}</span>
+            <span>{chapter.data.title}<small>{chapter.data.description}</small></span>
+            <span class="chapter-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>)}
+      </ol>
+    </section>
+  </div>
+</Layout>

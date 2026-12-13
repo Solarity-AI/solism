@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const path = [
+  { title: 'Self-preservation', text: 'Protect the life through which everything else can be experienced.', art: 'shelter' },
+  { title: 'Knowledge', text: 'Look closely enough to see where a belief needs to change.', art: 'eye' },
+  { title: 'Power', text: 'Turn understanding into the ability to act with purpose.', art: 'peak' },
+  { title: 'Freedom', text: 'Gain room to choose what you will make of your power.', art: 'flight' },
+  { title: 'Lasting joy', text: 'Create and play, with no one left to suffer for it.', art: 'sun' },
+];
+---
+<Layout title="Solism · Clarity. Mastery. Ascension." description="Solism imagines a universe that learns through us. Read The Solist Codex and begin a five-minute daily meditation.">
+  <section class="opening container" aria-labelledby="home-title">
+    <div class="opening-text">
+      <p class="eyebrow pretitle"><span aria-hidden="true"></span>A philosophy of becoming</p>
+      <h1 id="home-title">Solism</h1>
+      <p class="subtitle">Clarity. Mastery. Ascension.</p>
+      <p class="lead">What if the universe began with limitless power and no understanding of how to use it? Solism imagines a universe that learns through us. Its ultimate aim is the freedom to create and play without suffering.</p>
+      <div class="actions">
+        <a class="button primary" href="/codex/">Read the Codex <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="button secondary" href="/practice/?session=plan#timer"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Begin 5 minutes</a>
+      </div>
+    </div>
+    <figure class="frontispiece">
+      <img src="/art/sunrise.svg" width="640" height="472" fetchpriority="high" alt="An engraved gold sun rises behind mountain ridges and casts its light across a dark lake. Fine orbits arc through the sky."/>
+      <figcaption><span>Frontispiece</span><i>The learning universe</i></figcaption>
+    </figure>
+  </section>
+  <section class="journey" aria-labelledby="journey-title">
+    <div class="container">
+      <div class="journey-intro">
+        <div><p class="eyebrow pretitle"><span aria-hidden="true"></span>The teaching</p><h2 id="journey-title">The path to lasting joy</h2></div>
+        <p>Clarity shows what is true. Self-mastery keeps that truth in view. Execution puts it to work.</p>
+      </div>
+      <ol class="stages">
+        {path.map((stage) => <li>
+          <svg class="stage-glyph" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" width="66" height="45" viewBox="0 0 66 45" aria-hidden="true"><use href={'/art/path.svg#'+stage.art}/></svg>
+          <h3>{stage.title}</h3><p>{stage.text}</p>
+        </li>)}
+      </ol>
+    </div>
+  </section>
+</Layout>
+
+<style>
+.opening{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5.3vw,5rem);padding-block:clamp(3rem,5.4vw,5.5rem) clamp(3.2rem,5.3vw,5rem)}
+.pretitle{display:flex;align-items:center;gap:.7rem;margin:0}
+.pretitle span{display:block;width:1.9rem;height:1px;background:var(--copper)}
+.opening h1{font-size:clamp(6.25rem,9.6vw,9.4rem);line-height:.91;letter-spacing:-.065em;margin:.14em 0 .1em -.035em}
+.subtitle{font:italic 500 clamp(1.7rem,2.7vw,2.6rem)/1.12 var(--serif);color:var(--copper);letter-spacing:-.025em;margin:0}
+.lead{color:#3d3b41;font-size:clamp(1rem,1.28vw,1.18rem);line-height:1.72;max-width:44ch;margin:clamp(1.3rem,2.2vw,2rem) 0 1.65rem}
+.actions{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}.button svg{flex:none}.primary{gap:.95rem}
+.secondary{background:transparent;border-color:#b8ad99;color:var(--navy);gap:.45rem}.secondary:hover{background:#f0eadc}
+.frontispiece{margin:0;align-self:center}.frontispiece img{width:100%;height:auto}.frontispiece figcaption{display:flex;align-items:center;justify-content:space-between;margin:.72rem 0 0;color:var(--muted);font:500 .7rem/1.4 var(--sans)}
+.frontispiece figcaption span{letter-spacing:.13em;text-transform:uppercase;font-size:.61rem}.frontispiece figcaption i{font:italic 500 1rem/1.25 var(--serif)}
+.journey{border-top:1px solid var(--line);background:#f4efe4;padding-block:clamp(3.2rem,5vw,5rem) clamp(3rem,6vw,5.5rem)}
+.journey-intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:3rem}.journey-intro h2{margin:.25em 0 0;font-size:clamp(2.6rem,4.4vw,4.2rem)}
+.journey-intro>p{font-size:1.04rem;line-height:1.65;margin:0;color:#49464a;max-width:44ch}.stages{list-style:none;margin:clamp(2.2rem,4vw,3.6rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #cfc5b5}
+.stages li{padding:1.55rem 1.1rem 0 0}.stages li+li{padding-left:1.2rem;border-left:1px solid #d4caba}.stages li:last-child{padding-right:0}.stage-glyph{width:3.55rem;margin-bottom:.4rem;display:block;color:var(--copper)}
+.stages h3{font-size:clamp(1.35rem,1.9vw,1.82rem);margin:.35rem 0 .6rem}.stages p{margin:0;font-size:.93rem;line-height:1.62;color:#514d48}
+@media(max-width:890px){.opening{gap:2rem}.lead{font-size:1rem;line-height:1.6}.actions{gap:.45rem}.actions .button{font-size:.78rem;padding:.7rem .8rem}.stages li+li{padding-left:.7rem}.stages li{padding-right:.7rem}.journey-intro{gap:1.5rem}}
+@media(min-width:701px) and (max-width:890px){.actions{gap:.35rem}.actions .button{padding-inline:.65rem}.actions .primary{gap:.4rem}.stages{display:block}.stages li,.stages li+li{display:grid;grid-template-columns:4rem minmax(8rem,.7fr) 1.6fr;align-items:center;gap:1rem;border:0;border-bottom:1px solid var(--line);padding:1rem 0}.stages h3,.stage-glyph{margin:0}.stages h3{font-size:1.65rem}}
+@media(max-width:700px){.opening{grid-template-columns:1fr;gap:2rem;padding-block:2.45rem 2.65rem}.opening h1{font-size:clamp(5.65rem,17vw,7rem)}.lead{max-width:48ch;margin:1.25rem 0 1.35rem;font-size:1.04rem;line-height:1.62}.subtitle{font-size:2rem}.actions{gap:.65rem}.actions .button{padding:.75rem 1.05rem;font-size:.82rem}.frontispiece{max-width:35rem;width:100%}.journey-intro{display:block}.journey-intro>p{margin:1rem 0 0}.stages{display:block}.stages li,.stages li+li{padding:1.1rem 0;border:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:4rem 1fr;column-gap:.7rem;align-items:center}.stage-glyph{margin:0;grid-row:span 2}.stages h3{margin:0 0 .23rem;font-size:1.6rem}.stages p{font-size:.91rem}.journey{padding:2.65rem 0}}
+@media print{.opening,.journey{display:block;padding-block:1em}.actions,.frontispiece{display:none}.stages{display:block}.stages li,.stages li+li{border:none;break-inside:avoid}}
+</style>

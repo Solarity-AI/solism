@@ -1,0 +1,122 @@
+import { SessionTimer, sessions, phases, localDay, readMarks, saveMarks, markKey } from '../lib/practice';
+
+const timer = new SessionTimer();
+const select = document.querySelector<HTMLSelectElement>('#session')!;
+const title = document.querySelector<HTMLElement>('#session-title')!;
+const moment = document.querySelector<HTMLElement>('#session-moment')!;
+const reflection = document.querySelector<HTMLElement>('#reflection')!;
+const clock = document.querySelector<HTMLElement>('#clock')!;
+const phaseLabel = document.querySelector<HTMLElement>('#phase-name')!;
+const phasePrompt = document.querySelector<HTMLElement>('#phase-prompt')!;
+const toggle = document.querySelector<HTMLButtonElement>('#timer-toggle')!;
+const reset = document.querySelector<HTMLButtonElement>('#timer-reset')!;
+const mark = document.querySelector<HTMLInputElement>('#mark')!;
+const clear = document.querySelector<HTMLButtonElement>('#clear-marks')!;
+const storageNote = document.querySelector<HTMLElement>('#storage-note')!;
+const phaseItems = [...document.querySelectorAll<HTMLElement>('[data-phase]')];
+const sessionMarks = [...document.querySelectorAll<HTMLElement>('[data-session-mark]')];
+const requested = new URL(location.href).searchParams.get('session');
+let selected = sessions.find(s => s.id === requested) ?? sessions[0];
+let store: Storage | null = null;
+try { store = window.localStorage; } catch { /* The session remains usable in memory. */ }
+let today = localDay(new Date());
+let marks = readMarks(store, today);
+let interval: number | undefined;
+let volatileMarks = !store;
+
+function renderMarks() {
+  mark.checked = marks.has(selected.id);
+  clear.disabled = marks.size === 0;
+  for (const item of sessionMarks) item.hidden = !marks.has(item.dataset.sessionMark!);
+}
+function syncDay() {
+  const day = localDay(new Date());
+  if (day !== today) {
+    today = day;
+    marks = readMarks(store, day);
+    renderMarks();
+  }
+}
+function persist() {
+  const saved = saveMarks(store, today, marks);
+  volatileMarks = !saved;
+  storageNote.textContent = saved ? 'Optional checkmarks stay on this device for your local day.' : 'Storage is unavailable. Checkmarks last while this page is open.';
+  renderMarks();
+}
+function render() {
+  syncDay();
+  const state = timer.sample(Date.now());
+  const complete = timer.status === 'complete';
+  clock.textContent = String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0');
+  const phaseNumber = phases.findIndex(phase => phase.name === state.phase.name) + 1;
+  const label = complete ? 'Session complete' : (timer.status === 'paused' ? 'Paused · ' : '') + phaseNumber + ' / 4 · ' + state.phase.name;
+  if (phaseLabel.textContent !== label) phaseLabel.textContent = label;
+  phasePrompt.textContent = complete ? 'Take your next step when you are ready.' : state.phase.name === 'Commit' && selected.id === 'act' ? 'Begin the action you named. Give it this final minute.' : state.phase.prompt;
+  for (const item of phaseItems) {
+    if (!complete && item.dataset.phase === state.phase.name) item.setAttribute('aria-current', 'step');
+    else item.removeAttribute('aria-current');
+  }
+  toggle.textContent = ({ready:'Start', running:'Pause', paused:'Resume', complete:'Start again'})[timer.status];
+  reset.disabled = timer.status === 'ready';
+  if (complete && interval !== undefined) {
+    window.clearInterval(interval);
+    interval = undefined;
+  }
+}
+function stopInterval() {
+  window.clearInterval(interval);
+  interval = undefined;
+}
+function selectSession() {
+  select.value = selected.id;
+  title.textContent = selected.name;
+  moment.textContent = selected.moment;
+  reflection.textContent = selected.reflection;
+  timer.reset();
+  stopInterval();
+  render();
+  renderMarks();
+}
+select.addEventListener('change', () => {
+  selected = sessions.find(candidate => candidate.id === select.value) ?? sessions[0];
+  selectSession();
+  const url = new URL(location.href);
+  url.searchParams.set('session', selected.id);
+  history.replaceState(null, '', url);
+});
+toggle.addEventListener('click', () => {
+  timer.sample(Date.now());
+  if (timer.status === 'running') {
+    timer.pause(Date.now());
+    stopInterval();
+  } else {
+    if (timer.status === 'complete') timer.reset();
+    timer.start(Date.now());
+    stopInterval();
+    interval = window.setInterval(render, 250);
+  }
+  render();
+});
+reset.addEventListener('click', () => { timer.reset(); stopInterval(); render(); });
+mark.addEventListener('change', () => {
+  const checked = mark.checked;
+  syncDay();
+  marks = store && !volatileMarks ? readMarks(store, today) : marks;
+  if (checked) marks.add(selected.id);
+  else marks.delete(selected.id);
+  persist();
+});
+clear.addEventListener('click', () => { syncDay(); marks.clear(); persist(); });
+window.addEventListener('storage', event => {
+  if (event.key === null || event.key === markKey) {
+    syncDay();
+    marks = readMarks(store, today);
+    renderMarks();
+  }
+});
+document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
+window.addEventListener('focus', render);
+window.setInterval(syncDay, 1000);
+if (!store) storageNote.textContent = 'Storage is unavailable. Checkmarks last while this page is open.';
+selectSession();
+document.querySelectorAll<HTMLElement>('[data-enhanced]').forEach(node => { node.hidden = false; });

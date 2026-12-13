@@ -1,0 +1,26 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ChapterText from '../../components/ChapterText.astro';
+import { getChapters, chapterNumber, chapterUrl } from '../../lib/codex';
+import '../../styles/edition.css';
+const chapters = await getChapters();
+---
+<Layout title="Read all eight chapters · The Solist Codex · Solism" description="The complete Solist Codex in one continuous, print-friendly reading view, with all eight chapters of the first public edition.">
+  <div class="container continuous">
+    <header class="continuous-head">
+      <p class="eyebrow">First public edition · Read all</p>
+      <h1>The Solist Codex</h1>
+      <nav aria-label="Jump to a chapter">
+        <h2>Contents</h2>
+        <ol>{chapters.map(chapter => <li><a href={`#${chapter.id}`}>{chapter.data.title}</a></li>)}</ol>
+      </nav>
+    </header>
+    {chapters.map(chapter => <article class="book-page continuous-chapter" id={chapter.id}>
+      <header>
+        <p class="eyebrow"><a href={chapterUrl(chapter)}>Chapter {chapterNumber(chapter)}</a></p>
+        <h2>{chapter.data.title}</h2>
+      </header>
+      <ChapterText chapter={chapter}/>
+    </article>)}
+  </div>
+</Layout>
