@@ -36,7 +36,12 @@ import { sessions, phases } from '../lib/practice';
     </section>
     <section class="reflections" aria-labelledby="reflections-title">
       <div><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>With a clock, you can follow the same rhythm anywhere. Carry the question you choose into the two minutes of reflection.</p></div>
-      <ol>{sessions.map(s => <li><p class="eyebrow">{s.moment}<span data-session-mark={s.id} hidden> · ✓ Complete today</span></p><h3>{s.name}</h3><p>{s.reflection}</p></li>)}</ol>
+      <ol>{sessions.map(s => <li>
+        <p class="eyebrow">{s.moment}<span data-session-mark={s.id} hidden> · ✓ Complete today</span></p>
+        <h3>{s.name}</h3>
+        <p>{s.reflection}</p>
+        <button type="button" data-select-session={s.id} data-enhanced hidden>Choose {s.name} <span aria-hidden="true">↑</span></button>
+      </li>)}</ol>
     </section>
   </div>
 </Layout>
@@ -81,10 +86,11 @@ import { sessions, phases } from '../lib/practice';
   .rhythm li[aria-current] {border-color:var(--copper)}
   .rhythm li>span {color:var(--copper)}
   .rhythm h3,.reflections h3 {margin:.5rem 0 .4rem;font:400 1.65rem/1.15 var(--serif)}
-  .rhythm li p,.reflections li>p:last-child {font:400 1.03rem/1.5 var(--reading);margin:0}
+  .rhythm li p,.reflections li>p:not(.eyebrow) {font:400 1.03rem/1.5 var(--reading);margin:0}
   .reflections {display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(2.5rem,7vw,7rem)}
   .reflections li {padding:1.15rem 0 1.45rem}
   .reflections .eyebrow {margin:0}
+  .reflections button {min-height:44px;padding:0;border:0;background:none;color:var(--copper);font:600 .87rem/1.5 var(--sans);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
   @media(max-width:760px){.timer{grid-template-columns:1fr}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{grid-template-columns:1fr;gap:1.5rem}#session{margin-bottom:1.5rem}}
   @media(max-width:420px){.rhythm ol{column-gap:1rem}.ritual-intro h1{font-size:2.75rem}}
   @media print {.timer,.checkmarks{display:none!important}.rhythm,.reflections{break-inside:avoid}}

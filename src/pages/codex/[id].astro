@@ -16,7 +16,7 @@ const { chapter, prev, next } = Astro.props;
 <Layout title={`${chapter.data.title} · The Solist Codex · Solism`} description={chapter.data.description}>
   <div class="container chapter-frame">
     <nav class="book-rail" aria-label="Codex navigation">
-      <a href="/codex/">← Contents</a>
+      <a href="/codex/#contents">← Contents</a>
       <a href={`/codex/read-all/#${chapter.id}`}>Read all</a>
     </nav>
     <article class="book-page" id={chapter.id}>
@@ -26,7 +26,7 @@ const { chapter, prev, next } = Astro.props;
       </header>
       <ChapterText chapter={chapter} />
       <nav class="chapter-turn" aria-label="Turn the page">
-        <a href={prev ? chapterUrl(prev) : '/codex/'} rel={prev ? 'prev' : undefined}>
+        <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined}>
           <small>← Previous</small><span>{prev ? prev.data.title : 'Contents'}</span>
         </a>
         <a href={next ? chapterUrl(next) : '/questions/'} rel={next ? 'next' : undefined}>

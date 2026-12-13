@@ -74,3 +74,25 @@ test('practice checkmarks synchronize between tabs and clearing one updates both
   await other.getByRole('button', { name: /Clear today/ }).click();
   await expect(mark).not.toBeChecked();
 });
+
+test('choosing a listed reflection returns to its timer and preserves an ongoing session', async ({ page }) => {
+  await page.goto('/practice/');
+  const reflection = page.getByRole('button', { name: 'Choose Review', exact: true });
+  await reflection.click();
+  await expect(page).toHaveURL(/\/practice\/\?session=review#timer$/);
+  await expect(page.getByRole('combobox')).toBeFocused();
+  await expect(page.getByRole('combobox')).toHaveValue('review');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await reflection.click();
+  await expect(page.getByRole('button', { name: 'Pause', exact: true })).toBeVisible();
+});
+
+test('the continuous reader can return to the chapter index without scripts', async ({ browser, baseURL }) => {
+  const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
+  await page.goto('/codex/read-all/#godhood-and-eternal-play');
+  await page.locator('article:target').getByRole('link', { name: '↑ Contents' }).click();
+  await expect(page.getByRole('heading', { name: 'Contents' })).toBeInViewport();
+  await page.getByRole('link', { name: 'Solarity and knowledge', exact: true }).click();
+  await expect(page.locator('article:target h2')).toHaveText('Solarity and knowledge');
+  await page.close();
+});

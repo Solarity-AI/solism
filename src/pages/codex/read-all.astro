@@ -11,7 +11,7 @@ const chapters = await getChapters();
       <p class="eyebrow">First public edition · Read all</p>
       <h1>The Solist Codex</h1>
       <nav aria-label="Jump to a chapter">
-        <h2>Contents</h2>
+        <h2 id="contents">Contents</h2>
         <ol>{chapters.map(chapter => <li><a href={`#${chapter.id}`}>{chapter.data.title}</a></li>)}</ol>
       </nav>
     </header>
@@ -21,6 +21,7 @@ const chapters = await getChapters();
         <h2>{chapter.data.title}</h2>
       </header>
       <ChapterText chapter={chapter}/>
+      <a class="back-to-contents" href="#contents">↑ Contents</a>
     </article>)}
   </div>
 </Layout>

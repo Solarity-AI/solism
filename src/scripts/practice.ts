@@ -92,13 +92,25 @@ function selectSession() {
   render();
   renderMarks();
 }
-select.addEventListener('change', () => {
-  selected = sessions.find(candidate => candidate.id === select.value) ?? sessions[0];
-  selectSession();
+function chooseSession(id: string, fromList = false) {
+  const next = sessions.find(candidate => candidate.id === id) ?? sessions[0];
+  if (next !== selected) {
+    selected = next;
+    selectSession();
+  }
   const url = new URL(location.href);
   url.searchParams.set('session', selected.id);
+  if (fromList) url.hash = 'timer';
   history.replaceState(null, '', url);
-});
+}
+select.addEventListener('change', () => chooseSession(select.value));
+for (const button of document.querySelectorAll<HTMLButtonElement>('[data-select-session]')) {
+  button.addEventListener('click', () => {
+    chooseSession(button.dataset.selectSession!, true);
+    select.focus({ preventScroll: true });
+    document.getElementById('timer')!.scrollIntoView();
+  });
+}
 toggle.addEventListener('click', () => {
   const wasRunning = timer.status === 'running';
   timer.sample(performance.now());
