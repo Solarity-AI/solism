@@ -27,6 +27,7 @@ let interval: number | undefined;
 
 function renderMarks() {
   mark.checked = marks.has(selected.id);
+  if (marks.size === 0 && document.activeElement === clear) mark.focus();
   clear.disabled = marks.size === 0;
   for (const item of sessionMarks) item.hidden = !marks.has(item.dataset.sessionMark!);
 }
@@ -53,9 +54,9 @@ function syncMarks(save = false) {
     pendingMarks.clear();
     pendingClear = false;
   }
-  storageNote.textContent = stored === null || pendingClear || pendingMarks.size
+  setText(storageNote, stored === null || pendingClear || pendingMarks.size
     ? 'Storage is unavailable. Checkmarks last while this page is open.'
-    : 'Optional checkmarks stay on this device for your local day.';
+    : 'Optional checkmarks stay on this device for your local day.');
   renderMarks();
 }
 function setText(element: HTMLElement, text: string) {
@@ -77,6 +78,7 @@ function render() {
     if (!current) item.removeAttribute('aria-current');
   }
   setText(toggle, ({ready:'Start', running:'Pause', paused:'Resume', complete:'Start again'})[timer.status]);
+  if (timer.status === 'ready' && document.activeElement === reset) toggle.focus();
   reset.disabled = timer.status === 'ready';
   if (complete && interval !== undefined) {
     window.clearInterval(interval);

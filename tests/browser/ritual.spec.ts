@@ -26,9 +26,9 @@ test('five-minute practice reaches the proper phases, pauses, resumes, and reset
   await expect(page.locator('#clock')).toHaveText('00:00');
   await page.getByRole('button', { name: 'Start again' }).click();
   await page.clock.fastForward(30500);
-  await page.getByRole('button', { name: 'Reset timer', exact: true }).click();
+  await page.getByRole('button', { name: 'Reset timer', exact: true }).press('Enter');
   await expect(page.locator('#clock')).toHaveText('05:00');
-  await expect(control).toBeVisible();
+  await expect(control).toBeFocused();
 });
 
 test('a delayed pause after the deadline leaves the session complete', async ({ page }) => {
@@ -68,7 +68,8 @@ test.describe('local-day checkmarks', () => {
     expect(await page.evaluate(() => localStorage.getItem('solism.practice.checkmarks.v1'))).toBeNull();
     expect(await page.evaluate(() => localStorage.getItem('unrelated-key'))).toBe('untouched');
     await checkbox.check();
-    await page.locator('#clear-marks').click();
+    await page.locator('#clear-marks').press('Enter');
+    await expect(checkbox).toBeFocused();
     await expect(checkbox).not.toBeChecked();
     await page.reload();
     await expect(checkbox).not.toBeChecked();
@@ -104,6 +105,8 @@ test.describe('local-day checkmarks', () => {
     });
     await page.goto('/practice/');
     await page.locator('#mark').check();
+    await expect(page.getByRole('status')).toContainText('while this page is open');
+    await expect(page.locator('#mark')).toHaveAccessibleDescription(/while this page is open/);
     await page.locator('#session').selectOption('review');
     await page.locator('#mark').check();
     await expect(page.locator('[data-session-mark]:visible')).toHaveCount(2);

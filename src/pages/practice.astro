@@ -26,9 +26,9 @@ import { sessions, phases } from '../lib/practice';
       </div>
     </section>
     <div class="checkmarks" data-enhanced hidden>
-      <label><input type="checkbox" id="mark" /> Mark this meditation complete today</label>
+      <label><input type="checkbox" id="mark" aria-describedby="storage-note" /> Mark this meditation complete today</label>
       <button type="button" id="clear-marks" disabled>Clear today’s checkmarks</button>
-      <p id="storage-note">Optional checkmarks stay on this device for your local day.</p>
+      <p id="storage-note" role="status">Optional checkmarks stay on this device for your local day.</p>
     </div>
     <section class="rhythm" aria-labelledby="rhythm-title">
       <h2 id="rhythm-title">The five-minute rhythm</h2>
