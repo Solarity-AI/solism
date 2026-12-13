@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import '../styles/edition.css';
+import Quotation from '../components/Quotation.astro';
+import { featured } from '../lib/quotes';
 ---
 <Layout title="About Solism · The first public edition" description="What Solism means, why sunlight is its symbol, and how to read the first public edition of the Solist Codex. Includes a glossary and philosophical references.">
   <div class="container about-edition">
@@ -21,6 +23,7 @@ import '../styles/edition.css';
           <h2>The name and symbol</h2>
           <p>Solism is a religion about a universe learning through the beings within it. The name evokes the sun and the soul. Its image of a rising sun suggests that a little more can come into view each morning. The light stands for clarity. Seeing how a judgment was reached gives another person a chance to test it.</p>
           <p>Its subtitle, <em>Clarity. Mastery. Ascension.</em>, moves from understanding to command of one’s actions and finally to growth in what one can do. Its motto is <em>Always Better</em>.</p>
+          <Quotation id={featured.about} tone="coda" />
         </section>
         <section id="edition">
           <h2>This edition</h2>
@@ -45,6 +48,7 @@ import '../styles/edition.css';
             <li><a href="https://plato.stanford.edu/entries/determinism-causal/#Int">Causal Determinism</a><p>The discussion of predictability explains why fixed laws and an exact past need not make the future predictable to an observer with limited resources.</p></li>
             <li><a href="https://plato.stanford.edu/entries/identity-personal/#PsycContView">Personal Identity</a><p>The discussion of copying a person’s memories examines whether psychological continuity is sufficient for a person to survive. Chapter 8 raises that question for a possible upload.</p></li>
           </ul>
+          <p class="edition-refs-more"><a href="/quotes/">Quotations and sources</a></p>
         </section>
       </div>
     </div>

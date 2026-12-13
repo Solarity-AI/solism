@@ -3,6 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import { getEntry } from 'astro:content';
 import { chapterUrl } from '../lib/codex';
 import { questions, candidates, rules } from '../lib/questions';
+import { featured } from '../lib/quotes';
+import Quotation from '../components/Quotation.astro';
 
 const inquiries = await Promise.all(questions.map(async (question) => {
   const chapter = await getEntry('codex', question.chapter);
@@ -45,6 +47,7 @@ const inquiries = await Promise.all(questions.map(async (question) => {
         </details>
       </li>)}
     </ol>
+    <div class="q-coda"><Quotation id={featured.questions} tone="coda" /></div>
   </div>
 </Layout>
 <script>
@@ -67,6 +70,7 @@ const inquiries = await Promise.all(questions.map(async (question) => {
   .q-intro >p:not(.eyebrow){max-width:56ch;font:400 1.2rem/1.55 var(--reading);margin:0 0 1rem}
   .reference {font:400 .9rem/1.4 var(--sans);margin:0 0 1rem}
   .chapter-link,.q-intro a {font:600 .9rem/1.5 var(--sans);color:var(--copper);text-decoration:underline;text-underline-offset:.25rem}
+  .q-coda {max-width:68ch;margin:clamp(2.5rem,5vw,4rem) 0 0 calc(3rem + clamp(.75rem,2.5vw,2.5rem))}
   .inquiries{list-style:none;margin:0;padding:0;border-bottom:1px solid #c7bda9}
   details {border-top:1px solid #c7bda9}
   summary {display:grid;grid-template-columns:3rem minmax(0,1fr) 2rem;gap:clamp(.75rem,2.5vw,2.5rem);align-items:start;padding:clamp(1.35rem,3vw,2.4rem) 0;cursor:pointer;list-style:none}
@@ -96,6 +100,6 @@ const inquiries = await Promise.all(questions.map(async (question) => {
   .outcome h4,.outcome p {margin:0 0 .4rem;color:var(--ivory)}
   .outcome .winner {font:400 1.6rem/1.2 var(--serif)}
   .comparison .conclusion {margin:1.3rem 0 0;font-style:italic}
-  @media(max-width:600px){summary{grid-template-columns:1.5rem minmax(0,1fr) 1rem;gap:.5rem}.q-body{margin-left:0}.comparison{padding:1.15rem}th,td{font-size:.8rem}.q-number{padding-top:.2rem}}
+  @media(max-width:600px){.q-coda{margin-left:2rem}summary{grid-template-columns:1.5rem minmax(0,1fr) 1rem;gap:.5rem}.q-body{margin-left:0}.comparison{padding:1.15rem}th,td{font-size:.8rem}.q-number{padding-top:.2rem}}
   @media print {summary .expand,.rule-switch{display:none}.comparison{color:black;background:transparent;border:1px solid #666}.comparison :global(*){color:black!important}::details-content{display:block!important;content-visibility:visible!important}[data-rule][hidden]{display:block!important}}
 </style>

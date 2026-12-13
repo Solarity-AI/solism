@@ -1,0 +1,116 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Quotation from '../components/Quotation.astro';
+import { chapterNumber, getChapters } from '../lib/codex';
+import { quotes, quotesIn, sections, sourceNote, validateQuotations } from '../lib/quotes';
+import '../styles/edition.css';
+
+const chapters = await getChapters();
+validateQuotations(chapters.map(chapter => chapter.data.number));
+const chapterFor = (number: number) => chapters.find(chapter => chapter.data.number === number)!;
+const intros: Record<string, string[]> = {
+  aphorisms: ['Twenty sayings in the first person of the Solist. Each is paired with the chapter it helps to read.'],
+  voices: ['These passages share themes with Solism. Their authors speak for their own traditions.',
+    'The chapter beside each one is an editorial pairing, not its source.'],
+  texts: ['These translations describe spiritual teachings. Claims about extraordinary powers and immortality remain unverified.',
+    'Translations of these texts differ. Each passage follows the single edition named beneath it.'],
+};
+---
+<Layout title="Quotations · Solism" description="Fifty quotations for reading the Solist Codex: Solist aphorisms, voices from philosophy, science and literature, and passages from spiritual texts, each paired with a chapter.">
+  <div class="container about-edition quotes-edition">
+    <header class="about-intro">
+      <p class="eyebrow">A companion to the Codex</p>
+      <h1>Quotations</h1>
+      <p>20 Solist aphorisms, 20 voices from philosophy, science and literature, and 10 passages from spiritual texts. Each leads back to a chapter of the Codex.</p>
+    </header>
+    <div class="about-grid quotes-grid">
+      <nav aria-label="Sections of the collection" class="about-nav book-rail quotes-rail">
+        {sections.map(section => <a href={`#${section.id}`}>{section.title}<span class="rail-count" data-count={section.id}>{section.size}</span></a>)}
+      </nav>
+      <div class="quotes-copy">
+        <search class="quote-tools" data-enhanced hidden aria-label="Search the quotations">
+          <div class="quote-fields">
+            <div class="quote-field quote-field--search">
+              <label for="quote-search">Search text, author, work or theme</label>
+              <input type="search" id="quote-search" autocomplete="off" spellcheck="false" placeholder="For example, sandcastle or Seneca" />
+            </div>
+            <div class="quote-field">
+              <label for="quote-chapter">Related chapter</label>
+              <select id="quote-chapter">
+                <option value="">All chapters</option>
+                {chapters.map(chapter => <option value={chapter.data.number}>{chapterNumber(chapter)} · {chapter.data.title}</option>)}
+              </select>
+            </div>
+          </div>
+          <div class="quote-status">
+            <p id="quote-count" role="status">{quotes.length} quotations</p>
+            <button type="button" id="quote-clear" hidden>Clear search</button>
+          </div>
+          <div class="quote-empty" id="quote-empty" hidden>
+            <p>No quotation matches this search. Try another word or chapter.</p>
+            <button type="button" id="quote-reset">Show all {quotes.length} quotations</button>
+          </div>
+        </search>
+        {sections.map(section => <section class="quote-section" id={section.id} aria-labelledby={`${section.id}-title`} data-section>
+          <header class="quote-section-head">
+            <h2 id={`${section.id}-title`}>{section.title}</h2>
+            {intros[section.id].map(line => <p>{line}</p>)}
+          </header>
+          {quotesIn(section.id).map(quote => <>
+            <Quotation id={quote.id} variant="entry" chapter={chapterFor(quote.chapter)} />
+            {quote.id === sourceNote.adjacentTo && <aside class="source-note" aria-label="Source note" data-source-note>
+              <p class="source-note-label">{sourceNote.label}</p>
+              <p class="source-note-text">{sourceNote.text}</p>
+              <p class="source-note-link"><a href={sourceNote.url}>{sourceNote.linkLabel}</a></p>
+            </aside>}
+          </>)}
+        </section>)}
+      </div>
+    </div>
+  </div>
+</Layout>
+<script>import '../scripts/quotes';</script>
+<style>
+  .quotes-grid { grid-template-columns: minmax(9rem, 1fr) minmax(0, 41rem) minmax(0, .65fr); }
+  .quotes-rail { position: sticky; top: 1.5rem; align-self: start; }
+  .quotes-rail a { gap: .5rem; }
+  .quotes-rail a:not(:hover) { text-decoration: none; }
+  .rail-count { color: var(--muted); font: 500 .74rem/1 var(--sans); font-variant-numeric: tabular-nums; }
+  .quotes-copy { max-width: 66ch; }
+  .quote-tools { display: block; margin-bottom: 2.4rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
+  .quote-fields { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1rem; }
+  .quote-field { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+  .quote-field label { font: 600 .68rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
+  .quote-field input::placeholder { color: #7a7368; }
+  .quote-field input, .quote-field select { width: 100%; min-height: 44px; padding: .55rem .7rem; border: 1px solid #aaa192; border-radius: 0; background: #fffdf8; color: var(--navy); font: 400 .95rem/1.4 var(--sans); }
+  .quote-status { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1rem; margin-top: .5rem; min-height: 44px; }
+  .quote-status p, .quote-empty p { margin: 0; font: 400 .86rem/1.5 var(--sans); color: var(--muted); }
+  .quote-tools button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--copper); font: 600 .86rem/1.4 var(--sans); text-decoration: underline; text-underline-offset: .22em; }
+  .quote-empty { margin-top: 1.2rem; padding: 1.2rem 0 .2rem; border-top: 1px solid var(--line); }
+  .quote-empty p { font: italic 400 1.05rem/1.5 var(--reading); color: var(--navy); }
+  .quote-section { scroll-margin-top: 1.5rem; }
+  .quote-section + .quote-section { margin-top: clamp(3rem, 6vw, 4.5rem); }
+  .quote-section-head { padding-bottom: 1.4rem; }
+  .quote-section-head h2 { font-size: clamp(2.35rem, 4vw, 3.4rem); margin: 0 0 .35em; }
+  .quote-section-head p { margin: 0 0 .5rem; font: 400 1.02rem/1.6 var(--reading); color: #49464a; max-width: 60ch; }
+  .source-note { margin: .2rem 0 2.2rem; padding: .3rem 0 .1rem 1.3rem; border-left: 1px solid #c7bda9; }
+  .source-note p { margin: 0; }
+  .source-note-label { font: 600 .66rem/1.5 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
+  .source-note-text { margin-top: .4rem !important; font: 400 1rem/1.6 var(--reading); color: #3d3b41; }
+  .source-note-link { margin-top: .2rem !important; font: 500 .82rem/1.4 var(--sans); }
+  .source-note-link a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 820px) {
+    .quotes-grid { grid-template-columns: minmax(0, 1fr); }
+    .quotes-rail { position: static; flex-direction: column; gap: 0; }
+  }
+  @media (max-width: 560px) {
+    .quote-fields { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media print {
+    .quote-tools, .quotes-rail { display: none !important; }
+    .quote-section, .quote-section[hidden], .source-note[hidden], :global(.quotation[hidden]) { display: block !important; }
+    .quote-section { break-before: auto; }
+    .quote-section-head { break-after: avoid; }
+    .source-note { break-inside: avoid; }
+  }
+</style>

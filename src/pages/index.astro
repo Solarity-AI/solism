@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { chapterUrl, getChapters } from '../lib/codex';
+import { featured, quotes } from '../lib/quotes';
+import Quotation from '../components/Quotation.astro';
 
 const [firstChapter] = await getChapters();
 
@@ -43,6 +45,11 @@ const path = [
       </ol>
     </div>
   </section>
+  <section class="inscription container" aria-label="Closing inscription">
+    <img src="/art/solar-mark.svg" width="40" height="40" alt="" loading="lazy" />
+    <Quotation id={featured.home} tone="inscription" />
+    <a class="inscription-more" href="/quotes/">Explore all {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a>
+  </section>
 </Layout>
 
 <style>
@@ -68,5 +75,8 @@ const path = [
   .actions{gap:.5rem}
   .actions .button{flex:1 1 9rem;gap:.5rem;padding-inline:.6rem}
 }
-@media print{.opening,.journey{display:block;padding-block:1em}.actions,.frontispiece{display:none}.stages{display:block}.stages li,.stages li+li{border:none;break-inside:avoid}}
+.inscription{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:clamp(3.4rem,6.5vw,6rem)}
+.inscription>img{width:2.5rem;height:2.5rem;margin-bottom:1.4rem}
+.inscription-more{display:inline-flex;align-items:center;min-height:44px;margin-top:1.5rem;font:600 .9rem/1.4 var(--sans)}
+@media print{.inscription{padding-block:1em}.inscription>img{display:none}.opening,.journey{display:block;padding-block:1em}.actions,.frontispiece{display:none}.stages{display:block}.stages li,.stages li+li{border:none;break-inside:avoid}}
 </style>

@@ -1,11 +1,15 @@
 ---
 import { render } from 'astro:content';
 import type { Chapter } from '../lib/codex';
+import { chapterEpigraph } from '../lib/quotes';
+import Quotation from './Quotation.astro';
 
 interface Props { chapter: Chapter }
 const { chapter } = Astro.props;
 const { Content } = await render(chapter);
+const epigraph = chapterEpigraph(chapter.data.number);
 ---
+<Quotation id={epigraph.id} tone="epigraph" />
 <div class="chapter-copy">
   <Content />
   <aside class="closing-question" aria-label="Closing question">

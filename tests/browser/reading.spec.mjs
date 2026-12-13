@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const pages = ['/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/', '/practice/', '/questions/', '/about/'];
+const pages = ['/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/', '/practice/', '/questions/', '/about/', '/quotes/'];
 
-for (const width of [390, 768, 1440]) {
+for (const width of [320, 390, 768, 1440]) {
   test(`reading routes fit the viewport at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     for (const path of pages) {
