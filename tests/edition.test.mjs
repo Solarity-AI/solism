@@ -91,3 +91,21 @@ test('sitemap covers the reading routes and the social image has the promised di
   assert.equal(png.readUInt32BE(16), 1200);
   assert.equal(png.readUInt32BE(20), 630);
 });
+
+test('critical questions cite the numbered chapters and resources they discuss', () => {
+  const $ = document('/questions/');
+  const links = $('.inquiries .chapter-link');
+  assert.equal(links.length, 10);
+  for (const link of links.toArray()) {
+    const chapter = document($(link).attr('href'));
+    const number = Number(chapter('article > header .eyebrow').text().match(/Chapter (\d+)/)?.[1]);
+    assert.ok(number > 0);
+    assert.match($(link).text(), new RegExp('Read chapter ' + number + '\\b'));
+  }
+
+  const example = $('#leadership-example').closest('details');
+  assert.equal(example.find('summary h2').text(), 'Who governs when nobody leads every metric?');
+  const reference = $('.reference a');
+  assert.equal(reference.attr('href'), 'https://plato.stanford.edu/entries/determinism-causal/#Int');
+  assert.equal(reference.closest('details').find('summary h2').text(), 'Would a deterministic universe be predictable to a finite mind?');
+});
