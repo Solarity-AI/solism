@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path/posix';
+import { fileURLToPath } from 'node:url';
 import { load } from 'cheerio';
 
 const origin = 'https://solism.solarityai.com';
@@ -110,7 +111,7 @@ test('sitemap covers the reading routes and the social image has the promised di
 });
 
 test('every built page is a canonical route, the 404 page or the /practice/ alias', () => {
-  const root = output.pathname;
+  const root = fileURLToPath(output).replaceAll('\\', '/');
   const built = builtPages(root).map(path => '/' + path.slice(root.length).replace(/index\.html$/, '')).sort();
   assert.deepEqual(built, [...pages, '/404.html', '/practice/'].sort());
 });
