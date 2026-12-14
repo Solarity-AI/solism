@@ -697,25 +697,25 @@
   },
   {
     "id": "es-05-30",
-    "title": "Waking as recovery of identity",
-    "by": "Syriac Acts of Thomas, translated by William Wright",
-    "period": "Early Christian Syriac hymn; 1871 translation",
+    "title": "A warning heard when the day is quiet",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
     "aliases": [
-      "Prince's awakening"
+      "Elihu's night vision"
     ],
     "concepts": [
-      "sleep",
-      "return"
+      "listening",
+      "dreams"
     ],
-    "fit": "A letter wakes the prince, who reads and remembers his origins and task. Sleep functions as a condition of forgetting.",
-    "bridge": "An ordinary interruption can restore attention to a neglected purpose.",
-    "limit": "Waking in the poem signifies spiritual recognition rather than a physiological account of sleep.",
-    "takeaway": "What does the prince recover that opening his eyes alone would not give him?",
+    "fit": "Elihu tells Job that a person may fail to notice divine speech while awake and hear a warning in a night vision.",
+    "bridge": "A later recollection can draw attention to a concern that went unnoticed during activity.",
+    "limit": "This is Elihu's theological argument in a dialogue, rather than the book's uncontested rule for interpreting dreams.",
+    "takeaway": "Who speaks here, and what response is he trying to elicit from Job?",
     "sources": [
       {
-        "title": "Hymn of the Pearl",
-        "url": "https://en.wikisource.org/wiki/Hymn_of_the_Pearl#:~:text=I%20started%20and%20arose%20from%20my%20sleep.",
-        "locator": "Hymn of the Pearl, awakening at the letter"
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=33%3A15%20In%20a%20dream%2C%20in%20a%20vision",
+        "locator": "Job 33:14–18; digital edition, line 45353"
       }
     ]
   }
