@@ -227,7 +227,7 @@
       "plasticity",
       "perception"
     ],
-    "fit": "Researchers recorded occipital activity in early-blind people using a sensory substitution device on an unfamiliar task.",
+    "fit": "In early-blind participants a brain scan showed activity in the occipital cortex even during the comparison task. Using an ultrasonic device produced only a trend toward higher activity. Sighted controls did not show the same pattern.",
     "bridge": "Solist attention can attend to what a region does during a task without assuming a single route for information.",
     "limit": "An activation pattern alone cannot tell us what an individual participant experienced.",
     "takeaway": "Keep the reported brain response separate from any description of subjective sight.",
@@ -235,7 +235,7 @@
       {
         "title": "Changes in occipital cortex activity in early blind humans using a sensory substitution device.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10216204/",
-        "locator": "Indexed research abstract"
+        "locator": "Abstract · positron emission tomography and auditory control task"
       }
     ]
   },
@@ -563,7 +563,7 @@
       "haptics",
       "wearable perception"
     ],
-    "fit": "A wearable prototype translated environmental information into vibrotactile feedback on the hand.",
+    "fit": "Eight blind participants and six sighted people wearing blindfolds completed obstacle courses with both a vibrating glove and a cane. With the glove they took longer to finish.",
     "bridge": "Simple touch signals invite the user to actively explore rather than wait for a verbal description.",
     "limit": "The authors call for longer training and further work before use as a complete navigation aid.",
     "takeaway": "Separate features of the prototype from features verified in everyday navigation.",
@@ -571,7 +571,7 @@
       {
         "title": "The Unfolding Space Glove: A Wearable Spatio-Visual to Haptic Sensory Substitution Device for Blind People.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35271009/",
-        "locator": "Indexed research abstract"
+        "locator": "Abstract · obstacle courses with a prototype glove and a long cane"
       }
     ]
   },
@@ -587,7 +587,7 @@
       "training",
       "gait efficiency"
     ],
-    "fit": "Older volunteers completed a gait-training study with a hip device. The researchers compared changes in the metabolic cost of transport.",
+    "fit": "After four weeks of assisted training, ten healthy older adults used 26.6% less energy on average to cover a given distance on a treadmill. The ten controls showed no statistically significant change.",
     "bridge": "A tool's value can include what a person learns across sessions as well as assistance during one stride.",
     "limit": "Results from healthy volunteers cannot prescribe an exercise program for a different population.",
     "takeaway": "Ask when the outcome was measured relative to device use.",
@@ -595,7 +595,7 @@
       {
         "title": "Gait training using a robotic hip exoskeleton improves metabolic gait efficiency in the elderly.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31073188/",
-        "locator": "Indexed research abstract"
+        "locator": "Abstract · treadmill assessment after four weeks"
       }
     ]
   },
@@ -635,7 +635,7 @@
       "attention",
       "accessibility"
     ],
-    "fit": "Blind adults performed sensory-substitution tasks with irrelevant sound present. Background interference varied across tasks.",
+    "fit": "Nine experienced users described background noise as distracting. No task showed a statistically significant performance difference. Only the combined shape and color task showed a hint of interference.",
     "bridge": "The intended environment matters when an interface shares its channel with conversation or traffic.",
     "limit": "A nonsignificant trend cannot quantify the effect of every kind of real-world noise.",
     "takeaway": "Report the competing sounds alongside the result.",
@@ -643,13 +643,13 @@
       {
         "title": "The Effect of Irrelevant Environmental Noise on the Performance of Visual-to-Auditory Sensory Substitution Devices Used by Blind Adults.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31059468/",
-        "locator": "Indexed research abstract"
+        "locator": "Abstract · shape, color and combination tasks"
       }
     ]
   },
   {
     "id": "st-02-28",
-    "title": "New sensory maps learned in adulthood",
+    "title": "One adult learns a new sound map",
     "by": "Shir Hofstetter and colleagues",
     "period": "2021",
     "aliases": [
@@ -659,7 +659,7 @@
       "plasticity",
       "sensory mapping"
     ],
-    "fit": "After adults learned a soundscape representation, researchers found topographic maps tuned to its dimensions.",
+    "fit": "A person blind from birth learned a soundscape in which pitch encoded height and time encoded horizontal position. Researchers found brain regions organized by pitch after extensive training. This single case offers a proof of concept.",
     "bridge": "Training history can change what an experiment observes in a perceptual system.",
     "limit": "A map measured after learning does not establish that all sensory maps can be reassigned freely.",
     "takeaway": "Name the encoded dimension before describing the neural map.",
@@ -667,7 +667,7 @@
       {
         "title": "Topographic maps and neural tuning for sensory substitution dimensions learned in adulthood in a congenital blind subject.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33836269/",
-        "locator": "Indexed research abstract"
+        "locator": "Abstract · adult training in a two-dimensional auditory space"
       }
     ]
   },
