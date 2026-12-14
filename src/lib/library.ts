@@ -1,6 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import taxonomy from '../../docs/solism/taxonomy.json' with { type: 'json' };
+import introductions from '../data/library-introductions.json' with { type: 'json' };
 import corrections from '../data/source-corrections.json' with { type: 'json' };
 
 export type Citation = { title: string; locator: string; url: string };
@@ -35,6 +36,11 @@ const web = (s: string) => {
 const serial = (n: number) => String(n).padStart(2, '0');
 const ids = new Set<string>(), passages = new Set<string>(), paths = new Set<string>();
 const notes: Record<string, Partial<Seed>> = corrections;
+// One approved theme is preserved per supplied work. Related ideas can span several shelves.
+const relatedThemes:Record<string,string[]>={
+  '01.03':['immortality','rivalry'], '08.03':['immortality','memory'],
+  '09.03':['immortality','rivalry'], '10.02':['immortality','discipline']
+};
 const variants: Record<string, string[]> = {
   amrita: ['amṛta','amrita'], siddhi: ['siddhi','siddhis'], 'the matrix':['matrix']
 };
@@ -61,7 +67,7 @@ function category(g: Group, section: string) {
       const r={...original,...notes[original.id]};
       check(r.id===serial(data.number)+'.'+serial(idx+1) && r.rank===idx+1 && r.section===(idx<10?'original':'new') &&
         [r.theme,r.stance,r.reach].every(meaningful) && web(r.reachUrl),r.id);
-      return {...r, reachChecked:'2026-12-14', id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
+      return {...r, reachChecked:'2026-12-14', id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme,...(relatedThemes[r.id]??[])],
         takeaway:question, sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
           ...(r.further??[]),
           ...(r.id==='12.14'?[{title:'No Game No Life',url:'https://ngnl.jp/tv/story/story2.html',locator:'Official adaptation · episode 2, Tet and the Ten Covenants'}]:[])]};
@@ -70,7 +76,8 @@ function category(g: Group, section: string) {
     const path='src/data/library/'+g.code+'.json';
     if (!existsSync(resolve(path))) return null;
     items=read(path);
-    question=taxonomy.sections.find(s=>s.slug===section)!.purpose;
+    question=(introductions as Record<string,string>)[g.code];
+    check(meaningful(question),g.code+' introduction');
   }
   check(Array.isArray(items) && items.length===30 && new Set(items.map(r=>r.title.toLowerCase().trim())).size===30,g.code);
   const entries=items.map((r,i) => {

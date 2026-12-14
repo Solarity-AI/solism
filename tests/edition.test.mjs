@@ -67,10 +67,20 @@ test('share previews identify the complete book, its individual chapters and the
 });
 
 test('every internal link, anchor and page resource resolves in the built edition', () => {
+  const byPage = new Map();
+  function anchorIds(path) {
+    const key = path.endsWith('/') ? path + 'index.html' : path;
+    if (!byPage.has(key)) {
+      const anchors = document(key)('[id]').toArray().map(el => el.attribs.id);
+      const unique = new Set(anchors);
+      assert.equal(unique.size, anchors.length, `duplicate id in ${path}`);
+      byPage.set(key, unique);
+    }
+    return byPage.get(key);
+  }
   for (const path of [...pages, '/404.html']) {
     const $ = document(path);
-    const anchors = $('[id]').map((_, el) => $(el).attr('id')).get();
-    assert.equal(new Set(anchors).size, anchors.length, `duplicate id in ${path}`);
+    anchorIds(path);
     for (const el of $('a[href], link[href], img[src], script[src], source[src]').toArray()) {
       const value = $(el).attr('href') ?? $(el).attr('src');
       const url = new URL(value, origin + path);
@@ -82,7 +92,7 @@ test('every internal link, anchor and page resource resolves in the built editio
       assert.ok(existsSync(file(dest)), dest);
       if (url.hash) {
         const id = decodeURIComponent(url.hash.slice(1));
-        assert.ok(document(dest)('[id]').toArray().some(el => el.attribs.id === id), `${path} links to missing ${value}`);
+        assert.ok(anchorIds(dest).has(id), `${path} links to missing ${value}`);
       }
     }
   }

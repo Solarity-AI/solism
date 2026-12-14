@@ -40,13 +40,15 @@ test('every indexed entry is unique and has matching HTML and Markdown prose and
     const $=load(read(group.path+'index.html'));
     const md=read(mdPath(group));
     assert.equal(md,markdown(group));
+    const mdText=normalized(md.replace(/\\([\\\x60*_[\]<>])/g,'$1'));
     assert.equal($('article[data-entry]').length,30);
     for(const e of group.entries){
       const article=$('#'+e.id);
       assert.equal(article.length,1);
+      const htmlText=normalized(article.text());
       for(const [,value] of paragraphs(e)){
-        assert.ok(normalized(article.text()).includes(normalized(value)),e.id+' HTML');
-        assert.ok(normalized(md.replace(/\\([\\\x60*_[\]<>])/g,'$1')).includes(normalized(value)),e.id+' Markdown');
+        assert.ok(htmlText.includes(normalized(value)),e.id+' HTML');
+        assert.ok(mdText.includes(normalized(value)),e.id+' Markdown');
       }
       if(e.practice) {
         const [label,link]=practiceLink(e.practice);
@@ -70,6 +72,12 @@ test('search stays on its own page, folds accents and ranks names and aliases be
   assert.ok(search('The Matrix').some(h=>h.item.url.endsWith('#pc-01-01')&&h.rank===0));
   assert.equal(search('The Matrix','Lab').length,0);
   assert.equal(search('  ').length,0);
+  const indexed=new Set(index.filter(item=>item.area==='Library').map(item=>item.url));
+  for(const entry of entries) assert.ok(indexed.has(entry.url),entry.id+' searchable');
+  for(const [query,id] of [['Amrita','my-09-01'],['amṛta','my-09-01'],['siddhis','es-08-01']]){
+    const matches=search(query,'Library');
+    assert.ok(matches.some(hit=>hit.rank===0&&hit.item.url.endsWith('#'+id)),query);
+  }
   const fixture=searchIndex(['siddhi','amṛta'].map(title=>({title,area:'Library',aliases:[],body:'siddhis and amrita'})));
   assert.equal(fixture('siddhis')[0].item.title,'siddhi');
   assert.equal(fixture('Amrita')[0].item.title,'amṛta');
@@ -86,4 +94,26 @@ test('the release refuses missing categories and counts only actual records',()=
   assert.equal(required.length,60);
   assert.throws(()=>ready(groups.slice(0,12)),/60 categories/);
   if (process.env.SOLISM_RELEASE_CHECK==='1'||groups.length===60) ready(groups);
+});
+
+test('the research collection keeps unique introductions and independent treatments',()=>{
+  const research=entries.filter(e=>!e.rank);
+  assert.equal(new Set(groups.map(g=>g.question)).size,groups.length);
+  for(const field of ['title','fit','bridge','limit','takeaway']){
+    const seen=new Map();
+    for(const entry of research){
+      const value=normalized(entry[field]).toLowerCase();
+      assert.ok(!seen.has(value),entry.id+' repeats '+field+' of '+seen.get(value));
+      seen.set(value,entry.id);
+    }
+  }
+  const get=id=>research.find(e=>e.id===id);
+  assert.match(get('st-03-16').fit,/95 and older/);
+  assert.match(get('st-02-28').fit,/single case/);
+  assert.notEqual(get('es-10-18').sources[0].locator,get('es-06-10').sources[0].locator);
+  const links=load(read('/library/concepts/index.html'));
+  const destinations=new Set(links('a[href]').map((_,a)=>links(a).attr('href')).get());
+  for (const e of entries) assert.ok(destinations.has(e.url),e.id+' in concept index');
+  const immortality=links('#topic-immortality a').map((_,a)=>links(a).attr('href')).get();
+  for (const s of sections) assert.ok(immortality.some(url=>url.startsWith(s.path)),s.name);
 });
