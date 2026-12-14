@@ -1,6 +1,6 @@
 # Solism in print and on screen
 
-The homepage pairs a title page with an original frontispiece. A reader can open the Codex or begin a meditation from that spread. On a phone, both actions precede the illustration.
+The homepage pairs a title page with an original frontispiece. A reader can open the Codex or begin a five-minute ritual from that spread. On a phone, both actions precede the illustration.
 
 ## Materials
 
@@ -14,4 +14,4 @@ The opening plate uses a sun, expanding orbits, individually drawn ridgelines an
 
 ## Reading
 
-Use short headings, generous margins and a single uninterrupted column for chapter text. Keep navigation and practice controls visible by keyboard. In print, remove controls and allow uninterrupted reading in black ink.
+Use short headings, generous margins and a single uninterrupted column for chapter text. Keep navigation and ritual controls visible by keyboard. The masthead holds 7 items; Comparisons and Quotes open native disclosure menus, and narrow screens fold everything into one Menu. In print, remove controls and allow uninterrupted reading in black ink.

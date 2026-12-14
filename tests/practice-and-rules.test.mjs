@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { SessionTimer } from '../src/lib/practice.ts';
-import { candidates, rules } from '../src/lib/questions.ts';
+import { markKey, sessions } from '../src/lib/practice.ts';
 
 test('phase boundaries follow elapsed time, even if no intermediate tick runs', () => {
   const clock = new SessionTimer();
@@ -31,22 +31,7 @@ test('paused time does not consume the session and reset restores five minutes',
   assert.equal(clock.sample(2000000).secondsLeft, 300);
 });
 
-test('all three editorial outcomes agree with the hypothetical scores', () => {
-  const metrics = ['judgment', 'execution', 'integrity'];
-  const strict = candidates.filter(candidate =>
-    metrics.every(metric => candidates.every(other => candidate[metric] >= other[metric])));
-  assert.equal(strict.length, 0);
-  assert.equal(rules.find(r => r.id === 'strict').outcome, 'Nobody qualifies.');
-
-  const means = candidates.map(candidate => ({
-    name: candidate.name,
-    score: metrics.reduce((sum, metric) => sum + candidate[metric], 0) / metrics.length,
-  })).sort((a, b) => b.score - a.score);
-  assert.equal(rules.find(r => r.id === 'equal').outcome,
-    `Candidate ${means[0].name} wins with ${means[0].score.toFixed(1)}.`);
-
-  const eligible = candidates.filter(candidate => metrics.every(metric => candidate[metric] >= 80));
-  eligible.sort((a, b) => b.judgment - a.judgment);
-  assert.equal(rules.find(r => r.id === 'judgment').outcome,
-    `Candidate ${eligible[0].name} wins.`);
+test('the five rituals keep their identifiers and the existing storage key', () => {
+  assert.deepEqual(sessions.map(session => session.id), ['plan', 'see-clearly', 'master-yourself', 'act', 'review']);
+  assert.equal(markKey, 'solism.practice.checkmarks.v1');
 });

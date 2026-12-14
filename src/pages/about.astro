@@ -4,12 +4,12 @@ import '../styles/edition.css';
 import Quotation from '../components/Quotation.astro';
 import { featured } from '../lib/quotes';
 ---
-<Layout title="About Solism · The first public edition" description="What Solism means, why sunlight is its symbol, and how to read the first public edition of the Solist Codex. Includes a glossary and philosophical references.">
+<Layout title="Origins · The name, the symbol and this edition · Solism" description="Origins: what the name Solism means, why a sunrise is its symbol, and the purpose of this first public edition of the Solist Codex. Includes a glossary and references.">
   <div class="container about-edition">
     <header class="about-intro">
-      <p class="eyebrow">About the teaching</p>
-      <h1>About Solism</h1>
-      <p>Sunlight lets two people look at the same thing together. Solism asks for that kind of light on a judgment, a choice and a way of life.</p>
+      <p class="eyebrow">The name, the symbol and this edition</p>
+      <h1>Origins</h1>
+      <p>The name Solism joins the sun and the soul. Its sunrise stands for a little more coming into view each morning. This edition sets out the teaching so that anyone can read it and test it.</p>
     </header>
     <div class="about-grid">
       <nav aria-label="On this page" class="about-nav book-rail">
@@ -28,7 +28,7 @@ import { featured } from '../lib/quotes';
         <section id="edition">
           <h2>This edition</h2>
           <p><a href="/codex/">The Solist Codex</a> is the sacred text presented here in its first public edition. It traces the teaching from a proposed beginning in cosmic ignorance to an aspiration for freedom, enduring joy and creative play. A closing question in each chapter invites readers to examine the argument.</p>
-          <p>The brotherhood and empire described in these pages are proposals. The <a href="/questions/">critical examination</a> distinguishes the teaching from objections and possible answers. The <a href="/practice/">daily practice</a> offers a way to try its habits of attention in ordinary life.</p>
+          <p>The <a href="/brotherhood/">Brotherhood</a> and empire described in these pages are proposals. The <a href="/principles/">principles</a> give a short entry to the teaching. The <a href="/rituals/">daily rituals</a> offer a way to try its habits of attention in ordinary life.</p>
         </section>
         <section id="glossary">
           <h2>A small glossary</h2>
@@ -36,9 +36,12 @@ import { featured } from '../lib/quotes';
             <dt>Solarity</dt><dd>Clarity about what you see and the reasons you give for believing it.</dd>
             <dt>Soul</dt><dd>In Solism, the experiencing self understood through consciousness, memory, personality and continuity.</dd>
             <dt>Self-mastery</dt><dd>The ability to hear an impulse, consider its signal and choose an action deliberately.</dd>
+            <dt>Master morality</dt><dd>Creating and testing your own standards through independent judgment, self-love, courage and the pursuit of excellence. You accept responsibility for living by those standards.</dd>
+            <dt>Slave morality</dt><dd>Letting fear, imposed guilt, dependence on approval or resentment supply your standards. Even rebellion can leave an opponent in control if opposition alone determines what you value.</dd>
             <dt>Ascension</dt><dd>Growth in understanding and in the power to act on it.</dd>
             <dt>God</dt><dd>A name for all existence and for the supreme conscious individual that existence might eventually produce.</dd>
           </dl>
+          <p class="glossary-note"><a href="/codex/self-love-loyalty-and-justice/">Solism uses these terms for ways of making judgments. Rank alone cannot tell you which a person practices.</a></p>
         </section>
         <section id="references">
           <h2>References for further reading</h2>
@@ -48,9 +51,14 @@ import { featured } from '../lib/quotes';
             <li><a href="https://plato.stanford.edu/entries/determinism-causal/#Int">Causal Determinism</a><p>The discussion of predictability explains why fixed laws and an exact past need not make the future predictable to an observer with limited resources.</p></li>
             <li><a href="https://plato.stanford.edu/entries/identity-personal/#PsycContView">Personal Identity</a><p>The discussion of copying a person’s memories examines whether psychological continuity is sufficient for a person to survive. Chapter 8 raises that question for a possible upload.</p></li>
           </ul>
+          <p>For the history of the terms master morality and slave morality, see the following work. The Solist table and position are the edition’s own and are not attributed to its author.</p>
+          <ul class="edition-refs">
+            <li><a href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm">Friedrich Nietzsche, <cite>Beyond Good and Evil</cite>, §260</a><p>The best-known historical discussion of the two terms, in Helen Zimmern’s translation.</p></li>
+          </ul>
           <p class="edition-refs-more"><a href="/quotes/">Quotations and sources</a></p>
         </section>
       </div>
     </div>
   </div>
 </Layout>
+<style>.glossary-note{margin:.4rem 0 0;font-size:1rem}</style>

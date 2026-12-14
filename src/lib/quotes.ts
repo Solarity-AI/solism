@@ -28,10 +28,13 @@ export interface SourceNote {
 }
 
 export const sections: ReadonlyArray<{ id: SectionId; prefix: 'S' | 'F' | 'E'; title: string; size: number }> = [
-  { id: 'aphorisms', prefix: 'S', title: 'Solist aphorisms', size: 20 },
-  { id: 'voices', prefix: 'F', title: 'Other voices', size: 20 },
-  { id: 'texts', prefix: 'E', title: 'Esoteric texts', size: 10 },
+  { id: 'aphorisms', prefix: 'S', title: 'Solist Aphorisms', size: 20 },
+  { id: 'voices', prefix: 'F', title: 'Great Minds', size: 20 },
+  { id: 'texts', prefix: 'E', title: 'Esoteric Scriptures', size: 10 },
 ];
+
+/** Selected Quotes: a curated view of existing records, in reading order. Never a copy. */
+export const selectedIds = ['S01', 'S03', 'S04', 'S07', 'S08', 'S14', 'S16', 'S20', 'F01', 'F10'] as const;
 
 
 export const quotes: readonly Quote[] = data.entries;
@@ -87,7 +90,7 @@ export function validateQuotations(chapterNumbers: readonly number[] = [1, 2, 3,
       if (Number(quote.id.slice(1)) !== index + 1) problems.push(`${quote.id}: out of order in ${section.id}`);
     });
   }
-  const placements = [featured.home, featured.questions, featured.about,
+  const placements = [featured.home, featured.about,
     ...Object.values(featured.chapters), ...Object.values(featured.practice)];
   for (const id of placements) if (!ids.has(id)) problems.push(`dangling placement ${id}`);
   if (new Set(placements).size !== placements.length) problems.push('a quotation is featured twice');
@@ -95,6 +98,8 @@ export function validateQuotations(chapterNumbers: readonly number[] = [1, 2, 3,
   if (chapterKeys.join() !== [...chapterNumbers].sort((a, b) => a - b).join()) problems.push('every chapter needs exactly one epigraph');
   const practiceKeys = Object.keys(featured.practice).sort().join();
   if (practiceKeys !== sessions.map(session => session.id).sort().join()) problems.push('practice readings must match the session IDs');
+  for (const id of selectedIds) if (!ids.has(id)) problems.push(`dangling selection ${id}`);
+  if (new Set(selectedIds).size !== selectedIds.length) problems.push('a quotation is selected twice');
   if (!ids.has(sourceNote.adjacentTo) || !/^https:\/\//.test(sourceNote.url)) problems.push('invalid source note');
   if (problems.length) throw new Error(`Quotation data is invalid:\n${problems.join('\n')}`);
 }

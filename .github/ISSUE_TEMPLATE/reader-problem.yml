@@ -1,5 +1,5 @@
 name: Report a reader problem
-description: Report a broken page, link or practice control in the public edition.
+description: Report a broken page, link or ritual control in the public edition.
 labels: ["bug"]
 body:
   - type: markdown
@@ -9,7 +9,7 @@ body:
     id: page
     attributes:
       label: Which page is affected?
-      placeholder: /practice/
+      placeholder: /rituals/
     validations:
       required: true
   - type: textarea

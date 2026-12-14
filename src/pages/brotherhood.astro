@@ -1,0 +1,177 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Quotation from '../components/Quotation.astro';
+import { quoteById } from '../lib/quotes';
+
+// A contextual citation, outside the featured-placement map: S07 is already the Chapter 6 epigraph.
+const citation = quoteById('S07');
+const chapterSix = '/codex/brotherhood-and-leadership/';
+
+const perspectives = [
+  { id: 'teacher', name: 'The teacher', heading: 'What did I teach him for?',
+    text: 'Give him the tools I use. Let him see the records of my best attempts. If his method wins, name him as its author and ask him to teach me.' },
+  { id: 'pupil', name: 'The pupil', heading: 'What do I owe my teacher?',
+    text: 'Credit the work I inherited. Show exactly what I changed, including the trials that failed. Gratitude leaves me free to disagree.' },
+  { id: 'brothers', name: 'The brothers', heading: 'Whose work holds up?',
+    text: 'Set the standard before seeing the results. Test speed and quality together. If the pupil finishes faster but the work fails sooner, say so. Let either man ask for a repeat.' },
+];
+
+const code = [
+  { title: 'Truth above loyalty.', text: 'Correct a brother’s error as readily as your own. Give him the evidence you would want to see.' },
+  { title: 'Teach without holding back.', text: 'Pass on the skill that could cost you your place.' },
+  { title: 'Compete on equal terms.', text: 'Agree on the test in advance. Credit the person who improves the result.' },
+  { title: 'Practice self-mastery.', text: 'When a challenge stings, examine the claim before answering it.' },
+  { title: 'Earn authority again.', text: 'Publish the reasons for a decision. Accept the same scrutiny you ask of others.' },
+];
+---
+<Layout title="The Brotherhood · A proposed fellowship · Solism" description="Solism proposes a voluntary fellowship of men who study together, test each other’s judgment and help each other grow. Read its story, its code and how a leader earns office.">
+  <section class="bh-opening container" aria-labelledby="bh-title">
+    <div class="bh-opening-text">
+      <p class="eyebrow bh-pretitle"><span aria-hidden="true"></span>Solism <span aria-hidden="true" class="bh-slash">/</span> A proposed fellowship</p>
+      <h1 id="bh-title">The <em>Brotherhood</em></h1>
+      <p class="bh-lead">A teacher holds back the last part of his craft. His pupil may never surpass him. What, then, has the teacher’s rank come to measure?</p>
+      <div class="bh-actions">
+        <a class="button" href="#code">Read the code <span aria-hidden="true">↓</span></a>
+        <a class="button bh-secondary" href={chapterSix}>Read Chapter 6</a>
+      </div>
+    </div>
+    <div class="bh-plate">
+      <div class="bh-plate-art"><img src="/art/sunrise.svg" width="640" height="472" alt="" fetchpriority="high" /></div>
+      <div class="bh-plate-quote" data-citation={citation.id}>
+        <Quotation id={citation.id} tone="plate" />
+      </div>
+    </div>
+  </section>
+
+  <section class="bh-story" aria-labelledby="story-title">
+    <div class="container bh-story-inner">
+      <div class="bh-scene">
+        <p class="eyebrow">Chapter 6 <span aria-hidden="true">/</span> A story</p>
+        <h2 id="story-title">The pupil surpasses the teacher</h2>
+        <p>A pupil finds a quicker way to finish a piece of work. His teacher has spent years perfecting the old method. They agree to test both under the same conditions.</p>
+      </div>
+      <div class="bh-perspectives" data-perspectives>
+        <nav class="bh-switcher" aria-label="Choose a perspective">
+          <ul>
+            {perspectives.map(p => <li><a href={`#${p.id}`} aria-controls={p.id} data-perspective-link={p.id}>{p.name}</a></li>)}
+          </ul>
+        </nav>
+        {perspectives.map(p => <section class="bh-perspective" id={p.id} aria-labelledby={`${p.id}-title`} data-perspective={p.id} tabindex="-1">
+          <p class="eyebrow">{p.name}</p>
+          <h3 id={`${p.id}-title`}>{p.heading}</h3>
+          <p>{p.text}</p>
+        </section>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="bh-code container" id="code" aria-labelledby="code-title">
+    <div class="bh-code-intro">
+      <p class="eyebrow">A proposal, not an order</p>
+      <h2 id="code-title">The brothers’ code</h2>
+      <p>The Brotherhood remains a proposal. Solism imagines a voluntary fellowship of men who study together, test each other’s judgment and help each other grow. It would settle disagreements by peaceful debate and evidence.</p>
+    </div>
+    <ol class="bh-code-list">
+      {code.map(rule => <li><p><strong>{rule.title}</strong> {rule.text}</p></li>)}
+    </ol>
+  </section>
+
+  <section class="bh-leads" aria-labelledby="leads-title">
+    <div class="container bh-leads-inner">
+      <div>
+        <p class="eyebrow">Credit and office</p>
+        <h2 id="leads-title">Who leads?</h2>
+        <p>Credit for a discovery belongs to whoever made it. Eligibility to lead is a separate question with a stricter answer. A brother can improve a method without earning the right to direct others.</p>
+      </div>
+      <div class="bh-details">
+        <details open>
+          <summary>How a leader earns the office</summary>
+          <p>Chapter 6 requires leadership on every measure, continuous challenge and 100% transparency in office. If no candidate satisfies this, the office remains unfilled.</p>
+        </details>
+        <details>
+          <summary>How a challenge works</summary>
+          <p>A brother identifies a disputed decision, shares his evidence and receives a reasoned answer. The same standard applies to a challenger who becomes the leader. Accountability covers decisions made in office, never a member’s private life.</p>
+        </details>
+        <details>
+          <summary>Who may take part</summary>
+          <p>The proposed fellowship is voluntary and male. Anyone can read the Codex or try the rituals. Members may leave freely. Neither a person’s sex nor his membership establishes his ability to reason.</p>
+        </details>
+      </div>
+    </div>
+    <p class="container bh-close"><a href={chapterSix}>Read Chapter 6 · Brotherhood and leadership&nbsp;<span aria-hidden="true">→</span></a></p>
+  </section>
+</Layout>
+<script>import '../scripts/perspectives';</script>
+<style>
+  .bh-opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 5.4vw, 5.5rem); }
+  .bh-pretitle { display: flex; align-items: center; gap: .55rem; margin: 0; }
+  .bh-pretitle > span:first-child { display: block; width: 1.9rem; height: 1px; background: var(--copper); margin-right: .15rem; }
+  .bh-opening h1 { font-size: clamp(3.6rem, 7.4vw, 7rem); line-height: .95; letter-spacing: -.055em; margin: .2em 0 .25em -.03em; }
+  .bh-opening h1 em { display: block; color: var(--copper); font-style: italic; }
+  .bh-lead { max-width: 40ch; margin: 0 0 1.8rem; font: 500 clamp(1.35rem, 2vw, 1.7rem)/1.35 var(--serif); color: #2b2d3f; }
+  .bh-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .bh-secondary { background: transparent; border-color: #b8ad99; color: var(--navy); }
+  .bh-secondary:hover { background: #f0eadc; }
+  .bh-plate { background: var(--navy); color: #f6efe0; }
+  .bh-plate-art { overflow: hidden; }
+  .bh-plate img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 38%; transform: scale(1.08); }
+  .bh-plate-quote { padding: clamp(1.5rem, 3.4vw, 2.6rem); }
+
+  .bh-story { border-block: 1px solid var(--line); background: #f4efe4; padding-block: clamp(3rem, 6vw, 5.5rem); }
+  .bh-story-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .bh-scene h2, .bh-code h2, .bh-leads h2 { margin: .25em 0 .4em; }
+  .bh-scene > p:last-child { max-width: 44ch; font-size: 1.15rem; margin: 0; }
+  .bh-switcher ul { display: flex; flex-wrap: wrap; gap: .25rem 1.6rem; list-style: none; margin: 0 0 1rem; padding: 0; border-bottom: 1px solid #cfc5b5; font: 600 .86rem/1.3 var(--sans); }
+  .bh-switcher a { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); text-decoration: none; position: relative; }
+  .bh-switcher a:hover { color: var(--copper); }
+  .bh-switcher a[aria-current="true"] { color: var(--copper); }
+  .bh-switcher a[aria-current="true"]::after { content: ""; position: absolute; inset: auto 0 -1px; height: 2px; background: var(--copper); }
+  .bh-perspective { padding: 1.3rem 0 1.4rem; scroll-margin-top: 1.5rem; }
+  .bh-perspective + .bh-perspective { border-top: 1px solid #d4caba; }
+  .bh-perspective:focus { outline: none; }
+  .bh-perspective .eyebrow { margin: 0; }
+  .bh-perspective h3 { margin: .3rem 0 .6rem; }
+  .bh-perspective > p:last-child { margin: 0; max-width: 48ch; }
+  /* Only the script adds this class, so readers without JavaScript and print always see all three. */
+  .bh-perspectives.is-switching .bh-perspective:not(.is-active) { display: none; }
+  .bh-perspectives.is-switching .bh-perspective { border-top: 0; padding-top: .6rem; }
+
+  .bh-code { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(3rem, 6vw, 5.5rem); scroll-margin-top: 1rem; }
+  .bh-code-intro { position: sticky; top: 1.5rem; align-self: start; }
+  .bh-code-intro > p:last-child { max-width: 44ch; margin: 0; }
+  .bh-code-list { list-style: none; counter-reset: code; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .bh-code-list li { counter-increment: code; display: grid; grid-template-columns: 3rem minmax(0, 1fr); padding: 1.05rem 0; border-bottom: 1px solid var(--line); }
+  .bh-code-list li::before { content: counter(code, decimal-leading-zero); font: 500 1.35rem/1.45 var(--serif); color: var(--copper); }
+  .bh-code-list p { margin: 0; }
+  .bh-code-list strong { font: 500 1.35rem/1.2 var(--serif); }
+
+  .bh-leads { border-top: 1px solid var(--line); background: #f4efe4; padding-block: clamp(3rem, 6vw, 5.5rem) 2rem; }
+  .bh-leads-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 6rem); }
+  .bh-leads-inner > div:first-child > p:last-child { max-width: 44ch; margin: 0; }
+  .bh-details details { border-top: 1px solid #cfc5b5; }
+  .bh-details details:last-child { border-bottom: 1px solid #cfc5b5; }
+  .bh-details summary { display: flex; align-items: center; gap: .6rem; min-height: 52px; cursor: pointer; list-style: none; font: 500 1.45rem/1.2 var(--serif); }
+  .bh-details summary::-webkit-details-marker { display: none; }
+  .bh-details summary::before { content: '+'; width: 1rem; color: var(--copper); font: 500 1.1rem/1 var(--sans); }
+  .bh-details details[open] summary::before { content: '−'; }
+  .bh-details p { margin: 0 0 1.1rem 1.6rem; max-width: 52ch; }
+  .bh-close { margin-top: 2.5rem; margin-bottom: 0; font: 600 .95rem/1.4 var(--sans); }
+  .bh-close a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  @media (max-width: 860px) {
+    .bh-opening, .bh-story-inner, .bh-code, .bh-leads-inner { grid-template-columns: minmax(0, 1fr); }
+    .bh-opening { padding-block: 2.4rem 2.6rem; gap: 2rem; }
+    .bh-code-intro { position: static; }
+  }
+  @media (max-width: 420px) { .bh-actions .button { flex: 1 1 9rem; padding-inline: .7rem; } .bh-code-list li { grid-template-columns: 2.4rem minmax(0, 1fr); } }
+  @media print {
+    .bh-actions, .bh-switcher, .bh-plate img { display: none !important; }
+    .bh-perspectives .bh-perspective { display: block !important; }
+    .bh-plate { background: none; color: black; }
+    .bh-plate :global(.quotation--plate) { color: black; }
+    .bh-story, .bh-leads { background: none; }
+    .bh-opening, .bh-story-inner, .bh-code, .bh-leads-inner { display: block; padding-block: 1em; }
+    .bh-details details > :not(summary) { display: block; }
+    ::details-content { display: block !important; content-visibility: visible !important; }
+  }
+</style>

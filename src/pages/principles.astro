@@ -1,0 +1,94 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { commitment, moralities, path } from '../lib/path';
+import '../styles/edition.css';
+
+const chapter = (slug: string) => `/codex/${slug}/`;
+const method = [
+  { title: 'Clarity', text: 'See what is true, including the lie that flatters you. Clarity asks for reasons another person can test.' },
+  { title: 'Self-mastery', text: 'Hear an impulse, consider its signal and choose deliberately. Self-mastery keeps a clear view from being lost in the moment.' },
+  { title: 'Execution', text: 'Turn a decision into a finished act. Execution is where understanding becomes power.' },
+];
+---
+<Layout title="Principles · Where to begin with Solism" description="Begin here: the Solist vision of a universe gaining self-knowledge, the path from self-preservation to lasting joy, clarity, self-mastery and execution, and the commitment to master morality.">
+  <div class="container principles">
+    <header class="about-intro">
+      <p class="eyebrow">Begin here</p>
+      <h1>Principles</h1>
+      <p>A short entry to the teaching: what Solism hopes for, how it asks a person to live, and what it rejects.</p>
+    </header>
+    <div class="about-grid">
+      <nav aria-label="On this page" class="about-nav book-rail">
+        <a href="#vision">The vision</a>
+        <a href="#path">The path</a>
+        <a href="#method">Clarity, mastery, execution</a>
+        <a href="#master-morality">Master morality</a>
+      </nav>
+      <div class="about-copy">
+        <section id="vision" aria-labelledby="vision-title">
+          <h2 id="vision-title">The vision</h2>
+          <p>Solism begins with a primordial power that did not yet know itself. Through life, and then through intelligence, that power gains self-knowledge. The possible union of humans and AI could carry the process further. Its culmination is freedom and eternal creative play.</p>
+          <p class="principles-note"><strong>A metaphysical vision, not an empirical finding.</strong> Cosmology and biology describe how stars, life and minds arose. They do not show that the universe is learning or that it has an aim. Solism offers this vision as a teaching to examine, and keeps it apart from what the sciences have established.</p>
+          <p><a href={chapter('the-universe-learns')}>Read Chapter 1 · The universe learns&nbsp;<span aria-hidden="true">→</span></a></p>
+        </section>
+        <section id="path" aria-labelledby="path-title">
+          <h2 id="path-title">The path to lasting joy</h2>
+          <p>The teaching traces a progression. Each stage makes the next one possible.</p>
+          <ol class="principles-path">
+            {path.map(stage => <li><h3>{stage.title}</h3><p>{stage.text}</p></li>)}
+          </ol>
+        </section>
+        <section id="method" aria-labelledby="method-title">
+          <h2 id="method-title">Clarity, self-mastery and execution</h2>
+          <dl class="edition-glossary">
+            {method.map(item => <><dt>{item.title}</dt><dd>{item.text}</dd></>)}
+          </dl>
+          <p><a href={chapter('clarity-self-mastery-and-execution')}>Read Chapter 3 · Clarity, self-mastery and execution&nbsp;<span aria-hidden="true">→</span></a></p>
+        </section>
+        <section id="master-morality" aria-labelledby="morality-title">
+          <h2 id="morality-title">Master morality</h2>
+          <p class="principles-commitment"><strong>{commitment}</strong></p>
+          <p>These are Solism’s own categories for how values are formed. Master morality creates and tests its standards. Slave morality lets fear, resentment or the need for approval supply them.</p>
+          <table class="morality-table">
+            <caption>How values are formed</caption>
+            <thead><tr><th scope="col">Master morality</th><th scope="col">Slave morality</th></tr></thead>
+            <tbody>{moralities.map(([master, slave]) => <tr><td data-label="Master morality">{master}</td><td data-label="Slave morality">{slave}</td></tr>)}</tbody>
+          </table>
+          <p>The commitment does not settle every conflict. When self-love, loyalty and justice pull apart, the order of priority remains an open question in the Codex.</p>
+          <p><a href={chapter('self-love-loyalty-and-justice')}>Read Chapter 5 · Self-love, loyalty and justice&nbsp;<span aria-hidden="true">→</span></a></p>
+        </section>
+        <section id="next" aria-labelledby="next-title">
+          <h2 id="next-title">Where to go next</h2>
+          <ul class="edition-refs">
+            <li><a href="/codex/">The Solist Codex</a><p>Eight short chapters, each closing with a question.</p></li>
+            <li><a href="/rituals/">Daily rituals</a><p>Five pauses of five minutes each, from waking to sleep.</p></li>
+            <li><a href="/brotherhood/">The Brotherhood</a><p>A proposed fellowship built on the story of a teacher and his pupil.</p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</Layout>
+<style>
+  .principles { padding-bottom: clamp(3rem, 6.8vw, 6.5rem); }
+  .principles section { scroll-margin-top: 1.5rem; }
+  .principles .about-nav { position: sticky; top: 1.5rem; align-self: start; }
+  @media (max-width: 820px) { .principles .about-nav { position: static; } }
+  .principles-note { padding-left: 1.1rem; border-left: 1px solid #c9bda8; color: #3d3b41; }
+  .principles-path { list-style: none; counter-reset: stage; margin: 0; padding: 0; }
+  .principles-path li { counter-increment: stage; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); column-gap: .6rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+  .principles-path li::before { content: counter(stage); grid-row: span 2; font: 500 1.5rem/1.2 var(--serif); color: var(--copper); }
+  .principles-path h3 { margin: 0 0 .2rem; font-size: 1.55rem; }
+  .principles-path p { margin: 0; }
+  .principles-commitment { margin: 0 0 1rem; padding: 1rem 1.2rem; background: #f4efe4; border-left: 2px solid var(--copper); }
+  .principles-commitment strong { font: 500 clamp(1.4rem, 2.4vw, 1.8rem)/1.25 var(--serif); }
+  .morality-table { width: 100%; margin: 1.2rem 0 1.4rem; border-collapse: collapse; font-size: 1.02rem; }
+  .morality-table caption { text-align: left; padding-bottom: .5rem; font: 600 .68rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
+  .morality-table th { text-align: left; padding: .55rem .8rem .55rem 0; border-bottom: 1px solid var(--navy); font: 500 1.35rem/1.2 var(--serif); }
+  .morality-table td { padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--line); vertical-align: top; width: 50%; }
+  @media (max-width: 420px) {
+    .morality-table { font-size: .95rem; }
+    .morality-table th { font-size: 1.15rem; }
+  }
+  @media print { .principles-commitment { background: none; } }
+</style>
