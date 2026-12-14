@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { npmCommand } from './deploy-command.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const remote = 'https://github.com/Solarity-AI/solism.git';
@@ -13,6 +14,6 @@ if (revision !== main || git('status', '--porcelain')) {
 }
 
 run(process.execPath, ['scripts/check-public-assets.mjs']);
-run('npm', ['run', 'verify'], { ...process.env, SOLISM_RELEASE_CHECK: '1' });
-run('npm', ['exec', '--', 'wrangler', 'deploy', '--tag', revision.slice(0, 12),
-  '--message', `Solism edition ${revision}`]);
+run(...npmCommand(['run', 'verify']), { ...process.env, SOLISM_RELEASE_CHECK: '1' });
+run(...npmCommand(['exec', '--', 'wrangler', 'deploy', '--tag', revision.slice(0, 12),
+  '--message', `Solism edition ${revision}`]));

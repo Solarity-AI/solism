@@ -1,3 +1,5 @@
+<p align="center"><a href="https://solarityai.com"><img src="docs/assets/solarity-ai-logo.png" alt="Solarity AI" height="44"></a></p>
+
 # Solism
 
 <!-- solarity-loc:start -->
@@ -16,6 +18,7 @@ Install the Chromium test browser once with `npx playwright install chromium`. R
 
 | To check | Command |
 |---|---|
+| Release command construction, without publishing | `node --test tests/deploy-command.test.mjs` |
 | Timer and leadership rules, before building | `npm run test:unit` |
 | Types and Astro templates | `npm run check` |
 | Files from an existing build | `npm test` |
@@ -45,6 +48,14 @@ The six comparison essays come from `src/data/comparisons.json`, one key per pag
 
 The public hostname is a Cloudflare Workers custom domain on the static-assets-only Worker named `solism`. Cloudflare manages its DNS and TLS. A separate Pages project automatically checks trusted changes to `main` and builds a preview of the edition. Branch builds are disabled.
 
-After the desired revision reaches `main`, run `npm ci`, ensure the Chromium test browser is installed, and run `npm run deploy` from a trusted machine with Wrangler authorized for the project. The release command verifies the checkout against public `main`, builds the site, runs static and browser tests, and tags the Worker version with the Git revision. No hosting credentials belong in the repository or a pull-request build.
+After the desired revision reaches `main`, run `npm ci`, ensure the Chromium test browser is installed, and run `npm run deploy` from a trusted machine with Wrangler authorized for the project. Use the npm script on Windows, macOS and Linux so the release uses the same npm installation that launched it. The release command verifies the checkout against public `main`, builds the site, runs static and browser tests, and tags the Worker version with the Git revision. No hosting credentials belong in the repository or a pull-request build.
 
 To restore an earlier release, run `npx wrangler deployments list`, identify the previous known-good **version ID**, then run `npx wrangler rollback <version-id>`. Confirm the homepage, a chapter and the ritual timer. Keep the custom domain attached. Revert the source change on `main` before publishing the next edition.
+
+## License
+
+Free to download and use, personally or inside your organization, under the [Solarity AI Use License](LICENSE). Selling, redistributing or publishing modified versions needs written permission from Solarity AI LLC.
+
+---
+Made by [Solarity AI](https://solarityai.com) · Always Better.
+© 2026 Solarity AI LLC. Solarity AI™ and the Solarity AI logo are trademarks of Solarity AI LLC. Free to use under the [Solarity AI Use License](LICENSE); see [TRADEMARKS.md](TRADEMARKS.md).
