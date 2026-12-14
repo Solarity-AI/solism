@@ -59,6 +59,26 @@ test.describe('search and chapter selection', () => {
     await expect(page.locator('[data-count="aphorisms"]')).toHaveText('0');
   });
 
+  test('equivalent search terms leave results and the live count untouched', async ({ page }) => {
+    const search = page.getByRole('searchbox');
+    await search.fill('seneca');
+    await expect(visibleEntries(page).first()).toBeVisible();
+    const mutations = await search.evaluate(input => {
+      const observer = new MutationObserver(() => {});
+      observer.observe(document.querySelector('.quotes-grid'), {
+        subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden'],
+      });
+      input.value = 'SENECA ';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      const changes = observer.takeRecords().length;
+      observer.disconnect();
+      return changes;
+    });
+    expect(mutations).toBe(0);
+    await expect(search).toHaveValue('SENECA ');
+    await expect(visibleEntries(page).first()).toBeVisible();
+  });
+
   test('author, theme and apostrophe searches, chapter selection and clear', async ({ page }) => {
     const search = page.getByRole('searchbox');
     await search.fill('FEYNMAN');
