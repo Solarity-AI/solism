@@ -1,5 +1,6 @@
 // Comparisons: six ranked essays from src/data/comparisons.json, validated when the site builds.
 // This module has no Astro imports so Node tests can load it directly.
+import { editionChapterNumbers } from './chapter-numbers.ts';
 import data from '../data/comparisons.json' with { type: 'json' };
 import { comparisonPages } from './navigation.ts';
 
@@ -19,7 +20,7 @@ export const entriesPerPage = 10;
 const filled = (value: unknown) => typeof value === 'string' && value.trim().length > 0;
 
 /** Throws on any inconsistency so an incomplete comparison never builds. */
-export function validateComparisons(input: Record<string, Comparison>, chapterNumbers: readonly number[] = [1, 2, 3, 4, 5, 6, 7, 8]) {
+export function validateComparisons(input: Record<string, Comparison>, chapterNumbers: readonly number[] = editionChapterNumbers) {
   const problems: string[] = [];
   const expected = comparisonPages.map(page => page.slug);
   const keys = Object.keys(input);

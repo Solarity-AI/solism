@@ -1,13 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Quotation from '../components/Quotation.astro';
-import { chapterNumber, getChapters } from '../lib/codex';
+import { chapterFor, chapterNumber, getChapters } from '../lib/codex';
 import { quotes, quotesIn, sections, sourceNote, validateQuotations } from '../lib/quotes';
 import '../styles/edition.css';
 
 const chapters = await getChapters();
 validateQuotations(chapters.map(chapter => chapter.data.number));
-const chapterFor = (number: number) => chapters.find(chapter => chapter.data.number === number)!;
 const intros: Record<string, string[]> = {
   aphorisms: ['Twenty sayings in the first person of the Solist. Each is paired with the chapter it helps to read.'],
   voices: ['These passages share themes with Solism. Their authors speak for their own traditions.',
@@ -57,7 +56,7 @@ const intros: Record<string, string[]> = {
             {intros[section.id].map(line => <p>{line}</p>)}
           </header>
           {quotesIn(section.id).map(quote => <>
-            <Quotation id={quote.id} variant="entry" chapter={chapterFor(quote.chapter)} />
+            <Quotation id={quote.id} variant="entry" chapter={chapterFor(chapters, quote.chapter)} />
             {quote.id === sourceNote.adjacentTo && <aside class="source-note" aria-label="Source note" data-source-note>
               <p class="source-note-label">{sourceNote.label}</p>
               <p class="source-note-text">{sourceNote.text}</p>

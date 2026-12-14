@@ -27,6 +27,9 @@ test('the validator accepts complete data and rejects gaps, fake ranks, missing 
   assert.throws(() => validateComparisons(ranked), /rank 2/);
   const chapter = sample(); chapter['closest-historical-figures'].entries[0].chapter = 9;
   assert.throws(() => validateComparisons(chapter), /invalid chapter/);
+  const last = sample(); last['closest-religions'].entries[0].chapter = 8;
+  validateComparisons(last);
+  assert.throws(() => validateComparisons(last, [1]), /invalid chapter 8/);
   const missing = sample(); delete missing['opposing-historical-figures'];
   assert.throws(() => validateComparisons(missing), /expected/);
 });
@@ -51,7 +54,10 @@ test('each comparison page renders 10 full entries with a chapter link and a che
       assert.equal(item.find('.comparison-idea').text(), data.idea);
       assert.equal(item.find('[data-agreement]').text(), data.agreement);
       assert.equal(item.find('[data-disagreement]').text(), data.disagreement);
-      assert.match(item.find('.comparison-chapter').attr('href'), /^\/codex\/[a-z-]+\/$/);
+      const destination = item.find('.comparison-chapter').attr('href');
+      assert.match(destination, /^\/codex\/[a-z-]+\/$/);
+      const chapter = document(destination);
+      assert.equal(Number(chapter('article > header .eyebrow').text().match(/Chapter (\d+)/)[1]), data.chapter);
       assert.match(item.find('.comparison-chapter').text(), new RegExp(`^Read chapter 0${data.chapter} · `));
       assert.equal(item.find('.comparison-source a').attr('href'), data.source.url);
       assert.ok(item.find('.comparison-source').text().includes(data.source.locator));

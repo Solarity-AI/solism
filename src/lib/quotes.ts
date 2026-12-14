@@ -1,5 +1,6 @@
 // Quotations: one validated source for the collection at /quotes/ and every featured placement.
 // This module has no Astro imports so Node tests can load it directly.
+import { editionChapterNumbers } from './chapter-numbers.ts';
 import data from '../data/quotations.json' with { type: 'json' };
 import { sessions } from './practice.ts';
 import { normalizeSearch } from './search-text.ts';
@@ -63,7 +64,7 @@ export const chapterEpigraph = (number: number) => quoteById(featured.chapters[S
 export const practiceReading = (sessionId: string) => quoteById(featured.practice[sessionId as keyof typeof featured.practice]);
 
 /** Throws on any inconsistency so a broken edition never builds. */
-export function validateQuotations(chapterNumbers: readonly number[] = [1, 2, 3, 4, 5, 6, 7, 8]) {
+export function validateQuotations(chapterNumbers: readonly number[] = editionChapterNumbers) {
   const problems: string[] = [];
   const ids = new Set<string>();
   const texts = new Set<string>();

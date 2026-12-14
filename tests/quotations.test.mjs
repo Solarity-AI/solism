@@ -17,6 +17,8 @@ const chapterByNumber = new Map(chapterSlugs.map(slug => {
 
 test('the public data holds 50 distinct quotations and no private notes', () => {
   validateQuotations();
+  validateQuotations([...chapterByNumber.keys()]);
+  assert.throws(() => validateQuotations([1]), /every chapter needs exactly one epigraph/);
   assert.equal(quotes.length, 50);
   assert.equal(new Set(quotes.map(quote => quote.id)).size, 50);
   assert.equal(new Set(quotes.map(quote => normalizeSearch(quote.text))).size, 50);
