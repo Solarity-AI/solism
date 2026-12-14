@@ -1,3 +1,4 @@
+import { replaceHistory } from '../lib/history';
 // Progressive search for /quotes/. Without JavaScript every quotation stays visible and every link works.
 import { normalizeSearch } from '../lib/search-text';
 
@@ -37,7 +38,7 @@ function apply({ q, chapter: selected }: Filters, remember = true) {
   count.textContent = filtering ? `${shown} of ${total} quotations` : `${total} quotations`;
   clear.hidden = !filtering;
   empty.hidden = shown > 0;
-  if (remember) history.replaceState({ ...(history.state ?? {}), quoteFilters: filtering ? { q, chapter: selected } : null }, '');
+  if (remember) replaceHistory({ ...(history.state ?? {}), quoteFilters: filtering ? { q, chapter: selected } : null });
 }
 
 const current = (): Filters => ({ q: search.value, chapter: chapter.value });

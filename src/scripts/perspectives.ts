@@ -1,3 +1,4 @@
+import { replaceHistory } from '../lib/history';
 // Brotherhood perspectives. Without JavaScript, and in print, all three sections stay visible
 // and the links jump to them. With JavaScript, the links switch which perspective is shown.
 
@@ -24,7 +25,7 @@ if (root) {
     link.addEventListener('click', event => {
       event.preventDefault();
       show(link.dataset.perspectiveLink!);
-      history.replaceState(null, '', `#${link.dataset.perspectiveLink}`);
+      replaceHistory(null, `#${link.dataset.perspectiveLink}`);
     });
     link.addEventListener('keydown', event => {
       const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;

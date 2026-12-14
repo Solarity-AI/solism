@@ -59,17 +59,25 @@ type LocalStore = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export function readMarks(store: LocalStore | null, day: string): Set<string> | null {
   try {
     if (!store) return null;
-    const raw = store.getItem(markKey);
-    if (raw === null) return new Set();
-    let entry;
-    try { entry = JSON.parse(raw); } catch { /* Discard a damaged entry below. */ }
-    if (entry?.day === day && Array.isArray(entry.ids)) {
-      return new Set(entry.ids.filter((id: unknown) => sessions.some(session => session.id === id)));
+    let raw = store.getItem(markKey);
+    // Another tab may have replaced a damaged or expired record during cleanup.
+    // Read its replacement before merging local edits. Defer a write if storage keeps changing.
+    for (let attempt = 0; attempt < 2; attempt++) {
+      if (raw === null) return new Set();
+      let entry;
+      try { entry = JSON.parse(raw); } catch { /* Discard a damaged entry below. */ }
+      if (entry?.day === day && Array.isArray(entry.ids)) {
+        return new Set(entry.ids.filter((id: unknown) => sessions.some(session => session.id === id)));
+      }
+      const latest = store.getItem(markKey);
+      if (latest === raw) {
+        store.removeItem(markKey);
+        return new Set();
+      }
+      raw = latest;
     }
-    // Keep a fresh replacement from another tab when discarding stale data.
-    if (store.getItem(markKey) === raw) store.removeItem(markKey);
+    return null;
   } catch { return null; }
-  return new Set();
 }
 
 export function saveMarks(store: LocalStore | null, day: string, ids: Set<string>) {
