@@ -50,7 +50,7 @@
   },
   {
     "id": "my-08-03",
-    "title": "A watchman can wake those beyond his sight",
+    "title": "Gjallarhorn gives the gods time to meet",
     "by": "Snorri Sturluson, translated by Rasmus Björn Anderson",
     "period": "Medieval Icelandic prose Edda",
     "aliases": [
@@ -59,17 +59,17 @@
     ],
     "concepts": [
       "warning",
-      "shared attention"
+      "assembly"
     ],
-    "fit": "Heimdall watches the bridge and can hear extraordinarily faint sounds. His horn reverses the direction of that power by making his own signal audible throughout the worlds. Perception becomes a duty to warn others.",
-    "bridge": "A warning system needs both someone who notices and a way for others to hear in time.",
-    "limit": "This horn is named in a passage about Heimdall. Other references to a similarly named vessel require their own contexts.",
-    "takeaway": "What does the horn make possible that extraordinary hearing alone cannot do?",
+    "fit": "As threats converge, Heimdall sounds the horn and wakes the gods. They meet in counsel, and Odin seeks advice. The signal does not avert the approaching end, but it gives the hearers a moment for collective judgment.",
+    "bridge": "A warning can accomplish something valuable even when nobody can prevent the event it announces.",
+    "limit": "This is the horn’s use at the end of the divine world in Snorri’s narrative. Its sound awakens listeners rather than defeating the threat.",
+    "takeaway": "What do the gods do between hearing the horn and setting out?",
     "sources": [
       {
         "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
-        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=called%20the%20Gjallarhorn%2C%20and%20when%20he%20blows",
-        "locator": "Gylfaginning, Heimdall’s watch and Gjallarhorn; digital edition, line 1985"
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=his%20might%20in%20the%20Gjallar-horn%20and%20awakens",
+        "locator": "Gylfaginning §56, Heimdall sounds the alarm before Ragnarök; digital edition, line 3130"
       }
     ]
   },
@@ -417,25 +417,25 @@
   },
   {
     "id": "my-08-18",
-    "title": "A jeweled necklace accompanies Amaterasu’s charge",
+    "title": "A comb comes ashore after Oto-tachibana is gone",
     "by": "Japanese court compilation, translated by Basil Hall Chamberlain",
     "period": "8th-century compilation; Chamberlain translation",
     "aliases": [
-      "august jewel-string"
+      "Ototachibana-hime’s comb"
     ],
     "concepts": [
-      "authority",
-      "gift"
+      "memorial",
+      "sea crossing"
     ],
-    "fit": "Izanagi removes his necklace, makes its jewels sound and gives it to Amaterasu when charging her to rule the high heavenly plain. The narrative then gives the necklace a divine name of its own.",
-    "bridge": "Notice how the sound of a handover can make a grant of responsibility public.",
-    "limit": "The episode gives a necklace to Amaterasu. It is distinct from the later preparations outside the rock cave.",
-    "takeaway": "Why does the narrator preserve the necklace’s name after the charge is spoken?",
+    "fit": "After Oto-tachibana is lost during a dangerous crossing, her comb washes onto the beach seven days later. It is taken to a mausoleum. A personal possession allows the community to mark an otherwise unlocatable loss.",
+    "bridge": "An object returned by chance can offer a focus for mourning without standing in for everything that was lost.",
+    "limit": "The account frames her loss through royal duty. It offers no expectation that others should endanger themselves for someone else’s mission.",
+    "takeaway": "Why does the narrator continue the account for seven days beyond the crossing?",
     "sources": [
       {
         "title": "Kojiki, Book I",
-        "url": "https://en.wikisource.org/wiki/The_Sacred_Books_and_Early_Literature_of_the_East/Volume_13/Book_1#:~:text=At%20this%20time%20His%20Augustness%20the%20Male-Who-Invites",
-        "locator": "Kojiki, Book I, the three illustrious children receive their domains"
+        "url": "https://en.wikisource.org/wiki/The_Sacred_Books_and_Early_Literature_of_the_East/Volume_13/Book_1#:~:text=So%20seven%20days%20afterward%20the%20Empress%27s%20august",
+        "locator": "Kojiki, Yamato-take crosses the sea of Hashiri-midzu, Oto-tachibana’s comb"
       }
     ]
   },
@@ -638,25 +638,26 @@
   },
   {
     "id": "my-08-27",
-    "title": "Twelve stones are meant to prompt a child’s question",
-    "by": "Biblical tradition, King James translation",
-    "period": "King James Version, 17th century",
+    "title": "The Golden Fleece and a troubling second prize",
+    "by": "Ovid, translated by Henry T. Riley",
+    "period": "Early 1st century CE; Riley translation",
     "aliases": [
-      "Jordan memorial stones"
+      "Golden Fleece",
+      "Jason and Medea"
     ],
     "concepts": [
-      "crossing",
-      "intergenerational memory"
+      "quest object",
+      "agency"
     ],
-    "fit": "Representatives carry stones from the Jordan after the crossing. Joshua anticipates children asking what they mean and supplies an answer for the adults. The memorial is designed to start a conversation.",
-    "bridge": "Consider whether a memorial offers later viewers enough reason to ask about the event it marks.",
-    "limit": "The text explains these stones through a particular crossing narrative. The stones’ significance depends on its retelling.",
-    "takeaway": "Who completes the work of the memorial after the stones have been carried?",
+    "fit": "Jason reaches the fleece after Medea’s help. In the moment of his return, Ovid’s narrator describes the person whose aid made it possible in the same language as the prize he carries home. The comparison unsettles the image of solitary victory.",
+    "bridge": "Listen for a small choice of words that turns an apparent success into a question about who receives credit.",
+    "limit": "This entry follows Ovid’s narrative voice. Medea’s agency cannot be measured simply by how the returning hero presents his gains.",
+    "takeaway": "What does placing the helper alongside the fleece invite the reader to question?",
     "sources": [
       {
-        "title": "The King James Version of the Bible",
-        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=That%20this%20may%20be%20a%20sign%20among",
-        "locator": "Joshua 4:1–8, stones taken from the Jordan; digital edition, line 19207"
+        "title": "The Metamorphoses of Ovid, Books I-VII",
+        "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt#:~:text=were%20strangers%20to%20it%2C%20and%20the%20hero%2C",
+        "locator": "Ovid, Metamorphoses VII, Jason takes the Golden Fleece and departs with Medea; digital edition, line 10823"
       }
     ]
   },
