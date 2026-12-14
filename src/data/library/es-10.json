@@ -433,25 +433,25 @@
   },
   {
     "id": "es-10-19",
-    "title": "A book that questions the reach of naming",
+    "title": "The second book opens with virtue",
     "by": "Laozi, translated by James Legge",
     "period": "Classical Chinese text; 1891 translation",
     "aliases": [
-      "Daodejing"
+      "Daodejing, chapter 38"
     ],
     "concepts": [
-      "language",
-      "translation"
+      "virtue",
+      "literary structure"
     ],
-    "fit": "Legge's opening contrasts what can be named with an enduring Way and uses naming again to describe the contrast.",
-    "bridge": "A reader can examine how a definition shapes the thing it is meant to clarify.",
-    "limit": "Tao, Way and Course are interpretive choices rather than interchangeable technical terms in every context.",
-    "takeaway": "Which word in the translation carries the greatest interpretive load?",
+    "fit": "Legge opens the second part with a paradox. Those who visibly strive to display virtue fare worse than those who possess it without displaying it.",
+    "bridge": "Read the first chapter of each part before deciding what the title promises about the Way and its expression.",
+    "limit": "The division describes this edition. Manuscript order and translators’ choices can change the reader’s introduction to the work.",
+    "takeaway": "Which action in the chapter reveals the gap between displaying a quality and possessing it?",
     "sources": [
       {
         "title": "The Tao Teh King, or the Tao and its Characteristics",
-        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt#:~:text=2.%20%28Conceived%20of%20as%29%20having%20no%20name%2C",
-        "locator": "Tao Teh King 1.1–4; digital edition, line 61"
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt#:~:text=38.%201.%20%28Those%20who%29%20possessed%20in%20highest",
+        "locator": "Tao Teh King, Part II, chapter 38.1–5; digital edition, line 685"
       }
     ]
   },
