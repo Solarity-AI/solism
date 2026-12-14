@@ -4,7 +4,7 @@ test('changing the device clock leaves the active countdown unchanged', async ({
   const start = new Date('2026-04-15T10:00:00Z');
   await page.clock.install({ time: start });
   await page.clock.pauseAt(start);
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await page.clock.fastForward(60000);
   for (const hour of [14, 8]) {
@@ -16,7 +16,7 @@ test('changing the device clock leaves the active countdown unchanged', async ({
 
 test('a read failure preserves stored checkmarks and pending changes recover together', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2026-04-15T12:00:00Z'));
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   const mark = page.getByRole('checkbox');
   const selector = page.getByRole('combobox');
   await mark.check();
@@ -43,8 +43,8 @@ test('another tab updating storage preserves local changes after a failed write'
   const other = await context.newPage();
   const midday = new Date('2026-04-15T12:00:00Z');
   await Promise.all([page.clock.setFixedTime(midday), other.clock.setFixedTime(midday)]);
-  await page.goto('/practice/?session=plan');
-  await other.goto('/practice/?session=review');
+  await page.goto('/rituals/?session=plan');
+  await other.goto('/rituals/?session=review');
   await page.evaluate(() => {
     const write = Storage.prototype.setItem;
     Storage.prototype.setItem = function (key, value) {

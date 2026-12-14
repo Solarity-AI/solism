@@ -22,7 +22,7 @@ test.describe('without JavaScript', () => {
   });
 
   test('practice readings open as native disclosures', async ({ page }) => {
-    await page.goto('/practice/');
+    await page.goto('/rituals/');
     const reading = page.locator('details[data-reading="review"]');
     await expect(reading.locator('.quote-text')).toBeHidden();
     await reading.getByText('Reading for Review').click();
@@ -135,7 +135,7 @@ test('keyboard users reach the search, the chapter selector and each entry link 
 
 test('the practice readings stay outside the timer and its live regions', async ({ page }) => {
   await page.clock.install({ time: new Date(2026, 3, 15, 9, 0) });
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   await expect(page.locator('#timer details, [aria-live] details, [role=status] details')).toHaveCount(0);
   for (const [id, text] of [['plan', 'deliberately leave untouched'], ['see-clearly', 'I do not understand'],
     ['master-yourself', 'who crowned it emperor'], ['act', 'not knowledge, but action'], ['review', 'we learn by doing them']]) {

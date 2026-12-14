@@ -10,9 +10,9 @@ test('unknown paths return the custom 404 and offer a working route to the book'
 
 test('the continuous edition prints all eight chapters with reading controls removed', async ({ page }) => {
   await page.goto('/codex/read-all/');
-  const examination = page.locator('article').last().getByRole('link', { name: 'Critical examination' });
+  const examination = page.locator('article').last().getByRole('link', { name: 'The Brotherhood' });
   await expect(examination).toBeVisible();
-  await expect(examination).toHaveAttribute('href', '/questions/');
+  await expect(examination).toHaveAttribute('href', '/brotherhood/');
   await page.emulateMedia({ media: 'print' });
   await expect(examination).toBeHidden();
   await expect(page.locator('header.masthead')).toBeHidden();

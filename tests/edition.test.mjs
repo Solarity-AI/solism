@@ -8,8 +8,14 @@ const origin = 'https://solism.solarityai.com';
 const output = new URL('../dist/', import.meta.url);
 const chapters = readdirSync(new URL('../src/content/codex/', import.meta.url))
   .filter(name => name.endsWith('.md')).map(name => name.slice(0, -3));
-const pages = ['/', '/codex/', '/codex/read-all/', '/questions/', '/practice/', '/about/', '/quotes/',
-  ...chapters.map(slug => `/codex/${slug}/`)];
+const comparisons = ['closest-philosophies', 'closest-religions', 'closest-historical-figures',
+  'opposing-philosophies', 'opposing-religions', 'opposing-historical-figures'].map(slug => `/comparisons/${slug}/`);
+// 23 canonical routes: the 15 of the reviewed baseline minus Questions, plus Principles, Brotherhood,
+// six comparisons and Selected Quotes. Practice became Rituals, so that rename changes no count.
+const pages = ['/', '/principles/', '/codex/', '/codex/read-all/', '/rituals/', '/brotherhood/', '/about/', '/quotes/',
+  '/quotes/selected/', ...comparisons, ...chapters.map(slug => `/codex/${slug}/`)];
+const builtPages = dir => readdirSync(dir, { withFileTypes: true }).flatMap(entry => entry.isDirectory()
+  ? builtPages(join(dir, entry.name)) : entry.name.endsWith('.html') ? [join(dir, entry.name)] : []);
 const file = path => new URL(path.replace(/^\//, ''), output);
 const document = path => load(readFileSync(file(path.endsWith('/') ? path + 'index.html' : path), 'utf8'));
 
@@ -27,7 +33,7 @@ test('every published page has a distinct title, description, heading and canoni
     descriptions.add(description);
     titles.add($('title').text());
   }
-  assert.equal(pages.length, 15);
+  assert.equal(pages.length, 23);
   assert.equal(titles.size, pages.length);
   assert.equal(descriptions.size, pages.length);
 });
@@ -103,21 +109,136 @@ test('sitemap covers the reading routes and the social image has the promised di
   assert.equal(png.readUInt32BE(20), 630);
 });
 
-test('critical questions cite the numbered chapters and resources they discuss', () => {
-  const $ = document('/questions/');
-  const links = $('.inquiries .chapter-link');
-  assert.equal(links.length, 10);
-  for (const link of links.toArray()) {
-    const chapter = document($(link).attr('href'));
-    const number = Number(chapter('article > header .eyebrow').text().match(/Chapter (\d+)/)?.[1]);
-    assert.ok(number > 0);
-    const title = chapter('h1').text().trim();
-    assert.equal($(link).text().trim(), `Read chapter ${number} · ${title}\u00a0→`);
-  }
+test('every built page is a canonical route, the 404 page or the /practice/ alias', () => {
+  const root = output.pathname;
+  const built = builtPages(root).map(path => '/' + path.slice(root.length).replace(/index\.html$/, '')).sort();
+  assert.deepEqual(built, [...pages, '/404.html', '/practice/'].sort());
+});
 
-  const example = $('#leadership-example').closest('details');
-  assert.equal(example.find('summary h2').text(), 'Who governs when nobody leads every metric?');
-  const reference = $('.reference a');
-  assert.equal(reference.attr('href'), 'https://plato.stanford.edu/entries/determinism-causal/#Int');
-  assert.equal(reference.closest('details').find('summary h2').text(), 'Would a deterministic universe be predictable to a finite mind?');
+test('the retired Questions page is gone from pages, links and the sitemap', () => {
+  assert.equal(existsSync(file('questions/index.html')), false);
+  for (const path of [...pages, '/404.html']) {
+    assert.equal(document(path)('a[href*="/questions/"]').length, 0, path);
+  }
+  assert.doesNotMatch(readFileSync(file('sitemap.xml'), 'utf8'), /questions|practice/);
+});
+
+test('the /practice/ alias forwards to /rituals/ with its query and fragment, and is not indexed', () => {
+  const $ = document('/practice/');
+  assert.equal($('meta[name=robots]').attr('content'), 'noindex');
+  assert.equal($('link[rel=canonical]').attr('href'), origin + '/rituals/');
+  assert.equal($('[data-legacy-redirect]').attr('data-legacy-redirect'), '/rituals/');
+  assert.match($('noscript').html(), /url=\/rituals\//);
+  assert.equal($('script[src]').length, 1);
+});
+
+test('no page carries an inline script or style that the content security policy would block', () => {
+  for (const path of [...pages, '/practice/', '/404.html']) {
+    const $ = document(path);
+    assert.equal($('script:not([src])').length, 0, path);
+    assert.equal($('style').length, 0, path);
+    assert.equal($('[style]').length, 0, path);
+  }
+});
+
+test('the masthead has 7 items in order and 11 dropdown links on every page', () => {
+  const expected = ['Principles', 'Codex', 'Rituals', 'Brotherhood', 'Comparisons', 'Quotes', 'Origins'];
+  const dropdown = [
+    ['Closest Philosophies', comparisons[0]], ['Closest Religions', comparisons[1]], ['Closest Historical Figures', comparisons[2]],
+    ['Opposing Philosophies', comparisons[3]], ['Opposing Religions', comparisons[4]], ['Opposing Historical Figures', comparisons[5]],
+    ['Selected Quotes', '/quotes/selected/'], ['Solist Aphorisms', '/quotes/#aphorisms'], ['Great Minds', '/quotes/#voices'],
+    ['Esoteric Scriptures', '/quotes/#texts'], ['All Quotes', '/quotes/'],
+  ];
+  for (const path of [...pages, '/404.html']) {
+    const $ = document(path);
+    assert.equal($('.masthead .wordmark').attr('href'), '/');
+    const items = $('.nav-list > .nav-item').map((_, el) => $(el).find('> a, > details > summary').first().text().trim()).get();
+    assert.deepEqual(items, expected, path);
+    assert.equal($('.nav-list > .nav-item > details.nav-menu').length, 2, path);
+    assert.deepEqual($('.nav-panel a').map((_, el) => [[$(el).text().trim(), el.attribs.href]]).get(), dropdown, path);
+    assert.deepEqual($('.nav-panel--comparisons .nav-group-title').map((_, el) => $(el).text()).get(), ['Closest', 'Opposing']);
+    assert.equal($('.masthead a, .masthead summary').filter((_, el) => /sign ?up|join|subscribe/i.test($(el).text())).length, 0);
+  }
+  const brotherhood = document('/brotherhood/');
+  assert.equal(brotherhood('.nav-link[href="/brotherhood/"]').attr('aria-current'), 'page');
+  const comparison = document(comparisons[0]);
+  assert.ok(comparison('.nav-menu summary').first().hasClass('is-current'));
+  assert.equal(comparison(`.nav-panel a[href="${comparisons[0]}"]`).attr('aria-current'), 'page');
+});
+
+test('Principles, the homepage and Chapter 5 carry the complete commitment and the approved table', () => {
+  const commitment = 'Solism teaches complete acceptance of master morality and complete rejection of slave morality.';
+  const $ = document('/principles/');
+  const section = $('#master-morality');
+  assert.equal(section.length, 1);
+  assert.equal(section.find('strong').first().text(), commitment);
+  assert.deepEqual(section.find('thead th').map((_, el) => $(el).text()).get(), ['Master morality', 'Slave morality']);
+  assert.deepEqual(section.find('tbody tr').map((_, row) => [$(row).find('td').map((_, cell) => $(cell).text()).get()]).get(), [
+    ['Self-love', 'Self-denial'], ['Independent judgment', 'Blind obedience'], ['Self-mastery', 'Submission to impulses'],
+    ['Courage', 'Surrender to fear'], ['Excellence', 'Resentment of excellence'],
+    ['Personal responsibility', 'Dependence on approval'], ['Creation of values', 'Unquestioned inherited values'],
+  ]);
+  assert.ok(section.find('a[href="/codex/self-love-loyalty-and-justice/"]').length);
+  assert.doesNotMatch(section.text(), /Nietzsche/);
+  assert.match($('#vision').text(), /metaphysical vision, not an empirical finding/);
+  assert.equal($('#path li').length, 5);
+  const home = document('/');
+  assert.equal(home('.journey .doctrine strong').text(), commitment);
+  assert.equal(home('.journey .doctrine a').attr('href'), '/principles/#master-morality');
+  assert.equal(home('.stages li').length, 5);
+  const chapter = document('/codex/self-love-loyalty-and-justice/');
+  assert.equal(chapter('.chapter-copy strong').first().text(), 'complete acceptance of master morality and complete rejection of slave morality.');
+  assert.match(chapter('.chapter-copy p').first().text(), /^Solism teaches complete acceptance/);
+});
+
+test('every chapter keeps its closing question and the reading ends at the Brotherhood', () => {
+  const questions = chapters.map(slug => document(`/codex/${slug}/`)('.closing-question p').text().trim());
+  assert.equal(questions.length, 8);
+  for (const question of questions) assert.match(question, /\?$/);
+  assert.equal(document('/codex/self-love-loyalty-and-justice/')('.closing-question p').text(),
+    'Who gets to decide that an injury has been answered, and whose future enters the reckoning?');
+  assert.equal(document('/codex/godhood-and-eternal-play/')('.chapter-turn a').last().attr('href'), '/brotherhood/');
+  assert.equal(document('/codex/read-all/')('article').last().find('.continuous-links a[href="/brotherhood/"]').length, 1);
+});
+
+test('Origins keeps its address and anchors, quotes F12 and defines both moralities', () => {
+  const $ = document('/about/');
+  assert.equal($('h1').text(), 'Origins');
+  assert.match($('title').text(), /^Origins/);
+  for (const id of ['meaning', 'edition', 'glossary', 'references']) assert.equal($(`#${id}`).length, 1, id);
+  assert.match($('.about-intro').text(), /sun/);
+  assert.equal($('#meaning figure.quotation--feature figcaption a').attr('href'), '/quotes/#f12');
+  const terms = $('#glossary dt').map((_, el) => $(el).text()).get();
+  assert.deepEqual(terms.slice(terms.indexOf('Self-mastery'), terms.indexOf('Self-mastery') + 3), ['Self-mastery', 'Master morality', 'Slave morality']);
+  assert.equal($('#glossary dl + p a').attr('href'), '/codex/self-love-loyalty-and-justice/');
+  assert.equal($('#references a[href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"]').length, 1);
+  assert.equal($('#references a[href^="https://plato.stanford.edu/"]').length, 3);
+  assert.equal($('.nav-link[href="/about/"]').text(), 'Origins');
+  assert.doesNotMatch($('main').text(), /\bAbout Solism\b/);
+});
+
+test('Brotherhood tells the Chapter 6 story with three perspectives, the code and its leadership rules', () => {
+  const $ = document('/brotherhood/');
+  assert.equal($('h1').text(), 'The Brotherhood');
+  assert.equal($('h1 em').text(), 'Brotherhood');
+  assert.equal($('.bh-pretitle').text().replace(/\s+/g, ' ').trim(), 'Solism / A proposed fellowship');
+  assert.equal($('.bh-lead').text(), 'A teacher holds back the last part of his craft. His pupil may never surpass him. What, then, has the teacher’s rank come to measure?');
+  assert.equal($('a[href="#code"]').first().text().trim().replace(/\s*↓$/, ''), 'Read the code');
+  assert.equal($('.bh-actions a[href="/codex/brotherhood-and-leadership/"]').text(), 'Read Chapter 6');
+  const plate = $('.bh-plate');
+  assert.equal(plate.find('img[src="/art/sunrise.svg"]').length, 1);
+  assert.equal(plate.find('.quote-text').text(), 'If my brother lacks the knowledge to surpass me, I shall teach him. If he surpasses me, I shall yield the throne. Then I shall rise again.');
+  assert.equal(plate.find('figcaption a').attr('href'), '/quotes/#s07');
+  const perspectives = $('[data-perspective]');
+  assert.deepEqual(perspectives.map((_, el) => $(el).find('h3').text()).get(), ['What did I teach him for?', 'What do I owe my teacher?', 'Whose work holds up?']);
+  assert.deepEqual($('[data-perspective-link]').map((_, el) => el.attribs.href).get(), ['#teacher', '#pupil', '#brothers']);
+  assert.equal(perspectives.filter('[hidden]').length, 0, 'every perspective is in the initial HTML and visible without scripts');
+  assert.equal($('#code ol li').length, 5);
+  assert.deepEqual($('#code ol li strong').map((_, el) => $(el).text()).get(), ['Truth above loyalty.', 'Teach without holding back.', 'Compete on equal terms.', 'Practice self-mastery.', 'Earn authority again.']);
+  const details = $('.bh-details details');
+  assert.equal(details.length, 3);
+  assert.deepEqual(details.map((_, el) => el.attribs.open !== undefined).get(), [true, false, false]);
+  assert.ok($('.bh-close a[href="/codex/brotherhood-and-leadership/"]').length);
+  assert.doesNotMatch($('main').text(), /apply now|dues|log ?in|sign up|members? since/i);
+  assert.equal($('.site-footer .signature').text(), 'Always Better');
 });

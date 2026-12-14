@@ -1,9 +1,10 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const pages = ['/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/', '/practice/', '/questions/', '/about/', '/quotes/'];
+const pages = ['/', '/principles/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/', '/rituals/', '/brotherhood/', '/about/',
+  '/quotes/', '/quotes/selected/', '/comparisons/closest-philosophies/', '/comparisons/opposing-historical-figures/'];
 
-for (const width of [320, 390, 768, 1440]) {
+for (const width of [320, 390, 768, 1060, 1440]) {
   test(`reading routes fit the viewport at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     for (const path of pages) {
@@ -28,7 +29,7 @@ for (const path of pages) {
   });
 }
 
-test('Codex, practice and worked example are readable with JavaScript disabled', async ({ browser, baseURL }) => {
+test('Codex, rituals and Brotherhood are readable with JavaScript disabled', async ({ browser, baseURL }) => {
   const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
   await page.goto('/');
   await page.getByRole('link', { name: 'Read the Codex' }).click();
@@ -36,11 +37,13 @@ test('Codex, practice and worked example are readable with JavaScript disabled',
   await expect(page.locator('article .chapter-copy p').first()).toBeVisible();
   await page.goto('/codex/read-all/');
   await expect(page.locator('article')).toHaveCount(8);
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   await expect(page.getByText('Choose tomorrow’s correction.', { exact: false }).last()).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Commit', exact: true })).toBeVisible();
-  await page.goto('/questions/');
-  await expect(page.locator('body')).toContainText('93.0');
+  await page.goto('/brotherhood/');
+  for (const heading of ['What did I teach him for?', 'What do I owe my teacher?', 'Whose work holds up?']) {
+    await expect(page.getByRole('heading', { name: heading })).toBeVisible();
+  }
   await page.close();
 });
 

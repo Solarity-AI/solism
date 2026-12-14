@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('five-minute practice reaches the proper phases, pauses, resumes, and resets', async ({ page }) => {
   await page.clock.install({ time: new Date(2026, 3, 15, 9, 0) });
-  await page.goto('/practice/?session=act#timer');
+  await page.goto('/rituals/?session=act#timer');
   await expect(page.locator('#session')).toHaveValue('act');
   await expect(page.locator('#reflection')).toHaveText('What do I already know how to do but keep postponing? Start it in the final minute.');
   const control = page.getByRole('button', { name: 'Start', exact: true });
@@ -39,7 +39,7 @@ test('a delayed pause after the deadline leaves the session complete', async ({ 
   await page.addInitScript(() => {
     Object.defineProperty(window, 'setInterval', { value: () => 0 });
   });
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await page.clock.fastForward(301000);
   await page.locator('#timer-toggle').dispatchEvent('click');
@@ -52,7 +52,7 @@ test.describe('local-day checkmarks', () => {
 
   test('checkmarks survive reload, clear on request, and roll over at local midnight', async ({ page }) => {
     await page.clock.install({ time: new Date('2026-04-16T04:57:00Z') });
-    await page.goto('/practice/');
+    await page.goto('/rituals/');
     const checkbox = page.locator('#mark');
     await checkbox.check();
     await page.evaluate(() => localStorage.setItem('unrelated-key', 'untouched'));
@@ -79,7 +79,7 @@ test.describe('local-day checkmarks', () => {
     await page.addInitScript(() => {
       localStorage.setItem('solism.practice.checkmarks.v1', '{invalid');
     });
-    await page.goto('/practice/');
+    await page.goto('/rituals/');
     await expect(page.locator('#mark')).toBeVisible();
     await expect(page.locator('#mark')).not.toBeChecked();
     expect(await page.evaluate(() => localStorage.getItem('solism.practice.checkmarks.v1'))).toBeNull();
@@ -89,7 +89,7 @@ test.describe('local-day checkmarks', () => {
     await page.addInitScript(() => {
       Object.defineProperty(window, 'localStorage', { get() { throw new Error('Storage disabled'); } });
     });
-    await page.goto('/practice/?session=review');
+    await page.goto('/rituals/?session=review');
     await page.locator('#mark').check();
     await expect(page.locator('#storage-note')).toContainText('while this page is open');
     await page.locator('#session').selectOption('plan');
@@ -103,7 +103,7 @@ test.describe('local-day checkmarks', () => {
     await page.addInitScript(() => {
       Storage.prototype.setItem = () => { throw new DOMException('Storage full', 'QuotaExceededError'); };
     });
-    await page.goto('/practice/');
+    await page.goto('/rituals/');
     await page.locator('#mark').check();
     await expect(page.getByRole('status')).toContainText('while this page is open');
     await expect(page.locator('#mark')).toHaveAccessibleDescription(/while this page is open/);
@@ -115,32 +115,13 @@ test.describe('local-day checkmarks', () => {
   });
 });
 
-test('keyboard selector gives the three stated outcomes from identical scores', async ({ page }) => {
-  await page.goto('/questions/#leadership-example');
-  const results = page.locator('#rule-results .outcome:visible');
-  await expect(results).toHaveCount(1);
-  await expect(results).toContainText('Nobody qualifies.');
-  await page.locator('#rule').focus();
-  await page.keyboard.press('e');
-  await expect(results).toContainText('Candidate B wins with 93.0.');
-  await page.reload();
-  await page.locator('#rule').focus();
-  await page.keyboard.press('j');
-  await expect(results).toContainText('Candidate A wins.');
-});
-
 test.describe('static reading', () => {
   test.use({ javaScriptEnabled: false });
-  test('all five reflections, four phases, ten objections and three outcomes are readable', async ({ page }) => {
-    await page.goto('/practice/');
+  test('all five reflections and four phases are readable', async ({ page }) => {
+    await page.goto('/rituals/');
     await expect(page.locator('.reflections li')).toHaveCount(5);
     await expect(page.locator('.rhythm li')).toHaveCount(4);
     await expect(page.locator('#timer')).toBeHidden();
     await expect(page.getByText('Where did I err?', { exact: false }).last()).toBeVisible();
-    await page.goto('/questions/');
-    await expect(page.locator('.inquiries summary')).toHaveCount(10);
-    await expect(page.locator('#rule-results .outcome:visible')).toHaveCount(3);
-    await page.locator('#question-10 summary').click();
-    await expect(page.locator('#question-10 dd').last()).toBeVisible();
   });
 });

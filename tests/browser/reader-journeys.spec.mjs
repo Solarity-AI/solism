@@ -3,10 +3,10 @@ import { expect, test } from '@playwright/test';
 test.describe('the script-free Codex', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('a reader can follow all eight chapters from home and reach the critical examination', async ({ page }) => {
+  test('a reader can follow all eight chapters from home and continue to the Brotherhood', async ({ page }) => {
     await page.goto('/');
     await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'Codex', exact: true }).click();
-    const contents = page.getByRole('list').getByRole('link');
+    const contents = page.getByRole('main').getByRole('list').getByRole('link');
     const addresses = await contents.evaluateAll(links => links.map(link => link.href));
     expect(addresses).toHaveLength(8);
     expect(new Set(addresses).size).toBe(8);
@@ -17,8 +17,8 @@ test.describe('the script-free Codex', () => {
       await expect(page.getByRole('article').getByRole('heading', { level: 1 })).toBeVisible();
       if (index < addresses.length - 1) await page.getByRole('link', { name: /Next/ }).click();
     }
-    await page.getByRole('link', { name: /Critical examination/ }).click();
-    await expect(page).toHaveURL(/\/questions\/$/);
+    await page.getByRole('link', { name: /The Brotherhood/ }).click();
+    await expect(page).toHaveURL(/\/brotherhood\/$/);
   });
 
   test('read all opens at the current chapter and links back to its permanent page', async ({ page }) => {
@@ -55,7 +55,7 @@ test('each meditation selection produces a shareable address that restores the r
 });
 
 test('an unknown meditation address still opens a usable practice', async ({ page }) => {
-  await page.goto('/practice/?session=out-of-print#timer');
+  await page.goto('/rituals/?session=out-of-print#timer');
   await expect(page.getByRole('combobox', { name: 'Choose a meditation' })).toHaveValue('plan');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible();
@@ -65,7 +65,7 @@ test('practice checkmarks synchronize between tabs and clearing one updates both
   const other = await context.newPage();
   const day = new Date('2026-04-15T17:00:00Z');
   await Promise.all([page.clock.setFixedTime(day), other.clock.setFixedTime(day)]);
-  await Promise.all([page.goto('/practice/?session=act'), other.goto('/practice/?session=act')]);
+  await Promise.all([page.goto('/rituals/?session=act'), other.goto('/rituals/?session=act')]);
   const mark = page.getByRole('checkbox');
   const otherMark = other.getByRole('checkbox');
   await expect(otherMark).toBeVisible();
@@ -76,10 +76,10 @@ test('practice checkmarks synchronize between tabs and clearing one updates both
 });
 
 test('choosing a listed reflection returns to its timer and preserves an ongoing session', async ({ page }) => {
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   const reflection = page.getByRole('button', { name: 'Choose Review', exact: true });
   await reflection.click();
-  await expect(page).toHaveURL(/\/practice\/\?session=review#timer$/);
+  await expect(page).toHaveURL(/\/rituals\/\?session=review#timer$/);
   await expect(page.getByRole('combobox')).toBeFocused();
   await expect(page.getByRole('combobox')).toHaveValue('review');
   await page.getByRole('button', { name: 'Start', exact: true }).click();

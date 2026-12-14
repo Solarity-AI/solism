@@ -29,8 +29,8 @@ const { chapter, prev, next } = Astro.props;
         <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined}>
           <small>← Previous</small><span>{prev ? prev.data.title : 'Contents'}</span>
         </a>
-        <a href={next ? chapterUrl(next) : '/questions/'} rel={next ? 'next' : undefined}>
-          <small>{next ? 'Next' : 'Examine the text'} →</small><span>{next ? next.data.title : 'Critical examination'}</span>
+        <a href={next ? chapterUrl(next) : '/brotherhood/'} rel={next ? 'next' : undefined}>
+          <small>{next ? 'Next' : 'Continue'} →</small><span>{next ? next.data.title : 'The Brotherhood'}</span>
         </a>
       </nav>
     </article>

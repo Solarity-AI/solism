@@ -1,6 +1,6 @@
 # Working on Solism
 
-Solism is a static Astro edition. Preserve its title, subtitle, teaching, anonymous authorship and editorial style. The visual rules are in [DESIGN.md](DESIGN.md). Keep reading available without JavaScript and practice records on the reader’s device.
+Solism is a static Astro edition. Preserve its title, subtitle, teaching, anonymous authorship and editorial style. The visual rules are in [DESIGN.md](DESIGN.md). Keep reading available without JavaScript and ritual records on the reader’s device.
 
 ## Find the source and its test
 
@@ -8,9 +8,12 @@ Solism is a static Astro edition. Preserve its title, subtitle, teaching, anonym
 | --- | --- | --- |
 | Chapter text or metadata | `src/content/codex/` and `src/content.config.ts` | After building, run `node --test tests/edition.test.mjs` |
 | Chapter rendering | `src/components/ChapterText.astro` and `src/pages/codex/` | Build and run `npm run test:browser -- tests/browser/reading.spec.mjs` |
-| Timer or leadership rules | `src/lib/practice.ts` | Run `npm run test:unit` |
+| Timer rules and ritual sessions | `src/lib/practice.ts` | Run `npm run test:unit` |
 | Quotations and featured placements | `src/data/quotations.json`, `src/lib/quotes.ts` and `src/components/Quotation.astro` | Build, run `node --test tests/quotations.test.mjs` and `npm run test:browser -- tests/browser/quotations.spec.mjs` |
-| Timer controls and local recovery | `src/scripts/practice.ts` and `src/pages/practice.astro` | Build and run `npm run test:browser -- tests/browser/practice-recovery.spec.ts` |
+| Timer controls and local recovery | `src/scripts/practice.ts` and `src/pages/rituals.astro` (`src/pages/practice.astro` is the legacy alias) | Build and run `npm run test:browser -- tests/browser/practice-recovery.spec.ts tests/browser/rituals-move.spec.mjs` |
+| Masthead and dropdowns | `src/lib/navigation.ts`, `src/layouts/Layout.astro`, `src/scripts/navigation.ts` and `src/styles/site.css` | Build and run `npm run test:browser -- tests/browser/navigation.spec.mjs` |
+| Comparison essays | `src/data/comparisons.json`, `src/lib/comparisons.ts` and `src/pages/comparisons/` | Build and run `node --test tests/comparisons.test.mjs` |
+| Brotherhood | `src/pages/brotherhood.astro` and `src/scripts/perspectives.ts` | Build and run `npm run test:browser -- tests/browser/brotherhood.spec.mjs` |
 
 A chapter filename is its permanent address. Edit each chapter in place. The chapter page and the continuous edition share its Markdown and renderer.
 
