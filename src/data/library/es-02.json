@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-02-01",
+    "title": "Losing the object of a quest",
+    "by": "Syriac Acts of Thomas, translated by William Wright",
+    "period": "Early Christian Syriac hymn; 1871 translation",
+    "aliases": [
+      "Forgotten pearl"
+    ],
+    "concepts": [
+      "identity",
+      "forgetfulness"
+    ],
+    "fit": "The traveler forgets the pearl and his origins after settling in Egypt. Forgetfulness, as much as the serpent, obstructs the return.",
+    "bridge": "Self-mastery includes remembering why a chosen task began.",
+    "limit": "The hymn treats the forgotten identity as royal and given in advance.",
+    "takeaway": "What has the prince forgotten besides an object?",
+    "sources": [
+      {
+        "title": "Hymn of the Pearl",
+        "url": "https://en.wikisource.org/wiki/Hymn_of_the_Pearl#:~:text=and%20I%20forgot%20the%20pearl%2C",
+        "locator": "Hymn of the Pearl, the prince forgets the pearl in Egypt"
+      }
+    ]
+  },
+  {
+    "id": "es-02-02",
+    "title": "A letter that wakes the traveler",
+    "by": "Syriac Acts of Thomas, translated by William Wright",
+    "period": "Early Christian Syriac hymn; 1871 translation",
+    "aliases": [
+      "Letter from home"
+    ],
+    "concepts": [
+      "memory",
+      "recognition"
+    ],
+    "fit": "The parents send a letter whose words match what was traced on their son's heart; recognition awakens him.",
+    "bridge": "A reminder can restore a purpose the recipient already understood.",
+    "limit": "The messenger's authority comes from celestial family imagery in the hymn.",
+    "takeaway": "Why does the letter work as recognition rather than mere instruction?",
+    "sources": [
+      {
+        "title": "Hymn of the Pearl",
+        "url": "https://en.wikisource.org/wiki/Hymn_of_the_Pearl#:~:text=and%20they%20wrote%20to%20me%20a%20letter%2C",
+        "locator": "Hymn of the Pearl, the royal letter"
+      }
+    ]
+  },
+  {
+    "id": "es-02-03",
+    "title": "The garment as a mirror",
+    "by": "Syriac Acts of Thomas, translated by William Wright",
+    "period": "Early Christian Syriac hymn; 1871 translation",
+    "aliases": [
+      "Robe of glory"
+    ],
+    "concepts": [
+      "self-knowledge",
+      "likeness"
+    ],
+    "fit": "The returned garment seems like a mirror of its wearer. The hymn holds distinction and likeness together.",
+    "bridge": "An external sign can reveal an aspect of identity the wearer overlooked.",
+    "limit": "This is the poem's homecoming image, not a claim that possessions determine worth.",
+    "takeaway": "How can two distinct things share one likeness here?",
+    "sources": [
+      {
+        "title": "Hymn of the Pearl",
+        "url": "https://en.wikisource.org/wiki/Hymn_of_the_Pearl#:~:text=the%20garment%20seemed%20to%20me%20to%20become",
+        "locator": "Hymn of the Pearl, return of the robe"
+      }
+    ]
+  },
+  {
+    "id": "es-02-04",
+    "title": "Teaching that continues after a revelation",
+    "by": "Coptic Christian tradition, translated by G. R. S. Mead",
+    "period": "Late antiquity; 1921 translation",
+    "aliases": [
+      "Disciples' eleven years"
+    ],
+    "concepts": [
+      "revelation",
+      "discipleship"
+    ],
+    "fit": "The opening sets Jesus' extended teaching of the disciples after the resurrection and distinguishes stages in what they learn.",
+    "bridge": "Receiving a first account leaves room for later revision and fuller understanding.",
+    "limit": "The chronology belongs to this Coptic Christian narrative, outside the canonical Gospel sequence.",
+    "takeaway": "What does the extended teaching period accomplish for the narrator?",
+    "sources": [
+      {
+        "title": "Pistis Sophia, book 1",
+        "url": "https://fontes.page/texts/pistis-sophia-1/#:~:text=English%3A%20G.%20R.%20S.%20Mead%20%281921%29%2C%20from",
+        "locator": "Pistis Sophia I, opening discourse after the resurrection"
+      }
+    ]
+  },
+  {
+    "id": "es-02-05",
+    "title": "The good and the immediately pleasant",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Shreyas and preyas"
+    ],
+    "concepts": [
+      "discernment",
+      "choice"
+    ],
+    "fit": "Yama distinguishes the good from the pleasant and praises the person who examines both when they approach.",
+    "bridge": "Lasting joy invites comparison between an immediate attraction and its longer consequences.",
+    "limit": "Yama's good is a spiritual aim that cannot be reduced to maximizing future pleasure.",
+    "takeaway": "Which choice would still be valuable after its initial attraction faded?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=Yama%20said%3A%20The%20good%20is%20one%20thing",
+        "locator": "Katha Upanishad II.1–2; digital edition, line 995"
+      }
+    ]
+  },
+  {
+    "id": "es-02-06",
+    "title": "Learning that mistakes itself for sight",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Blind leading the blind"
+    ],
+    "concepts": [
+      "authority",
+      "ignorance"
+    ],
+    "fit": "Yama describes people confident in their learning circling under equally unseeing guides.",
+    "bridge": "A Solist can ask what checks a teacher's confidence.",
+    "limit": "The passage locates true guidance within its own teaching about the Self.",
+    "takeaway": "What independent sign would show a guide has found the route?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=learned%2C%20go%20round%20and%20round%20in%20crooked",
+        "locator": "Katha Upanishad II, blind guides; digital edition, line 1044"
+      }
+    ]
+  },
+  {
+    "id": "es-02-07",
+    "title": "The ear behind hearing",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Ear of the ear"
+    ],
+    "concepts": [
+      "perception",
+      "inquiry"
+    ],
+    "fit": "The reply to the student's opening question names that by which hearing and thought are possible rather than naming a new sensory object.",
+    "bridge": "A question about the conditions of knowing differs from a question about the object known.",
+    "limit": "Brahman in this dialogue is distinct from a proposed anatomical mechanism.",
+    "takeaway": "What changes if hearing itself becomes the subject of the inquiry?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=It%20is%20the%20ear%20of%20the%20ear%2C",
+        "locator": "Kena Upanishad I.2; digital edition, line 2176"
+      }
+    ]
+  },
+  {
+    "id": "es-02-08",
+    "title": "Teaching beyond ordinary speech",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Kena's unsayable object"
+    ],
+    "concepts": [
+      "knowledge",
+      "language"
+    ],
+    "fit": "The teacher says eye, speech and mind do not reach the subject and questions how it can be taught.",
+    "bridge": "Clear inquiry sometimes requires saying where a method stops working.",
+    "limit": "The text still claims spiritual knowledge beyond ordinary description.",
+    "takeaway": "What can the teacher communicate despite this limit?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=There%20the%20eye%20does%20not%20go%2C%20nor",
+        "locator": "Kena Upanishad I.3; digital edition, line 2199"
+      }
+    ]
+  },
+  {
+    "id": "es-02-09",
+    "title": "Uma corrects the victorious gods",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Uma teaches Indra"
+    ],
+    "concepts": [
+      "humility",
+      "attribution"
+    ],
+    "fit": "Uma tells Indra that the victory the gods credited to themselves belonged to Brahman.",
+    "bridge": "A successful outcome does not by itself identify who or what produced it.",
+    "limit": "Uma supplies a theological attribution, beyond ordinary causal auditing.",
+    "takeaway": "Whose contribution disappeared in the victors' first account?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=She%20%28Uma%29%20said%3A%20%22It%20is%20Brahman.%20It",
+        "locator": "Kena Upanishad IV.1; digital edition, line 2500"
+      }
+    ]
+  },
+  {
+    "id": "es-02-10",
+    "title": "Three routes to sound understanding",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Pramana"
+    ],
+    "concepts": [
+      "evidence",
+      "testimony"
+    ],
+    "fit": "Johnston's translation distinguishes direct observation, inductive reasoning and trustworthy testimony.",
+    "bridge": "A reader can label the route by which each claim entered a decision.",
+    "limit": "The commentator grounds these routes in the unity of souls, a further spiritual premise.",
+    "takeaway": "Which part of a claim did you observe yourself?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=7.%20The%20elements%20of%20sound%20intellection%20are%3A",
+        "locator": "Yoga Sutras I.7; digital edition, line 205"
+      }
+    ]
+  },
+  {
+    "id": "es-02-11",
+    "title": "A mistaken view of an object",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Viparyaya"
+    ],
+    "concepts": [
+      "error",
+      "perception"
+    ],
+    "fit": "The aphorism defines unsound cognition through failure to grasp an object's actual nature.",
+    "bridge": "Reasoning deserves a second look when its starting observation was wrong.",
+    "limit": "This definition does not by itself provide a procedure for settling disputed observations.",
+    "takeaway": "What would the object be like if the first account were mistaken?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=perception%20of%20the%20true%20nature%20of%20things.",
+        "locator": "Yoga Sutras I.8; digital edition, line 216"
+      }
+    ]
+  },
+  {
+    "id": "es-02-12",
+    "title": "Words that outrun their object",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Vikalpa"
+    ],
+    "concepts": [
+      "words",
+      "reference"
+    ],
+    "fit": "The text distinguishes verbal construction from cognition grounded in a perceived object.",
+    "bridge": "A fluent label can seem explanatory before its referent has been identified.",
+    "limit": "Symbolic construction need not be worthless simply because its object is absent.",
+    "takeaway": "Can the speaker point to what a disputed predicate describes?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=9.%20Predication%20is%20carried%20on%20through%20words",
+        "locator": "Yoga Sutras I.9; digital edition, line 222"
+      }
+    ]
+  },
+  {
+    "id": "es-02-13",
+    "title": "Mistaking the impermanent for the enduring",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Avidya"
+    ],
+    "concepts": [
+      "ignorance",
+      "impermanence"
+    ],
+    "fit": "Ignorance includes taking what changes for what endures and confusing what belongs to the Self.",
+    "bridge": "Testing an assumption about permanence can protect a plan from misplaced confidence.",
+    "limit": "Patañjali's list includes spiritual distinctions extending beyond ordinary forecasting.",
+    "takeaway": "Which expectation depends on something lasting?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=5%20The%20darkness%20of%20ignorance%20is%3A%20holding",
+        "locator": "Yoga Sutras II.5; digital edition, line 856"
+      }
+    ]
+  },
+  {
+    "id": "es-02-14",
+    "title": "Knowledge compared to starlight",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Discriminative wisdom"
+    ],
+    "concepts": [
+      "discernment",
+      "difference"
+    ],
+    "fit": "Johnston describes a wisdom born of discernment that distinguishes objects and circumstances without the usual sequence.",
+    "bridge": "Clear distinctions can reveal where superficially similar cases diverge.",
+    "limit": "The text claims an extraordinary range for this wisdom, beyond ordinary analysis.",
+    "takeaway": "Name the specific difference a judgment depends upon.",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=54.%20The%20wisdom%20which%20is%20born%20of",
+        "locator": "Yoga Sutras III, culminating discernment; digital edition, line 2603"
+      }
+    ]
+  },
+  {
+    "id": "es-02-15",
+    "title": "Wisdom passed from teacher to pupil",
+    "by": "Christian D. Ginsburg",
+    "period": "19th-century survey of Kabbalah",
+    "aliases": [
+      "Received wisdom"
+    ],
+    "concepts": [
+      "tradition",
+      "transmission"
+    ],
+    "fit": "Ginsburg presents hidden wisdom as something handed down in a chain of instruction.",
+    "bridge": "The source of a teaching matters when deciding how to interpret it.",
+    "limit": "A traditional account of transmission is not a verified historical chain at every link.",
+    "takeaway": "Which link in the chain does the source document?",
+    "sources": [
+      {
+        "title": "The Kabbalah: its doctrines, development, and literature",
+        "url": "https://www.gutenberg.org/cache/epub/69243/pg69243.txt#:~:text=Wisdom.%20%28%E2%80%8F%D7%97%D7%9B%D7%9E%D7%94%20%D7%A0%D7%A1%D7%AA%D7%A8%D7%94%E2%80%8E%29%2C%20because%20it%20was%20only",
+        "locator": "Ginsburg, introductory discussion of received tradition; digital edition, line 171"
+      }
+    ]
+  },
+  {
+    "id": "es-02-16",
+    "title": "Wisdom as a sefirah",
+    "by": "Christian D. Ginsburg",
+    "period": "19th-century survey of Kabbalah",
+    "aliases": [
+      "Chokhmah"
+    ],
+    "concepts": [
+      "emanation",
+      "wisdom"
+    ],
+    "fit": "In Ginsburg's presentation, Wisdom proceeds within the order of divine emanations and relates to Intelligence.",
+    "bridge": "It distinguishes the emergence of a possibility from its further articulation.",
+    "limit": "The sefirot belong to a Jewish theological vocabulary rather than a modern cognitive taxonomy.",
+    "takeaway": "Where does Wisdom stand in this particular account?",
+    "sources": [
+      {
+        "title": "The Kabbalah: its doctrines, development, and literature",
+        "url": "https://www.gutenberg.org/cache/epub/69243/pg69243.txt#:~:text=Wisdom%20%28%E2%80%8F%D7%97%D7%9B%D7%9E%D7%94%E2%80%8E%29%2C%20proceeded%20from%20it.%20This%20Sephira%2C",
+        "locator": "Ginsburg, account of the first emanations; digital edition, line 283"
+      }
+    ]
+  },
+  {
+    "id": "es-02-17",
+    "title": "Wisdom in relation to understanding",
+    "by": "Christian D. Ginsburg",
+    "period": "19th-century survey of Kabbalah",
+    "aliases": [
+      "Chokhmah and Binah"
+    ],
+    "concepts": [
+      "relation",
+      "understanding"
+    ],
+    "fit": "Ginsburg describes Wisdom and Intelligence in a paired relationship with generative significance.",
+    "bridge": "Insight can require a second operation before it becomes intelligible.",
+    "limit": "The historical gender imagery is specific to this presentation and cannot define human intellectual roles.",
+    "takeaway": "What does the account say each term contributes?",
+    "sources": [
+      {
+        "title": "The Kabbalah: its doctrines, development, and literature",
+        "url": "https://www.gutenberg.org/cache/epub/69243/pg69243.txt#:~:text=Wisdom%20%28%E2%80%8F%D7%97%D7%9B%D7%9E%D7%94%E2%80%8E%29%20and%20Intelligence%20%28%E2%80%8F%D7%91%D7%99%D7%A0%D7%94%E2%80%8E%29%E2%80%94are%20joined%20together",
+        "locator": "Ginsburg, the union of Wisdom and Intelligence; digital edition, line 299"
+      }
+    ]
+  },
+  {
+    "id": "es-02-18",
+    "title": "Wisdom speaking in the streets",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Lady Wisdom"
+    ],
+    "concepts": [
+      "public speech",
+      "attention"
+    ],
+    "fit": "Wisdom calls in public places and challenges those who refuse to listen.",
+    "bridge": "Knowledge may be accessible yet go unattended amid ordinary activity.",
+    "limit": "This biblical figure complicates the assumption that sacred wisdom must always be secret.",
+    "takeaway": "What obstacle to understanding remains when the call is public?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=1%3A20%20Wisdom%20crieth%20without%3B%20she%20uttereth%20her",
+        "locator": "Proverbs 1:20–23; digital edition, line 53342"
+      }
+    ]
+  },
+  {
+    "id": "es-02-19",
+    "title": "Wisdom prepares a table",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "House of seven pillars"
+    ],
+    "concepts": [
+      "hospitality",
+      "learning"
+    ],
+    "fit": "Wisdom builds a house and provides a feast to which the inexperienced are invited.",
+    "bridge": "A good learning environment offers a place to enter and something to work with.",
+    "limit": "The house and meal belong to biblical personification; the text supplies no universal secret architecture.",
+    "takeaway": "Who is invited into the house?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=9%3A1%20Wisdom%20hath%20builded%20her%20house%2C%20she",
+        "locator": "Proverbs 9:1–6; digital edition, line 53859"
+      }
+    ]
+  },
+  {
+    "id": "es-02-20",
+    "title": "Wisdom beyond the price of gold",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Job's inaccessible wisdom"
+    ],
+    "concepts": [
+      "value",
+      "limits"
+    ],
+    "fit": "Job's poem lists precious goods that cannot purchase wisdom, then asks where wisdom can be found.",
+    "bridge": "Command of resources and possession of understanding are distinguishable powers.",
+    "limit": "The chapter's answer belongs to its theology of God and human limits.",
+    "takeaway": "Which prized resource fails as a substitute for judgment?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=28%3A16%20It%20cannot%20be%20valued%20with%20the",
+        "locator": "Job 28:12–20; digital edition, line 45003"
+      }
+    ]
+  },
+  {
+    "id": "es-02-21",
+    "title": "Searching the depths by the Spirit",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Pauline revelation"
+    ],
+    "concepts": [
+      "spirit",
+      "knowledge"
+    ],
+    "fit": "Paul credits disclosure of divine things to the Spirit and compares this with a person's knowledge of their own inward life.",
+    "bridge": "The analogy draws attention to who has access to what evidence.",
+    "limit": "The passage claims divine revelation rather than an open procedure for comparing testimony.",
+    "takeaway": "What is the analogy intended to explain about access?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=2%3A10%20But%20God%20hath%20revealed%20them%20unto",
+        "locator": "1 Corinthians 2:9–12; digital edition, line 91719"
+      }
+    ]
+  },
+  {
+    "id": "es-02-22",
+    "title": "Knowledge seen in a dim mirror",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Through a glass"
+    ],
+    "concepts": [
+      "partial knowledge",
+      "hope"
+    ],
+    "fit": "Paul contrasts fragmentary present knowledge with a future face-to-face encounter in a passage centered on love.",
+    "bridge": "Admitting partial knowledge can support restraint in present judgments.",
+    "limit": "The promised completeness belongs to Paul's religious horizon.",
+    "takeaway": "What follows for one's conduct while knowledge remains partial?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=13%3A12%20For%20now%20we%20see%20through%20a",
+        "locator": "1 Corinthians 13:9–13; digital edition, line 92482"
+      }
+    ]
+  },
+  {
+    "id": "es-02-23",
+    "title": "Testing wisdom by its conduct",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Wisdom from above"
+    ],
+    "concepts": [
+      "conduct",
+      "peace"
+    ],
+    "fit": "James characterizes wisdom from above through peaceableness, gentleness and the fruits of conduct.",
+    "bridge": "A proclaimed insight can be examined through its effects on other people.",
+    "limit": "The epistle supplies specific Christian moral criteria, which readers may weigh differently.",
+    "takeaway": "Which behavior would call a claim to wisdom into question?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=3%3A17%20But%20the%20wisdom%20that%20is%20from",
+        "locator": "James 3:13–18; digital edition, line 97069"
+      }
+    ]
+  },
+  {
+    "id": "es-02-24",
+    "title": "A critic compared with a treasure guide",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Beneficial reproof"
+    ],
+    "concepts": [
+      "correction",
+      "learning"
+    ],
+    "fit": "The verse likens a person who points out faults to a guide showing hidden treasure.",
+    "bridge": "Self-correction depends partly on recognizing useful feedback when it feels unwelcome.",
+    "limit": "Its advice concerns a wise critic; it does not give every reproach authority.",
+    "takeaway": "What evidence makes a correction worth following?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=76.%20If%20you%20see%20an%20intelligent%20man",
+        "locator": "Dhammapada 76; digital edition, line 385"
+      }
+    ]
+  },
+  {
+    "id": "es-02-25",
+    "title": "Craftspeople fashioning themselves",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Self-fashioning"
+    ],
+    "concepts": [
+      "discipline",
+      "craft"
+    ],
+    "fit": "Water guides, arrow makers and carpenters shape materials; the verse turns the comparison back on the wise person.",
+    "bridge": "Self-mastery treats conduct as something repeatedly shaped through choices.",
+    "limit": "A person is more than raw material and may need care where a craft image suggests force.",
+    "takeaway": "Which habit would improve through small, deliberate adjustment?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=80.%20Well-makers%20lead%20the%20water%20%28wherever%20they",
+        "locator": "Dhammapada 80; digital edition, line 400"
+      }
+    ]
+  },
+  {
+    "id": "es-02-26",
+    "title": "The rock amid praise and blame",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Steadiness of the wise"
+    ],
+    "concepts": [
+      "equanimity",
+      "judgment"
+    ],
+    "fit": "A rock unmoved by wind pictures steadiness amid blame and praise.",
+    "bridge": "A decision can retain its basis when approval shifts.",
+    "limit": "Equanimity need not mean ignoring a criticism that contains evidence.",
+    "takeaway": "Would the judgment survive a reversal of applause?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=81.%20As%20a%20solid%20rock%20is%20not",
+        "locator": "Dhammapada 81; digital edition, line 403"
+      }
+    ]
+  },
+  {
+    "id": "es-02-27",
+    "title": "Knowledge of gods as innate",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Iamblichean divine knowledge"
+    ],
+    "concepts": [
+      "theurgy",
+      "presence"
+    ],
+    "fit": "Iamblichus argues that awareness of gods accompanies human existence before reflective argument about them.",
+    "bridge": "A reader can identify which premises a worldview treats as basic.",
+    "limit": "Calling a premise innate within theology does not establish universal assent to it.",
+    "takeaway": "Which claim is being assumed before the argument starts?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=innate%20knowledge%20of%20the%20Gods%20is%20coexistent",
+        "locator": "On the Mysteries I, knowledge prior to reasoning; digital edition, line 838"
+      }
+    ]
+  },
+  {
+    "id": "es-02-28",
+    "title": "A Theosophist reads a Coptic mystery text",
+    "by": "Annie Besant",
+    "period": "Early 20th-century Theosophy",
+    "aliases": [
+      "Besant's Pistis Sophia"
+    ],
+    "concepts": [
+      "reception",
+      "interpretation"
+    ],
+    "fit": "Besant cites Pistis Sophia while developing an account of an inner Christian teaching.",
+    "bridge": "Following a quotation back to its source distinguishes an interpreter's use from the work she cites.",
+    "limit": "Besant's Theosophical synthesis represents a modern reading, not a consensus among early Christians.",
+    "takeaway": "Which claim comes from the citation and which from Besant's framing?",
+    "sources": [
+      {
+        "title": "Esoteric Christianity, or The Lesser Mysteries",
+        "url": "https://www.gutenberg.org/cache/epub/26938/pg26938.txt#:~:text=Gnostic%20treatise%2C%20the%20_Pistis%20Sophia_%2C%20we%20read%3A",
+        "locator": "Esoteric Christianity, appeal to Pistis Sophia; digital edition, line 946"
+      }
+    ]
+  },
+  {
+    "id": "es-02-29",
+    "title": "Reading an ancient narrative twice",
+    "by": "Annie Besant",
+    "period": "Early 20th-century Theosophy",
+    "aliases": [
+      "Allegorical interpretation"
+    ],
+    "concepts": [
+      "interpretation",
+      "levels of meaning"
+    ],
+    "fit": "Besant appeals to biblical allegory to argue that the same narrative can support another level of meaning.",
+    "bridge": "Testing a second interpretation begins by showing how it accounts for details of the first.",
+    "limit": "An allegorical reading needs textual support; resemblance alone permits many incompatible readings.",
+    "takeaway": "Which detail most strongly supports the proposed second meaning?",
+    "sources": [
+      {
+        "title": "Esoteric Christianity, or The Lesser Mysteries",
+        "url": "https://www.gutenberg.org/cache/epub/26938/pg26938.txt#:~:text=allegory%2C%22%20he%20proceeds%20to%20give%20the%20mystical",
+        "locator": "Esoteric Christianity, discussion of Paul's allegory; digital edition, line 1254"
+      }
+    ]
+  },
+  {
+    "id": "es-02-30",
+    "title": "An inward measure for beauty",
+    "by": "Plotinus, translated by Kenneth Sylvan Guthrie",
+    "period": "3rd century CE; Guthrie edition",
+    "aliases": [
+      "Interior model"
+    ],
+    "concepts": [
+      "recognition",
+      "beauty"
+    ],
+    "fit": "Plotinus asks how a soul could recognize inward beauty without an inward measure of it.",
+    "bridge": "The question makes the standard behind an apparently immediate judgment visible.",
+    "limit": "Plotinus' inward model belongs to his account of intelligible form, not a preference poll.",
+    "takeaway": "What standard did the judgment already presuppose?",
+    "sources": [
+      {
+        "title": "Plotinos: Complete Works, v. 1",
+        "url": "https://www.gutenberg.org/cache/epub/42930/pg42930.txt#:~:text=INTERIOR%20BEAUTIES%20COULD%20NOT%20BE%20APPRECIATED%20WITHOUT",
+        "locator": "Ennead I.6, recognition of inward beauty; digital edition, line 1621"
+      }
+    ]
+  }
+]
