@@ -60,6 +60,16 @@ export const isAphorism = (quote: Quote) => quote.id.startsWith('S');
 export const aphorismLabel = (quote: Quote) => `Solist aphorism ${quote.id.slice(1)}`;
 export const quotesIn = (section: SectionId) => quotes.filter(quote => sectionOf(quote).id === section);
 
+/**
+ * Splits text so short words ("I", "a", "If my") stay on the line of the word after them.
+ * Display only: joining the segments always gives back the original text.
+ */
+export function lineSegments(text: string) {
+  return text.split(/((?<=^|\s)(?:\p{L}{1,2} )+\S+)/u)
+    .map((part, index) => ({ text: part, together: index % 2 === 1 }))
+    .filter(segment => segment.text);
+}
+
 export const chapterEpigraph = (number: number) => quoteById(featured.chapters[String(number) as keyof typeof featured.chapters]);
 export const practiceReading = (sessionId: string) => quoteById(featured.practice[sessionId as keyof typeof featured.practice]);
 

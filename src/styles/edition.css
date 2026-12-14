@@ -31,8 +31,12 @@
 .chapter-list a { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr) 1rem; gap: .6rem; align-items: baseline; padding: 1.12rem .15rem; color: var(--navy); font: 500 clamp(1.6rem, 2.5vw, 2.1rem)/1.08 var(--serif); text-decoration: none; }
 .chapter-list a:hover { color: var(--copper); }
 .chapter-list small { display: block; margin-top: .4rem; color: var(--muted); font: 400 .88rem/1.5 var(--sans); }
-.contents-more { margin: .9rem 0 0 2.65rem; font: 500 .88rem/1.4 var(--sans); }
-.contents-more a { display: inline-flex; align-items: center; min-height: 44px; }
+/* A quieter companion row after the eight chapters, aligned with their titles. */
+.contents-more { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); gap: .6rem; align-items: start; margin: 0; padding: 1.15rem .15rem .2rem; }
+.contents-more img { margin-top: .55rem; }
+.contents-more a { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); font: italic 500 clamp(1.35rem, 2vw, 1.6rem)/1.1 var(--serif); text-decoration-color: #cdbfa6; text-underline-offset: .2em; }
+.contents-more a:hover { color: var(--copper); }
+.contents-more small { display: block; color: var(--muted); font: 400 .88rem/1.5 var(--sans); }
 .chapter-n, .chapter-arrow { color: var(--copper); font: 500 .83rem/1.4 var(--sans); }
 .chapter-arrow { font-size: 1.12rem; }
 
@@ -99,8 +103,8 @@
 .edition-refs { list-style: none; padding: 0; margin: 0; }
 .edition-refs li { padding: .65rem 0; border-top: 1px solid var(--line); }
 .edition-refs p { margin: .25rem 0; }
-.edition-refs-more { margin: 0; padding-top: .5rem; border-top: 1px solid var(--line); font: 500 .88rem/1.4 var(--sans); }
-.edition-refs-more a { display: inline-flex; align-items: center; min-height: 44px; }
+/* A paragraph that opens the next group of references starts after a clear pause. */
+#references .edition-refs + p { margin-top: 2.2rem; }
 
 @media (max-width: 820px) {
   .chapter-frame, .about-grid { grid-template-columns: minmax(0, 1fr); max-width: 41rem; gap: 1.5rem; }

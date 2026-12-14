@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { load } from 'cheerio';
-import { quotes, featured, sourceNote, normalizeSearch, validateQuotations, selectedIds, sections } from '../src/lib/quotes.ts';
+import { quotes, featured, sourceNote, normalizeSearch, validateQuotations, selectedIds, sections, lineSegments } from '../src/lib/quotes.ts';
 import { sessions } from '../src/lib/practice.ts';
 
 const output = new URL('../dist/', import.meta.url);
@@ -35,6 +35,18 @@ test('search ignores case, diacritics and curly apostrophes', () => {
   assert.equal(normalizeSearch('Gheraṇḍa Saṃhitā'), 'gheranda samhita');
   assert.ok(normalizeSearch('Śiva Saṃhitā 5.248').includes('samhita'));
   assert.equal(normalizeSearch('ONE’S  values'), "one's values");
+});
+
+test('featured lines never leave a one- or two-letter word at the end of a line', () => {
+  for (const quote of quotes) {
+    const segments = lineSegments(quote.text);
+    assert.equal(segments.map(segment => segment.text).join(''), quote.text, `${quote.id} keeps its exact text`);
+    for (const { text, together } of segments) if (together) assert.match(text, /^(?:\p{L}{1,2} )+\S+$/u);
+  }
+  assert.deepEqual(lineSegments('I call it a sandcastle').filter(s => s.together).map(s => s.text), ['I call', 'it a sandcastle']);
+  assert.equal(lineSegments('Idea and Aria').some(s => s.together), false, 'only whole short words are kept');
+  const $ = document('/');
+  assert.deepEqual($('.inscription .quote-keep').map((_, node) => $(node).text()).get(), ['I call', 'I call', 'I call']);
 });
 
 test('the collection renders every entry once, in order, with its text, credit and chapter', () => {

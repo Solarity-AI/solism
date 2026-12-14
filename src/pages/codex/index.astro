@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getChapters, chapterUrl, chapterNumber } from '../../lib/codex';
+import { quotes } from '../../lib/quotes';
 import '../../styles/edition.css';
 const chapters = await getChapters();
 ---
@@ -26,7 +27,7 @@ const chapters = await getChapters();
           </a>
         </li>)}
       </ol>
-      <p class="contents-more"><a href="/quotes/">Quotations</a></p>
+      <p class="contents-more"><img src="/art/solar-mark.svg" width="18" height="18" alt="" loading="lazy" /><span><a href="/quotes/">Quotations</a><small>{quotes.length} passages, each paired with one of these chapters</small></span></p>
     </section>
   </div>
 </Layout>

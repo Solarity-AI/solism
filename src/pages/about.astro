@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/edition.css';
 import Quotation from '../components/Quotation.astro';
-import { featured } from '../lib/quotes';
+import { featured, quotes } from '../lib/quotes';
 ---
 <Layout title="Origins · The name, the symbol and this edition · Solism" description="Origins: what the name Solism means, why a sunrise is its symbol, and the purpose of this first public edition of the Solist Codex. Includes a glossary and references.">
   <div class="container about-edition">
@@ -55,7 +55,10 @@ import { featured } from '../lib/quotes';
           <ul class="edition-refs">
             <li><a href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm">Friedrich Nietzsche, <cite>Beyond Good and Evil</cite>, §260</a><p>The best-known historical discussion of the two terms, in Helen Zimmern’s translation.</p></li>
           </ul>
-          <p class="edition-refs-more"><a href="/quotes/">Quotations and sources</a></p>
+          <p>The quotations that accompany the Codex are collected on their own page.</p>
+          <ul class="edition-refs">
+            <li><a href="/quotes/">Quotations and sources</a><p>All {quotes.length} quotations, each paired with a chapter of the Codex. Passages from other writers and traditions name their work and edition and link to the source.</p></li>
+          </ul>
         </section>
       </div>
     </div>
