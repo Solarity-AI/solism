@@ -8,7 +8,7 @@
         "name": "Friedrich Nietzsche’s master morality",
         "idea": "In On the Genealogy of Morals, Nietzsche contrasts a noble morality that begins by affirming itself with a slave morality born of resentment, whose first creative act is to say no to what lies outside it.",
         "agreement": "Solism accepts master morality and rejects slave morality. It begins with self-love, refuses compulsory self-sacrifice and treats rank as something earned.",
-        "disagreement": "Nietzsche writes that people will even seek out suffering if they are shown a meaning for it. Solism grants pain no special worth and aims to eliminate suffering altogether.",
+        "disagreement": "Nietzsche holds that the curse on humanity was senseless suffering, not suffering itself, which people will even seek out once it has a meaning. Solism treats suffering itself as the problem and aims to eliminate it altogether.",
         "chapter": 5,
         "source": {
           "title": "On the Genealogy of Morals, translated by Horace B. Samuel (1913)",
@@ -64,7 +64,7 @@
         "chapter": 5,
         "source": {
           "title": "“Ayn Rand,” Stanford Encyclopedia of Philosophy",
-          "locator": "§3 Ethics (altruism, virtues) and §4 Political Philosophy (non-initiation of force)",
+          "locator": "§2.5 Virtues, Vices, and Egoism; §2.6 Altruism; §3.1 Rights, Capitalism, the Trader Principle, and Government",
           "url": "https://plato.stanford.edu/entries/ayn-rand/"
         }
       },
@@ -90,7 +90,7 @@
         "chapter": 2,
         "source": {
           "title": "“Max Stirner,” Stanford Encyclopedia of Philosophy",
-          "locator": "§2 The Ego and Its Own; discussion of truth and egoism",
+          "locator": "§2.1 Form and Structure; §2.3 The Egoistic Future",
           "url": "https://plato.stanford.edu/entries/max-stirner/"
         }
       },
@@ -210,7 +210,7 @@
         "idea": "The Book of the Law, Thelema’s founding text, declares that every man and every woman is a star and that each has no right but to do their will.",
         "agreement": "Solism shares a teaching centered on the individual and its rejection of self-denial as a duty.",
         "disagreement": "The Book of the Law presents itself as revealed by a being named Aiwass. Solism holds that the standing of a speaker cannot settle a disagreement; only observations and reasoning can.",
-        "chapter": 4,
+        "chapter": 2,
         "source": {
           "title": "Liber AL vel Legis (The Book of the Law), 1904",
           "locator": "Chapter 1, verses 3, 7 and 42",
@@ -259,13 +259,13 @@
       {
         "rank": 10,
         "name": "Zoroastrianism",
-        "idea": "The Yasna honors those who will labor to complete the progress and renovation of the world, in a struggle that sets truth against the Lie.",
-        "agreement": "Solism shares the call to side with truth and to treat the world as unfinished work.",
+        "idea": "In a Gatha of Zarathushtra, two primal spirits stand for the Better and the Bad in thought, word and action; the wise choose aright, and the followers of the Lie choose the worst.",
+        "agreement": "Solism shares the demand that each person deliberately choose truth over the convenient lie.",
         "disagreement": "Zoroastrian worship is addressed to Ahura Mazda as Creator. Solism recognizes no outside maker of existence.",
         "chapter": 2,
         "source": {
           "title": "Avesta: Yasna, translated by L. H. Mills (Sacred Books of the East)",
-          "locator": "Yasna, worship of the saints and the renovation of the world",
+          "locator": "Yasna 30, verses 3–5",
           "url": "https://avesta.org/yasna/yasna.htm"
         }
       }
@@ -283,7 +283,7 @@
         "disagreement": "Tsiolkovsky found comfort in the idea that every particle’s brief lives merge into one continuous happy life. Solism holds that a merger or a copy is not survival unless the same person awakens in it.",
         "chapter": 1,
         "source": {
-          "title": "The Cosmic Philosophy (a selection of works), translated by Oleksandra Hamanenko, Radiant Humanity Project",
+          "title": "The Cosmic Philosophy (a selection of works), English edition, Radiant Humanity Project",
           "locator": "“Conclusions from my ‘monism’ and ‘ethics,’” pp. 31–32",
           "url": "https://www.tsiolkovsky.org/wp-content/uploads/2024/09/58-tsiolkovsky-cosmic-philosophy-compilation-of-works-english.pdf"
         }
@@ -349,7 +349,7 @@
         "chapter": 4,
         "source": {
           "title": "Narrative of the Life of Frederick Douglass, an American Slave (1845)",
-          "locator": "Chapters 6–7 and Appendix",
+          "locator": "Chapters 6–7, 11 and Appendix",
           "url": "https://www.gutenberg.org/files/23/23-h/23-h.htm"
         }
       },
@@ -388,7 +388,7 @@
         "chapter": 4,
         "source": {
           "title": "“Marcus Aurelius,” Stanford Encyclopedia of Philosophy",
-          "locator": "Introduction and §2 Stoic ethics in the Meditations",
+          "locator": "Introduction; §2.1 The Good, The Bad, and the Indifferent",
           "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
         }
       },
@@ -441,12 +441,12 @@
         "rank": 3,
         "name": "Emmanuel Levinas’s ethics of the other",
         "idea": "Levinas locates the beginning of ethics in the encounter with the face of the other, which calls me to a responsibility that comes before my concern for myself.",
-        "agreement": "Solism shares his recognition that another person’s experience can only be inferred and never simply possessed.",
+        "agreement": "Solism shares his insistence that another person is never fully captured by my picture of them.",
         "disagreement": "For Levinas, the other’s claim comes before my own interest. Solism begins with self-preservation and self-love and counts others within a person’s long-term interest.",
         "chapter": 5,
         "source": {
           "title": "“Emmanuel Levinas,” Stanford Encyclopedia of Philosophy",
-          "locator": "Sections on Totality and Infinity and the face of the other",
+          "locator": "§2 Thematic Exposition (§§2.1–2.3, on the face of the other)",
           "url": "https://plato.stanford.edu/entries/levinas/"
         }
       },
@@ -511,7 +511,7 @@
         "chapter": 6,
         "source": {
           "title": "A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind (1755)",
-          "locator": "Preface and Part 2",
+          "locator": "First Part (natural self-love and pity); Second Part (property and inequality)",
           "url": "https://www.gutenberg.org/cache/epub/11136/pg11136-images.html"
         }
       },
@@ -550,7 +550,7 @@
       {
         "rank": 1,
         "name": "Early Buddhism (Pāli Canon)",
-        "idea": "In the Discourse on the Not-self Characteristic, the Buddha teaches that every part of a person should be seen as “not mine, not I, not my self.”",
+        "idea": "In the Discourse on the Not-self Characteristic, the Buddha teaches that every part of a person should be regarded thus: “This is not mine, this I am not, this is not my self.”",
         "agreement": "Solism shares the practice of examining one’s own experience closely before trusting it.",
         "disagreement": "Early Buddhism denies the abiding self that Solism calls the soul and seeks release from craving rather than endless growth.",
         "chapter": 2,
@@ -660,7 +660,7 @@
         "chapter": 7,
         "source": {
           "title": "The Analects of Confucius, translated by James Legge",
-          "locator": "Book 1, chapter 2; Book 2, chapter 5",
+          "locator": "Book 1, chapter 2",
           "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
         }
       },
@@ -793,7 +793,7 @@
         "idea": "After conquering Kalinga, the Mauryan emperor recorded deep remorse in his Rock Edict 13 and declared conquest by Dhamma the best conquest, desiring non-injury and restraint toward all beings even where wrong has been done.",
         "agreement": "Solism shares his readiness to change course after seeing what his actions cost.",
         "disagreement": "Ashoka chose restraint even toward wrongdoers. Solism justifies revenge for harm as deterrence.",
-        "chapter": 6,
+        "chapter": 5,
         "source": {
           "title": "The Edicts of King Asoka, translated by Ven. S. Dhammika",
           "locator": "Rock Edict 13",
