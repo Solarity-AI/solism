@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import taxonomy from '../../docs/solism/taxonomy.json' with { type: 'json' };
 import introductions from '../data/library-introductions.json' with { type: 'json' };
@@ -74,7 +74,6 @@ function category(g: Group, section: string) {
     });
   } else {
     const path='src/data/library/'+g.code+'.json';
-    if (!existsSync(resolve(path))) return null;
     items=read(path);
     question=(introductions as Record<string,string>)[g.code];
     check(meaningful(question),g.code+' introduction');
@@ -83,7 +82,7 @@ function category(g: Group, section: string) {
   const entries=items.map((r,i) => {
     check(r.id===g.code+'-'+serial(i+1) && !ids.has(r.id),g.code);
     ids.add(r.id);
-    check([r.title,r.by,r.fit,r.bridge,r.limit,r.takeaway].every(meaningful) &&
+    check((pop || meaningful(r.period)) && [r.title,r.by,r.fit,r.bridge,r.limit,r.takeaway].every(meaningful) &&
       Array.isArray(r.aliases) && r.aliases.every(meaningful) && r.concepts.length && r.concepts.every(meaningful) &&
       r.sources.length && r.sources.every(s=>meaningful(s.title)&&meaningful(s.locator)&&web(s.url)),r.id);
     for (const text of [r.fit,r.bridge,r.limit]) {
@@ -104,7 +103,7 @@ function category(g: Group, section: string) {
   return {...g,question,entries,section};
 }
 export const sections=taxonomy.sections.map(s=>{
-  const groups=s.categories.map(g=>category(g,s.slug)).filter(g=>g!==null);
+  const groups=s.categories.map(g=>category(g,s.slug));
   return {...s,groups,count:groups.reduce((sum,g)=>sum+g.entries.length,0)};
 });
 export const groups=sections.flatMap(s=>s.groups);

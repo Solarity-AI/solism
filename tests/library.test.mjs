@@ -93,7 +93,8 @@ test('the release refuses missing categories and counts only actual records',()=
   assert.equal(sections.length,6);
   assert.equal(required.length,60);
   assert.throws(()=>ready(groups.slice(0,12)),/60 categories/);
-  if (process.env.SOLISM_RELEASE_CHECK==='1'||groups.length===60) ready(groups);
+  ready(groups);
+  assert.deepEqual(sections.map(section=>section.count),[420,420,300,120,180,360]);
 });
 
 test('the research collection keeps unique introductions and independent treatments',()=>{
