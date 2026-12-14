@@ -57,8 +57,20 @@ test('cleanup preserves a fresh record saved by another tab between reads', () =
     store.setItem(markKey, fresh);
     return previous;
   };
-  readMarks(store, today);
   assert.deepEqual(readMarks(store, today), new Set(['review']));
+  assert.deepEqual(readMarks(store, today), new Set(['review']));
+});
+
+test('repeated replacements defer the edit without deleting another tab’s changes', () => {
+  let reads = 0;
+  let removed = false;
+  const changing = {
+    getItem: () => String(++reads),
+    removeItem: () => { removed = true; },
+  };
+  assert.equal(readMarks(changing, today), null);
+  assert.equal(reads, 3);
+  assert.equal(removed, false);
 });
 
 test('a denied deletion reports failure and leaves saved progress intact', () => {

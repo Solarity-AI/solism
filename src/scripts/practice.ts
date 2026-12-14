@@ -1,3 +1,4 @@
+import { replaceHistory } from '../lib/history';
 import { SessionTimer, sessions, phases, localDay, readMarks, saveMarks, markKey } from '../lib/practice';
 
 const timer = new SessionTimer();
@@ -18,7 +19,6 @@ const sessionMarks = [...document.querySelectorAll<HTMLElement>('[data-session-m
 const requested = new URL(location.href).searchParams.get('session');
 let selected = sessions.find(s => s.id === requested) ?? sessions[0];
 let store: Storage | null = null;
-try { store = window.localStorage; } catch { /* The session remains usable in memory. */ }
 let today = localDay(new Date());
 let marks = new Set<string>();
 const pendingMarks = new Map<string, boolean>();
@@ -42,6 +42,7 @@ function syncDay() {
   }
 }
 function syncMarks(save = false) {
+  try { store ??= window.localStorage; } catch { /* Retry on the next sync while keeping edits in memory. */ }
   const stored = readMarks(store, today);
   if (stored !== null) marks = stored;
   if (pendingClear) marks.clear();
@@ -108,7 +109,7 @@ function chooseSession(id: string, fromList = false) {
   const url = new URL(location.href);
   url.searchParams.set('session', selected.id);
   if (fromList) url.hash = 'timer';
-  history.replaceState(null, '', url);
+  replaceHistory(null, url);
 }
 select.addEventListener('change', () => chooseSession(select.value));
 for (const button of document.querySelectorAll<HTMLButtonElement>('[data-select-session]')) {
