@@ -61,3 +61,6 @@
   .lab-columns, .lab-directory { display: block; }
   .lab .lab-heading, .lab-directory article { padding: 0; }
 }
+
+.lab-jump{display:none}
+@media screen and (max-width:880px){.lab-jump{display:inline-flex;min-height:44px;align-items:center}}

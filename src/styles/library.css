@@ -13,7 +13,7 @@
 .library .shelves{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));padding:0;gap:1.5rem}
 .library .shelves li{border-radius:var(--r-surface,.5rem);padding:clamp(1.3rem,3vw,2.5rem);border:1px solid var(--line)}
 .library .shelves a{color:inherit}
-.library .articles,.library .concept,.search-results{max-width:48rem;margin-inline:auto}
+.library .articles,.library .concept,.search-results{max-width:48rem;margin-inline:0}
 .library article,.library .concept,.search-results li{border-top:1px solid var(--control-line,var(--line));padding-block:2rem;scroll-margin-top:1.5rem}
 .library :target{border-color:var(--solar)}
 .book-tools label{display:grid;min-width:min(100%,10rem);gap:.5rem;max-width:100%}
@@ -24,3 +24,20 @@
 .library [hidden]{display:none!important}
 .library [data-directory] li{padding-block:.5rem}
 .library .search-results p{margin:0}
+
+.library:has(.articles),.library:has([data-search-tools]){max-width:calc(54rem + 2 * var(--gutter))}
+.library .topic-directory,.library [data-directory]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1.25rem;margin-bottom:3rem}
+.library .topic-directory section,.library [data-directory] details{border-block-start:1px solid var(--line);padding-block:.75rem}
+.library .topic-directory ul,.library [data-directory] ul{list-style:none;padding:0}
+.library .topic-directory li{margin:.55rem 0}
+.library [data-directory] :is(h2,nav),.library [data-directory] details[open]{grid-column:1/-1}
+.library [data-directory] details[open] ul{columns:18rem;column-gap:2rem}
+.library [data-directory] li{break-inside:avoid}
+@media(min-width:1320px){.library .shelves{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+  .library .book-tools:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+  .book-tools label,.book-tools input,.book-tools select{width:100%;min-width:0}
+  .book-tools label:first-of-type,.book-tools label:has([data-medium]){grid-column:1/-1}
+  .book-tools output{align-self:center}
+  .library .page-intro{margin-bottom:1.25rem}
+}

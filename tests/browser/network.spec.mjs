@@ -19,6 +19,9 @@ test('reading and practice load without external requests or analytics beacons',
   const routes = xml('url > loc').map((_, el) => new URL(xml(el).text()).pathname).get();
   expect(routes).toEqual(expect.arrayContaining(['/codex/read-all/', '/rituals/', '/brotherhood/', '/principles/']));
 
+  // networkidle waits at least 500 ms per route. Give each page its own
+  // allowance as the catalog grows and keep checking every published route.
+  test.setTimeout(30_000 + 2_000 * routes.length);
   for (const route of routes) {
     const response = await page.goto(route, { waitUntil: 'networkidle' });
     expect(response?.status(), route).toBe(200);

@@ -117,3 +117,8 @@ img,svg{max-width:100%;height:auto}img{display:block}
   .wordmark img{width:28px;height:28px}
 }
 @media print{.nav-search,.onward{display:none}}
+
+@media(max-width:880px){
+  .nav-list .nav-menu[open]>.nav-panel{max-height:48dvh;overflow-y:auto;scroll-padding-block:1rem}
+  .nav-list .nav-menu[open] .nav-trigger{font-weight:700}
+}

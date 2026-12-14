@@ -12,6 +12,7 @@ const {section:s}=Astro.props;
       <h1>{s.name}</h1><p>{s.purpose}</p>
     </header>
     {s.slug==='practical-magic' && <p>Choose a method you can stop freely. Record an observation before interpreting it. To test a prediction, use a fixed <a href="/lab/methods/">experimental method</a>.</p>}
+    {!s.groups.length && <p>No entries in this section are available yet. <a href="/library/">Explore the other sections</a>.</p>}
     <ol class="shelves">
       {s.groups.map((g,i)=><li data-hue={['tide','meadow','sky','forest','solar','lagoon'][i%6]}>
         <p class="eyebrow">{g.entries.length} entries</p>

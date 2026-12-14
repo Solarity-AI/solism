@@ -12,7 +12,7 @@ import '../../styles/library.css';
     </header>
     <ol class="shelves">
       {sections.map((s,i)=><li data-hue={['tide','solar','lagoon','forest','sky','meadow'][i]}>
-        <p class="eyebrow">{s.groups.length} categories · {s.count} entries</p>
+        <p class="eyebrow">{s.groups.length} {s.groups.length===1?"category":"categories"} · {s.count} entries</p>
         <h2><a href={s.path}>{s.name}</a></h2><p>{s.purpose}</p>
       </li>)}
     </ol>
