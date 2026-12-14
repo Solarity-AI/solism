@@ -4,7 +4,14 @@ test('unknown paths return the custom 404 and offer a working route to the book'
   const response = await page.goto('/a-page-that-does-not-exist/');
   expect(response.status()).toBe(404);
   await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible();
-  await page.getByRole('link', { name: 'Read the Codex' }).click();
+  await expect(page.getByText('Check the address or choose a chapter from the Codex.')).toBeVisible();
+  await page.setViewportSize({ width: 2560, height: 1440 });
+  const centerOffset = await page.locator('.missing').evaluate(element => {
+    const middle = node => node.getBoundingClientRect().top + node.getBoundingClientRect().height / 2;
+    return Math.abs(middle(element) - middle(element.closest('main')));
+  });
+  expect(centerOffset).toBeLessThan(2);
+  await page.getByRole('link', { name: 'Browse all chapters' }).click();
   await expect(page).toHaveURL(/\/codex\/$/);
 });
 

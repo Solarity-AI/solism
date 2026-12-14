@@ -8,7 +8,7 @@ import '../styles/edition.css';
 const chapters = await getChapters();
 validateQuotations(chapters.map(chapter => chapter.data.number));
 const intros: Record<string, string[]> = {
-  aphorisms: ['Twenty sayings in the first person of the Solist. Each is paired with the chapter it helps to read.'],
+  aphorisms: ['The Solist speaks here in the first person.'],
   voices: ['These passages share themes with Solism. Their authors speak for their own traditions.',
     'The chapter beside each one is an editorial pairing, not its source.'],
   texts: ['These translations describe spiritual teachings. Claims about extraordinary powers and immortality remain unverified.',
@@ -20,7 +20,7 @@ const intros: Record<string, string[]> = {
     <header class="about-intro">
       <p class="eyebrow">A companion to the Codex</p>
       <h1>Quotations</h1>
-      <p>20 Solist Aphorisms, 20 passages from Great Minds and 10 from Esoteric Scriptures. Each leads back to a chapter of the Codex. Begin with the <a href="/quotes/selected/">Selected Quotes</a>.</p>
+      <p>Each quotation is paired with a chapter of the Codex. Begin with <a href="/quotes/selected/">Selected Quotes</a>.</p>
     </header>
     <div class="about-grid quotes-grid">
       <nav id="collection-index" tabindex="-1" aria-labelledby="index-title" class="about-nav book-rail quotes-rail">
@@ -45,10 +45,10 @@ const intros: Record<string, string[]> = {
           </div>
           <div class="quote-status">
             <p id="quote-count" role="status">{quotes.length} quotations</p>
-            <button type="button" id="quote-clear" hidden>Clear search</button>
+            <button type="button" id="quote-clear" hidden>Clear filters</button>
           </div>
           <div class="quote-empty" id="quote-empty" hidden>
-            <p>No quotation matches this search. Try another word or chapter.</p>
+            <p>No quotations found. Check the spelling or try fewer words.</p>
             <button type="button" id="quote-reset">Show all {quotes.length} quotations</button>
           </div>
         </search>
@@ -86,8 +86,8 @@ const intros: Record<string, string[]> = {
   .rail-count { color: var(--muted); font: 500 .74rem/1 var(--sans); font-variant-numeric: tabular-nums; }
   .quotes-copy { max-width: 66ch; }
   .quote-tools { display: block; margin-bottom: 2.4rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
-  .quote-fields { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1rem; }
-  .quote-field { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+  .quote-fields { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.5rem; }
+  .quote-field { display: flex; flex-direction: column; gap: .75rem; min-width: 0; }
   .quote-field label { font: 600 .68rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
   .quote-field input::placeholder { color: #7a7368; }
   .quote-field input, .quote-field select { width: 100%; min-height: 44px; padding: .55rem .7rem; border: 1px solid #aaa192; border-radius: 0; background: #fffdf8; color: var(--navy); font: 400 .95rem/1.4 var(--sans); }
@@ -96,6 +96,13 @@ const intros: Record<string, string[]> = {
   .quote-tools button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--copper); font: 600 .86rem/1.4 var(--sans); text-decoration: underline; text-underline-offset: .22em; }
   .quote-empty { margin-top: 1.2rem; padding: 1.2rem 0 .2rem; border-top: 1px solid var(--line); }
   .quote-empty p { font: italic 400 1.05rem/1.5 var(--reading); color: var(--navy); }
+  @media screen {
+    .quote-tools:has(#quote-clear:not([hidden])) { margin-bottom: 1.25rem; padding-bottom: .5rem; }
+    .quote-tools:has(#quote-clear:not([hidden])) ~ #aphorisms .quote-section-head { padding-bottom: .5rem; }
+  }
+  @media screen and (min-width: 90rem) and (min-height: 72rem) {
+    .quotes-edition { padding-block-start: clamp(3rem, 8vh, 10rem); }
+  }
   .quote-section { scroll-margin-top: 1.5rem; }
   .quote-section + .quote-section { margin-top: clamp(3rem, 6vw, 4.5rem); }
   .quote-section-head { padding-bottom: 1.4rem; }

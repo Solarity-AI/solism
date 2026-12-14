@@ -74,8 +74,10 @@ test.describe('search and chapter selection', () => {
     await page.getByRole('combobox', { name: 'Related chapter' }).selectOption('7');
     await expect(visibleEntries(page)).toHaveCount(2);
     await expect(page.locator('#s08')).toBeVisible();
+    await expect(page.locator('[data-count="aphorisms"]')).toHaveText('1');
+    await expect(page.locator('#aphorisms .quote-section-head')).not.toContainText('Twenty sayings');
     await expect(page.locator('#f17')).toBeVisible();
-    await page.getByRole('button', { name: 'Clear search' }).click();
+    await page.getByRole('button', { name: 'Clear filters' }).click();
     await expect(visibleEntries(page)).toHaveCount(50);
     await expect(page.getByRole('combobox', { name: 'Related chapter' })).toHaveValue('');
     await expect(search).toBeFocused();
@@ -85,6 +87,7 @@ test.describe('search and chapter selection', () => {
     await page.getByRole('searchbox').fill('xylophone');
     await expect(visibleEntries(page)).toHaveCount(0);
     await expect(page.locator('#quote-count')).toHaveText('0 of 50 quotations');
+    await expect(page.locator('#quote-empty')).toContainText('Check the spelling or try fewer words.');
     await page.getByRole('button', { name: 'Show all 50 quotations' }).click();
     await expect(visibleEntries(page)).toHaveCount(50);
     await expect(page.locator('#quote-empty')).toBeHidden();
@@ -135,7 +138,7 @@ test('keyboard users reach the search, the chapter selector and each entry link 
   await page.keyboard.press('Tab');
   await expect(page.getByRole('combobox', { name: 'Related chapter' })).toBeFocused();
   await page.keyboard.press('Tab');
-  await expect(page.getByRole('button', { name: 'Clear search' })).toBeFocused();
+  await expect(page.getByRole('button', { name: 'Clear filters' })).toBeFocused();
   await page.keyboard.press('Tab');
   const focused = page.locator(':focus');
   await expect(focused).toHaveAttribute('href', /^https:/);
