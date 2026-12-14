@@ -1,0 +1,40 @@
+---
+import LabPage from './LabPage.astro';
+import { protocols, type ProtocolId } from '../lib/lab';
+interface Props { id: ProtocolId }
+const { id } = Astro.props;
+const protocol = protocols[id];
+---
+<LabPage title={protocol.title} description={protocol.question} hue={protocol.hue}>
+  <div class="lab-columns">
+    <section class="lab-reading" aria-labelledby="method">
+      <p class="lab-label">{protocol.version} · {protocol.duration}</p>
+      <h2 id="method">What counts</h2>
+      <p><strong>{protocol.outcome}</strong></p>
+      <slot />
+    </section>
+    <section class="lab-work" aria-labelledby="run" data-protocol={id}>
+      <h2 id="run">Try the experiment</h2>
+      <p>Only this page holds your attempt unless you choose to save it. Leaving the page ends the run.</p>
+      <noscript>
+        <p>Turn on JavaScript to run the timed or randomized trials. You can still read the full method and print it.</p>
+      </noscript>
+      <div hidden data-settings>
+        {id === 'cognitive' && <label><input type="checkbox" data-shapes /> Use shapes as an extra cue</label>}
+        <label><input type="checkbox" autocomplete="off" data-save /> Save this attempt on this device, including unfinished work</label>
+        <button type="button" data-start>Start experiment</button>
+      </div>
+      <div data-trial hidden>
+        <h3 tabindex="-1" data-step></h3>
+        <div data-stimulus></div>
+        <div class="lab-actions" data-choices></div>
+        <button class="lab-quiet" type="button" data-stop>Stop and mark incomplete</button>
+      </div>
+      <div data-report></div>
+      <p role="status" class="lab-note" data-notice></p>
+    </section>
+  </div>
+  <script>
+    import '../scripts/lab';
+  </script>
+</LabPage>
