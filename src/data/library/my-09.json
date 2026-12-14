@@ -223,25 +223,26 @@
   },
   {
     "id": "my-09-10",
-    "title": "Krishna accepts even a leaf or water",
-    "by": "Bhagavad Gita, translated by Edwin Arnold",
-    "period": "Ancient Indian epic; 1885 translation",
+    "title": "Nandini’s milk turns a gift into a theft",
+    "by": "Indian epic tradition, translated by Kisari Mohan Ganguli",
+    "period": "Ancient Sanskrit epic; 19th-century translation",
     "aliases": [
-      "patram pushpam phalam toyam"
+      "Nandinī",
+      "Nandini’s milk"
     ],
     "concepts": [
-      "offering",
-      "devotion"
+      "prolonged youth",
+      "ownership"
     ],
-    "fit": "Krishna lists inexpensive offerings that he will receive when given with devotion. He then turns to Arjuna’s own eating and giving. The simplest substances link a general teaching to ordinary acts.",
-    "bridge": "Ask whether the value of a gift lies in its price, its need or the relationship it expresses.",
-    "limit": "This is a theological teaching spoken by Krishna. It does not set one rule for offerings across Indian traditions.",
-    "takeaway": "Why include water alongside fruit and flowers?",
+    "fit": "Dyu tells his wife that the cow’s milk preserves mortal youth. She wants the animal for her friend Jitavati, and the Vasus take it from the sage’s home. A generous intention toward one person obscures an obligation to another.",
+    "bridge": "Before offering a benefit, ask whose consent or resources the promise silently assumes.",
+    "limit": "The power of the milk belongs to the epic cow Nandini. It gives no evidence that any dairy product preserves youth.",
+    "takeaway": "Who is missing from the conversation when the intended gift is conceived?",
     "sources": [
       {
-        "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
-        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt#:~:text=A%20leaf%2C%20a%20flower%2C%20a%20fruit%2C%20water",
-        "locator": "Bhagavad Gita 9.26–27, Krishna addresses Arjuna; digital edition, line 1633"
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 1",
+        "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt#:~:text=who%20drinketh%20the%20sweet%20milk%20of%20this",
+        "locator": "Adi Parva XCIX, the Vasus encounter Nandini at the hermitage; digital edition, line 10443"
       }
     ]
   },
