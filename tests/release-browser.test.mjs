@@ -17,6 +17,8 @@ test('local verification and release checks use a fresh preview on the test port
   for (const config of [browserConfig('verify'), browserConfig('test:browser', '1')]) {
     assert.equal(config.use.baseURL, 'http://127.0.0.1:4322');
     assert.equal(config.webServer.url, config.use.baseURL);
+    assert.match(config.webServer.command, /--ignore-lock$/);
+    assert.doesNotMatch(config.webServer.command, /--background/);
     assert.equal(config.webServer.reuseExistingServer, false);
   }
 });

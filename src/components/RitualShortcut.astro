@@ -1,0 +1,26 @@
+---
+interface Props { class?: string }
+---
+<a {...Astro.props} class={Astro.props.class ?? 'button secondary'} href="/rituals/#reflections-title" data-ritual-shortcut>
+  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  Begin a Ritual
+</a>
+<script>
+  import { readTimer, sessions, suggestedSession, localDay } from '../lib/practice';
+  const link = document.querySelector<HTMLAnchorElement>('[data-ritual-shortcut]');
+  function suggest() {
+    if (!link) return;
+    let saved = null;
+    try { saved = readTimer(window.sessionStorage); } catch { /* A suggestion needs only the local clock. */ }
+    const now = new Date();
+    const keep = saved && (saved.status === 'running' || saved.status === 'paused' ||
+      (saved.status === 'ready' && localDay(new Date(saved.savedAt)) === localDay(now)));
+    const chosen = (keep && sessions.find(s => s.id === saved?.id)) || suggestedSession(now);
+    link.href = '/rituals/?session=' + chosen.id + '#timer';
+    link.title = chosen.moment + ' · ' + chosen.name + '. You can choose a different session.';
+  }
+  suggest();
+  window.addEventListener('pageshow', suggest);
+  link?.addEventListener('focus', suggest);
+  link?.addEventListener('click', suggest);
+</script>

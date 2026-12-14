@@ -1,0 +1,25 @@
+---
+import LabPage from '../../components/LabPage.astro';
+import { protocols } from '../../lib/lab';
+---
+<LabPage title="Lab Overview" description="Make a prediction, compare two experiences or measure a response. Choose a question before looking at the result." hue="lagoon">
+  <div class="lab-directory">
+    {Object.values(protocols).map((protocol, i) => (
+      <article data-hue={protocol.hue}>
+        <p class="lab-label">0{i + 1} · {protocol.duration}</p>
+        <h2><a href={protocol.path}>{protocol.title}</a></h2>
+        <p>{protocol.question}</p>
+        <p>{protocol.outcome}</p>
+      </article>
+    ))}
+  </div>
+  <section class="lab-reading lab-intro" aria-labelledby="lab-guide">
+    <h2 id="lab-guide">Read the evidence</h2>
+    <p>A report of sharper attention describes an experience. A speed difference measures a response on one device. Only the prediction task asks whether a choice anticipates a future random event.</p>
+    <p>Read the rules before starting. Results stay in memory unless you choose to save a copy in this browser. No sign-in, equipment or upload is needed.</p>
+    <nav class="lab-links" aria-label="Lab resources">
+      <a href="/lab/methods/">Experimental Methods</a>
+      <a href="/lab/results/">Personal Results</a>
+    </nav>
+  </section>
+</LabPage>

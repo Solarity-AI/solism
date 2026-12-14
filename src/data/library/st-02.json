@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-02-01",
+    "title": "Handwriting as a communication interface",
+    "by": "Willett FR and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Imagined pen strokes"
+    ],
+    "concepts": [
+      "agency",
+      "communication"
+    ],
+    "fit": "A participant with paralysis produced text at 90 characters per minute by attempting to write individual letters.",
+    "bridge": "Solist execution can mean entering a conversation using a movement that remains invisible to others.",
+    "limit": "Offline autocorrection improved accuracy beyond the live raw result. Those two measures describe different experiences.",
+    "takeaway": "Ask how easily the writer can correct an unintended word.",
+    "sources": [
+      {
+        "title": "High-performance brain-to-text communication via handwriting.",
+        "url": "https://doi.org/10.1038/s41586-021-03506-2",
+        "locator": "Abstract, brain-to-text evaluation"
+      }
+    ]
+  },
+  {
+    "id": "st-02-02",
+    "title": "Speech decoded from attempted words",
+    "by": "David A. Moses and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Speech neuroprosthesis"
+    ],
+    "concepts": [
+      "voice",
+      "language models"
+    ],
+    "fit": "In a participant unable to speak after a stroke, cortical activity during attempted speech supported word and sentence decoding.",
+    "bridge": "A practical account of agency asks whether the speaker can express an intention in their own words.",
+    "limit": "A language model helped assemble sentences and the vocabulary was bounded. Decoding attempted speech differs from reading private thoughts.",
+    "takeaway": "Separate the contribution of the speaker from the contribution of word prediction.",
+    "sources": [
+      {
+        "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-03",
+    "title": "Touch feedback for a robotic hand",
+    "by": "Sharlene N. Flesher and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Bidirectional robotic limb"
+    ],
+    "concepts": [
+      "feedback",
+      "embodiment"
+    ],
+    "fit": "One participant completed successful trials with a robotic arm in a median 10.2 seconds with touch feedback, compared with 20.9 seconds without it. A shorter grasping phase accounted for most of the gain.",
+    "bridge": "The Solist loop runs in both directions here. A touch signal changes the next action.",
+    "limit": "A timed grasp measures one part of using a hand. It says little about comfort over a whole day.",
+    "takeaway": "Identify the feedback that tells a person their action succeeded.",
+    "sources": [
+      {
+        "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/",
+        "locator": "Table 1 and Figure 2D"
+      }
+    ]
+  },
+  {
+    "id": "st-02-04",
+    "title": "An ankle that supplies walking power",
+    "by": "Luke M Mooney and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Autonomous ankle assistance"
+    ],
+    "concepts": [
+      "energy",
+      "mobility"
+    ],
+    "fit": "A battery-powered ankle exoskeleton delivered positive mechanical power and lowered the wearer's metabolic walking cost.",
+    "bridge": "An energy account should include both the walker and the machine doing part of the work.",
+    "limit": "Estimated battery range is a different quantity from a distance demonstrated on varied terrain.",
+    "takeaway": "Record whose energy the efficiency claim counts.",
+    "sources": [
+      {
+        "title": "Autonomous exoskeleton reduces metabolic cost of walking.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25570638/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-05",
+    "title": "A lifting aid that changes the cost of walking",
+    "by": "S J Baltrusch and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Passive trunk support"
+    ],
+    "concepts": [
+      "trade-offs",
+      "work"
+    ],
+    "fit": "A passive trunk device lowered energy expenditure during repeated lifts but raised it during walking in the same study.",
+    "bridge": "A Solist evaluation follows the whole workday, including movement between the tasks a device supports.",
+    "limit": "The short trials involved 11 men. A shift involving many different movements presents a different demand.",
+    "takeaway": "Include the trip between workstations in an assessment of lifting assistance.",
+    "sources": [
+      {
+        "title": "The effect of a passive trunk exoskeleton on metabolic costs during lifting and walking.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30929608/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-06",
+    "title": "A navigation aid tested against a cane",
+    "by": "Alexander Neugebauer and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Auditory navigation pilot"
+    ],
+    "concepts": [
+      "access",
+      "comparison"
+    ],
+    "fit": "After ten hours of study, a visual-to-auditory aid showed no statistically significant navigation improvement over a white cane.",
+    "bridge": "Respect for existing practice means comparing a new aid with a tool people already use well.",
+    "limit": "A brief learning period leaves long-term performance unresolved.",
+    "takeaway": "Let experienced cane users define a meaningful comparison task.",
+    "sources": [
+      {
+        "title": "Navigation aid for blind persons by visual-to-auditory sensory substitution: A pilot study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32818953/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-07",
+    "title": "Hip assistance on an incline",
+    "by": "Keehong Seo and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Slope-dependent support"
+    ],
+    "concepts": [
+      "terrain",
+      "mobility"
+    ],
+    "fit": "Researchers measured greater relative effectiveness for their hip exoskeleton on slopes than on level ground.",
+    "bridge": "Terrain belongs in the Solist description of a person's task because it changes the value of assistance.",
+    "limit": "Results from the measured grades leave uneven paths and stairs open questions.",
+    "takeaway": "Name the surface and incline behind a walking claim.",
+    "sources": [
+      {
+        "title": "Autonomous hip exoskeleton saves metabolic cost of walking uphill.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28813826/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-08",
+    "title": "Spring stiffness during assisted hopping",
+    "by": "Stephen P Allen and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Degressive spring response"
+    ],
+    "concepts": [
+      "elasticity",
+      "motion"
+    ],
+    "fit": "The resistance curve of a full-leg spring affected metabolic cost during repeated hopping. A degressive curve performed best in this comparison.",
+    "bridge": "A modest change in how support responds can matter more than the presence of support alone.",
+    "limit": "Hopping rhythm and loading differ from everyday walking.",
+    "takeaway": "Ask where in a movement the spring provides its greatest resistance.",
+    "sources": [
+      {
+        "title": "Hopping with degressive spring stiffness in a full-leg exoskeleton lowers metabolic cost compared with progressive spring stiffness and hopping without assistance.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31219770/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-09",
+    "title": "Finding obstacles through sensory substitution",
+    "by": "Daniel-Robert Chebat and colleagues",
+    "period": "2011",
+    "aliases": [
+      "Nonvisual obstacle course"
+    ],
+    "concepts": [
+      "navigation",
+      "experience"
+    ],
+    "fit": "In a human-sized obstacle course, blind participants using sensory substitution outperformed sighted controls.",
+    "bridge": "A Solist account of capability includes practiced nonvisual skills that a sighted comparison group may lack.",
+    "limit": "Success on a designed course does not establish safe independent street navigation.",
+    "takeaway": "Include experienced users when choosing a navigation benchmark.",
+    "sources": [
+      {
+        "title": "Navigation with a sensory substitution device in congenitally blind individuals.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21451425/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-10",
+    "title": "Occipital responses to substituted sensory input",
+    "by": "A G De Volder and colleagues",
+    "period": "1999",
+    "aliases": [
+      "Cross-modal cortical activity"
+    ],
+    "concepts": [
+      "plasticity",
+      "perception"
+    ],
+    "fit": "In early-blind participants a brain scan showed activity in the occipital cortex even during the comparison task. Using an ultrasonic device produced only a trend toward higher activity. Sighted controls did not show the same pattern.",
+    "bridge": "Solist attention can attend to what a region does during a task without assuming a single route for information.",
+    "limit": "An activation pattern alone cannot tell us what an individual participant experienced.",
+    "takeaway": "Keep the reported brain response separate from any description of subjective sight.",
+    "sources": [
+      {
+        "title": "Changes in occipital cortex activity in early blind humans using a sensory substitution device.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10216204/",
+        "locator": "Abstract · positron emission tomography and auditory control task"
+      }
+    ]
+  },
+  {
+    "id": "st-02-11",
+    "title": "Fitting knee assistance to its user",
+    "by": "Sara Monteiro and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Human-in-the-loop knee support"
+    ],
+    "concepts": [
+      "personalization",
+      "feedback"
+    ],
+    "fit": "A proof of concept tuned assistance using the wearer's response and found lower metabolic cost than nonpersonalized control.",
+    "bridge": "The person supplies evidence about a setting, rather than merely receiving the setting chosen in advance.",
+    "limit": "An individual demonstration leaves between-person differences unresolved.",
+    "takeaway": "Check whether a reported control setting was tested with a second wearer.",
+    "sources": [
+      {
+        "title": "Human-in-the-Loop Optimization of Knee Exoskeleton Assistance for Minimizing User's Metabolic and Muscular Effort.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38894101/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-12",
+    "title": "Learning to walk with a device",
+    "by": "G Diamond-Ouellette and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Exoskeleton familiarization"
+    ],
+    "concepts": [
+      "adaptation",
+      "measurement"
+    ],
+    "fit": "Repeated familiarization changed measured walking cost. The researchers also assessed participants after a three-month pause.",
+    "bridge": "A Solist checkpoint can distinguish an unfamiliar first encounter from a practiced routine.",
+    "limit": "Persistence in the sampled wearers does not specify the practice time every user needs.",
+    "takeaway": "State the training history alongside each efficiency measurement.",
+    "sources": [
+      {
+        "title": "Exploring the Change in Metabolic Cost of Walking before and after Familiarization with a Passive Load-Bearing Exoskeleton: A Case Series.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36103636/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-13",
+    "title": "Recovering work across a walking stride",
+    "by": "Philippe Malcolm and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Recycled knee energy"
+    ],
+    "concepts": [
+      "mechanics",
+      "walking"
+    ],
+    "fit": "The study examined plantarflexion assistance and estimated that knee deceleration could supply the required work.",
+    "bridge": "Tracing energy through a movement reveals an alternative to adding an external battery.",
+    "limit": "The proposed energy budget describes a design possibility. A device must still transmit the energy efficiently.",
+    "takeaway": "Distinguish energy available in the stride from energy a wearable actually recovers.",
+    "sources": [
+      {
+        "title": "A simple exoskeleton that assists plantarflexion can reduce the metabolic cost of human walking.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23418524/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-14",
+    "title": "Measuring visual acuity through sound",
+    "by": "Ella Striem-Amit and colleagues",
+    "period": "2012",
+    "aliases": [
+      "Auditory optotype reading"
+    ],
+    "concepts": [
+      "acuity",
+      "encoding"
+    ],
+    "fit": "Congenitally blind participants identified fine patterns using a device that translated images into sound.",
+    "bridge": "A task can specify what information was recovered without prescribing which sense must carry it.",
+    "limit": "Acuity with test symbols covers a narrower skill than recognizing arbitrary objects in moving scenes.",
+    "takeaway": "Name the symbol set used to measure resolution.",
+    "sources": [
+      {
+        "title": "'Visual' acuity of the congenitally blind using visual-to-auditory sensory substitution.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22438894/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-15",
+    "title": "Reading letter shapes through sound",
+    "by": "Ella Striem-Amit and colleagues",
+    "period": "2012",
+    "aliases": [
+      "Sound-based script reading"
+    ],
+    "concepts": [
+      "literacy",
+      "cross-modal processing"
+    ],
+    "fit": "Soundscapes conveying letter shapes recruited the visual word form area in blind readers.",
+    "bridge": "A Solist reader can follow the operation of linking a shape and a sound across different sensory routes.",
+    "limit": "The observed response does not settle every function of this brain area.",
+    "takeaway": "Describe the reading task before interpreting the name of the region.",
+    "sources": [
+      {
+        "title": "Reading with sounds: sensory substitution selectively activates the visual word form area in the blind.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23141074/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-16",
+    "title": "Paying the cost of a powered knee",
+    "by": "Junwon Jang and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Feedforward walking assistance"
+    ],
+    "concepts": [
+      "timing",
+      "wearable mass"
+    ],
+    "fit": "A powered controller adjusted assistance for the next stride. Treadmill energy cost approached the no-device condition.",
+    "bridge": "Breaking even can be a meaningful engineering result when a walker must carry the equipment.",
+    "limit": "Eliminating an added cost leaves the separate question of benefit over unaided walking.",
+    "takeaway": "Use the no-device walking result as an explicit baseline.",
+    "sources": [
+      {
+        "title": "An assistance approach for a powered knee exoskeleton during level walking and the effects on metabolic cost.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31947263/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-17",
+    "title": "A color palette made audible",
+    "by": "Sami Abboud and colleagues",
+    "period": "2014",
+    "aliases": [
+      "EyeMusic"
+    ],
+    "concepts": [
+      "color",
+      "sonification"
+    ],
+    "fit": "EyeMusic encoded shape and color in sound and evaluated whether blind users could retrieve that information.",
+    "bridge": "The choice of sound changes which features a person can distinguish in the same image.",
+    "limit": "Learning the coding scheme does not imply a listener experiences color as a sighted observer does.",
+    "takeaway": "Ask a listener which distinctions a sound palette makes easy.",
+    "sources": [
+      {
+        "title": "EyeMusic: Introducing a \"visual\" colorful experience for the blind using auditory sensory substitution.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24398719/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-18",
+    "title": "Delay between a movement and its sound",
+    "by": "Santiago Real and colleagues",
+    "period": "2023",
+    "aliases": [
+      "Sensory substitution latency"
+    ],
+    "concepts": [
+      "latency",
+      "spatial perception"
+    ],
+    "fit": "Spatial learning varied with the delay between action and its auditory consequence, even as performance improved with experience.",
+    "bridge": "For an embodied Solist feedback loop, when data arrives is part of what makes it informative.",
+    "limit": "Adaptation to a delay cannot erase every cost of a slow interface.",
+    "takeaway": "Record the delay when comparing two spatial-perception interfaces.",
+    "sources": [
+      {
+        "title": "Network QoS Impact on Spatial Perception through Sensory Substitution in Navigation Systems for Blind and Visually Impaired People.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36991929/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-19",
+    "title": "Speaking the position of an object",
+    "by": "Amber Maimon and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Topo-Speech"
+    ],
+    "concepts": [
+      "spatial representation",
+      "access"
+    ],
+    "fit": "Topo-Speech conveyed aspects of a spatial layout to blind participants through an auditory code.",
+    "bridge": "A layout becomes actionable when a user can locate a relation such as above, beside or across.",
+    "limit": "The authors' interpretation concerns the spatial distinctions encoded in this system.",
+    "takeaway": "Choose one spatial relation and check whether a listener can recover it.",
+    "sources": [
+      {
+        "title": "The Topo-Speech sensory substitution system as a method of conveying spatial information to the blind and vision impaired.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36776219/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-20",
+    "title": "Learning depth through a tactile display",
+    "by": "Hervé Segond and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Visuotactile maze perception"
+    ],
+    "concepts": [
+      "touch",
+      "spatial learning"
+    ],
+    "fit": "Participants used patterns on a tactile display to learn spatial cues in a maze. Earlier spatial skills influenced performance.",
+    "bridge": "A new sensory pathway builds on the user's existing ways of recognizing space.",
+    "limit": "Individual reports of shapes facing the observer cannot establish identical perception across participants.",
+    "takeaway": "Ask which prior spatial skill makes a new display interpretable.",
+    "sources": [
+      {
+        "title": "Perceiving space and optical cues via a visuo-tactile sensory substitution system: a methodological approach for training of blind subjects for navigation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23964377/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-21",
+    "title": "Building a map by exploring virtual objects",
+    "by": "C Campus and colleagues",
+    "period": "2012",
+    "aliases": [
+      "Tactile cognitive mapping"
+    ],
+    "concepts": [
+      "exploration",
+      "mental maps"
+    ],
+    "fit": "Blind and blindfolded sighted participants explored virtual objects by touch while researchers recorded electrical brain activity.",
+    "bridge": "The movements used to gather data belong in the account of how a representation develops.",
+    "limit": "The authors describe preliminary physiological correlations, which leave the underlying mechanism open.",
+    "takeaway": "Compare what a participant could explore with the spatial map they later described.",
+    "sources": [
+      {
+        "title": "Tactile exploration of virtual objects for blind and sighted people: the role of beta 1 EEG band in sensory substitution and supramodal mental mapping.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22338024/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-22",
+    "title": "Changing the timing of walking assistance",
+    "by": "Jusuk Lee and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Gait phase assistance"
+    ],
+    "concepts": [
+      "coordination",
+      "timing"
+    ],
+    "fit": "Changing assistance timing altered step length, cadence and walk ratio on a treadmill.",
+    "bridge": "A Solist observation records changes to the wearer's movement as well as the energy supplied.",
+    "limit": "A longer step is a change in gait, not an independent measure of user benefit.",
+    "takeaway": "Ask whether the wearer values the particular change in cadence.",
+    "sources": [
+      {
+        "title": "Effects of assistance timing on metabolic cost, assistance power, and gait parameters for a hip-type exoskeleton.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28813869/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-23",
+    "title": "An inflatable aid for supporting an elbow",
+    "by": "John Nassour and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Carry elbow exoskeleton"
+    ],
+    "concepts": [
+      "fatigue",
+      "assisted lifting"
+    ],
+    "fit": "A soft pneumatic elbow device provided assistive torque, and the study measured muscular and metabolic effort during supported tasks.",
+    "bridge": "Tracing where load goes gives content to an otherwise vague promise of augmentation.",
+    "limit": "Short-task measures cannot establish that long-term joint problems are prevented.",
+    "takeaway": "Identify the task and duration before interpreting fatigue measures.",
+    "sources": [
+      {
+        "title": "Soft pneumatic elbow exoskeleton reduces the muscle activity, metabolic cost and fatigue during holding and carrying of loads.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34131179/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-24",
+    "title": "A glove that conveys a nearby scene",
+    "by": "Jakob Kilian and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Unfolding Space Glove"
+    ],
+    "concepts": [
+      "haptics",
+      "wearable perception"
+    ],
+    "fit": "Eight blind participants and six sighted people wearing blindfolds completed obstacle courses with both a vibrating glove and a cane. With the glove they took longer to finish.",
+    "bridge": "Simple touch signals invite the user to actively explore rather than wait for a verbal description.",
+    "limit": "The authors call for longer training and further work before use as a complete navigation aid.",
+    "takeaway": "Separate features of the prototype from features verified in everyday navigation.",
+    "sources": [
+      {
+        "title": "The Unfolding Space Glove: A Wearable Spatio-Visual to Haptic Sensory Substitution Device for Blind People.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35271009/",
+        "locator": "Abstract · obstacle courses with a prototype glove and a long cane"
+      }
+    ]
+  },
+  {
+    "id": "st-02-25",
+    "title": "Hip assistance as a training partner",
+    "by": "Elena Martini and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Active Pelvis Orthosis"
+    ],
+    "concepts": [
+      "training",
+      "gait efficiency"
+    ],
+    "fit": "After four weeks of assisted training, ten healthy older adults used 26.6% less energy on average to cover a given distance on a treadmill. The ten controls showed no statistically significant change.",
+    "bridge": "A tool's value can include what a person learns across sessions as well as assistance during one stride.",
+    "limit": "Results from healthy volunteers cannot prescribe an exercise program for a different population.",
+    "takeaway": "Ask when the outcome was measured relative to device use.",
+    "sources": [
+      {
+        "title": "Gait training using a robotic hip exoskeleton improves metabolic gait efficiency in the elderly.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31073188/",
+        "locator": "Abstract · treadmill assessment after four weeks"
+      }
+    ]
+  },
+  {
+    "id": "st-02-26",
+    "title": "Recognizing a face shape by ear",
+    "by": "Roni Arbel and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Auditory face-shape learning"
+    ],
+    "concepts": [
+      "recognition",
+      "generalization"
+    ],
+    "fit": "Congenitally blind adults learned sound-encoded facial shapes and transferred some learned features to new examples.",
+    "bridge": "Testing a new face separates learning a feature from memorizing a training item.",
+    "limit": "Recognizing encoded shapes is distinct from recognizing a familiar person by voice or social context.",
+    "takeaway": "Look for a test using a face absent from training.",
+    "sources": [
+      {
+        "title": "Congenitally blind adults can learn to identify face-shapes via auditory sensory substitution and successfully generalize some of the learned features.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35288597/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-27",
+    "title": "Listening to a device in background noise",
+    "by": "Galit Buchs and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Auditory interference"
+    ],
+    "concepts": [
+      "attention",
+      "accessibility"
+    ],
+    "fit": "Nine experienced users described background noise as distracting. No task showed a statistically significant performance difference. Only the combined shape and color task showed a hint of interference.",
+    "bridge": "The intended environment matters when an interface shares its channel with conversation or traffic.",
+    "limit": "A nonsignificant trend cannot quantify the effect of every kind of real-world noise.",
+    "takeaway": "Report the competing sounds alongside the result.",
+    "sources": [
+      {
+        "title": "The Effect of Irrelevant Environmental Noise on the Performance of Visual-to-Auditory Sensory Substitution Devices Used by Blind Adults.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31059468/",
+        "locator": "Abstract · shape, color and combination tasks"
+      }
+    ]
+  },
+  {
+    "id": "st-02-28",
+    "title": "One adult learns a new sound map",
+    "by": "Shir Hofstetter and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Soundscape tuning"
+    ],
+    "concepts": [
+      "plasticity",
+      "sensory mapping"
+    ],
+    "fit": "A person blind from birth learned a soundscape in which pitch encoded height and time encoded horizontal position. Researchers found brain regions organized by pitch after extensive training. This single case offers a proof of concept.",
+    "bridge": "Training history can change what an experiment observes in a perceptual system.",
+    "limit": "A map measured after learning does not establish that all sensory maps can be reassigned freely.",
+    "takeaway": "Name the encoded dimension before describing the neural map.",
+    "sources": [
+      {
+        "title": "Topographic maps and neural tuning for sensory substitution dimensions learned in adulthood in a congenital blind subject.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33836269/",
+        "locator": "Abstract · adult training in a two-dimensional auditory space"
+      }
+    ]
+  },
+  {
+    "id": "st-02-29",
+    "title": "Optimizing an exoskeleton in simulation",
+    "by": "Arash Mohammadzadeh Gonabadi and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Simulated hip assistance"
+    ],
+    "concepts": [
+      "modeling",
+      "prediction"
+    ],
+    "fit": "Researchers compared algorithms for finding hip assistance patterns using predicted metabolic cost in a simulation.",
+    "bridge": "Compute can narrow a design search before the execution stage asks a wearer to evaluate it.",
+    "limit": "Predicted savings are model outputs, not measurements from a walking person.",
+    "takeaway": "Label every energy estimate as simulated or measured.",
+    "sources": [
+      {
+        "title": "Optimizing hip exoskeleton assistance pattern based on machine learning and simulation algorithms: a personalized approach to metabolic cost reduction.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41069505/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-02-30",
+    "title": "Different wearers, different energy responses",
+    "by": "Joseph F Seay and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Variation in ankle adaptation"
+    ],
+    "concepts": [
+      "individual variation",
+      "adaptation"
+    ],
+    "fit": "In 14 participants, powered assistance reduced oxygen use by 10% compared with wearing the unpowered device. The 2.5% difference from walking without the device was statistically inconclusive. The group showed no further metabolic adaptation over six sessions.",
+    "bridge": "Solist clarity starts with the comparison. Offsetting the burden of equipment is a different achievement from improving on an unaided walk.",
+    "limit": "Some gait measures changed during practice. A short treadmill study cannot predict long-term use across environments.",
+    "takeaway": "Which comparison would answer the question a new wearer actually has?",
+    "sources": [
+      {
+        "title": "Metabolic adaptation and related biomechanics in an ankle-based exoskeleton system during six sessions of steady state walking.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39192636/",
+        "locator": "Methods and results, six treadmill sessions"
+      }
+    ]
+  }
+]

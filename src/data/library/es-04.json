@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-04-01",
+    "title": "Heat as the Sun's model influence",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Solar qualities"
+    ],
+    "concepts": [
+      "observation",
+      "analogy"
+    ],
+    "fit": "Ptolemy starts with the Sun's conspicuous seasonal heating, then extends his argument to dispositions on Earth.",
+    "bridge": "A reliable observation can become the starting point of a much less certain inference.",
+    "limit": "Solar heating cannot validate every further astrological attribution.",
+    "takeaway": "Where does the argument move beyond what is directly observed?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20Sun%5B29%5D%20is%20found%20to%20produce%20heat",
+        "locator": "Tetrabiblos I.4, Sun; digital edition, line 1610"
+      }
+    ]
+  },
+  {
+    "id": "es-04-02",
+    "title": "The Moon and terrestrial moisture",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Lunar moisture"
+    ],
+    "concepts": [
+      "correspondence",
+      "cosmology"
+    ],
+    "fit": "The Moon's nearness is used to explain a supposed power over moisture and vapor.",
+    "bridge": "Linking a quality to an explicit rationale makes an old worldview easier to examine.",
+    "limit": "This ancient physical explanation is distinct from a demonstrated effect on human temperament.",
+    "takeaway": "Which observation would distinguish proximity from the influence claimed?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20Moon%20principally%20generates%20moisture%3B%20her%20proximity",
+        "locator": "Tetrabiblos I.4, Moon; digital edition, line 1621"
+      }
+    ]
+  },
+  {
+    "id": "es-04-03",
+    "title": "A distant cold Saturn",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Saturnine cold"
+    ],
+    "concepts": [
+      "distance",
+      "qualities"
+    ],
+    "fit": "Saturn receives cold and dryness in a model that places it far from solar heat and earthly vapor.",
+    "bridge": "A classification can make sense inside a model even when the model's structure changes.",
+    "limit": "The attributed qualities depend on an obsolete arrangement of celestial spheres.",
+    "takeaway": "Which assumption makes distance explain cold here?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Saturn%20produces%20cold%20and%20dryness%2C%20for%20he",
+        "locator": "Tetrabiblos I.4, Saturn; digital edition, line 1627"
+      }
+    ]
+  },
+  {
+    "id": "es-04-04",
+    "title": "Mars's color as a sign of heat",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Martial redness"
+    ],
+    "concepts": [
+      "color",
+      "analogy"
+    ],
+    "fit": "Ptolemy cites Mars's fiery color in assigning it a heating, drying nature.",
+    "bridge": "A visible resemblance can suggest a hypothesis worth distinguishing from its proof.",
+    "limit": "Similar color does not demonstrate a shared physical cause or influence on people.",
+    "takeaway": "Describe the color without importing its supposed effect.",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Mars%20chiefly%20causes%20dryness%2C%20and%20is%20also",
+        "locator": "Tetrabiblos I.4, Mars; digital edition, line 1634"
+      }
+    ]
+  },
+  {
+    "id": "es-04-05",
+    "title": "A temperate planet between extremes",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Jovian moderation"
+    ],
+    "concepts": [
+      "order",
+      "balance"
+    ],
+    "fit": "Jupiter is assigned a moderate influence because the system places its sphere between opposite planetary qualities.",
+    "bridge": "The explanation reveals how a position in a scheme can determine the assigned meaning.",
+    "limit": "The moderation is a feature of Ptolemy's system, not an established property of Jupiter's influence on lives.",
+    "takeaway": "Would the classification survive a different ordering?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Jupiter%20revolves%20in%20an%20intermediate%20sphere%20between",
+        "locator": "Tetrabiblos I.4, Jupiter; digital edition, line 1639"
+      }
+    ]
+  },
+  {
+    "id": "es-04-06",
+    "title": "Benefic and malefic as combinations of qualities",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Planetary beneficence"
+    ],
+    "concepts": [
+      "classification",
+      "temperament"
+    ],
+    "fit": "Ptolemy derives favorable and adverse categories from whether primary qualities support or disrupt his account of generation.",
+    "bridge": "A reader can ask what criterion makes a classification favorable.",
+    "limit": "The scheme's natural philosophy does not establish good or bad personal fortune.",
+    "takeaway": "What assumed goal underlies the word favorable?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Of%20the%20four%20temperaments%20or%20qualities%20above",
+        "locator": "Tetrabiblos I.5; digital edition, line 1668"
+      }
+    ]
+  },
+  {
+    "id": "es-04-07",
+    "title": "Day and night as planetary affiliations",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Planetary sect"
+    ],
+    "concepts": [
+      "cycles",
+      "classification"
+    ],
+    "fit": "The division between day and night is extended into a classification of the planets.",
+    "bridge": "A time distinction becomes an interpretive rule only after an extra assumption.",
+    "limit": "The existence of night supplies no evidence that a planet favors a person's nighttime birth.",
+    "takeaway": "Which step transforms a time of day into an affiliation?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20day%20and%20the%20night%20are%20the",
+        "locator": "Tetrabiblos I.7; digital edition, line 1725"
+      }
+    ]
+  },
+  {
+    "id": "es-04-08",
+    "title": "Qualities that change with solar position",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Phase-based qualities"
+    ],
+    "concepts": [
+      "cycles",
+      "relation"
+    ],
+    "fit": "Ptolemy describes lunar and planetary qualities as changing with position relative to the Sun.",
+    "bridge": "The account describes a relation rather than treating each symbol as having one fixed meaning.",
+    "limit": "Changes in visible phase do not establish the qualitative bodily effects attributed to them.",
+    "takeaway": "Which part of the description can an observer track directly?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20respective%20powers%20of%20the%20Moon%20and",
+        "locator": "Tetrabiblos I.8; digital edition, line 1761"
+      }
+    ]
+  },
+  {
+    "id": "es-04-09",
+    "title": "Spica through a planetary comparison",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Spica and Venus"
+    ],
+    "concepts": [
+      "stars",
+      "analogy"
+    ],
+    "fit": "In the Virgo catalog, Ptolemy describes Spica through comparison with Venus and, in part, another planetary influence.",
+    "bridge": "Comparisons reveal how an unfamiliar term is placed within an existing vocabulary.",
+    "limit": "Ancient stellar analogies are not measurements of shared chemistry or terrestrial effects.",
+    "takeaway": "What must a reader know about the comparison planet first?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Saturn%20and%20Mercury%3A%20that%20called%20Spica%20Virginis",
+        "locator": "Tetrabiblos I.9, Virgo; digital edition, line 1849"
+      }
+    ]
+  },
+  {
+    "id": "es-04-10",
+    "title": "A lyre mapped to planets",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Lyra's qualities"
+    ],
+    "concepts": [
+      "constellations",
+      "classification"
+    ],
+    "fit": "In a northern constellation list, Lyra is likened to Venus and Mercury.",
+    "bridge": "A catalog makes it possible to compare the vocabulary assigned to neighboring figures.",
+    "limit": "Stars grouped as a lyre from Earth do not necessarily form one physical system.",
+    "takeaway": "How would the reading change if the stars were grouped differently?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=_Lyra_%20is%20like%20Venus%20and%20Mercury.",
+        "locator": "Tetrabiblos I.10, Lyra; digital edition, line 1958"
+      }
+    ]
+  },
+  {
+    "id": "es-04-11",
+    "title": "A year organized by four qualities",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Seasonal temperaments"
+    ],
+    "concepts": [
+      "seasons",
+      "analogy"
+    ],
+    "fit": "Spring, summer, autumn and winter are linked to differing balances of qualities in Ptolemy's account.",
+    "bridge": "A seasonal scheme can organize observations while reflecting the observer's location.",
+    "limit": "Mediterranean seasonal expectations cannot simply be exported to every climate.",
+    "takeaway": "Which features would a reader in another hemisphere need to reconsider?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20year%20comprises%20four%20seasons%3B%20spring%2C%20summer%2C",
+        "locator": "Tetrabiblos I.12; digital edition, line 2035"
+      }
+    ]
+  },
+  {
+    "id": "es-04-12",
+    "title": "Qualities assigned to the four angles",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Cardinal angles"
+    ],
+    "concepts": [
+      "horizon",
+      "orientation"
+    ],
+    "fit": "Four cardinal regions are distinguished and assigned qualities as stages of the apparent daily course.",
+    "bridge": "Where an observer stands can affect the organization of a description.",
+    "limit": "The geometrical distinction does not establish the interpretive powers assigned to it.",
+    "takeaway": "Separate a direction on the horizon from its attributed temperament.",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20angles%20are%20the%20four%20cardinal%20points",
+        "locator": "Tetrabiblos I.13; digital edition, line 2081"
+      }
+    ]
+  },
+  {
+    "id": "es-04-13",
+    "title": "Signs at the turning of a season",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Tropical and equinoctial signs"
+    ],
+    "concepts": [
+      "calendar",
+      "cycles"
+    ],
+    "fit": "Ptolemy distinguishes signs associated with seasonal turns from fixed and transitional signs.",
+    "bridge": "A classification may encode the timing of change rather than the outlines of its pictured animals.",
+    "limit": "Its calendar of symbolic qualities is different from a modern map of constellation boundaries.",
+    "takeaway": "Which transition anchors the label?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Among%20the%20twelve%20signs%2C%20some%20are%20termed",
+        "locator": "Tetrabiblos I.14; digital edition, line 2142"
+      }
+    ]
+  },
+  {
+    "id": "es-04-14",
+    "title": "Aspects as divisions of a circle",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Planetary aspects"
+    ],
+    "concepts": [
+      "geometry",
+      "interpretation"
+    ],
+    "fit": "Opposition and other familiarities between signs are described through circular divisions and angles.",
+    "bridge": "Making a relation geometrically explicit clarifies what is counted.",
+    "limit": "A precise angle does not make a claim about personal compatibility equally precise.",
+    "takeaway": "Which assertion is geometric and which is astrological?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=There%20are%20certain%20familiarities%20or%20connections%20between",
+        "locator": "Tetrabiblos I.16; digital edition, line 2232"
+      }
+    ]
+  },
+  {
+    "id": "es-04-15",
+    "title": "Signs that lack a recognized connection",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Inconjunct signs"
+    ],
+    "concepts": [
+      "exclusion",
+      "relations"
+    ],
+    "fit": "Ptolemy calls signs inconjunct when they lack the kinds of familiarity his system recognizes.",
+    "bridge": "A scheme reveals its assumptions through the connections it leaves out.",
+    "limit": "Absence from an interpretive scheme does not erase physical relationships between objects.",
+    "takeaway": "Which prior rules define the exclusion?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=All%20signs%2C%20between%20which%20there%20does%20not",
+        "locator": "Tetrabiblos I.19; digital edition, line 2350"
+      }
+    ]
+  },
+  {
+    "id": "es-04-16",
+    "title": "Solar Leo and lunar Cancer",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Planetary houses"
+    ],
+    "concepts": [
+      "domicile",
+      "luminaries"
+    ],
+    "fit": "Ptolemy assigns Leo to the Sun and Cancer to the Moon in explaining planetary houses.",
+    "bridge": "The text illustrates how an abstract table acquires a rationale tied to its author's cosmology.",
+    "limit": "A planetary house is a symbolic assignment; the Sun never physically resides in a drawn lion.",
+    "takeaway": "What does the word house mean in this chapter?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=Those%20stars%20which%20are%20denominated%20planetary%20orbs",
+        "locator": "Tetrabiblos I.20; digital edition, line 2425"
+      }
+    ]
+  },
+  {
+    "id": "es-04-17",
+    "title": "Triangles joining zodiacal signs",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Triplicities"
+    ],
+    "concepts": [
+      "geometry",
+      "grouping"
+    ],
+    "fit": "Ptolemy divides the zodiac into four triangles. Aries, Leo and Sagittarius form one group, assigned to the Sun by day and Jupiter by night.",
+    "bridge": "The same circle can support different groupings depending on the relation selected.",
+    "limit": "A three-member pattern does not prove that its members influence terrestrial events alike.",
+    "takeaway": "What other groupings would the same circle allow?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=The%20familiarity%20existing%20by%20triplicity%20arises%20in",
+        "locator": "Tetrabiblos I.21; digital edition, line 2494"
+      }
+    ]
+  },
+  {
+    "id": "es-04-18",
+    "title": "Exaltation as a special placement",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Planetary exaltations"
+    ],
+    "concepts": [
+      "rank",
+      "symbolic place"
+    ],
+    "fit": "Exaltations assign particular zodiacal placements a distinctive rank in a planet's interpretation.",
+    "bridge": "It helps to distinguish several relations that the same table can encode.",
+    "limit": "Exaltation is not the planet's physical altitude above the horizon.",
+    "takeaway": "How does this rank differ from a planet's house?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=That%20which%20is%20termed%20the%20exaltation%20of",
+        "locator": "Tetrabiblos I.22; digital edition, line 2568"
+      }
+    ]
+  },
+  {
+    "id": "es-04-19",
+    "title": "Rival schemes for dividing a sign",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Egyptian and Chaldean terms"
+    ],
+    "concepts": [
+      "tradition",
+      "disagreement"
+    ],
+    "fit": "The discussion of terms compares different inherited systems for allocating portions of the signs.",
+    "bridge": "Disagreement within a tradition can reveal options concealed by a single chart.",
+    "limit": "A favored allocation's antiquity does not demonstrate predictive accuracy.",
+    "takeaway": "Which divisions differ when the two systems are compared?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=There%20are%20two%20methods%20of%20disposing%20the",
+        "locator": "Tetrabiblos I.23; digital edition, line 2619"
+      }
+    ]
+  },
+  {
+    "id": "es-04-20",
+    "title": "Similarity between planes as a rule of reading",
+    "by": "Three Initiates",
+    "period": "1908",
+    "aliases": [
+      "As above, so below"
+    ],
+    "concepts": [
+      "analogy",
+      "Hermetic reception"
+    ],
+    "fit": "The modern authors propose that relations on one plane can illuminate other planes.",
+    "bridge": "An analogy can suggest a question about a system that is hard to observe.",
+    "limit": "Similarity does not independently verify the existence or properties of the other plane.",
+    "takeaway": "Which part of the analogy could fail?",
+    "sources": [
+      {
+        "title": "The Kybalion",
+        "url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt#:~:text=This%20Principle%20embodies%20the%20truth%20that%20there",
+        "locator": "The Kybalion II, principle of correspondence; digital edition, line 443"
+      }
+    ]
+  },
+  {
+    "id": "es-04-21",
+    "title": "A threefold map of planes",
+    "by": "Three Initiates",
+    "period": "1908",
+    "aliases": [
+      "Physical, mental and spiritual planes"
+    ],
+    "concepts": [
+      "levels",
+      "classification"
+    ],
+    "fit": "The chapter groups manifestations under physical, mental and spiritual planes and discusses subdivisions.",
+    "bridge": "A map can organize a vocabulary before one decides which phenomena it explains.",
+    "limit": "The authors' planes are doctrinal categories rather than measured spatial layers.",
+    "takeaway": "Can two descriptions classify the same experience differently?",
+    "sources": [
+      {
+        "title": "The Kybalion",
+        "url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt#:~:text=CHAPTER%20VIII",
+        "locator": "The Kybalion VIII, Planes of Correspondence; digital edition, line 1717"
+      }
+    ]
+  },
+  {
+    "id": "es-04-22",
+    "title": "Twelve gems mapped onto the zodiac",
+    "by": "George Frederick Kunz",
+    "period": "1913",
+    "aliases": [
+      "Breastplate correspondences"
+    ],
+    "concepts": [
+      "gems",
+      "reception"
+    ],
+    "fit": "Kunz traces readings connecting twelve priestly stones with months and zodiacal signs through earlier writers.",
+    "bridge": "Following a correspondence across authors helps locate when a meaning became attached to an object.",
+    "limit": "An interpretation of a breastplate does not prove people then wore individual birthstones.",
+    "takeaway": "Which evidence concerns interpretation and which concerns actual wearing?",
+    "sources": [
+      {
+        "title": "The Curious Lore of Precious Stones",
+        "url": "https://www.gutenberg.org/cache/epub/57978/pg57978.txt#:~:text=the%20twelve%20stones%20of%20the%20high-priest%E2%80%99s%20breastplate",
+        "locator": "Curious Lore, Birth-Stones, breastplate and zodiac; digital edition, line 9530"
+      }
+    ]
+  },
+  {
+    "id": "es-04-23",
+    "title": "Wearing twelve stones in succession",
+    "by": "George Frederick Kunz",
+    "period": "1913",
+    "aliases": [
+      "Rotating monthly stones"
+    ],
+    "concepts": [
+      "calendar",
+      "custom"
+    ],
+    "fit": "Kunz discusses a proposal that one owner wore different stones as the months changed before individual natal stones became common.",
+    "bridge": "A familiar custom can be compared with alternative uses of the same objects.",
+    "limit": "Kunz presents this as a historical suggestion, not a securely dated universal practice.",
+    "takeaway": "What object or written account could distinguish these customs?",
+    "sources": [
+      {
+        "title": "The Curious Lore of Precious Stones",
+        "url": "https://www.gutenberg.org/cache/epub/57978/pg57978.txt#:~:text=twelve%20stones%20were%20acquired%20by%20the%20same",
+        "locator": "Curious Lore, Birth-Stones, monthly rotation; digital edition, line 9561"
+      }
+    ]
+  },
+  {
+    "id": "es-04-24",
+    "title": "A calendar of weekday divinities",
+    "by": "George Frederick Kunz",
+    "period": "1913",
+    "aliases": [
+      "Planetary weekdays"
+    ],
+    "concepts": [
+      "calendar",
+      "transmission"
+    ],
+    "fit": "Kunz discusses divinities presiding over days of the week and related associations in his survey of gem lore.",
+    "bridge": "The calendar can preserve earlier symbolic associations after their religious meaning changes.",
+    "limit": "A shared weekday name cannot establish one uninterrupted tradition of stone use.",
+    "takeaway": "Which association survives in a name alone?",
+    "sources": [
+      {
+        "title": "The Curious Lore of Precious Stones",
+        "url": "https://www.gutenberg.org/cache/epub/57978/pg57978.txt#:~:text=of%20the%20divinities%20presiding%20over%20the%20days",
+        "locator": "Curious Lore, stones and weekday divinities; digital edition, line 4520"
+      }
+    ]
+  },
+  {
+    "id": "es-04-25",
+    "title": "Seven rings for a sequence of days",
+    "by": "George Frederick Kunz",
+    "period": "1913",
+    "aliases": [
+      "Planetary rings"
+    ],
+    "concepts": [
+      "jewelry",
+      "cycles"
+    ],
+    "fit": "Kunz recounts a tradition of rings named for planets and worn in succession.",
+    "bridge": "A sequence turns a set of objects into a recurring reminder of time.",
+    "limit": "The literary report supports a history of belief rather than the alleged powers of the rings.",
+    "takeaway": "What did the rotation organize for its wearer?",
+    "sources": [
+      {
+        "title": "The Curious Lore of Precious Stones",
+        "url": "https://www.gutenberg.org/cache/epub/57978/pg57978.txt#:~:text=rings%20named%20after%20the%20planets%2C%20and%20the",
+        "locator": "Curious Lore, planetary rings; digital edition, line 7641"
+      }
+    ]
+  },
+  {
+    "id": "es-04-26",
+    "title": "Binding the Pleiades and loosening Orion",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Job's constellations"
+    ],
+    "concepts": [
+      "limits",
+      "stars"
+    ],
+    "fit": "The divine speech asks whether Job can bind or release named celestial groups or bring them out in season.",
+    "bridge": "Recognizing an orderly pattern does not imply control over it.",
+    "limit": "The questions challenge human power; they do not supply a horoscope.",
+    "takeaway": "What can Job recognize without being able to command?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=38%3A31%20Canst%20thou%20bind%20the%20sweet%20influences",
+        "locator": "Job 38:31–33; digital edition, line 45722"
+      }
+    ]
+  },
+  {
+    "id": "es-04-27",
+    "title": "A warning against fear of celestial signs",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Signs of heaven"
+    ],
+    "concepts": [
+      "fear",
+      "authority"
+    ],
+    "fit": "Jeremiah warns the community against being dismayed by heavenly signs.",
+    "bridge": "Someone can observe a striking sky event without letting fear set a decision.",
+    "limit": "The warning is a particular religious argument and cannot stand for every ancient response to the sky.",
+    "takeaway": "What response does the text challenge?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=and%20be%20not%20dismayed%20at%20the%20signs",
+        "locator": "Jeremiah 10:2; digital edition, line 62212"
+      }
+    ]
+  },
+  {
+    "id": "es-04-28",
+    "title": "The star interpreted by the Magi",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Star of the Magi"
+    ],
+    "concepts": [
+      "signs",
+      "journey"
+    ],
+    "fit": "Magi interpret a star as announcing a royal birth and travel to pay homage.",
+    "bridge": "The narrative connects an interpretation to a consequential action.",
+    "limit": "Matthew's story does not provide a repeatable rule for identifying births from the sky.",
+    "takeaway": "What does the sign prompt the travelers to do?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=we%20have%20seen%20his%20star%20in%20the",
+        "locator": "Matthew 2:1–2; digital edition, line 76470"
+      }
+    ]
+  },
+  {
+    "id": "es-04-29",
+    "title": "A city with no need of the luminaries",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Light of the New Jerusalem"
+    ],
+    "concepts": [
+      "light",
+      "apocalypse"
+    ],
+    "fit": "Revelation imagines the city's radiance supplied by divine glory rather than by Sun or Moon.",
+    "bridge": "A change in the source of light marks a change in what sustains a world-picture.",
+    "limit": "The vision's celestial imagery serves a theological future, not an astronomical forecast.",
+    "takeaway": "What function normally assigned to the sky is transferred?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=21%3A23%20And%20the%20city%20had%20no%20need",
+        "locator": "Revelation 21:23; digital edition, line 99528"
+      }
+    ]
+  },
+  {
+    "id": "es-04-30",
+    "title": "A cosmic formula applied at different scales",
+    "by": "Helena Petrovna Blavatsky",
+    "period": "Late 19th-century Theosophy",
+    "aliases": [
+      "Theosophical analogy"
+    ],
+    "concepts": [
+      "scale",
+      "correspondence"
+    ],
+    "fit": "Blavatsky describes the stanzas as an abstract formula applicable at multiple scales of evolution.",
+    "bridge": "Reusing a pattern makes its scope an explicit question.",
+    "limit": "A formula in speculative cosmology has no automatic authority over physical processes.",
+    "takeaway": "Which observations would distinguish correspondence from an analogy imposed afterward?",
+    "sources": [
+      {
+        "title": "The Secret Doctrine, Vol. 1 of 4",
+        "url": "https://www.gutenberg.org/cache/epub/54824/pg54824.txt#:~:text=The%20Stanzas%2C%20therefore%2C%20give%20an%20abstract%20formula",
+        "locator": "Secret Doctrine, introduction to the stanzas; digital edition, line 2093"
+      }
+    ]
+  }
+]

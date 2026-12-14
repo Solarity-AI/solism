@@ -1,0 +1,902 @@
+[
+  {
+    "id": "my-01-01",
+    "title": "Chaos comes to be",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Khaos",
+      "Χάος",
+      "the first gap"
+    ],
+    "fit": "Hesiod names Chaos first, then Earth, Tartarus and Eros. He gives no parent for Chaos.",
+    "bridge": "The opening of the Solist Codex also starts with Chaos, before power has learned to direct itself.",
+    "limit": "Hesiod gives the order of appearance. A purpose or a mind for Chaos would come from the reader.",
+    "takeaway": "What difference is there between leaving a parent unnamed and saying none existed?",
+    "concepts": [
+      "Chaos",
+      "Khaos",
+      "cosmogony",
+      "beginning",
+      "gap"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 116–122"
+      }
+    ]
+  },
+  {
+    "id": "my-01-02",
+    "title": "Wide-bosomed Earth",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Gaia",
+      "Ge",
+      "Earth"
+    ],
+    "fit": "Earth gives the immortals of Olympus a secure place to stand. Later she takes counsel against Heaven to free the children he has confined.",
+    "bridge": "Self-preservation has a similar priority in Solism. One needs a place to live before pursuing any larger aim.",
+    "limit": "Gaia can suffer and take sides in a family dispute. A secure foundation is only one of her roles.",
+    "takeaway": "What threat turns the foundation of Olympus into an actor in the story?",
+    "concepts": [
+      "Gaia",
+      "Ge",
+      "Earth",
+      "foundation",
+      "Olympus"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 116–118, 154–175"
+      }
+    ]
+  },
+  {
+    "id": "my-01-03",
+    "title": "Dim Tartarus in the depth",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Tartaros",
+      "Tartarus"
+    ],
+    "fit": "The first catalogue places Tartarus deep within Earth. Much later the defeated Titans are confined there behind gates.",
+    "bridge": "Solist clarity begins by distinguishing what a place is from what someone chooses to do with it.",
+    "limit": "Reading the prison back into the opening list makes punishment seem part of creation from the start.",
+    "takeaway": "How does the meaning of depth change once the Titans are sent below?",
+    "concepts": [
+      "Tartarus",
+      "Tartaros",
+      "depth",
+      "underworld"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 119, 713–735"
+      }
+    ]
+  },
+  {
+    "id": "my-01-04",
+    "title": "Eros who overcomes counsel",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Eros",
+      "Love",
+      "cosmogonic Eros"
+    ],
+    "fit": "Eros can unsteady bodies and defeat the considered judgments of mortals and gods. Later Eros accompanies Aphrodite as she joins the gods.",
+    "bridge": "Solist self-mastery begins at the instant desire threatens to overturn a decision.",
+    "limit": "The poem personifies the power of attraction. It offers no rule for deciding when to follow it.",
+    "takeaway": "Recall a plan changed by desire. What reason for changing it still holds today?",
+    "concepts": [
+      "Eros",
+      "desire",
+      "counsel",
+      "Aphrodite"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 120–122, 201–202"
+      }
+    ]
+  },
+  {
+    "id": "my-01-05",
+    "title": "Erebus and black Night from Chaos",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Erebos",
+      "Nyx",
+      "Night"
+    ],
+    "fit": "Hesiod explicitly traces Erebus and Night to Chaos. The earlier sequence of Earth, Tartarus and Eros gives their order without specifying that descent.",
+    "bridge": "In the Solist practice of testing assumptions, a sequence of events is a starting observation. A claim of origin needs further evidence.",
+    "limit": "Even this explicit descent belongs to a divine genealogy. It cannot explain how physical darkness arises.",
+    "takeaway": "Draw an arrow only where Hesiod names the source of a birth.",
+    "concepts": [
+      "Erebus",
+      "Erebos",
+      "Nyx",
+      "Night",
+      "Chaos"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 116–125"
+      }
+    ]
+  },
+  {
+    "id": "my-01-06",
+    "title": "Aether and Day from Night",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Aither",
+      "Hemera",
+      "Day"
+    ],
+    "fit": "Night and Erebus together bring forth Aether and Day. Daylight enters this genealogy as the child of two forms of darkness.",
+    "bridge": "The Solist ideal of clarity invites a similar question about how insight emerges from confusion.",
+    "limit": "A family relationship supplies the poem’s explanation. A moment of insight still needs an account of what changed in the mind.",
+    "takeaway": "What previously obscure detail made a recent discovery possible?",
+    "concepts": [
+      "Aether",
+      "Aither",
+      "Hemera",
+      "Day",
+      "Nyx"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 123–125"
+      }
+    ]
+  },
+  {
+    "id": "my-01-07",
+    "title": "Heaven born to cover Earth",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Ouranos",
+      "Uranus",
+      "starry Heaven"
+    ],
+    "fit": "Earth bears Heaven to match her in extent, cover her and give the gods a dwelling. He later becomes her partner.",
+    "bridge": "The Solist priority of preserving life invites attention to how the dwelling fits its occupants.",
+    "limit": "The matching size is explicit. The later separation of sky and earth is Evelyn-White’s reading of the conflict, rather than a second measurement in the poem.",
+    "takeaway": "Where does the poem give a purpose for Heaven before it gives him a family?",
+    "concepts": [
+      "Ouranos",
+      "Uranus",
+      "Heaven",
+      "Gaia"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 126–138, 176–187 and Evelyn-White’s note 1607 on the separation of Earth and Heaven"
+      }
+    ]
+  },
+  {
+    "id": "my-01-08",
+    "title": "Pontus born without love",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Pontos",
+      "the Sea",
+      "the fruitless deep"
+    ],
+    "fit": "Earth bears the surging sea, Pontus, without a partner. Earlier she has also borne Heaven and the mountains with no mate named.",
+    "bridge": "A Solist reader can test the tempting claim that Eros causes every birth against the actual sequence of births.",
+    "limit": "The description concerns the birth of Pontus himself. The same sea god subsequently has children with Earth.",
+    "takeaway": "Which births explicitly name a union, and which leave the question open?",
+    "concepts": [
+      "Pontus",
+      "Pontos",
+      "sea",
+      "parthenogenesis"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 126–138, 233–239"
+      }
+    ]
+  },
+  {
+    "id": "my-01-09",
+    "title": "Cronos and the separation of sky and earth",
+    "by": "Hesiod",
+    "period": "Archaic Greece",
+    "aliases": [
+      "Cronos",
+      "Kronos",
+      "castration of Ouranos"
+    ],
+    "fit": "Heaven confines his children inside Earth. Cronos attacks him at Earth’s urging, and drops of blood falling on her give rise to the Erinyes. Heaven warns of vengeance.",
+    "bridge": "Solist execution includes reckoning with what an action sets in motion. The attack answers one grievance and creates another.",
+    "limit": "Evelyn-White interprets the episode as the separation of earth and sky. The verses recount injury, births and retaliation without describing a newly measured space between them.",
+    "takeaway": "What disappears from the account if it is reduced to the sky pulling away?",
+    "concepts": [
+      "Cronos",
+      "Ouranos",
+      "separation of sky and earth",
+      "Erinyes",
+      "Titans"
+    ],
+    "sources": [
+      {
+        "title": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+        "locator": "Theogony 154–187, 207–210 and Evelyn-White’s note 1607 on the separation of Earth and Heaven"
+      }
+    ]
+  },
+  {
+    "id": "my-01-10",
+    "title": "Waters mixed before any god had a name",
+    "by": "Enūma eliš, Babylonian creation epic",
+    "period": "Ancient Mesopotamia. George Smith announced fragments in 1875 and published his book in 1876.",
+    "aliases": [
+      "Enuma Elish",
+      "Enūma eliš",
+      "Mummu Tiamat",
+      "Apsu",
+      "Tiamat"
+    ],
+    "fit": "The Babylonian epic opens with Apsu and Tiamat mingling their waters before heaven and earth have names. After defeating Tiamat, Marduk makes one half of her body a roof for the sky.",
+    "bridge": "The undivided waters recall the Solist image of potential before it finds direction. Here the decisive change comes through a contest for power.",
+    "limit": "Lambert’s Tablet IV describes the sky. The other half appears as earth in a damaged passage in Tablet V, where part of the wording is the translator’s reconstruction.",
+    "takeaway": "Which part of the familiar two-part account can you locate in those six lines?",
+    "concepts": [
+      "Enuma Elish",
+      "Tiamat",
+      "Apsu",
+      "Mummu",
+      "Marduk"
+    ],
+    "sources": [
+      {
+        "title": "Enūma eliš, translated by W. G. Lambert",
+        "url": "https://omnika.org/texts/179",
+        "locator": "Tablet I, lines 1–9, Tablet IV, lines 135–140, and Tablet V, lines 61–62"
+      },
+      {
+        "title": "John Peter Arendzen, 'Cosmogony,' Catholic Encyclopedia (1913)",
+        "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Cosmogony",
+        "locator": "Babylonian cosmogony, The Creation Epos, opening and account of Marduk’s victory"
+      },
+      {
+        "title": "George Smith, The Chaldean Account of Genesis",
+        "url": "https://en.wikisource.org/wiki/The_Chaldean_Account_of_Genesis",
+        "locator": "Title page, New York edition of 1876"
+      },
+      {
+        "title": "George Smith, The Chaldean Account of Genesis, original scan",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/California_Digital_Library_%28IA_chaldeanaccounto00smitrich%29.pdf#page=37",
+        "locator": "Page 37 of the scan, account of the Daily Telegraph announcement on 4 March 1875"
+      }
+    ]
+  },
+  {
+    "id": "my-01-11",
+    "title": "Neither nonexistent nor existent",
+    "by": "Rigveda 10.129",
+    "period": "Vedic India",
+    "aliases": [
+      "Nasadiya Sukta",
+      "Nāsadīya Sūkta",
+      "Hymn of Creation",
+      "RV 10.129"
+    ],
+    "fit": "The first verses set aside existence and nonexistence, death and immortality. There is no sign to distinguish day from night. A solitary One breathes without air.",
+    "bridge": "The Solist vision of a universe before self-knowledge raises a related difficulty. What language can describe a beginning before ordinary distinctions apply?",
+    "limit": "These opening verses name no other living beings. Later verses introduce desire, thinking sages and gods, so the opening cannot stand for the whole hymn.",
+    "takeaway": "What could a day mean before anything distinguishes it from night?",
+    "concepts": [
+      "Nasadiya",
+      "Nāsadīya",
+      "That One",
+      "Rigveda 10.129"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 129, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129",
+        "locator": "Verses 1–2, 4 and 6"
+      }
+    ]
+  },
+  {
+    "id": "my-01-12",
+    "title": "Darkness, warmth, and the Unit",
+    "by": "Rigveda 10.129",
+    "period": "Vedic India",
+    "aliases": [
+      "tapas",
+      "Warmth",
+      "the Unit"
+    ],
+    "fit": "Verse 3 moves from darkness and an undifferentiated expanse to the emergence of the One. Griffith uses warmth for the force associated with that emergence, expressed by tapas in the Sanskrit.",
+    "bridge": "Solist inquiry asks what turns potential into a particular outcome. Comparing the Sanskrit and English shows how a translator’s choice shapes that question.",
+    "limit": "The line gives no temperature, duration or measurable source of heat. Its imagery cannot establish a physical mechanism.",
+    "takeaway": "What does the English word warmth invite you to picture?",
+    "concepts": [
+      "tapas",
+      "Warmth",
+      "darkness",
+      "Nasadiya"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 129, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129",
+        "locator": "Verse 3"
+      },
+      {
+        "title": "University of Texas Linguistics Research Center, The Rigveda in Sanskrit",
+        "url": "https://lrc.la.utexas.edu/books/rigveda/RV10",
+        "locator": "Book 10, verse 10.129.03d, tápasas"
+      }
+    ]
+  },
+  {
+    "id": "my-01-13",
+    "title": "Desire, the primal seed",
+    "by": "Rigveda 10.129",
+    "period": "Vedic India",
+    "aliases": [
+      "Kama",
+      "Kāma",
+      "Desire"
+    ],
+    "fit": "Desire arises as the seed of thought. Sages then search inwardly for a connection between what exists and what does not.",
+    "bridge": "The sages’ search resembles the Solist practice of examining the thought behind an impulse before acting.",
+    "limit": "The hymn gives desire a role in the origin of things. An individual’s motives operate on a different scale.",
+    "takeaway": "Which part of the verse describes desire and which part describes inquiry?",
+    "concepts": [
+      "Kama",
+      "Kāma",
+      "Desire",
+      "sages",
+      "Nasadiya"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 129, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129",
+        "locator": "Verses 3–4"
+      }
+    ]
+  },
+  {
+    "id": "my-01-14",
+    "title": "Who could know how creation began?",
+    "by": "Rigveda 10.129",
+    "period": "Vedic India",
+    "aliases": [
+      "Nasadiya closing",
+      "perhaps he knows not"
+    ],
+    "fit": "The hymn asks who could know how creation began if the gods themselves came later. It closes by allowing that even the highest observer might be unsure.",
+    "bridge": "Solism imagines a universe learning about itself. This ending presses the question of how far such knowledge could extend.",
+    "limit": "The final uncertainty leaves creation open to inquiry. It settles neither the existence of a maker nor the limits of future knowledge.",
+    "takeaway": "What evidence would someone who arrived later need to reconstruct a beginning?",
+    "concepts": [
+      "Nasadiya",
+      "uncertainty",
+      "gods later than creation",
+      "who knows"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 129, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129",
+        "locator": "Verses 6–7"
+      }
+    ]
+  },
+  {
+    "id": "my-01-15",
+    "title": "Hiranyagarbha, the golden child",
+    "by": "Rigveda 10.121",
+    "period": "Vedic India",
+    "aliases": [
+      "Hiraṇyagarbha",
+      "Golden Child",
+      "Golden Germ",
+      "Ka",
+      "Who",
+      "Prajapati",
+      "Prajāpati"
+    ],
+    "fit": "A golden being, Hiranyagarbha, rises and upholds earth and heaven. Verses 1–9 repeatedly ask which god should receive the offering. Verse 10 addresses Prajapati by name.",
+    "bridge": "For a Solist reader, the repeated question makes the change from seeking an answer to committing to one especially visible.",
+    "limit": "The hymn resolves its question through worship. Solist inquiry would still ask how the claim about cosmic support could be assessed.",
+    "takeaway": "Read the final verse beside the refrain. Who is being addressed now?",
+    "concepts": [
+      "Hiranyagarbha",
+      "Hiraṇyagarbha",
+      "golden germ",
+      "Rigveda 10.121"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 121, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_121",
+        "locator": "Verses 1–9 and the address to Prajapati in verse 10"
+      }
+    ]
+  },
+  {
+    "id": "my-01-16",
+    "title": "Purusha, of whom creatures are one quarter",
+    "by": "Rigveda 10.90",
+    "period": "Vedic India",
+    "aliases": [
+      "Puruṣa",
+      "Purusa",
+      "Purusha Sukta",
+      "RV 10.90"
+    ],
+    "fit": "The hymn imagines Purusha with a thousand heads, eyes and feet. All creatures together make up one quarter of him. The other three quarters remain in heaven.",
+    "bridge": "The Solist Codex asks how an individual belongs to a greater whole. Purusha offers an image of a whole that exceeds every visible creature combined.",
+    "limit": "The hymn assigns proportions to a sacred being. Solism’s claim that existence may develop self-knowledge supplies neither those proportions nor a heavenly remainder.",
+    "takeaway": "What does the image of a quarter convey that the image of a thousand eyes cannot?",
+    "concepts": [
+      "Purusha",
+      "Puruṣa",
+      "one quarter",
+      "Rigveda 10.90"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 90, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_90",
+        "locator": "Verses 1–4"
+      }
+    ]
+  },
+  {
+    "id": "my-01-17",
+    "title": "The sacrifice that sorts the world",
+    "by": "Rigveda 10.90",
+    "period": "Vedic India",
+    "aliases": [
+      "Purusha sacrifice",
+      "varna hymn"
+    ],
+    "fit": "The gods offer Purusha in a sacrifice furnished by the seasons. The hymn associates his mouth, arms, thighs and feet with four social groups, then his mind and eye with the moon and sun.",
+    "bridge": "A Solist reading asks who gains authority when the order of society is pictured as the anatomy of the cosmos.",
+    "limit": "The hymn places social distinctions inside a sacred origin story. That image alone cannot establish what any person ought to become.",
+    "takeaway": "What would a reading concerned only with the sun and moon omit about the people in verse 12?",
+    "concepts": [
+      "Purusha sacrifice",
+      "Brahman",
+      "Rajanya",
+      "Vaisya",
+      "Sudra",
+      "varna"
+    ],
+    "sources": [
+      {
+        "title": "The Hymns of the Rigveda, Book 10, Hymn 90, translated by Ralph T. H. Griffith",
+        "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_90",
+        "locator": "Verses 6–7 and 11–13"
+      }
+    ]
+  },
+  {
+    "id": "my-01-18",
+    "title": "Unformed earth and the deep",
+    "by": "Genesis 1, Hebrew Bible",
+    "period": "Ancient Israelite tradition. Jewish Publication Society translation, 1917.",
+    "aliases": [
+      "tohu va-bohu",
+      "tohu wa-bohu",
+      "tehom",
+      "Bereshit",
+      "the deep"
+    ],
+    "fit": "Genesis opens with God creating heaven and earth. The next verse describes an unformed earth, darkness over the deep and the spirit of God moving over water.",
+    "bridge": "The Solist account also distinguishes the presence of a world from its eventual organization. These two verses let a reader locate that distinction in a particular scene.",
+    "limit": "Genesis names a creator at the outset. In the Solist Codex, existence has no outside maker.",
+    "takeaway": "Which details of the scene are already present before light appears?",
+    "concepts": [
+      "tohu va-bohu",
+      "tehom",
+      "the deep",
+      "Genesis 1",
+      "ruach"
+    ],
+    "sources": [
+      {
+        "title": "The Holy Scriptures, Jewish Publication Society, 1917, Genesis",
+        "url": "https://en.wikisource.org/wiki/Page:JPS-1917-Universal.djvu/25",
+        "locator": "Genesis 1:1–2"
+      }
+    ]
+  },
+  {
+    "id": "my-01-19",
+    "title": "Light spoken and named Day",
+    "by": "Genesis 1, Hebrew Bible",
+    "period": "Ancient Israelite tradition. Jewish Publication Society translation, 1917.",
+    "aliases": [
+      "Let there be light",
+      "yehi or",
+      "first day"
+    ],
+    "fit": "God calls light into being, judges it good, divides it from darkness and gives the two their names, Day and Night. Evening and morning mark the first day.",
+    "bridge": "Solist execution includes inspecting an outcome. The judgment of the light comes after it appears, a distinct moment between making and naming.",
+    "limit": "The authority of speech in Genesis belongs to God. A person who declares an intention still has to carry it out.",
+    "takeaway": "Recall something you made. What did you learn by examining it before giving it a name?",
+    "concepts": [
+      "light",
+      "Day",
+      "first day",
+      "Genesis 1:3"
+    ],
+    "sources": [
+      {
+        "title": "The Holy Scriptures, Jewish Publication Society, 1917, Genesis",
+        "url": "https://en.wikisource.org/wiki/Page:JPS-1917-Universal.djvu/25",
+        "locator": "Genesis 1:3–5"
+      }
+    ]
+  },
+  {
+    "id": "my-01-20",
+    "title": "A firmament, then dry land",
+    "by": "Genesis 1, Hebrew Bible",
+    "period": "Ancient Israelite tradition. Jewish Publication Society translation, 1917.",
+    "aliases": [
+      "raqia",
+      "firmament",
+      "Heaven",
+      "Seas"
+    ],
+    "fit": "A firmament divides the waters above from those below. God names it Heaven. The lower waters gather, dry ground appears, and God names Earth and Seas.",
+    "bridge": "Solist clarity often starts with a useful distinction. The account makes the second division possible by identifying which waters are now in view.",
+    "limit": "The divisions here alter the world by divine command. Drawing a distinction in thought changes what we can describe.",
+    "takeaway": "Trace the waters below the firmament. Which new feature appears when they gather?",
+    "concepts": [
+      "firmament",
+      "raqia",
+      "Heaven",
+      "Seas",
+      "dry land"
+    ],
+    "sources": [
+      {
+        "title": "The Holy Scriptures, Jewish Publication Society, 1917, Genesis",
+        "url": "https://en.wikisource.org/wiki/Page:JPS-1917-Universal.djvu/25",
+        "locator": "Genesis 1:6–10"
+      }
+    ]
+  },
+  {
+    "id": "my-01-21",
+    "title": "The gap where grass was nowhere",
+    "by": "Snorri Sturluson, quoting the Völuspá",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Ginnungagap",
+      "Ginungagap",
+      "yawning gap"
+    ],
+    "fit": "Asked about the beginning, Har recites a stanza of the Vala’s Prophecy. Sand, sea, earth, sky and even grass are absent. The one place it names is the gap, Ginnungagap.",
+    "bridge": "Solism’s opening image of Chaos invites the same exercise of removing familiar objects until the assumption beneath them becomes visible.",
+    "limit": "The stanza gives a gap no desire to learn. It reaches the reader as poetry quoted by a character in a dialogue.",
+    "takeaway": "Why might a missing blade of grass make a cosmic absence easier to imagine?",
+    "concepts": [
+      "Ginnungagap",
+      "Ginungagap",
+      "Völuspá",
+      "gap"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, the Vala's Prophecy stanza and footnote 12"
+      }
+    ]
+  },
+  {
+    "id": "my-01-22",
+    "title": "Ice from the north, sparks from the south",
+    "by": "Snorri Sturluson",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Niflheim",
+      "Muspelheim",
+      "Muspell",
+      "Elivagar",
+      "Hvergelmir",
+      "Hvergelmer"
+    ],
+    "fit": "Streams flow from a well in Niflheim that Anderson calls Hvergelmer, often written Hvergelmir today. Ice fills the northern gap, sparks light the south, and the two meet in mild air.",
+    "bridge": "The Solist habit of looking for conditions draws attention to the middle of the gap. Neither extreme by itself gives the scene its decisive change.",
+    "limit": "The speakers locate these forces in named mythic realms. Their geography offers no test for how living things first arose.",
+    "takeaway": "Sketch the meeting place. Which detail would disappear if the whole gap were described as frozen?",
+    "concepts": [
+      "Niflheim",
+      "Muspelheim",
+      "Hvergelmir",
+      "Elivagar",
+      "Surt"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, §§4–5, and Anderson’s glossary under Hvergelmer"
+      }
+    ]
+  },
+  {
+    "id": "my-01-23",
+    "title": "Ymir, ancestor of the frost giants",
+    "by": "Snorri Sturluson",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Ymir",
+      "Ymer",
+      "Aurgelmir",
+      "Aurgelmer"
+    ],
+    "fit": "Thride describes drops of melting rime taking human shape as Ymir, called Ymer in Anderson’s translation. Har rejects the suggestion that this ancestor of the frost giants is a god.",
+    "bridge": "Solist judgment asks what qualifies someone for a title. Being first and giving rise to a lineage settle surprisingly little for Har.",
+    "limit": "Har’s condemnation belongs to a character in the story. A genealogy cannot demonstrate the moral worth of all its descendants.",
+    "takeaway": "What question does Har answer that the account of Ymir’s birth leaves open?",
+    "concepts": [
+      "Ymir",
+      "Aurgelmir",
+      "frost-giants",
+      "primal being"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, the birth of Ymer through the frost-giant genealogy"
+      }
+    ]
+  },
+  {
+    "id": "my-01-24",
+    "title": "Audhumbla licks Bure from the stones",
+    "by": "Snorri Sturluson",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Audhumla",
+      "Audhumbla",
+      "Auðumbla",
+      "Buri",
+      "Bure",
+      "Bor"
+    ],
+    "fit": "The cow Audhumbla feeds Ymir with milk and licks the salty stones for nourishment. Hair emerges on the first day, a head on the second and Bure on the third. His grandson is Odin.",
+    "bridge": "Self-preservation comes first on the Solist path. Here the same daily act that sustains the cow uncovers the ancestor of the gods.",
+    "limit": "Bure emerges through the cow’s feeding. The story gives her no stated plan to found a dynasty.",
+    "takeaway": "Which consequence of the cow’s routine would be invisible on the first day?",
+    "concepts": [
+      "Audhumbla",
+      "Buri",
+      "Bor",
+      "Bestla",
+      "Odin"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, section 6"
+      }
+    ]
+  },
+  {
+    "id": "my-01-25",
+    "title": "The world cut from Ymir's body",
+    "by": "Snorri Sturluson",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Ymir's body",
+      "slaying of Ymir",
+      "Bergelmir"
+    ],
+    "fit": "The sons of Bor kill Ymir. His blood floods the giants’ world, though Bergelmer and his household escape. The brothers shape land from flesh, rocks from bones and sky from the skull.",
+    "bridge": "The Solist pursuit of lasting joy poses a difficult question about the cost of making a world. The material of this one was once alive.",
+    "limit": "The story treats the body as an explanation of the landscape. Its account of powerful makers offers no guarantee of a good outcome for those displaced.",
+    "takeaway": "Retell the making of the sea from the standpoint of the survivors.",
+    "concepts": [
+      "Ymir",
+      "macrocosm",
+      "Bergelmir",
+      "dwarfs of the four directions"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, sections 7 and 8"
+      }
+    ]
+  },
+  {
+    "id": "my-01-26",
+    "title": "Sparks set on courses",
+    "by": "Snorri Sturluson, quoting the Völuspá",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "lights of heaven",
+      "reckoning of years"
+    ],
+    "fit": "The sons of Bor place sparks from Muspelheim in heaven and give the moving lights their courses. The account connects this arrangement with counting days and years. A stanza recalls the lights before they knew their stations.",
+    "bridge": "The Solist evening review needs an interval over which to compare an intention with its outcome. A regular pattern in the sky makes that interval imaginable.",
+    "limit": "The story gives celestial order to divine makers. The practical use of a recurring light as a clock leaves its origin open.",
+    "takeaway": "Which repeated event would let you count a day without a clock?",
+    "concepts": [
+      "Muspelheim sparks",
+      "Sun",
+      "Moon",
+      "reckoning of time"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, chapter 4, section 8, including the Vala's Prophecy stanza and footnote 18"
+      }
+    ]
+  },
+  {
+    "id": "my-01-27",
+    "title": "Odin and the work of three brothers",
+    "by": "Snorri Sturluson",
+    "period": "13th-century Iceland",
+    "aliases": [
+      "Alfather",
+      "Allfather",
+      "sons of Bor"
+    ],
+    "fit": "Jafnhar credits Alfather with making heaven and earth. The account of the work names Odin, Vile and Ve shaping Ymir’s body together. The dialogue explicitly identifies Odin as Alfather.",
+    "bridge": "Solist clarity benefits from distinguishing the person credited with an outcome from the full set of people who made it happen.",
+    "limit": "A title that singles out Odin does not erase his brothers’ part in the work. These passages do not require two unrelated creators.",
+    "takeaway": "Compare the answer about who made the world with the account of how it was made.",
+    "concepts": [
+      "Allfather",
+      "sons of Bor",
+      "Odin",
+      "shared creation"
+    ],
+    "sources": [
+      {
+        "title": "Snorri Sturluson, The Younger Edda, translated by Rasmus B. Anderson",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947-images.html",
+        "locator": "Gylfaginning, §§3, 6–9 and 20, especially the identification of Odin as Alfather in §§9 and 20"
+      }
+    ]
+  },
+  {
+    "id": "my-01-28",
+    "title": "Deities who hid, and earth like floating oil",
+    "by": "Ō no Yasumaro, Kojiki",
+    "period": "Early Japanese chronicle. Basil Hall Chamberlain’s translation, 1882.",
+    "aliases": [
+      "Ame-no-minakanushi",
+      "Kojiki",
+      "Plain of High Heaven",
+      "Umashi-ashikabi-hikoji",
+      "Master-of-the-August-Centre-of-Heaven",
+      "High-August-Producing-Wondrous Deity",
+      "Divine-Producing-Wondrous-Deity",
+      "Pleasant-Reed-Shoot-Prince-Elder Deity",
+      "Heavenly-Eternally-Standing-Deity"
+    ],
+    "fit": "Three deities arise separately in the Plain of High Heaven and withdraw. While the young earth drifts like floating oil, a reedlike sprout gives rise to two more, a prince associated with the reed shoot and a deity of heavenly permanence. Both withdraw as well.",
+    "bridge": "The Solist image of primordial power raises a question about presence. What can a first cause teach when it immediately disappears from view?",
+    "limit": "The Kojiki gives five distinct deities and describes their withdrawal. Solism imagines an ongoing process by which the universe learns.",
+    "takeaway": "Which detail lets you distinguish the first three deities from the next two?",
+    "concepts": [
+      "Ame-no-minakanushi",
+      "musubi",
+      "Kojiki",
+      "separate Heavenly Deities"
+    ],
+    "sources": [
+      {
+        "title": "Kojiki, translated by Basil Hall Chamberlain (1882), section 1",
+        "url": "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)/Section_1",
+        "locator": "Section I, 'The Beginning of Heaven and Earth'"
+      }
+    ]
+  },
+  {
+    "id": "my-01-29",
+    "title": "Chaos before anything was named",
+    "by": "Ō no Yasumaro, Kojiki",
+    "period": "Early Japanese chronicle. Basil Hall Chamberlain’s translation, 1882.",
+    "aliases": [
+      "Kojiki preface",
+      "Yasumaro's preface"
+    ],
+    "fit": "Yasumaro asks who could know the shape of chaos before things had names. He credits the original teaching for the account of earth and the birth of islands, and earlier sages for the origins of gods and humans.",
+    "bridge": "Solist inquiry begins by identifying how an account reached us. The preface gives two answers even as it admits the difficulty of describing the beginning.",
+    "limit": "Yasumaro trusts these channels of transmission. Knowing who passed on a story cannot by itself establish that its events occurred.",
+    "takeaway": "Make two columns for inherited teaching and the sages. What goes under each?",
+    "concepts": [
+      "Kojiki preface",
+      "chaos",
+      "yin and yang",
+      "Yasumaro"
+    ],
+    "sources": [
+      {
+        "title": "Kojiki, translated by Basil Hall Chamberlain (1882), preface",
+        "url": "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)/Preface",
+        "locator": "Opening paragraph of Yasumaro's preface"
+      }
+    ]
+  },
+  {
+    "id": "my-01-30",
+    "title": "The egglike beginning and the island of Onogoro",
+    "by": "Nihon Shoki, Book I",
+    "period": "Early Japanese chronicle. W. G. Aston’s English translation.",
+    "aliases": [
+      "Nihongi",
+      "Nihon Shoki",
+      "In and Yo",
+      "Kuninotokotachi",
+      "Onogoro"
+    ],
+    "fit": "Before In and Yō divide, heaven and earth form an egglike mass. The lighter part rises and the heavier settles. Later Izanagi and Izanami stir the sea from the floating bridge of heaven, and drops of brine form Onogoro.",
+    "bridge": "Solist execution asks for an identifiable consequence. The island gives the divine pair’s action a visible result within the story.",
+    "limit": "The alternative accounts introduced as “One writing” belong to the chronicle itself. Aston’s later discussion of Chinese influence is a separate interpretation.",
+    "takeaway": "How does the origin of the first island differ from the earlier separation of heaven and earth?",
+    "concepts": [
+      "Nihon Shoki",
+      "In and Yo",
+      "Onogoro",
+      "Ame-no-nuboko",
+      "Kuninotokotachi"
+    ],
+    "sources": [
+      {
+        "title": "Nihongi, volume 1, Book I, translated by William George Aston",
+        "url": "https://en.wikisource.org/wiki/Nihongi/Book_I",
+        "locator": "Book I, The Age of the Gods, opening and variant accounts through the making of Onogoro-jima"
+      },
+      {
+        "title": "W. G. Aston, Shinto: The Way of the Gods (1905), chapter 6",
+        "url": "https://en.wikisource.org/wiki/Page:Shinto,_the_Way_of_the_Gods_-_Aston_-_1905.djvu/94",
+        "locator": "The quoted Nihongi opening and Aston's remark that modern Shinto theologians repudiate it as Chinese"
+      }
+    ]
+  }
+]

@@ -1,0 +1,779 @@
+{
+  "version": 3,
+  "masthead": [
+    {
+      "label": "SOLISM",
+      "path": "/"
+    },
+    {
+      "label": "Teachings",
+      "disclosure": true,
+      "groups": [
+        {
+          "heading": "Foundations",
+          "links": [
+            {
+              "label": "Principles",
+              "path": "/principles/"
+            },
+            {
+              "label": "Codex",
+              "path": "/codex/"
+            },
+            {
+              "label": "Daily Rituals",
+              "path": "/rituals/"
+            },
+            {
+              "label": "Origins",
+              "path": "/about/"
+            }
+          ]
+        },
+        {
+          "heading": "Closest",
+          "links": [
+            {
+              "label": "Closest Philosophies",
+              "path": "/comparisons/closest-philosophies/"
+            },
+            {
+              "label": "Closest Religions",
+              "path": "/comparisons/closest-religions/"
+            },
+            {
+              "label": "Closest Historical Figures",
+              "path": "/comparisons/closest-historical-figures/"
+            }
+          ]
+        },
+        {
+          "heading": "Opposing",
+          "links": [
+            {
+              "label": "Opposing Philosophies",
+              "path": "/comparisons/opposing-philosophies/"
+            },
+            {
+              "label": "Opposing Religions",
+              "path": "/comparisons/opposing-religions/"
+            },
+            {
+              "label": "Opposing Historical Figures",
+              "path": "/comparisons/opposing-historical-figures/"
+            }
+          ]
+        },
+        {
+          "heading": "Quotes",
+          "links": [
+            {
+              "label": "Selected Quotes",
+              "path": "/quotes/selected/"
+            },
+            {
+              "label": "Solist Aphorisms",
+              "path": "/quotes/#aphorisms"
+            },
+            {
+              "label": "Great Minds",
+              "path": "/quotes/#voices"
+            },
+            {
+              "label": "Esoteric Scriptures",
+              "path": "/quotes/#texts"
+            },
+            {
+              "label": "All Quotes",
+              "path": "/quotes/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Library",
+      "disclosure": true,
+      "groups": [
+        {
+          "heading": "Browse",
+          "links": [
+            {
+              "label": "Library Overview",
+              "path": "/library/"
+            },
+            {
+              "label": "Concept Index",
+              "path": "/library/concepts/"
+            }
+          ]
+        },
+        {
+          "heading": "Sections",
+          "links": [
+            {
+              "label": "Mythology",
+              "path": "/library/mythology/"
+            },
+            {
+              "label": "Esotericism",
+              "path": "/library/esotericism/"
+            },
+            {
+              "label": "Practical Magic",
+              "path": "/library/practical-magic/"
+            },
+            {
+              "label": "Mystery Schools & Orders",
+              "path": "/library/mystery-schools-and-orders/"
+            },
+            {
+              "label": "Science & Technology",
+              "path": "/library/science-and-technology/"
+            },
+            {
+              "label": "Pop Culture",
+              "path": "/library/pop-culture/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Lab",
+      "disclosure": true,
+      "groups": [
+        {
+          "heading": "Lab",
+          "links": [
+            {
+              "label": "Lab Overview",
+              "path": "/lab/"
+            },
+            {
+              "label": "Psychic Experiments",
+              "path": "/lab/psychic/"
+            },
+            {
+              "label": "Consciousness Experiments",
+              "path": "/lab/consciousness/"
+            },
+            {
+              "label": "Cognitive Experiments",
+              "path": "/lab/cognitive/"
+            },
+            {
+              "label": "Experimental Methods",
+              "path": "/lab/methods/"
+            },
+            {
+              "label": "Personal Results",
+              "path": "/lab/results/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Brotherhood",
+      "path": "/brotherhood/"
+    },
+    {
+      "label": "Search",
+      "path": "/search/",
+      "iconOnly": true
+    }
+  ],
+  "sections": [
+    {
+      "name": "Mythology",
+      "slug": "mythology",
+      "purpose": "Explore how cultures tell stories of creation, transformation, death and divine play.",
+      "path": "/library/mythology/",
+      "target": 420,
+      "categories": [
+        {
+          "code": "my-01",
+          "title": "Primordial Chaos & Creation",
+          "slug": "primordial-chaos-creation",
+          "path": "/library/mythology/primordial-chaos-creation/",
+          "target": 30
+        },
+        {
+          "code": "my-02",
+          "title": "Cosmic Cycles & Destiny",
+          "slug": "cosmic-cycles-destiny",
+          "path": "/library/mythology/cosmic-cycles-destiny/",
+          "target": 30
+        },
+        {
+          "code": "my-03",
+          "title": "Mythological Realms",
+          "slug": "mythological-realms",
+          "path": "/library/mythology/mythological-realms/",
+          "target": 30
+        },
+        {
+          "code": "my-04",
+          "title": "Gods & Deities",
+          "slug": "gods-deities",
+          "path": "/library/mythology/gods-deities/",
+          "target": 30
+        },
+        {
+          "code": "my-05",
+          "title": "Spirits & Supernatural Entities",
+          "slug": "spirits-supernatural-entities",
+          "path": "/library/mythology/spirits-supernatural-entities/",
+          "target": 30
+        },
+        {
+          "code": "my-06",
+          "title": "Mythological Creatures",
+          "slug": "mythological-creatures",
+          "path": "/library/mythology/mythological-creatures/",
+          "target": 30
+        },
+        {
+          "code": "my-07",
+          "title": "Heroes, Avatars & Immortals",
+          "slug": "heroes-avatars-immortals",
+          "path": "/library/mythology/heroes-avatars-immortals/",
+          "target": 30
+        },
+        {
+          "code": "my-08",
+          "title": "Mythological Artifacts",
+          "slug": "mythological-artifacts",
+          "path": "/library/mythology/mythological-artifacts/",
+          "target": 30
+        },
+        {
+          "code": "my-09",
+          "title": "Divine Substances & Elixirs",
+          "slug": "divine-substances-elixirs",
+          "path": "/library/mythology/divine-substances-elixirs/",
+          "target": 30
+        },
+        {
+          "code": "my-10",
+          "title": "Death & Afterlife",
+          "slug": "death-afterlife",
+          "path": "/library/mythology/death-afterlife/",
+          "target": 30
+        },
+        {
+          "code": "my-11",
+          "title": "Reincarnation & Resurrection",
+          "slug": "reincarnation-resurrection",
+          "path": "/library/mythology/reincarnation-resurrection/",
+          "target": 30
+        },
+        {
+          "code": "my-12",
+          "title": "Apotheosis & Godhood",
+          "slug": "apotheosis-godhood",
+          "path": "/library/mythology/apotheosis-godhood/",
+          "target": 30
+        },
+        {
+          "code": "my-13",
+          "title": "Paradise & Perfect Worlds",
+          "slug": "paradise-perfect-worlds",
+          "path": "/library/mythology/paradise-perfect-worlds/",
+          "target": 30
+        },
+        {
+          "code": "my-14",
+          "title": "Divine Play & Eternal Bliss",
+          "slug": "divine-play-eternal-bliss",
+          "path": "/library/mythology/divine-play-eternal-bliss/",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Esotericism",
+      "slug": "esotericism",
+      "purpose": "Read the texts, symbols and ideas behind esoteric traditions in their historical settings.",
+      "path": "/library/esotericism/",
+      "target": 420,
+      "categories": [
+        {
+          "code": "es-01",
+          "title": "Cosmic Consciousness",
+          "slug": "cosmic-consciousness",
+          "path": "/library/esotericism/cosmic-consciousness/",
+          "target": 30
+        },
+        {
+          "code": "es-02",
+          "title": "Divine Wisdom & Gnosis",
+          "slug": "divine-wisdom-gnosis",
+          "path": "/library/esotericism/divine-wisdom-gnosis/",
+          "target": 30
+        },
+        {
+          "code": "es-03",
+          "title": "Divination & Prophecy",
+          "slug": "divination-prophecy",
+          "path": "/library/esotericism/divination-prophecy/",
+          "target": 30
+        },
+        {
+          "code": "es-04",
+          "title": "Astrology & Correspondences",
+          "slug": "astrology-correspondences",
+          "path": "/library/esotericism/astrology-correspondences/",
+          "target": 30
+        },
+        {
+          "code": "es-05",
+          "title": "Dreams & Altered Consciousness",
+          "slug": "dreams-altered-consciousness",
+          "path": "/library/esotericism/dreams-altered-consciousness/",
+          "target": 30
+        },
+        {
+          "code": "es-06",
+          "title": "Spiritual Disciplines",
+          "slug": "spiritual-disciplines",
+          "path": "/library/esotericism/spiritual-disciplines/",
+          "target": 30
+        },
+        {
+          "code": "es-07",
+          "title": "Subtle Energies & Anatomy",
+          "slug": "subtle-energies-anatomy",
+          "path": "/library/esotericism/subtle-energies-anatomy/",
+          "target": 30
+        },
+        {
+          "code": "es-08",
+          "title": "Supernatural Powers",
+          "slug": "supernatural-powers",
+          "path": "/library/esotericism/supernatural-powers/",
+          "target": 30
+        },
+        {
+          "code": "es-09",
+          "title": "Magic & Ritual Systems",
+          "slug": "magic-ritual-systems",
+          "path": "/library/esotericism/magic-ritual-systems/",
+          "target": 30
+        },
+        {
+          "code": "es-10",
+          "title": "Sacred Texts & Grimoires",
+          "slug": "sacred-texts-grimoires",
+          "path": "/library/esotericism/sacred-texts-grimoires/",
+          "target": 30
+        },
+        {
+          "code": "es-11",
+          "title": "Sacred Words & Mantras",
+          "slug": "sacred-words-mantras",
+          "path": "/library/esotericism/sacred-words-mantras/",
+          "target": 30
+        },
+        {
+          "code": "es-12",
+          "title": "Sacred Geometry & Symbolism",
+          "slug": "sacred-geometry-symbolism",
+          "path": "/library/esotericism/sacred-geometry-symbolism/",
+          "target": 30
+        },
+        {
+          "code": "es-13",
+          "title": "Alchemy & Transmutation",
+          "slug": "alchemy-transmutation",
+          "path": "/library/esotericism/alchemy-transmutation/",
+          "target": 30
+        },
+        {
+          "code": "es-14",
+          "title": "Liberation & Enlightenment",
+          "slug": "liberation-enlightenment",
+          "path": "/library/esotericism/liberation-enlightenment/",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Practical Magic",
+      "slug": "practical-magic",
+      "purpose": "Follow documented practices, understand their limits and decide what can be tested.",
+      "path": "/library/practical-magic/",
+      "target": 300,
+      "categories": [
+        {
+          "code": "pm-01",
+          "title": "Ritual Preparation & Purification",
+          "slug": "ritual-preparation-purification",
+          "path": "/library/practical-magic/ritual-preparation-purification/",
+          "target": 30
+        },
+        {
+          "code": "pm-02",
+          "title": "Protection & Banishing",
+          "slug": "protection-banishing",
+          "path": "/library/practical-magic/protection-banishing/",
+          "target": 30
+        },
+        {
+          "code": "pm-03",
+          "title": "Invocation & Evocation",
+          "slug": "invocation-evocation",
+          "path": "/library/practical-magic/invocation-evocation/",
+          "target": 30
+        },
+        {
+          "code": "pm-04",
+          "title": "Sigils & Talismans",
+          "slug": "sigils-talismans",
+          "path": "/library/practical-magic/sigils-talismans/",
+          "target": 30
+        },
+        {
+          "code": "pm-05",
+          "title": "Planetary Magic",
+          "slug": "planetary-magic",
+          "path": "/library/practical-magic/planetary-magic/",
+          "target": 30
+        },
+        {
+          "code": "pm-06",
+          "title": "Divination & Scrying",
+          "slug": "divination-scrying",
+          "path": "/library/practical-magic/divination-scrying/",
+          "target": 30
+        },
+        {
+          "code": "pm-07",
+          "title": "Energy Work & Meditation",
+          "slug": "energy-work-meditation",
+          "path": "/library/practical-magic/energy-work-meditation/",
+          "target": 30
+        },
+        {
+          "code": "pm-08",
+          "title": "Dreamwork & Astral Exploration",
+          "slug": "dreamwork-astral-exploration",
+          "path": "/library/practical-magic/dreamwork-astral-exploration/",
+          "target": 30
+        },
+        {
+          "code": "pm-09",
+          "title": "Prosperity & Manifestation",
+          "slug": "prosperity-manifestation",
+          "path": "/library/practical-magic/prosperity-manifestation/",
+          "target": 30
+        },
+        {
+          "code": "pm-10",
+          "title": "Psychic Abilities & Experiments",
+          "slug": "psychic-abilities-experiments",
+          "path": "/library/practical-magic/psychic-abilities-experiments/",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Mystery Schools & Orders",
+      "slug": "mystery-schools-and-orders",
+      "purpose": "Study historical communities, initiation, membership and the transmission of knowledge.",
+      "path": "/library/mystery-schools-and-orders/",
+      "target": 120,
+      "categories": [
+        {
+          "code": "mo-01",
+          "title": "Ancient Mystery Cults",
+          "slug": "ancient-mystery-cults",
+          "path": "/library/mystery-schools-and-orders/ancient-mystery-cults/",
+          "target": 30
+        },
+        {
+          "code": "mo-02",
+          "title": "Initiatory Orders",
+          "slug": "initiatory-orders",
+          "path": "/library/mystery-schools-and-orders/initiatory-orders/",
+          "target": 30
+        },
+        {
+          "code": "mo-03",
+          "title": "Philosophical Brotherhoods",
+          "slug": "philosophical-brotherhoods",
+          "path": "/library/mystery-schools-and-orders/philosophical-brotherhoods/",
+          "target": 30
+        },
+        {
+          "code": "mo-04",
+          "title": "Fraternal Societies",
+          "slug": "fraternal-societies",
+          "path": "/library/mystery-schools-and-orders/fraternal-societies/",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Science & Technology",
+      "slug": "science-and-technology",
+      "purpose": "Distinguish observations and models from speculation about intelligence and the future.",
+      "path": "/library/science-and-technology/",
+      "target": 180,
+      "categories": [
+        {
+          "code": "st-01",
+          "title": "Artificial Intelligence",
+          "slug": "artificial-intelligence",
+          "path": "/library/science-and-technology/artificial-intelligence/",
+          "target": 30
+        },
+        {
+          "code": "st-02",
+          "title": "Transhumanism",
+          "slug": "transhumanism",
+          "path": "/library/science-and-technology/transhumanism/",
+          "target": 30
+        },
+        {
+          "code": "st-03",
+          "title": "Immortality & Life Extension",
+          "slug": "immortality-life-extension",
+          "path": "/library/science-and-technology/immortality-life-extension/",
+          "target": 30
+        },
+        {
+          "code": "st-04",
+          "title": "Consciousness",
+          "slug": "consciousness",
+          "path": "/library/science-and-technology/consciousness/",
+          "target": 30
+        },
+        {
+          "code": "st-05",
+          "title": "Strategic Intelligence",
+          "slug": "strategic-intelligence",
+          "path": "/library/science-and-technology/strategic-intelligence/",
+          "target": 30
+        },
+        {
+          "code": "st-06",
+          "title": "Cosmic Evolution",
+          "slug": "cosmic-evolution",
+          "path": "/library/science-and-technology/cosmic-evolution/",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Pop Culture",
+      "slug": "pop-culture",
+      "purpose": "Compare 360 works, characters, groups and worldviews with Solism through concrete examples.",
+      "path": "/library/pop-culture/",
+      "target": 360,
+      "categories": [
+        {
+          "code": "pc-01",
+          "title": "Film franchises",
+          "slug": "franchises",
+          "path": "/library/pop-culture/franchises/",
+          "target": 30,
+          "seedCategory": 1,
+          "question": "What happens after a hero discovers the rules behind reality?"
+        },
+        {
+          "code": "pc-02",
+          "title": "Standalone films",
+          "slug": "films",
+          "path": "/library/pop-culture/films/",
+          "target": 30,
+          "seedCategory": 2,
+          "question": "Does a more powerful mind necessarily lead to a freer life?"
+        },
+        {
+          "code": "pc-03",
+          "title": "Live-action TV",
+          "slug": "tv",
+          "path": "/library/pop-culture/tv/",
+          "target": 30,
+          "seedCategory": 3,
+          "question": "Can you act freely once you understand what shaped you?"
+        },
+        {
+          "code": "pc-04",
+          "title": "Anime series",
+          "slug": "anime",
+          "path": "/library/pop-culture/anime/",
+          "target": 30,
+          "seedCategory": 4,
+          "question": "How far can training, rivalry and a teacher’s example take you?"
+        },
+        {
+          "code": "pc-05",
+          "title": "Other animated series",
+          "slug": "animation",
+          "path": "/library/pop-culture/animation/",
+          "target": 30,
+          "seedCategory": 5,
+          "question": "What would an intelligence do with the power to build a world?"
+        },
+        {
+          "code": "pc-06",
+          "title": "Video games",
+          "slug": "games",
+          "path": "/library/pop-culture/games/",
+          "target": 30,
+          "seedCategory": 6,
+          "question": "Which part of the teaching can you put into practice through play?"
+        },
+        {
+          "code": "pc-07",
+          "title": "Prose fiction",
+          "slug": "literature",
+          "path": "/library/pop-culture/literature/",
+          "target": 30,
+          "seedCategory": 7,
+          "question": "Can the universe come to know itself through the minds inside it?"
+        },
+        {
+          "code": "pc-08",
+          "title": "Illustrated fiction",
+          "slug": "comics",
+          "path": "/library/pop-culture/comics/",
+          "target": 30,
+          "seedCategory": 8,
+          "question": "Who deserves to rewrite the rules of an entire world?"
+        },
+        {
+          "code": "pc-09",
+          "title": "Music",
+          "slug": "songs",
+          "path": "/library/pop-culture/songs/",
+          "target": 30,
+          "seedCategory": 9,
+          "question": "What does mastery sound like when it becomes a habit?"
+        },
+        {
+          "code": "pc-10",
+          "title": "Fictional characters",
+          "slug": "characters",
+          "path": "/library/pop-culture/characters/",
+          "target": 30,
+          "seedCategory": 10,
+          "question": "Who comes closest to the Solist ideal, and who exposes a limit?"
+        },
+        {
+          "code": "pc-11",
+          "title": "Fictional orders and brotherhoods",
+          "slug": "orders",
+          "path": "/library/pop-culture/orders/",
+          "target": 30,
+          "seedCategory": 11,
+          "question": "Would a leader teach a pupil enough to take his place?"
+        },
+        {
+          "code": "pc-12",
+          "title": "Fictional religions and philosophies",
+          "slug": "teachings",
+          "path": "/library/pop-culture/teachings/",
+          "target": 30,
+          "seedCategory": 12,
+          "question": "Which fictional teachings give knowledge, power and freedom a similar purpose?"
+        }
+      ]
+    }
+  ],
+  "targets": {
+    "sections": 6,
+    "categories": 60,
+    "entriesPerCategory": 30,
+    "entries": 1800,
+    "supplied": 360,
+    "toResearch": 1440
+  },
+  "practiceLevels": [
+    "Beginner",
+    "Intermediate",
+    "Advanced",
+    "Expert",
+    "Master"
+  ],
+  "dailyRituals": {
+    "goal": "Use experience to improve judgment and turn better judgment into action on the path to Godhood.",
+    "minutes": 5,
+    "phases": [
+      {
+        "name": "Data",
+        "seconds": 60,
+        "prompt": "Notice a fact from the world and a signal from within. Separate observation from interpretation."
+      },
+      {
+        "name": "Compute",
+        "seconds": 120,
+        "prompt": "Think it through. Compare the expected and actual outcome. What else might explain it?"
+      },
+      {
+        "name": "Algorithm",
+        "seconds": 60,
+        "prompt": "Keep, revise or test one principle. When this happens, what will I do?"
+      },
+      {
+        "name": "Act",
+        "seconds": 60,
+        "prompt": "Start the next move or give it an exact time. Choose a result you can check."
+      }
+    ],
+    "sessions": [
+      {
+        "id": "plan",
+        "moment": "Waking",
+        "name": "Plan",
+        "time": "Future",
+        "prompt": "From the ultimate aim of Godhood, what matters this year, today and in the next hour?",
+        "output": "One priority and a first move."
+      },
+      {
+        "id": "see-clearly",
+        "moment": "Midmorning",
+        "name": "See Clearly",
+        "time": "Present",
+        "prompt": "What is happening within me and around me? Which assumption could be wrong?",
+        "output": "One fact to test before continuing."
+      },
+      {
+        "id": "master-yourself",
+        "moment": "Midday",
+        "name": "Learn from Everything",
+        "time": "Past",
+        "prompt": "What did a success, mistake, rival, stranger or observation of nature teach me today?",
+        "output": "One lesson and a way to test it."
+      },
+      {
+        "id": "act",
+        "moment": "Late afternoon",
+        "name": "Act",
+        "time": "Present",
+        "prompt": "What is the best move available now? Which impulse is getting in the way?",
+        "output": "Begin that move in the final minute."
+      },
+      {
+        "id": "review",
+        "moment": "Before sleep",
+        "name": "Review",
+        "time": "Past",
+        "prompt": "What did I expect, what happened, and what should I repeat or change tomorrow?",
+        "output": "One rule to test tomorrow."
+      }
+    ],
+    "aphorism": "Everything is my teacher. Every experience is data. Every thought is computation. Every principle is an algorithm. Every action is an experiment. And every lesson brings me closer to Godhood.",
+    "example": "Water follows a channel through stone. Could removing a repeated obstacle speed up a task? Change one thing today and measure the result tomorrow."
+  },
+  "brotherhood": {
+    "path": "/brotherhood/",
+    "action": "Join on Telegram",
+    "approvedUrl": "https://t.me/solarity_brotherhood",
+    "approvedDisplayName": "Solarity Brotherhood",
+    "external": true
+  }
+}

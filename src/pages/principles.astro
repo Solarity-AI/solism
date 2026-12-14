@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import taxonomy from '../../docs/solism/taxonomy.json';
 import { commitment, moralities, path } from '../lib/path';
 import '../styles/edition.css';
 
@@ -48,6 +49,13 @@ const method = [
           <dl class="edition-glossary">
             {method.map(item => <><dt>{item.title}</dt><dd>{item.text}</dd></>)}
           </dl>
+          <h3>Learn from experience</h3>
+          <p><strong>Data</strong> begins with what you notice in the world and in yourself. A reply went unanswered. Your stomach tightened. Each is an observation. The thought that someone meant to slight you is an interpretation you can examine.</p>
+          <p><strong>Compute</strong> is the work of thinking it through. In meditation, recall what you expected, consider another explanation and give yourself time to choose.</p>
+          <p><strong>Algorithm</strong> is a principle or habit of judgment you can refine. Try asking once for clarification before acting on a suspected slight. <strong>Execution</strong> is sending that question, listening to the answer and learning whether the rule helped.</p>
+          <blockquote><p>{taxonomy.dailyRituals.aphorism}</p></blockquote>
+          <p>Solism uses the language of learning as an analogy for its path toward Godhood. That aim is a metaphysical commitment. The immediate result of an action can be checked against experience.</p>
+          <p><a href="/rituals/">Try this method in the Daily Rituals</a></p>
           <p><a href={chapter('clarity-self-mastery-and-execution')}>Read Chapter 3 · Clarity, self-mastery and execution&nbsp;<span aria-hidden="true">→</span></a></p>
         </section>
         <section id="master-morality" aria-labelledby="morality-title">

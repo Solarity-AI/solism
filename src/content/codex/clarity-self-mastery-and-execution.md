@@ -11,4 +11,6 @@ Clarity has done its work. Execution still asks something of her. Fear tells her
 
 Solism treats knowledge as potential. Even perfect knowledge can meet a failure of will or ability. Self-mastery means learning what moves you, arranging incentives deliberately and retaining a hard-won lesson when comfort invites you to forget it.
 
+In the [Daily Rituals](/rituals/), **Data** includes the sagging shelf and her fear. **Compute** is deliberate thought and meditation on both. Her **Algorithm** is a rule to test: load each span before fitting. **Execution** is making the call. Godhood is Solism’s aspiration. She can measure whether the shelf holds.
+
 “Always Better” names a daily commitment to that work. Whether each choice follows inevitably from earlier conditions remains open in Solism. The carpenter still has a shelf to mend.

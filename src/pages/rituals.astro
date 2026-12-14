@@ -8,12 +8,12 @@ import Quotation from '../components/Quotation.astro';
 // and solar never sits beside or above meadow.
 const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
 ---
-<Layout title="Daily rituals · Solism" description="Five daily rituals, each a five-minute meditation at a moment in your local day. Choose a Solist reflection and settle, observe, reflect, and commit.">
+<Layout title="Daily Rituals · Solism" description="Five daily rituals, each a five-minute meditation at a moment in your local day. Observe experience, examine your judgment and put a principle into practice.">
   <section class="ritual-band" data-hue="sky" aria-labelledby="ritual-title">
     <div class="container ritual-band-inner">
-      <p class="eyebrow">Daily rituals</p>
-      <h1 id="ritual-title">Five moments of clarity</h1>
-      <p class="ritual-lead">Solism proposes five daily rituals, from waking to sleep. Give each five minutes, for twenty-five minutes across your day. Begin wherever you are.</p>
+      <p class="eyebrow">Five moments of clarity</p>
+      <h1 id="ritual-title">Daily Rituals</h1>
+      <p class="ritual-lead">From waking to sleep, take 5 minutes for each of 5 reflections. Begin wherever you are.</p>
       <a class="button ritual-begin" href="#timer" data-enhanced hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Begin 5 minutes</a>
     </div>
   </section>
@@ -25,6 +25,7 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
         <p class="timer-moment" id="session-moment">Waking</p>
         <h2 id="session-title">Plan</h2>
         <p id="reflection">{sessions[0].reflection}</p>
+        <p><strong>Leave with</strong> <span id="session-output">{sessions[0].output}</span></p>
       </div>
       <div class="clock-panel" data-hue="solar" data-glow>
         <div class="phase-chip">
@@ -44,13 +45,21 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
     <section class="rhythm" aria-labelledby="rhythm-title">
       <h2 id="rhythm-title">The five-minute rhythm</h2>
       <ol>{phases.map(p => <li data-phase={p.name}><span>{p.duration}</span><h3>{p.name}</h3><p>{p.prompt}</p></li>)}</ol>
+      <details class="rhythm-example">
+        <summary>A worked example</summary>
+        <p><strong>Data.</strong> Water in a stone channel flows past a pebble, then backs up where leaves catch. You notice your own impatience waiting for it to clear.</p>
+        <p><strong>Compute.</strong> Think of a task that stalls every morning while you search for a tool. The channel suggests a question. How much time does that obstacle actually cost?</p>
+        <p><strong>Algorithm.</strong> Try one rule for tomorrow. Put the first tool beside the unfinished work before you leave.</p>
+        <p><strong>Act.</strong> Put it there now. Tomorrow, time the minutes from sitting down to starting work and compare them with today’s delay. Revise the rule in light of the result.</p>
+      </details>
     </section>
     <section class="reflections" aria-labelledby="reflections-title">
       <div class="reflections-intro"><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>With a clock, you can follow the same rhythm anywhere. Carry the question you choose into the two minutes of reflection.</p></div>
       <ol>{sessions.map((s, index) => <li data-hue={sessionHues[index]}>
-        <p class="session-moment">{s.moment}<span class="mark-chip" data-session-mark={s.id} hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg>Complete today</span></p>
+        <p class="session-moment">{s.moment} · {s.time}<span class="mark-chip" data-session-mark={s.id} hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg>Complete today</span></p>
         <h3>{s.name}</h3>
         <p class="session-text">{s.reflection}</p>
+        <p class="session-output"><strong>Leave with</strong> {s.output}</p>
         <button type="button" class="session-choose" data-select-session={s.id} data-enhanced hidden>Choose {s.name}</button>
         <details class="session-reading" data-reading={s.id}><summary>Reading for {s.name}</summary><Quotation id={practiceReading(s.id).id} tone="reading" /></details>
       </li>)}</ol>
@@ -59,6 +68,10 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
 </Layout>
 <script>import '../scripts/practice';</script>
 <style>
+  .rhythm-example { margin-block: 1.5rem; max-width: 62ch; }
+  .rhythm-example summary { display: list-item; cursor: pointer; padding-block: .8rem; font-weight: 600; }
+  .rhythm-example p { margin-block: .75rem; }
+  .session-output {margin-top:var(--s-3)}
   /* Header band: the sky world of the rituals, as on the Home card. */
   .ritual-band { padding-block: var(--s-16) var(--s-16); }
   .ritual-band .eyebrow { margin: 0 0 var(--s-2); }
@@ -160,6 +173,8 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
   @media (max-width: 560px) {
     .reflections ol { grid-template-columns: minmax(0, 1fr); }
     .reflections li:first-child { grid-column: auto; }
+    .ritual-band {padding-block:var(--s-6)}
+    .ritual-lead {margin-bottom:var(--s-4)}
     .ritual-begin { width: 100%; }
     .controls button { flex: 1 1 100%; }
   }

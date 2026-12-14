@@ -1,0 +1,737 @@
+[
+  {
+    "id": "my-08-01",
+    "title": "A ship for all the gods folds into Freyr’s pocket",
+    "by": "Snorri Sturluson, translated by Rasmus Björn Anderson",
+    "period": "Medieval Icelandic prose Edda",
+    "aliases": [
+      "Skíðblaðnir"
+    ],
+    "concepts": [
+      "craftsmanship",
+      "portable ship"
+    ],
+    "fit": "The sons of Ivaldi make a ship large enough for the assembled gods but small enough to fold when Freyr has no voyage to make. The teller explicitly distinguishes the best ship from the biggest.",
+    "bridge": "Ask which practical qualities determine excellence once sheer size ceases to decide the comparison.",
+    "limit": "The folding and favorable wind are wonders in Snorri’s account, not design specifications.",
+    "takeaway": "Which advantage matters most when the ship is out of use?",
+    "sources": [
+      {
+        "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=pocket.",
+        "locator": "Gylfaginning §44, Gangleri asks about Skidbladnir; digital edition, line 2524"
+      }
+    ]
+  },
+  {
+    "id": "my-08-02",
+    "title": "Draupnir gives Odin rings equal to itself",
+    "by": "Snorri Sturluson, translated by Rasmus Björn Anderson",
+    "period": "Medieval Icelandic prose Edda",
+    "aliases": [
+      "Draupner",
+      "Draupnir"
+    ],
+    "concepts": [
+      "gift exchange",
+      "renewal"
+    ],
+    "fit": "Brok gives Odin a ring that produces eight others of equal weight every ninth night. In the contest between makers, this gift is evaluated for what it can continue to give after its presentation.",
+    "bridge": "Compare the immediate value of a gift with the future responsibilities created by repeated abundance.",
+    "limit": "The multiplication is an attribute of this ring in the story. It supports no proposition about material wealth outside it.",
+    "takeaway": "What does the audience learn from being told the weight of the new rings?",
+    "sources": [
+      {
+        "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=treasures.%20He%20gave%20to%20Odin%20the%20ring%2C",
+        "locator": "Skáldskaparmál, the dwarfs’ competing treasures, Brok presents his ring; digital edition, line 4359"
+      }
+    ]
+  },
+  {
+    "id": "my-08-03",
+    "title": "Gjallarhorn gives the gods time to meet",
+    "by": "Snorri Sturluson, translated by Rasmus Björn Anderson",
+    "period": "Medieval Icelandic prose Edda",
+    "aliases": [
+      "Gjallarhorn",
+      "Heimdall’s horn"
+    ],
+    "concepts": [
+      "warning",
+      "assembly"
+    ],
+    "fit": "As threats converge, Heimdall sounds the horn and wakes the gods. They meet in counsel, and Odin seeks advice. The signal does not avert the approaching end, but it gives the hearers a moment for collective judgment.",
+    "bridge": "A warning can accomplish something valuable even when nobody can prevent the event it announces.",
+    "limit": "This is the horn’s use at the end of the divine world in Snorri’s narrative. Its sound awakens listeners rather than defeating the threat.",
+    "takeaway": "What do the gods do between hearing the horn and setting out?",
+    "sources": [
+      {
+        "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=his%20might%20in%20the%20Gjallar-horn%20and%20awakens",
+        "locator": "Gylfaginning §56, Heimdall sounds the alarm before Ragnarök; digital edition, line 3130"
+      }
+    ]
+  },
+  {
+    "id": "my-08-04",
+    "title": "A bed rooted in an olive tree proves identity",
+    "by": "Homeric tradition, translated by Samuel Butler",
+    "period": "Archaic Greek epic; Butler translation",
+    "aliases": [
+      "the bed of Odysseus"
+    ],
+    "concepts": [
+      "craft memory",
+      "recognition"
+    ],
+    "fit": "Penelope tests a stranger by asking for their bed to be moved. Odysseus protests because he built it around a living tree. Their shared memory of one immovable object resolves an uncertainty that appearances could not.",
+    "bridge": "Distinguish details someone could copy from details whose significance belongs to a shared history.",
+    "limit": "The recognition depends on the spouses’ own knowledge. An olive bed has no general power to identify its owner.",
+    "takeaway": "Why does an impossible instruction elicit a more persuasive answer than a direct question?",
+    "sources": [
+      {
+        "title": "The Odyssey",
+        "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt#:~:text=any%20one%20has%20been%20removing%20it%20by",
+        "locator": "Odyssey XXIII, Penelope’s question about the marriage bed; digital edition, line 10231"
+      }
+    ]
+  },
+  {
+    "id": "my-08-05",
+    "title": "A borrowed veil must be returned to the sea",
+    "by": "Homeric tradition, translated by Samuel Butler",
+    "period": "Archaic Greek epic; Butler translation",
+    "aliases": [
+      "Ino’s veil",
+      "Leucothea"
+    ],
+    "concepts": [
+      "divine loan",
+      "shipwreck"
+    ],
+    "fit": "Ino tells the shipwrecked Odysseus that her veil will protect him and asks that he return it once ashore. The aid is temporary and comes without a claim of permanent possession.",
+    "bridge": "Receiving a resource may entail knowing when another has finished lending it.",
+    "limit": "The veil’s protection is a narrative marvel. A piece of cloth cannot serve as rescue equipment.",
+    "takeaway": "Which condition prevents a life-saving gift from becoming a trophy?",
+    "sources": [
+      {
+        "title": "The Odyssey",
+        "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt#:~:text=veil%20and%20put%20it%20round%20your%20chest%3B",
+        "locator": "Odyssey V, Ino lends Odysseus her veil; digital edition, line 2551"
+      }
+    ]
+  },
+  {
+    "id": "my-08-06",
+    "title": "A closed bag invites the wrong explanation",
+    "by": "Homeric tradition, translated by Samuel Butler",
+    "period": "Archaic Greek epic; Butler translation",
+    "aliases": [
+      "wind bag of Aeolus"
+    ],
+    "concepts": [
+      "wind",
+      "trust"
+    ],
+    "fit": "Aeolus confines the winds that would carry the sailors away from Ithaca. The crew, seeing a carefully guarded bag but not knowing its contents, suspects treasure. Distrust turns the protective gift into another lost chance at home.",
+    "bridge": "Consider what an unexplained precaution looks like to people excluded from its purpose.",
+    "limit": "The winds obey a divine keeper in this episode. Its human misunderstanding can be analyzed separately from that premise.",
+    "takeaway": "Who knew enough to prevent the misunderstanding before the ship neared home?",
+    "sources": [
+      {
+        "title": "The Odyssey",
+        "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt#:~:text=prime%20ox-hide%20to%20hold%20the%20ways%20of",
+        "locator": "Odyssey X, Aeolus’s gift and the sight of Ithaca; digital edition, line 4313"
+      }
+    ]
+  },
+  {
+    "id": "my-08-07",
+    "title": "Penelope makes time out of an unfinished shroud",
+    "by": "Homeric tradition, translated by Samuel Butler",
+    "period": "Archaic Greek epic; Butler translation",
+    "aliases": [
+      "Laertes’s pall"
+    ],
+    "concepts": [
+      "weaving",
+      "delay"
+    ],
+    "fit": "Penelope assures the suitors that she must finish Laertes’s burial cloth before remarrying. She tells her visitor how work done by day was undone at night. The object’s social purpose gives her delay credibility.",
+    "bridge": "Notice how skill in work dismissed as ordinary can give a person room to resist pressure.",
+    "limit": "Penelope narrates the episode herself here. Other speakers elsewhere in the poem frame her choices differently.",
+    "takeaway": "Why would the suitors hesitate to object to the making of this particular cloth?",
+    "sources": [
+      {
+        "title": "The Odyssey",
+        "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt#:~:text=unpick%20the%20stitches%20again%20by%20torch%20light.",
+        "locator": "Odyssey XIX, Penelope recounts weaving Laertes’s pall; digital edition, line 8500"
+      }
+    ]
+  },
+  {
+    "id": "my-08-08",
+    "title": "Hope stays beneath the rim of Pandora’s jar",
+    "by": "Early Greek poets, translated by Hugh G. Evelyn-White",
+    "period": "Archaic Greek poetry; Evelyn-White translation",
+    "aliases": [
+      "pithos",
+      "Pandora’s jar"
+    ],
+    "concepts": [
+      "containment",
+      "hope"
+    ],
+    "fit": "The lid is lifted and troubles spread among human beings. Hope remains inside when the lid closes again. The object’s boundary leaves unresolved whether hope is preserved for people or withheld from them.",
+    "bridge": "Keep an ambiguous ending open long enough to consider what supports each reading.",
+    "limit": "Hesiod describes a large jar. The familiar box belongs to a later history of translation and reception.",
+    "takeaway": "What difference does it make whether the jar is shelter or confinement for hope?",
+    "sources": [
+      {
+        "title": "Hesiod, the Homeric Hymns, and Homerica",
+        "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt#:~:text=and%20her%20thought%20caused%20sorrow%20and%20mischief",
+        "locator": "Hesiod, Works and Days 90–105, the lid and what remains inside; digital edition, line 1613"
+      }
+    ]
+  },
+  {
+    "id": "my-08-09",
+    "title": "The golden bough cannot be taken by mere strength",
+    "by": "Virgil, translated by John Dryden",
+    "period": "1st century BCE; Dryden translation",
+    "aliases": [
+      "Proserpina’s bough"
+    ],
+    "concepts": [
+      "permission",
+      "descent"
+    ],
+    "fit": "The Sibyl tells Aeneas he must present a golden bough to the underworld queen. The branch will yield if his passage is allowed, and another grows where it is taken. Finding it is also a question of permission.",
+    "bridge": "Ask whether possession alone tells you anything about the right to enter a place.",
+    "limit": "Within Virgil’s story the bough admits this visitor under particular conditions. It is not a general charm.",
+    "takeaway": "Why does the Sibyl explicitly discount the traveler’s strength?",
+    "sources": [
+      {
+        "title": "The Aeneid",
+        "url": "https://www.gutenberg.org/cache/epub/228/pg228.txt#:~:text=One%20bough%20it%20bears%3B%20but%20wondrous%20to",
+        "locator": "Aeneid VI, the Sibyl describes the gift owed to Proserpina; digital edition, line 5838"
+      }
+    ]
+  },
+  {
+    "id": "my-08-10",
+    "title": "The Sampo makes provision for three different uses",
+    "by": "Elias Lönnrot, translated by W. F. Kirby",
+    "period": "19th-century Finnish compilation; Kirby translation",
+    "aliases": [
+      "Sampo",
+      "pictured cover"
+    ],
+    "concepts": [
+      "abundance",
+      "distribution"
+    ],
+    "fit": "Ilmarinen’s finished Sampo grinds meal, salt and wealth. The poem also sorts its production into immediate food, exchange and storage. Pohjola’s mistress then secures the object behind locks.",
+    "bridge": "When imagining plenty, ask who decides what is consumed, what is traded and what is kept.",
+    "limit": "The exact shape of the Sampo varies in interpretation. This passage emphasizes its milling and the turning cover.",
+    "takeaway": "What question about access arises as soon as the mill begins working?",
+    "sources": [
+      {
+        "title": "Kalevala, The Land of the Heroes, Volume One",
+        "url": "https://www.gutenberg.org/cache/epub/25953/pg25953.txt#:~:text=Now%20was%20grinding%20the%20new%20Sampo%2C",
+        "locator": "Kalevala, runo X.409–430, Ilmarinen finishes the Sampo; digital edition, line 5053"
+      }
+    ]
+  },
+  {
+    "id": "my-08-11",
+    "title": "Thoth’s book waits inside a succession of boxes",
+    "by": "Egyptian scribal tradition, translated by W. M. Flinders Petrie",
+    "period": "New Kingdom narratives; Petrie translation",
+    "aliases": [
+      "Book of Thoth",
+      "Setna"
+    ],
+    "concepts": [
+      "forbidden knowledge",
+      "ownership"
+    ],
+    "fit": "A priest describes a book attributed to Thoth, concealed inside boxes of increasingly precious materials. Knowing its location does not settle whether a mortal may take it. The elaborate container makes that distinction hard to overlook.",
+    "bridge": "Separate a person’s ability to reach information from the claim that they are entitled to possess it.",
+    "limit": "This is the book in the Egyptian Setna narrative. Later works using the same title need independent attribution.",
+    "takeaway": "What do the successive boxes tell the listener before anyone opens them?",
+    "sources": [
+      {
+        "title": "Egyptian Tales, Translated from the Papyri: Second series, XVIIIth to XIXth dynasty",
+        "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt#:~:text=sycamore%20box%3B%20in%20the%20sycamore%20box%20is",
+        "locator": "Setna and the Magic Book, the priest describes the hiding place; digital edition, line 1347"
+      }
+    ]
+  },
+  {
+    "id": "my-08-12",
+    "title": "A carnelian buckle names Isis as protector",
+    "by": "Egyptian funerary tradition, translated by P. Le Page Renouf",
+    "period": "Ancient Egypt; Renouf and Naville edition",
+    "aliases": [
+      "tyet",
+      "Isis knot"
+    ],
+    "concepts": [
+      "amulet",
+      "funerary protection"
+    ],
+    "fit": "The text accompanying a red stone buckle invokes Isis and describes protection for the deceased. The material object and the words give a bodily location to the relationship with the goddess.",
+    "bridge": "Read an object’s inscription or associated words before assigning a meaning on color alone.",
+    "limit": "The passage expresses a funerary hope through an amulet. It makes no verifiable claim of physical protection for a wearer.",
+    "takeaway": "What does the invocation add that the shape and stone cannot say by themselves?",
+    "sources": [
+      {
+        "title": "The Egyptian Book of the dead",
+        "url": "https://www.gutenberg.org/cache/epub/69566/pg69566.txt#:~:text=The%20blood%20of%20Isis%2C%20the%20virtue%20of",
+        "locator": "Book of the Dead, chapter CLVI, the buckle associated with Isis; digital edition, line 17760"
+      }
+    ]
+  },
+  {
+    "id": "my-08-13",
+    "title": "A funerary headrest becomes a horizon",
+    "by": "Egyptian funerary tradition, translated by P. Le Page Renouf",
+    "period": "Ancient Egypt; Renouf and Naville edition",
+    "aliases": [
+      "Egyptian funerary pillow"
+    ],
+    "concepts": [
+      "awakening",
+      "bodily continuity"
+    ],
+    "fit": "The chapter addresses the deceased as one awakening with the head above the horizon. The accompanying headrest links an everyday support with images of restored bodily integrity and dawn.",
+    "bridge": "Look for the small ordinary action that lets an unfamiliar symbolic object become intelligible.",
+    "limit": "The editor notes that this chapter’s textual witnesses are limited. Its lines should be read with that uncertainty in mind.",
+    "takeaway": "Which part of waking in the morning makes the horizon image work?",
+    "sources": [
+      {
+        "title": "The Egyptian Book of the dead",
+        "url": "https://www.gutenberg.org/cache/epub/69566/pg69566.txt#:~:text=Awake%21%20thy%20sufferings%20are%20allayed%2C%20_N._%20Thou",
+        "locator": "Book of the Dead, chapter CLXVI, Chapter of the Pillow; digital edition, line 18453"
+      }
+    ]
+  },
+  {
+    "id": "my-08-14",
+    "title": "Selu’s basket feeds a household that mistrusts her",
+    "by": "Cherokee storytellers, recorded by James Mooney",
+    "period": "Late 19th-century field collection",
+    "aliases": [
+      "Selu’s corn basket"
+    ],
+    "concepts": [
+      "nourishment",
+      "misinterpretation"
+    ],
+    "fit": "Selu goes alone to the storehouse with her basket. When the boys secretly witness its filling with corn and beans, they interpret the source of their food as a threat. The basket makes provision visible without making it understood.",
+    "bridge": "Ask what a partial view of another person’s work leaves out about its intention.",
+    "limit": "This Cherokee narrative reaches readers through Mooney’s field collection. The boys’ frightened conclusion belongs to them.",
+    "takeaway": "What do the observers know less well after spying than they think they do?",
+    "sources": [
+      {
+        "title": "Myths of the Cherokee",
+        "url": "https://www.gutenberg.org/cache/epub/45634/pg45634.txt#:~:text=room%20with%20the%20basket%20in%20front%20of",
+        "locator": "Mooney, narrative 3, Kanaʹti and Selu, the boys watch at the storehouse; digital edition, line 11717"
+      }
+    ]
+  },
+  {
+    "id": "my-08-15",
+    "title": "A court must distinguish among dragon pearls",
+    "by": "Chinese tales collected by Richard Wilhelm, translated by Frederick H. Martens",
+    "period": "Early 20th-century collection",
+    "aliases": [
+      "wishing-pearl",
+      "dragon pearl"
+    ],
+    "concepts": [
+      "treasure",
+      "classification"
+    ],
+    "fit": "Visitors return from the dragon realm with pearls of different sizes. A wise man distinguishes their kinds, and the court tests part of his account using animals associated with the pearls. Their appearance alone cannot settle their identities.",
+    "bridge": "Ask which distinctions a specialist can justify and which the audience must still take on trust.",
+    "limit": "These categories belong to a Chinese wonder tale. They are not a system for grading real pearls.",
+    "takeaway": "Which claim does the emperor choose to put to a test?",
+    "sources": [
+      {
+        "title": "The Chinese Fairy Book",
+        "url": "https://www.gutenberg.org/cache/epub/29939/pg29939.txt#:~:text=%22Of%20the%20three%20great%20pearls%20one%20is",
+        "locator": "Wilhelm, The Dragon-Princess, classification of the returned pearls; digital edition, line 4724"
+      }
+    ]
+  },
+  {
+    "id": "my-08-16",
+    "title": "A small mirror stands for the fifteenth night",
+    "by": "Chinese tales collected by Richard Wilhelm, translated by Frederick H. Martens",
+    "period": "Early 20th-century collection",
+    "aliases": [
+      "Rose-Red’s mirror"
+    ],
+    "concepts": [
+      "coded meeting",
+      "interpretation"
+    ],
+    "fit": "Rose-Red points to her mirror after making a sequence of hand gestures. Molo reads its roundness as the full moon and places the meeting on the fifteenth. A portable object conveys a meaning its owner cannot safely say aloud.",
+    "bridge": "A sign becomes intelligible through a relationship between shape, timing and context.",
+    "limit": "The meaning is worked out by a character in this specific tale. Round mirrors do not universally signify an appointment.",
+    "takeaway": "Which missing piece does Molo supply when he interprets the mirror?",
+    "sources": [
+      {
+        "title": "The Chinese Fairy Book",
+        "url": "https://www.gutenberg.org/cache/epub/29939/pg29939.txt#:~:text=is%20fifteen.%20When%20she%20pointed%20at%20the",
+        "locator": "Wilhelm, How Molo Stole the Lovely Rose-Red, the mirror gesture; digital edition, line 7630"
+      }
+    ]
+  },
+  {
+    "id": "my-08-17",
+    "title": "A speaking lute almost gives its bearer away",
+    "by": "Japanese court compilation, translated by Basil Hall Chamberlain",
+    "period": "8th-century compilation; Chamberlain translation",
+    "aliases": [
+      "heavenly sounding lute"
+    ],
+    "concepts": [
+      "divine instrument",
+      "escape"
+    ],
+    "fit": "The Great-Name-Possessor flees with his wife and several of her father’s possessions. His heavenly lute brushes a tree, and the earth resounds. The instrument’s defining virtue becomes a liability during a quiet departure.",
+    "bridge": "A celebrated feature can work against its bearer when the circumstances change.",
+    "limit": "Chamberlain’s speaking lute is a translated divine instrument. The tale does not give a recoverable modern specification for it.",
+    "takeaway": "Why is this one possession able to disrupt the entire escape?",
+    "sources": [
+      {
+        "title": "Kojiki, Book I",
+        "url": "https://en.wikisource.org/wiki/The_Sacred_Books_and_Early_Literature_of_the_East/Volume_13/Book_1#:~:text=%E2%80%8Bhusband%20berries%20of%20the%20muku%20tree%20and",
+        "locator": "Kojiki, Book I, The Nether-Distant-Land, the escape with the heavenly speaking lute"
+      }
+    ]
+  },
+  {
+    "id": "my-08-18",
+    "title": "A comb comes ashore after Oto-tachibana is gone",
+    "by": "Japanese court compilation, translated by Basil Hall Chamberlain",
+    "period": "8th-century compilation; Chamberlain translation",
+    "aliases": [
+      "Ototachibana-hime’s comb"
+    ],
+    "concepts": [
+      "memorial",
+      "sea crossing"
+    ],
+    "fit": "After Oto-tachibana is lost during a dangerous crossing, her comb washes onto the beach seven days later. It is taken to a mausoleum. A personal possession allows the community to mark an otherwise unlocatable loss.",
+    "bridge": "An object returned by chance can offer a focus for mourning without standing in for everything that was lost.",
+    "limit": "The account frames her loss through royal duty. It offers no expectation that others should endanger themselves for someone else’s mission.",
+    "takeaway": "Why does the narrator continue the account for seven days beyond the crossing?",
+    "sources": [
+      {
+        "title": "Kojiki, Book I",
+        "url": "https://en.wikisource.org/wiki/The_Sacred_Books_and_Early_Literature_of_the_East/Volume_13/Book_1#:~:text=So%20seven%20days%20afterward%20the%20Empress%27s%20august",
+        "locator": "Kojiki, Yamato-take crosses the sea of Hashiri-midzu, Oto-tachibana’s comb"
+      }
+    ]
+  },
+  {
+    "id": "my-08-19",
+    "title": "The Dragon King gives the prince tokens of the tides",
+    "by": "William Elliot Griffis, retelling Japanese stories",
+    "period": "19th-century collection",
+    "aliases": [
+      "tide jewels"
+    ],
+    "concepts": [
+      "sea sovereignty",
+      "paired objects"
+    ],
+    "fit": "The two jewels are presented together in a shell from the sea. The Dragon King names them as a token for the prince Ojin, joining the ebb and flood to a claim about rule over sea and land.",
+    "bridge": "Consider why a pair of complementary powers might signify authority more fully than a single display of force.",
+    "limit": "Griffis retells a legendary account that supports royal claims. The gift is meaningful within that political narrative.",
+    "takeaway": "What does the king’s speech add beyond the visual splendor of the jewels?",
+    "sources": [
+      {
+        "title": "Japanese Fairy World",
+        "url": "https://www.gutenberg.org/cache/epub/29337/pg29337.txt#:~:text=let%20these%20Tide-Jewels%20be%20the%20token.%22",
+        "locator": "Griffis, The Jewels of the Ebbing and the Flowing Tide, the Dragon King’s gift; digital edition, line 4324"
+      }
+    ]
+  },
+  {
+    "id": "my-08-20",
+    "title": "A kettle that refuses the kitchen becomes a performer",
+    "by": "William Elliot Griffis, retelling Japanese stories",
+    "period": "19th-century collection",
+    "aliases": [
+      "Bunbuku Chagama",
+      "lucky tea kettle"
+    ],
+    "concepts": [
+      "transformation",
+      "performance"
+    ],
+    "fit": "The kettle’s badger features first cause alarm in a temple. Before a paying audience, the same changes become an accomplished performance. The artifact remains extraordinary while the people around it alter their expectations.",
+    "bridge": "Ask what changes when a being can display an ability on a stage instead of being treated as defective equipment.",
+    "limit": "This account uses the English word badger. Its shape-changing belongs to Japanese storytelling and the translator’s choice of terms.",
+    "takeaway": "How does the stage change the meaning of a kettle suddenly growing legs?",
+    "sources": [
+      {
+        "title": "Japanese Fairy World",
+        "url": "https://www.gutenberg.org/cache/epub/29337/pg29337.txt#:~:text=wonderful%20tea-kettle%20on%20the%20stage.%20Then%20at",
+        "locator": "Griffis, The Wonderful Tea-Kettle, the public performance; digital edition, line 1120"
+      }
+    ]
+  },
+  {
+    "id": "my-08-21",
+    "title": "The smallest request in the hall cannot be filled",
+    "by": "Welsh narrative tradition, translated by Lady Charlotte Guest",
+    "period": "Welsh tales in Guest’s 19th-century edition",
+    "aliases": [
+      "Rhiannon’s bag"
+    ],
+    "concepts": [
+      "hospitality",
+      "reversal"
+    ],
+    "fit": "At the feast Pwyll asks only that a small bag be filled with food. The attendants pour provisions into it without bringing it nearer completion, and the confident host finds himself bound by a promise whose size he misjudged.",
+    "bridge": "Examine the conditions of a request before treating its visible scale as the measure of its cost.",
+    "limit": "Rhiannon’s plan uses a magical bag within a contest over marriage and obligations. Its outcome is not an ordinary rule of hospitality.",
+    "takeaway": "At which moment does Gwawl realize the request was never as small as it sounded?",
+    "sources": [
+      {
+        "title": "The Mabinogion",
+        "url": "https://www.gutenberg.org/cache/epub/5160/pg5160.txt#:~:text=but%20for%20all%20that%20they%20put%20into",
+        "locator": "Pwyll, Prince of Dyved, the feast at which Pwyll requests a bag of food; digital edition, line 6212"
+      }
+    ]
+  },
+  {
+    "id": "my-08-22",
+    "title": "Māui’s fishhook remains in the shape of a coast",
+    "by": "W. D. Westervelt, collecting Polynesian Māui narratives",
+    "period": "Early 20th-century collection",
+    "aliases": [
+      "Te Matau-a-Māui",
+      "Māui’s hook"
+    ],
+    "concepts": [
+      "fishing up land",
+      "place memory"
+    ],
+    "fit": "Westervelt records a curved rock ledge at the southern end of Hawke’s Bay associated with the hook that drew the island from the sea. Seen from the coast, the legendary tool seems to remain caught in its catch.",
+    "bridge": "Look at the contour a place-name asks you to recognize before separating the name from its surroundings.",
+    "limit": "The author records distinct Māori and Hawaiian associations in neighboring paragraphs. This particular ledge belongs to the Māori account.",
+    "takeaway": "How does the shape of the coast help carry the story forward?",
+    "sources": [
+      {
+        "title": "Legends of Ma-ui—a demi god of Polynesia, and of his mother Hina",
+        "url": "https://www.gutenberg.org/cache/epub/32601/pg32601.txt#:~:text=Maoris%20%22Maui%27s%20fish-hook%2C%22%20as%20if%20the%20magic",
+        "locator": "Westervelt, Māui the Fisherman, the Hawke’s Bay rock ledge; digital edition, line 938"
+      }
+    ]
+  },
+  {
+    "id": "my-08-23",
+    "title": "The name on a ring lets Sita trust a messenger",
+    "by": "Vālmīki epic tradition, translated by Ralph T. H. Griffith",
+    "period": "Ancient Sanskrit epic; Griffith translation",
+    "aliases": [
+      "Rama’s signet",
+      "Rāma’s ring"
+    ],
+    "concepts": [
+      "recognition",
+      "messenger"
+    ],
+    "fit": "Hanuman places Rama’s familiar ring in Sita’s hands. Its engraved name and the memory of the hand that wore it let her greet the messenger differently. Trust begins in a recognizable personal possession.",
+    "bridge": "Distinguish the evidence that verifies a messenger from the feeling that makes the message bearable.",
+    "limit": "Sita recognizes an object with a shared personal history. The story does not suggest that any inscribed name proves identity.",
+    "takeaway": "How does the ring change what Sita is willing to say?",
+    "sources": [
+      {
+        "title": "The Rámáyan of Válmíki, translated into English verse",
+        "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt#:~:text=The%20golden%20ring%20he%20wont%20to%20wear%3A",
+        "locator": "Rāmāyaṇa, Sundara Kāṇḍa XXXVI, Hanuman gives Sita Rama’s ring; digital edition, line 47567"
+      }
+    ]
+  },
+  {
+    "id": "my-08-24",
+    "title": "Sandals stand in for an absent ruler",
+    "by": "Vālmīki epic tradition, translated by Ralph T. H. Griffith",
+    "period": "Ancient Sanskrit epic; Griffith translation",
+    "aliases": [
+      "Rama’s pādukās",
+      "Bharata"
+    ],
+    "concepts": [
+      "regency",
+      "delegated authority"
+    ],
+    "fit": "Rama refuses to return from exile. Bharata asks him to step into a pair of sandals, then carries them away as a sign of whose authority he serves. The solution distinguishes governing in another’s place from claiming the position.",
+    "bridge": "Ask which visible commitments can keep temporary authority answerable to the person or purpose it represents.",
+    "limit": "The sandals operate within a royal family’s dispute over a vow. Their significance comes from the brothers’ agreement.",
+    "takeaway": "What is Bharata trying to prevent the people from misunderstanding?",
+    "sources": [
+      {
+        "title": "The Rámáyan of Válmíki, translated into English verse",
+        "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt#:~:text=These%20sandals%20on%20thy%20blessed%20feet%3A",
+        "locator": "Rāmāyaṇa, Ayodhyā Kāṇḍa CXII, Bharata asks for the sandals; digital edition, line 25743"
+      }
+    ]
+  },
+  {
+    "id": "my-08-25",
+    "title": "A king follows his own wheel of sovereignty",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "cakkaratana",
+      "wheel-treasure"
+    ],
+    "concepts": [
+      "kingship",
+      "ethical rule"
+    ],
+    "fit": "When the heavenly wheel appears, Mahāsudassana follows it through the regions. Kings who receive him hear instructions about conduct. The emblem leads the monarch, reversing the image of a ruler setting every direction himself.",
+    "bridge": "Ask what standard stands ahead of a leader and can guide the exercise of power.",
+    "limit": "The wheel belongs to the early Buddhist image of a wheel-turning monarch. Its appearance is not historical evidence of a particular conquest.",
+    "takeaway": "Why does the king follow the wheel instead of carrying it as an ornament?",
+    "sources": [
+      {
+        "title": "DN17, SuttaCentral",
+        "url": "https://suttacentral.net/dn17/en/sujato#1.8.3",
+        "locator": "Mahāsudassana Sutta, DN 17, the wheel-treasure travels east"
+      }
+    ]
+  },
+  {
+    "id": "my-08-26",
+    "title": "Aaron’s staff bears blossoms and almonds",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Aaron’s rod"
+    ],
+    "concepts": [
+      "designation",
+      "remembrance"
+    ],
+    "fit": "The leaders place labeled staffs together. Aaron’s yields buds, blossom and almonds, and is afterward kept as a sign. A perishable growth becomes the feature by which an enduring dispute is remembered.",
+    "bridge": "Ask how a community records a decision once the event that settled it is over.",
+    "limit": "Numbers interprets this sign in a specific dispute about priestly authority. Its outcome provides no test for present-day leadership.",
+    "takeaway": "Why preserve the staff after everyone has had a chance to see it?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=Levi%20was%20budded%2C%20and%20brought%20forth%20buds%2C",
+        "locator": "Numbers 17:1–10, the staffs before the testimony; digital edition, line 13795"
+      }
+    ]
+  },
+  {
+    "id": "my-08-27",
+    "title": "The Golden Fleece and a troubling second prize",
+    "by": "Ovid, translated by Henry T. Riley",
+    "period": "Early 1st century CE; Riley translation",
+    "aliases": [
+      "Golden Fleece",
+      "Jason and Medea"
+    ],
+    "concepts": [
+      "quest object",
+      "agency"
+    ],
+    "fit": "Jason reaches the fleece after Medea’s help. In the moment of his return, Ovid’s narrator describes the person whose aid made it possible in the same language as the prize he carries home. The comparison unsettles the image of solitary victory.",
+    "bridge": "Listen for a small choice of words that turns an apparent success into a question about who receives credit.",
+    "limit": "This entry follows Ovid’s narrative voice. Medea’s agency cannot be measured simply by how the returning hero presents his gains.",
+    "takeaway": "What does placing the helper alongside the fleece invite the reader to question?",
+    "sources": [
+      {
+        "title": "The Metamorphoses of Ovid, Books I-VII",
+        "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt#:~:text=were%20strangers%20to%20it%2C%20and%20the%20hero%2C",
+        "locator": "Ovid, Metamorphoses VII, Jason takes the Golden Fleece and departs with Medea; digital edition, line 10823"
+      }
+    ]
+  },
+  {
+    "id": "my-08-28",
+    "title": "Joseph’s coat is genuine but the conclusion is false",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Joseph’s robe"
+    ],
+    "concepts": [
+      "deception",
+      "recognition"
+    ],
+    "fit": "The brothers send Jacob a garment he can accurately identify. He supplies the false conclusion about Joseph’s fate himself. The story makes the difference between recognizing an object and reconstructing an event unusually sharp.",
+    "bridge": "Separate what an artifact establishes from what a person infers about how it came to be there.",
+    "limit": "Translations differ on the kind of coat. Its recognizable connection to Joseph is the point needed here.",
+    "takeaway": "Which claim do the brothers avoid stating aloud?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=they%20sent%20the%20coat%20of%20many%20colours%2C",
+        "locator": "Genesis 37:29–35, the coat shown to Jacob; digital edition, line 3531"
+      }
+    ]
+  },
+  {
+    "id": "my-08-29",
+    "title": "Two objects fall out of Gilgameš’s reach",
+    "by": "Sumerian poetry, translated by the Electronic Text Corpus of Sumerian Literature",
+    "period": "Ancient Mesopotamia; ETCSL composite translation",
+    "aliases": [
+      "ellag and ekidma"
+    ],
+    "concepts": [
+      "play",
+      "loss"
+    ],
+    "fit": "Gilgameš makes two objects from a tree’s roots and branches and plays in the public square. After complaints they fall into the underworld. The loss of things others experienced differently sets Enkidu’s descent in motion.",
+    "bridge": "Look for the people outside the game who bear the cost of someone else’s pleasure.",
+    "limit": "The text is fragmentary and the objects’ identification is disputed. The Oxford translation retains their Sumerian names.",
+    "takeaway": "Whose experience interrupts the account of the king’s enjoyment?",
+    "sources": [
+      {
+        "title": "Gilgameš, Enkidu and the nether world",
+        "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm#:~:text=from%20its%20branches%2C%20he%20manufactured%20his%20ekidma",
+        "locator": "Gilgameš, Enkidu and the nether world, ETCSL 1.8.1.4, objects made from the tree"
+      }
+    ]
+  },
+  {
+    "id": "my-08-30",
+    "title": "The covered Grail feeds a court that cannot see it clearly",
+    "by": "Thomas Malory",
+    "period": "15th-century English Arthurian prose",
+    "aliases": [
+      "Sangreal",
+      "Holy Grail"
+    ],
+    "concepts": [
+      "provision",
+      "quest"
+    ],
+    "fit": "At Arthur’s feast the Grail enters covered, and those present find the food they desire. Its departure prompts Gawain to seek a fuller sight of it. Shared provision generates a quest through what the cover withholds.",
+    "bridge": "Ask what it means to benefit from something before understanding its nature or seeing it plainly.",
+    "limit": "Malory’s Christian Arthurian account is one development of the Grail tradition. Earlier romances describe its form and significance differently.",
+    "takeaway": "Why does the abundance at the feast leave Gawain wanting more?",
+    "sources": [
+      {
+        "title": "Le Morte d'Arthur: Volume 2",
+        "url": "https://www.gutenberg.org/cache/epub/1252/pg1252.txt#:~:text=dumb.%20Then%20there%20entered%20into%20the%20hall",
+        "locator": "Malory, the Pentecost feast at which the Holy Grail enters Arthur’s hall; digital edition, line 8443"
+      }
+    ]
+  }
+]

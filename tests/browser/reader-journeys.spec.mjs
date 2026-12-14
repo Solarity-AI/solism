@@ -5,7 +5,9 @@ test.describe('the script-free Codex', () => {
 
   test('a reader can follow all eight chapters from home and continue to the Brotherhood', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'Codex', exact: true }).click();
+    const primary = page.getByRole('navigation', { name: 'Primary navigation' });
+    await primary.locator('summary').filter({ hasText: 'Teachings' }).click();
+    await primary.getByRole('link', { name: 'Codex', exact: true }).click();
     const contents = page.getByRole('main').getByRole('list').getByRole('link');
     const addresses = await contents.evaluateAll(links => links.map(link => link.href));
     expect(addresses).toHaveLength(8);
@@ -34,12 +36,13 @@ test.describe('the script-free Codex', () => {
 });
 
 test('each meditation selection produces a shareable address that restores the ready practice', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 3, 15, 7));
   await page.goto('/');
-  await page.getByRole('link', { name: 'Begin 5 minutes' }).click();
+  await page.getByRole('link', { name: 'Begin a Ritual' }).click();
   const selector = page.getByRole('combobox', { name: 'Choose a meditation' });
   await expect(selector).toHaveValue('plan');
   for (const [id, name] of [
-    ['plan', 'Plan'], ['see-clearly', 'See clearly'], ['master-yourself', 'Master yourself'],
+    ['plan', 'Plan'], ['see-clearly', 'See Clearly'], ['master-yourself', 'Learn from Everything'],
     ['act', 'Act'], ['review', 'Review'],
   ]) {
     await selector.selectOption(id);

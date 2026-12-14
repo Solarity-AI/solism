@@ -1,0 +1,786 @@
+[
+  {
+    "id": "mo-03-01",
+    "title": "Early Pythagorean communities",
+    "by": "Greek Pythagorean tradition",
+    "period": "Evidence from the 4th century BCE",
+    "aliases": [
+      "Pythagoreans",
+      "Theano"
+    ],
+    "fit": "Ancient testimony gives women a conspicuous role in these philosophical communities. Accounts disagree over whether Theano belonged to Pythagoras’s family or studied with him.",
+    "bridge": "Theano’s prominence gives a Solist reader a reason to question the Brotherhood’s restriction of membership to men.",
+    "limit": "Even evidence of a woman’s participation leaves her actual influence and standing hard to reconstruct.",
+    "takeaway": "Does your group’s history identify women by their contributions or mostly by their relatives?",
+    "concepts": [
+      "membership",
+      "lineage",
+      "gender"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Pythagoreanism",
+        "url": "https://plato.stanford.edu/entries/pythagoreanism/",
+        "locator": "Introduction and §3.3, Pythagorean Women"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-02",
+    "title": "The Academy under Speusippus",
+    "by": "Athenian Platonism",
+    "period": "348/347 BCE and the following eight years",
+    "aliases": [
+      "Old Academy",
+      "Plato’s Academy"
+    ],
+    "fit": "Speusippus, the son of Plato’s sister Potone, took charge of the Academy after Plato died and led it for eight years.",
+    "bridge": "Solist earned authority poses a sharp question when a founder’s relative succeeds him. What could an equally able outsider have done to contend?",
+    "limit": "Kinship alone establishes neither favoritism nor the successor’s competence.",
+    "takeaway": "What evidence would let you judge this appointment without relying on the family name?",
+    "concepts": [
+      "succession",
+      "kinship",
+      "merit"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Speusippus",
+        "url": "https://plato.stanford.edu/entries/speusippus/",
+        "locator": "Opening biography, citing Diogenes Laertius 4.1"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-03",
+    "title": "Theophrastus and the Lyceum",
+    "by": "Athenian Peripatetic school",
+    "period": "Late 4th and early 3rd centuries BCE",
+    "aliases": [
+      "Peripatos",
+      "Peripatetics"
+    ],
+    "fit": "After Aristotle left Athens amid anti-Macedonian feeling, his colleague Theophrastus took over. The school developed a more formal structure during his long tenure.",
+    "bridge": "For Solist self-preservation, a group’s ability to survive its founder’s sudden departure is a practical achievement.",
+    "limit": "Decades of stable direction also leave fewer openings for an emerging rival.",
+    "takeaway": "What daily task can only your founder perform today?",
+    "concepts": [
+      "succession",
+      "continuity",
+      "organization"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Theophrastus",
+        "url": "https://plato.stanford.edu/entries/theophrastus/",
+        "locator": "§1, Life and Works, Aristotle’s departure and succession"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-04",
+    "title": "The Garden of Epicurus",
+    "by": "Athenian Epicureans",
+    "period": "Late 4th and early 3rd centuries BCE",
+    "aliases": [
+      "Kepos",
+      "Epicurean Garden"
+    ],
+    "fit": "Epicurus bought the property that gave the school its name. His will named a successor and provided for the children of friends.",
+    "bridge": "Solist loyalty takes a durable form when people plan for dependents who will outlive them.",
+    "limit": "A founder’s chosen successor can inherit responsibility without facing a fresh contest.",
+    "takeaway": "Which commitments to people would be lost if your organization inherited only the building?",
+    "concepts": [
+      "friendship",
+      "security",
+      "inheritance"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Epicurus",
+        "url": "https://plato.stanford.edu/entries/epicurus/",
+        "locator": "§2, Life, purchase of the Garden and terms of Epicurus’s will"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-05",
+    "title": "Zeno’s Stoa",
+    "by": "Athenian Stoicism",
+    "period": "Founded around 300 BCE",
+    "aliases": [
+      "Stoic school",
+      "Early Stoa"
+    ],
+    "fit": "Zeno, Cleanthes and Chrysippus headed the early Stoic school in succession. No complete work by any of these prolific teachers survives.",
+    "bridge": "The Solist path from knowledge to power depends on preserving arguments well enough for later students to test them.",
+    "limit": "A school can remain influential even when the founders’ full arguments are beyond recovery.",
+    "takeaway": "Which teaching do you know solely from an opponent’s summary?",
+    "concepts": [
+      "inquiry",
+      "loss",
+      "sources"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Stoicism",
+        "url": "https://plato.stanford.edu/entries/stoicism/",
+        "locator": "§§1.1 and 1.3, history and sources of the early Stoa"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-06",
+    "title": "Epictetus’s school at Nicopolis",
+    "by": "Roman Stoic tradition",
+    "period": "Late 1st to early 2nd century CE",
+    "aliases": [
+      "Nicopolis in Epirus",
+      "Discourses"
+    ],
+    "fit": "After Domitian excluded philosophers from Italy, Epictetus established a school at Nicopolis. The Discourses reflect his teaching there in later life.",
+    "bridge": "Solist freedom includes finding another place to exercise a capability when authorities close an existing route.",
+    "limit": "The ability to rebuild a school after expulsion leaves the original loss of freedom intact.",
+    "takeaway": "Which part of your work could travel with you if you lost access to your usual meeting place?",
+    "concepts": [
+      "exile",
+      "adaptation",
+      "teaching"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Epictetus",
+        "url": "https://plato.stanford.edu/entries/epictetus/",
+        "locator": "§1, Life and Works, expulsion from Italy and later teaching"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-07",
+    "title": "The Roman circle of Plotinus",
+    "by": "Roman Platonism",
+    "period": "244–270 CE",
+    "aliases": [
+      "Plotinian school",
+      "Auditors of Plotinus"
+    ],
+    "fit": "Plotinus taught publicly in Rome. The treatises he began writing after about a decade chiefly reminded participants of their classroom discussions.",
+    "bridge": "Solist clarity benefits from preserving how a group reached a judgment, including the questions that provoked it.",
+    "limit": "Notes that work perfectly for insiders can bewilder a newcomer who never heard the original exchange.",
+    "takeaway": "Could a new student reconstruct the question your meeting notes answer?",
+    "concepts": [
+      "discussion",
+      "writing",
+      "transmission"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Plotinus",
+        "url": "https://plato.stanford.edu/entries/plotinus/",
+        "locator": "§1, Life and Writings, discussion of Porphyry’s Life 13.15–17"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-08",
+    "title": "The Athenian school of Proclus",
+    "by": "Late antique Neoplatonism",
+    "period": "437–485 CE",
+    "aliases": [
+      "Proclus the Successor",
+      "School of Syrianus"
+    ],
+    "fit": "Marinus portrays Proclus combining lectures, reading seminars, writing and discussions with prayers to the sun at sunrise, noon and sunset.",
+    "bridge": "A recurring moment of reflection can anchor the Solist cycle of gathering information, deciding and acting during a crowded day.",
+    "limit": "Proclus’s prayers belong to a religious discipline. Their timing alone tells us little about their effect on his judgment.",
+    "takeaway": "Which transition in your day deserves a deliberate pause before the next decision?",
+    "concepts": [
+      "ritual",
+      "study",
+      "discipline"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Proclus",
+        "url": "https://plato.stanford.edu/entries/proclus/",
+        "locator": "§1.1, Marinus’s account of Proclus’s daily schedule"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-09",
+    "title": "Horapollon’s Alexandrian school",
+    "by": "Ammonius and his students",
+    "period": "Late 5th to early 6th century CE",
+    "aliases": [
+      "School of Horapollon",
+      "Ammonius of Alexandria"
+    ],
+    "fit": "Ammonius lectured on Plato in Alexandria. Christian students attended classes taught by both Christians and adherents of traditional Greek religion.",
+    "bridge": "Solist students seeking a superior explanation can learn from a teacher outside their own commitments.",
+    "limit": "Sharing a classroom leaves open who could object to a teacher without social cost.",
+    "takeaway": "How could you make a disagreement with the host safe to voice?",
+    "concepts": [
+      "teaching",
+      "pluralism",
+      "dialogue"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Ammonius",
+        "url": "https://plato.stanford.edu/entries/ammonius/",
+        "locator": "§1.1, Life, Horapollon’s school and the classroom reports"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-10",
+    "title": "The Mohist fellowships",
+    "by": "Followers of Mo Di in Warring States China",
+    "period": "4th–3rd centuries BCE",
+    "aliases": [
+      "Mozi",
+      "Juzi",
+      "Mohism"
+    ],
+    "fit": "Several Mohist groups emerged under separate grand masters. Early accounts describe disputes among them over what their shared teaching required.",
+    "bridge": "Solist leadership by demonstrated ability needs a way to settle disagreements about the standards themselves.",
+    "limit": "Each group can recognize its own best leader while rejecting another group’s criteria.",
+    "takeaway": "Which disputed rule could rival chapters test against the same example?",
+    "concepts": [
+      "disagreement",
+      "leadership",
+      "standards"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Mohism",
+        "url": "https://plato.stanford.edu/entries/mohism/",
+        "locator": "§1, Mozi and the Mohists, evidence from Hanfeizi 50 and Zhuangzi 33"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-11",
+    "title": "Brethren of Purity",
+    "by": "Medieval Arabic philosophical tradition",
+    "period": "Likely compiled across the 9th and 10th centuries CE",
+    "aliases": [
+      "Ikhwān al-Safā’",
+      "Ikhwan al-Safa"
+    ],
+    "fit": "The authors of the Epistles present themselves as sages writing for beginners. Scholars see signs of collective compilation and later rearrangement across decades.",
+    "bridge": "A Solist teacher who gives novices a route into many disciplines helps them become less dependent on any single authority.",
+    "limit": "Collective authorship makes it hard to tell who should answer for a disputed claim or revision.",
+    "takeaway": "What should an unsigned lesson preserve about its evidence and editing history?",
+    "concepts": [
+      "brotherhood",
+      "authorship",
+      "knowledge"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Ikhwān al-Safā’",
+        "url": "https://plato.stanford.edu/entries/ikhwan-al-safa/",
+        "locator": "§§1–2, Authorship and Naming and dating"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-12",
+    "title": "Nalanda Mahavihara",
+    "by": "Buddhist monastic scholarship in Bihar",
+    "period": "Major scholastic establishment from the 5th to 13th centuries CE",
+    "aliases": [
+      "Nālandā",
+      "Nalanda University"
+    ],
+    "fit": "Nalanda’s remains include residential and teaching buildings alongside Buddhist shrines. They document a community that sustained organized study over many centuries.",
+    "bridge": "Solism’s ambition to carry knowledge beyond a single lifetime depends partly on ordinary things like housing students near their teachers.",
+    "limit": "Surviving buildings reveal more about space for instruction than about freedom to challenge a teacher.",
+    "takeaway": "What support beyond tuition lets a learner stay long enough to teach the next class?",
+    "concepts": [
+      "residence",
+      "preservation",
+      "learning"
+    ],
+    "sources": [
+      {
+        "title": "UNESCO World Heritage Centre, Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+        "url": "https://whc.unesco.org/en/list/1502/",
+        "locator": "Site description and Outstanding Universal Value, brief synthesis"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-13",
+    "title": "Rinzai teachers and their pupils",
+    "by": "Japanese Zen Buddhism",
+    "period": "Hakuin’s reform in the 17th and 18th centuries",
+    "aliases": [
+      "Rinzai Zen",
+      "Kōan training",
+      "Koan"
+    ],
+    "fit": "Hakuin systematized cases called kōans. In the Rinzai account a teacher assesses the practitioner’s response in private before granting transmission.",
+    "bridge": "A Solist mentor can use an unexpected case to find out whether a pupil can move beyond a memorized reply.",
+    "limit": "A private judgment about awakening leaves peers little opportunity to assess the examiner.",
+    "takeaway": "How would a second teacher distinguish understanding from a well-rehearsed answer?",
+    "concepts": [
+      "assessment",
+      "practice",
+      "transmission"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Japanese Zen Buddhist Philosophy",
+        "url": "https://plato.stanford.edu/entries/japanese-zen/",
+        "locator": "§2, Zen’s Methods, Hakuin and private consultation"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-14",
+    "title": "Dōgen’s Sōtō community",
+    "by": "Japanese Zen Buddhism",
+    "period": "13th-century foundation",
+    "aliases": [
+      "Soto Zen",
+      "Shikantaza",
+      "Just sitting"
+    ],
+    "fit": "Sōtō teaching emphasizes wholehearted sitting. Its account of discovery describes a deepening awareness of enlightenment already present.",
+    "bridge": "The Solist practice of noticing experience before deciding what to do can benefit from sustained attention without immediate evaluation.",
+    "limit": "A program of acquiring more power starts from a different premise than discovering something already present.",
+    "takeaway": "Can you describe a minute of attention without giving yourself a score?",
+    "concepts": [
+      "attention",
+      "discipline",
+      "awakening"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Japanese Zen Buddhist Philosophy",
+        "url": "https://plato.stanford.edu/entries/japanese-zen/",
+        "locator": "§2, Zen’s Methods, Dōgen and the account of just sitting"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-15",
+    "title": "The seowon academies of Korea",
+    "by": "Joseon Neo-Confucian scholars",
+    "period": "Joseon dynasty",
+    "aliases": [
+      "Seowon",
+      "Korean Neo-Confucian academies"
+    ],
+    "fit": "The academies combined study with ceremonies honoring earlier scholars. Pavilions placed learners in contact with nearby water and mountains.",
+    "bridge": "Solist discipline can begin with the design of a place that makes sustained attention easier.",
+    "limit": "Honoring a predecessor can make disagreement with that scholar feel like a breach of manners.",
+    "takeaway": "Where in a space dedicated to a teacher could a pupil present a correction?",
+    "concepts": [
+      "landscape",
+      "education",
+      "tradition"
+    ],
+    "sources": [
+      {
+        "title": "UNESCO World Heritage Centre, Seowon, Korean Neo-Confucian Academies",
+        "url": "https://whc.unesco.org/en/list/1498/",
+        "locator": "Description and brief synthesis, functions and setting of the academies"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-16",
+    "title": "The Royal Society’s natural philosophers",
+    "by": "London experimental philosophy",
+    "period": "1670s",
+    "aliases": [
+      "Royal Society of London",
+      "Philosophical Transactions"
+    ],
+    "fit": "Newton’s work on optics was read to the Society and published in 1672. Years of exchanges followed as Robert Hooke and Christiaan Huygens challenged his claims.",
+    "bridge": "A Solist leader open to challenge has to tolerate objections long after the excitement of announcing a discovery.",
+    "limit": "Lengthy controversy may wear down a researcher regardless of which account the evidence favors.",
+    "takeaway": "What observation could bring a public dispute to a useful stopping point?",
+    "concepts": [
+      "publication",
+      "criticism",
+      "evidence"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Isaac Newton",
+        "url": "https://plato.stanford.edu/entries/newton/",
+        "locator": "§1.2, the 1672 paper on optics and subsequent exchanges"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-17",
+    "title": "Franklin’s Junto",
+    "by": "Philadelphia mutual improvement club",
+    "period": "18th century",
+    "aliases": [
+      "Junto",
+      "Franklin’s mutual improvement club"
+    ],
+    "fit": "Members brought questions to Friday meetings and read original essays each quarter. Franklin recalls small fines for direct contradiction or overly confident assertions.",
+    "bridge": "A Solist exercise in self-mastery could begin by asking a genuine question before pressing an objection.",
+    "limit": "Penalizing direct disagreement can also discourage the person who has spotted a serious error.",
+    "takeaway": "How would you contradict a dangerous mistake without turning the discussion into a contest?",
+    "concepts": [
+      "questions",
+      "debate",
+      "self-mastery"
+    ],
+    "sources": [
+      {
+        "title": "Benjamin Franklin, Autobiography, Independence Hall Association edition",
+        "url": "https://ushistory.org/historic-personages/franklin/autobiography/page28",
+        "locator": "Page 28, paragraph on Friday meetings and rules of debate"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-18",
+    "title": "The Select Society",
+    "by": "Scottish Enlightenment",
+    "period": "Mid-18th century",
+    "aliases": [
+      "Edinburgh Select Society",
+      "Allan Ramsay"
+    ],
+    "fit": "Portrait painter Allan Ramsay helped found the discussion club with David Hume and Adam Smith. Ramsay also wrote a dialogue exploring taste.",
+    "bridge": "Solist judgments about excellence become more interesting when the maker of a work can question the critic’s standard.",
+    "limit": "Agreement among accomplished friends can still reflect a narrow circle’s preferences.",
+    "takeaway": "What could a painter point out in a portrait that a philosopher might overlook?",
+    "concepts": [
+      "discussion",
+      "taste",
+      "judgment"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Scottish Philosophy in the 18th Century",
+        "url": "https://plato.stanford.edu/entries/scottish-18th/",
+        "locator": "§5, Aesthetics, paragraph on Ramsay’s Dialogue on Taste"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-19",
+    "title": "Edinburgh’s Society for the Encouragement of Arts, Sciences, Manufactures and Agriculture",
+    "by": "Scottish Enlightenment",
+    "period": "1750s",
+    "aliases": [
+      "Edinburgh Society",
+      "Gerard’s essay competition"
+    ],
+    "fit": "The society offered an essay competition with Hume and Smith among its judges. Alexander Gerard’s winning work appeared in 1759 as An Essay on Taste.",
+    "bridge": "A Solist competition can produce something worth studying after the winner has been announced.",
+    "limit": "Judges deciding whose theory of taste is best are themselves exercising the very faculty under examination.",
+    "takeaway": "Would the winning theory endorse the judges’ method of choosing it?",
+    "concepts": [
+      "competition",
+      "criticism",
+      "standards"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Scottish Philosophy in the 18th Century",
+        "url": "https://plato.stanford.edu/entries/scottish-18th/",
+        "locator": "§5, Aesthetics, Alexander Gerard’s prize essay"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-20",
+    "title": "Baron d’Holbach’s salon",
+    "by": "Parisian Enlightenment",
+    "period": "18th century",
+    "aliases": [
+      "Coterie holbachique",
+      "Holbach circle"
+    ],
+    "fit": "Holbach hosted advocates of reform alongside visitors connected to the institutions they criticized. Rousseau eventually felt unwelcome in the circle.",
+    "bridge": "A Solist host can widen the evidence available to a discussion by inviting people who have something to lose from the proposal.",
+    "limit": "A reputation for open debate offers no guarantee that a particular dissenter feels able to stay.",
+    "takeaway": "Whose absence from the last meeting might tell you more than the vote?",
+    "concepts": [
+      "hospitality",
+      "criticism",
+      "belonging"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Paul-Henri Thiry (Baron) d’Holbach",
+        "url": "https://plato.stanford.edu/entries/holbach/",
+        "locator": "§1, Biography, the salon’s guests and Rousseau’s withdrawal"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-21",
+    "title": "The Tübingen student circle",
+    "by": "Hegel, Hölderlin and Schelling",
+    "period": "1788–1793, Hegel’s student years",
+    "aliases": [
+      "Tübingen friends",
+      "Tubingen circle"
+    ],
+    "fit": "While studying philosophy and then theology in Tübingen, Hegel formed friendships with fellow students Friedrich Hölderlin and Friedrich Schelling.",
+    "bridge": "Solism’s picture of a rival who helps another person improve can begin among students before any holds formal office.",
+    "limit": "The evidence here establishes friendship. It gives no reason to assign the three a common doctrine or leader.",
+    "takeaway": "Which peer changed the questions you ask without persuading you to accept their answers?",
+    "concepts": [
+      "friendship",
+      "learning",
+      "peers"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Georg Wilhelm Friedrich Hegel",
+        "url": "https://plato.stanford.edu/entries/hegel/",
+        "locator": "§1, Life, Work, and Influence, opening paragraph"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-22",
+    "title": "The Athenaeum circle",
+    "by": "Early German Romanticism",
+    "period": "1798–1800",
+    "aliases": [
+      "Athenäum",
+      "Schlegel brothers"
+    ],
+    "fit": "The Schlegel brothers, Novalis and Schleiermacher published fragments together in the journal Athenaeum. Readers encountered multiple writers through one shared project.",
+    "bridge": "A Solist study group could circulate a compact unfinished insight and let a rival develop its consequences.",
+    "limit": "A fragment may stimulate inquiry while leaving the writer’s commitments too ambiguous to test.",
+    "takeaway": "Which missing premise would turn a favorite aphorism into an argument?",
+    "concepts": [
+      "collaboration",
+      "fragments",
+      "interpretation"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Friedrich Schlegel",
+        "url": "https://plato.stanford.edu/entries/schlegel/",
+        "locator": "§1, Life and Works, the Athenaeum project"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-23",
+    "title": "The Transcendental Club",
+    "by": "New England Transcendentalism",
+    "period": "From 1836",
+    "aliases": [
+      "Hedge’s Club",
+      "The Dial",
+      "Brook Farm"
+    ],
+    "fit": "Hedge proposed a discussion group to Emerson for dissatisfied young Unitarian clergy. The circle later supported both The Dial and Brook Farm.",
+    "bridge": "Solist execution becomes visible when talk produces commitments in very different forms, here a journal and a community.",
+    "limit": "The ability to attract readers says little about the ability to organize daily life together.",
+    "takeaway": "Which part of your idea could a publication test, and which would require people to live with it?",
+    "concepts": [
+      "discussion",
+      "experiments",
+      "publishing"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Transcendentalism",
+        "url": "https://plato.stanford.edu/entries/transcendentalism/",
+        "locator": "§1, Origins and Character, Frederic Henry Hedge’s proposal"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-24",
+    "title": "The Metaphysical Club",
+    "by": "Early American pragmatists",
+    "period": "Around 1870",
+    "aliases": [
+      "Harvard Metaphysical Club",
+      "Peirce and James"
+    ],
+    "fit": "Charles Sanders Peirce and William James discussed emerging ideas with other philosophers, psychologists and lawyers. Peirce developed the ideas further in print.",
+    "bridge": "A Solist group can ask members from different trades what practical consequence each would expect from the same claim.",
+    "limit": "A later publication by one speaker cannot stand for everything the circle agreed upon.",
+    "takeaway": "Which prediction would a lawyer and a psychologist approach with different evidence?",
+    "concepts": [
+      "inquiry",
+      "consequences",
+      "dialogue"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Pragmatism",
+        "url": "https://plato.stanford.edu/entries/pragmatism/",
+        "locator": "§2, The Meaning of Pragmatism, opening discussion of the club"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-25",
+    "title": "The Lvov–Warsaw School",
+    "by": "Polish analytic philosophy",
+    "period": "From 1895",
+    "aliases": [
+      "Lwów–Warsaw School",
+      "Lviv–Warsaw School"
+    ],
+    "fit": "At Lvov, Kazimierz Twardowski trained students to express theses clearly and give reasons for them. He drew a sharp distinction between philosophy as science and personal worldviews.",
+    "bridge": "Solist clarity benefits from stating a desired way of life separately from evidence about how to reach it.",
+    "limit": "Solism also commits to a destination, lasting joy, that clarity of expression alone cannot select.",
+    "takeaway": "Underline the value judgment in a claim you usually present as a fact.",
+    "concepts": [
+      "clarity",
+      "justification",
+      "teaching"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Lvov-Warsaw School",
+        "url": "https://plato.stanford.edu/entries/lvov-warsaw/",
+        "locator": "§1, Origin and Development, Twardowski’s appointment and teaching"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-26",
+    "title": "Munich’s Academic Society for Psychology",
+    "by": "Theodor Lipps and the Munich circle",
+    "period": "Probably founded in 1895",
+    "aliases": [
+      "Academic Society for Psychology",
+      "Munich phenomenology"
+    ],
+    "fit": "Lipps’s society discussed what psychology could study, from sensations and the contents of consciousness to feelings and striving.",
+    "bridge": "A Solist record of experience becomes clearer when the writer separates a sensation from the urge to act on it.",
+    "limit": "Discussions about the categories of experience leave open how consistently two people would use them.",
+    "takeaway": "How would you describe restlessness before deciding what it means?",
+    "concepts": [
+      "consciousness",
+      "description",
+      "psychology"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, The Phenomenology of the Munich and Göttingen Circles",
+        "url": "https://plato.stanford.edu/entries/phenomenology-mg/",
+        "locator": "§1, Brief History, Lipps and the early meeting topics"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-27",
+    "title": "The Göttingen phenomenologists",
+    "by": "Edmund Husserl and younger scholars",
+    "period": "1901–1916, Husserl’s tenure",
+    "aliases": [
+      "Göttingen Circle",
+      "Goettingen phenomenology"
+    ],
+    "fit": "Husserl’s Logical Investigations helped draw scholars including Adolf Reinach, Edith Stein and Roman Ingarden to Göttingen during his teaching years.",
+    "bridge": "A Solist teacher who makes difficult work available can attract collaborators who would otherwise never meet.",
+    "limit": "Attracting gifted students measures a teacher’s reach. It tells us less about their freedom to overturn his views.",
+    "takeaway": "Which student’s independent work would change how you assess a famous teacher?",
+    "concepts": [
+      "mentorship",
+      "scholarship",
+      "networks"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Edmund Husserl",
+        "url": "https://plato.stanford.edu/entries/husserl/",
+        "locator": "§1, Life and work, Göttingen appointment and gathering of students"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-28",
+    "title": "The Vienna Circle",
+    "by": "Viennese logical empiricists",
+    "period": "1920s and 1930s",
+    "aliases": [
+      "Schlick Circle",
+      "Wiener Kreis"
+    ],
+    "fit": "The circle drew members from more than one teacher’s students. Friedrich Waismann came from Moritz Schlick’s group, Kurt Gödel from Hans Hahn’s.",
+    "bridge": "A Solist community can reduce dependence on its founder by bringing in pupils trained under different standards.",
+    "limit": "Several academic networks can still exclude people with no route into a university.",
+    "takeaway": "Who could introduce a promising critic outside the usual schools?",
+    "concepts": [
+      "recruitment",
+      "logic",
+      "networks"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Vienna Circle",
+        "url": "https://plato.stanford.edu/entries/vienna-circle/",
+        "locator": "§2.1, People, recruitment from Schlick’s and Hahn’s students"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-29",
+    "title": "The Frankfurt Institute for Social Research",
+    "by": "Frankfurt School of critical theory",
+    "period": "Research program announced in 1931",
+    "aliases": [
+      "Institut für Sozialforschung",
+      "Frankfurt School"
+    ],
+    "fit": "As director, Max Horkheimer proposed bringing psychology, political economy and cultural analysis into conversation with philosophy to study society.",
+    "bridge": "A Solist seeking more freedom can ask which obstacles come from habits and which arise from the organization of work.",
+    "limit": "An individual’s growing power may leave the conditions limiting coworkers entirely unchanged.",
+    "takeaway": "Which restriction would persist even if you doubled your personal skill?",
+    "concepts": [
+      "freedom",
+      "social theory",
+      "interdisciplinary study"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, Critical Theory (Frankfurt School)",
+        "url": "https://plato.stanford.edu/entries/critical-theory/",
+        "locator": "§1.1, Origins and Generations, Horkheimer’s inaugural lecture"
+      }
+    ]
+  },
+  {
+    "id": "mo-03-30",
+    "title": "The Kyoto School’s teacher–student network",
+    "by": "Nishida Kitarō and his philosophical interlocutors",
+    "period": "Early 20th century",
+    "aliases": [
+      "Kyōto-gakuha",
+      "Kyoto School"
+    ],
+    "fit": "Nishida reportedly encouraged independent thought. His student Tosaka Jun used the school’s enduring name in a critical essay in 1932, long before any formal association.",
+    "bridge": "A pupil who publicly challenges a teacher puts the Solist ideal of educating a rival to a real test.",
+    "limit": "A label applied by a critic can imply a unity the teachers and pupils never formally adopted.",
+    "takeaway": "Would you count a thoughtful public critic among your school’s most successful pupils?",
+    "concepts": [
+      "independence",
+      "criticism",
+      "identity"
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy, The Kyoto School",
+        "url": "https://plato.stanford.edu/entries/kyoto-school/",
+        "locator": "§2.1, A History of External Naming, Nishida and Tosaka’s 1932 essay"
+      }
+    ]
+  }
+]

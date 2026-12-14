@@ -11,7 +11,8 @@ export default defineConfig({
   retries: 0,
   use: { baseURL: origin, browserName: 'chromium' },
   webServer: target ? undefined : {
-    command: 'npm run preview -- --host 127.0.0.1 --port 4322',
+    // Keep Astro in the foreground so Playwright owns the preview for the full test.
+    command: 'npm run preview -- --host 127.0.0.1 --port 4322 --ignore-lock',
     url: origin,
     reuseExistingServer: false,
   },

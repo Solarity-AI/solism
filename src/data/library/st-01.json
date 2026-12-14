@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-01-01",
+    "title": "Attention in translation",
+    "by": "Ashish Vaswani and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Transformer"
+    ],
+    "concepts": [
+      "attention",
+      "language"
+    ],
+    "fit": "The Transformer learns how strongly positions in a sequence should attend to each other. Its authors compared translations on English–German and English–French tasks.",
+    "bridge": "A translation changes when context changes. Clarity likewise asks what surrounds an observation before acting on it.",
+    "limit": "A learned attention weight describes a computation. It cannot establish what a reader consciously noticed.",
+    "takeaway": "Which earlier word changes how you read the last one?",
+    "sources": [
+      {
+        "title": "Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-02",
+    "title": "Reading a word from both directions",
+    "by": "Jacob Devlin and colleagues",
+    "period": "2018",
+    "aliases": [
+      "BERT"
+    ],
+    "concepts": [
+      "context",
+      "interpretation"
+    ],
+    "fit": "BERT pretrains a language representation using context on both sides of a word. The authors adapted it for question answering and language understanding benchmarks.",
+    "bridge": "The example gives a practical reason to delay judgment until the end of a sentence.",
+    "limit": "A benchmark answer can be correct even when the system cannot explain why the question matters.",
+    "takeaway": "Find an ambiguous word whose meaning becomes clear only later.",
+    "sources": [
+      {
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "url": "https://arxiv.org/abs/1810.04805",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-03",
+    "title": "Learning the difference between input and output",
+    "by": "Kaiming He and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Residual network"
+    ],
+    "concepts": [
+      "revision",
+      "learning"
+    ],
+    "fit": "A residual network learns a change relative to its input. The researchers trained unusually deep image recognizers by organizing layers around these residual functions.",
+    "bridge": "A rule under revision can start with what already works and name precisely the change an error demands.",
+    "limit": "An image classifier has an externally specified task. Its corrections cannot choose an ethical aim.",
+    "takeaway": "What is the smallest change that would correct the last error?",
+    "sources": [
+      {
+        "title": "Deep Residual Learning for Image Recognition",
+        "url": "https://arxiv.org/abs/1512.03385",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-04",
+    "title": "A generator tested by a discriminator",
+    "by": "Ian J. Goodfellow and colleagues",
+    "period": "2014",
+    "aliases": [
+      "GAN"
+    ],
+    "concepts": [
+      "criticism",
+      "simulation"
+    ],
+    "fit": "One network produces candidate samples while another learns to distinguish them from the training data. Their competing objectives drive the learning process.",
+    "bridge": "An independent critic can expose defects that the maker of an example overlooks.",
+    "limit": "A sample that fools a discriminator can still depict something that never happened.",
+    "takeaway": "What evidence could establish that a convincing picture records an event?",
+    "sources": [
+      {
+        "title": "Generative Adversarial Networks",
+        "url": "https://arxiv.org/abs/1406.2661",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-05",
+    "title": "Estimating hidden structure",
+    "by": "Diederik P Kingma and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Variational autoencoder"
+    ],
+    "concepts": [
+      "uncertainty",
+      "representation"
+    ],
+    "fit": "A variational autoencoder approximates an otherwise difficult inference problem. An encoder learns a distribution over hidden variables for an observation.",
+    "bridge": "A model can keep several explanations open while it learns which reconstructions fit.",
+    "limit": "The hidden variables describe a chosen statistical model. They do not disclose a hidden purpose in the world.",
+    "takeaway": "Which conclusion changes if the model allows a second explanation?",
+    "sources": [
+      {
+        "title": "Auto-Encoding Variational Bayes",
+        "url": "https://arxiv.org/abs/1312.6114",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-06",
+    "title": "Reversing the source sentence",
+    "by": "Ilya Sutskever and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Sequence-to-sequence learning"
+    ],
+    "concepts": [
+      "order",
+      "experimentation"
+    ],
+    "fit": "In an early translation experiment, reversing the order of source words made optimization easier and improved the translation system.",
+    "bridge": "A practical obstacle can lie in the order of a task even when its ingredients stay the same.",
+    "limit": "Reversing text was a result for this architecture and training task. It supplies no universal rule for learning.",
+    "takeaway": "When would changing the order of practice give a fair comparison?",
+    "sources": [
+      {
+        "title": "Sequence to Sequence Learning with Neural Networks",
+        "url": "https://arxiv.org/abs/1409.3215",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-07",
+    "title": "Normalizing activations within a training batch",
+    "by": "Sergey Ioffe and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Batch normalization"
+    ],
+    "concepts": [
+      "measurement",
+      "scale"
+    ],
+    "fit": "Batch normalization rescales and recenters intermediate activations using groups of examples. The authors reported faster training in their experiments.",
+    "bridge": "A measurement needs a frame of reference before its size can guide a correction.",
+    "limit": "Examples in a batch affect the reference values. An unusual batch can therefore alter what looks ordinary.",
+    "takeaway": "Which comparison group gives meaning to your measurement?",
+    "sources": [
+      {
+        "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+        "url": "https://arxiv.org/abs/1502.03167",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-08",
+    "title": "An optimizer with memory of recent gradients",
+    "by": "Diederik P. Kingma and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Adam optimizer"
+    ],
+    "concepts": [
+      "feedback",
+      "adaptation"
+    ],
+    "fit": "Adam uses running estimates of gradient moments to scale its updates. Different parameters can receive different effective step sizes.",
+    "bridge": "A correction can reflect both the direction of recent errors and how much those errors fluctuate.",
+    "limit": "The update rule needs a numerical objective. Improvement on that objective says little about whether it was well chosen.",
+    "takeaway": "What outcome is your correction actually optimizing?",
+    "sources": [
+      {
+        "title": "Adam: A Method for Stochastic Optimization",
+        "url": "https://arxiv.org/abs/1412.6980",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-09",
+    "title": "Normalization inside a single example",
+    "by": "Jimmy Lei Ba and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Layer normalization"
+    ],
+    "concepts": [
+      "comparison",
+      "stability"
+    ],
+    "fit": "Layer normalization computes statistics across a layer’s activities for one training case. It also works with recurrent networks, where batch-based normalization can be awkward.",
+    "bridge": "Choosing a comparison within one case can reveal structure lost in comparisons between cases.",
+    "limit": "Stability inside a network does not demonstrate that its representations match human categories.",
+    "takeaway": "Would comparison within a person answer a different question from comparison between people?",
+    "sources": [
+      {
+        "title": "Layer Normalization",
+        "url": "https://arxiv.org/abs/1607.06450",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-10",
+    "title": "Word meanings as learned neighborhoods",
+    "by": "Tomas Mikolov and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Word2vec"
+    ],
+    "concepts": [
+      "language",
+      "similarity"
+    ],
+    "fit": "The researchers trained word vectors on large text collections and evaluated relationships among words using similarity tasks.",
+    "bridge": "A word’s neighbors can reveal patterns a reader would miss in a short passage.",
+    "limit": "Words can occur in similar contexts despite opposing meanings. Proximity alone does not settle an interpretation.",
+    "takeaway": "Which nearby word is an illuminating counterexample?",
+    "sources": [
+      {
+        "title": "Efficient Estimation of Word Representations in Vector Space",
+        "url": "https://arxiv.org/abs/1301.3781",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-11",
+    "title": "Small filters in a deep image classifier",
+    "by": "Karen Simonyan and colleagues",
+    "period": "2014",
+    "aliases": [
+      "VGG"
+    ],
+    "concepts": [
+      "vision",
+      "controlled comparison"
+    ],
+    "fit": "The VGG experiments evaluated deeper convolutional networks made largely from small filters. Recognition improved as the tested architectures became deeper.",
+    "bridge": "Holding much of a design constant makes the effect of one change easier to interpret.",
+    "limit": "Additional depth costs resources and the reported gains were measured on particular image benchmarks.",
+    "takeaway": "What needs to stay fixed for a fair depth comparison?",
+    "sources": [
+      {
+        "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+        "url": "https://arxiv.org/abs/1409.1556",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-12",
+    "title": "Looking back at a source phrase",
+    "by": "Dzmitry Bahdanau and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Attention-based translation"
+    ],
+    "concepts": [
+      "attention",
+      "alignment"
+    ],
+    "fit": "An early neural translator chose different parts of its source sentence as it generated successive target words. Its soft alignments could be inspected.",
+    "bridge": "Returning to a specific passage can improve a reading that an initial summary oversimplified.",
+    "limit": "An alignment is an internal computational relationship. It cannot certify the translated sentence’s truth.",
+    "takeaway": "Which source phrase would you revisit to challenge a translation?",
+    "sources": [
+      {
+        "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+        "url": "https://arxiv.org/abs/1409.0473",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-13",
+    "title": "Drawing boundaries with a U-shaped network",
+    "by": "Olaf Ronneberger and colleagues",
+    "period": "2015",
+    "aliases": [
+      "U-Net"
+    ],
+    "concepts": [
+      "localization",
+      "representation"
+    ],
+    "fit": "U-Net combines a contracting image pathway with an expanding one for precise segmentation. The authors evaluated it on biomedical image challenges.",
+    "bridge": "A useful observation can require both the surrounding scene and a precise boundary.",
+    "limit": "A boundary is judged against labels and an imaging task. The network cannot decide what a patient should do.",
+    "takeaway": "Which details disappear when an image is reduced to one label?",
+    "sources": [
+      {
+        "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+        "url": "https://arxiv.org/abs/1505.04597",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-14",
+    "title": "Turning a sketch into a plausible image",
+    "by": "Phillip Isola and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Pix2pix"
+    ],
+    "concepts": [
+      "generation",
+      "evidence"
+    ],
+    "fit": "A conditional adversarial model learned several image-to-image mappings, including synthesis from labeled layouts. Its objective rewarded outputs resembling the paired examples.",
+    "bridge": "Execution can expose the assumptions hidden in a sketch by forcing a particular rendering.",
+    "limit": "A plausible completion supplies details the sketch never specified. Those details are generated evidence of the model’s habits.",
+    "takeaway": "Name one feature the input actually establishes and one the output supplies.",
+    "sources": [
+      {
+        "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+        "url": "https://arxiv.org/abs/1611.07004",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-15",
+    "title": "Examples supplied inside a prompt",
+    "by": "Tom B. Brown and colleagues",
+    "period": "2020",
+    "aliases": [
+      "GPT-3 few-shot learning"
+    ],
+    "concepts": [
+      "demonstration",
+      "transfer"
+    ],
+    "fit": "GPT-3 performed multiple tasks using instructions and worked examples in the prompt while keeping its learned parameters fixed.",
+    "bridge": "Showing a decision in context can communicate a task more precisely than naming the task alone.",
+    "limit": "Performance varied considerably across tasks. A fluent reply gives no guarantee of general reasoning ability.",
+    "takeaway": "Which example would distinguish two plausible interpretations of your request?",
+    "sources": [
+      {
+        "title": "Language Models are Few-Shot Learners",
+        "url": "https://arxiv.org/abs/2005.14165",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-16",
+    "title": "Retrieving documents before generating an answer",
+    "by": "Patrick Lewis and colleagues",
+    "period": "2020",
+    "aliases": [
+      "RAG"
+    ],
+    "concepts": [
+      "sources",
+      "memory"
+    ],
+    "fit": "Retrieval-augmented generation combines a model’s learned parameters with passages retrieved from an external index. The authors evaluated it on knowledge-intensive language tasks.",
+    "bridge": "Consulting a record can correct the confidence of unaided recollection.",
+    "limit": "Retrieval can surface irrelevant material. A generated sentence still needs to be checked against the cited passage.",
+    "takeaway": "Does the retrieved passage support the claim or merely mention its subject?",
+    "sources": [
+      {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-17",
+    "title": "Matching an image with a caption",
+    "by": "Alec Radford and colleagues",
+    "period": "2021",
+    "aliases": [
+      "CLIP"
+    ],
+    "concepts": [
+      "language",
+      "visual recognition"
+    ],
+    "fit": "A model trained to match images and text could classify images by comparing them with candidate descriptions. The study tested transfer across vision benchmarks.",
+    "bridge": "The choice of description influences what distinctions become visible in a task.",
+    "limit": "Online captions reflect their authors and collection process. Learning their associations cannot define universal categories.",
+    "takeaway": "How would a different label change the classification question?",
+    "sources": [
+      {
+        "title": "Learning Transferable Visual Models From Natural Language Supervision",
+        "url": "https://arxiv.org/abs/2103.00020",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-18",
+    "title": "Treating image patches as a sequence",
+    "by": "Alexey Dosovitskiy and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Vision Transformer"
+    ],
+    "concepts": [
+      "representation",
+      "scale"
+    ],
+    "fit": "The Vision Transformer divides an image into patches and processes their representations as a sequence. The experiments studied transfer after large-scale pretraining.",
+    "bridge": "Changing how a problem is represented can make an existing method useful in a new domain.",
+    "limit": "A patch boundary is a computational choice. It may cut through a meaningful object.",
+    "takeaway": "Which natural boundary does your chosen representation ignore?",
+    "sources": [
+      {
+        "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+        "url": "https://arxiv.org/abs/2010.11929",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-19",
+    "title": "Generating images by reversing gradual noise",
+    "by": "Jonathan Ho and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Denoising diffusion"
+    ],
+    "concepts": [
+      "uncertainty",
+      "generation"
+    ],
+    "fit": "The diffusion model learned a succession of denoising steps and generated samples by starting from noise. The authors evaluated image quality and likelihood.",
+    "bridge": "An apparently single act of creation can be the accumulation of many small corrections.",
+    "limit": "Denoising samples a learned distribution. It does not reconstruct the history of a particular image from nothing.",
+    "takeaway": "What distinguishes a plausible reconstruction from recovery of the original?",
+    "sources": [
+      {
+        "title": "Denoising Diffusion Probabilistic Models",
+        "url": "https://arxiv.org/abs/2006.11239",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-20",
+    "title": "Training from ranked human responses",
+    "by": "Long Ouyang and colleagues",
+    "period": "2022",
+    "aliases": [
+      "InstructGPT"
+    ],
+    "concepts": [
+      "feedback",
+      "preferences"
+    ],
+    "fit": "Human evaluators compared candidate responses, providing a preference signal for instruction tuning. The authors also documented persistent model errors.",
+    "bridge": "A standard of good execution becomes easier to examine when people must choose between concrete outputs.",
+    "limit": "Evaluator preference belongs to a population and a task. It cannot establish an answer’s truth or moral worth.",
+    "takeaway": "Which mistaken response might a hurried evaluator still prefer?",
+    "sources": [
+      {
+        "title": "Training language models to follow instructions with human feedback",
+        "url": "https://arxiv.org/abs/2203.02155",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-21",
+    "title": "Different vectors for different uses of a word",
+    "by": "Matthew E. Peters and colleagues",
+    "period": "2018",
+    "aliases": [
+      "ELMo"
+    ],
+    "concepts": [
+      "context",
+      "ambiguity"
+    ],
+    "fit": "ELMo draws on internal states of a bidirectional language model. Its representation of a word changes with the surrounding sentence.",
+    "bridge": "A repeated phrase can carry different meanings in two passages even when its spelling is identical.",
+    "limit": "The system models patterns of usage. It cannot settle what a particular speaker privately intended.",
+    "takeaway": "Find two uses of one word that require different evidence.",
+    "sources": [
+      {
+        "title": "Deep contextualized word representations",
+        "url": "https://arxiv.org/abs/1802.05365",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-22",
+    "title": "Distinguishing instances of the same object class",
+    "by": "Kaiming He and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Mask R-CNN"
+    ],
+    "concepts": [
+      "individuation",
+      "vision"
+    ],
+    "fit": "Mask R-CNN predicts an object mask alongside detection and classification. Two adjoining members of the same class can receive separate masks.",
+    "bridge": "Clarity sometimes requires counting individual cases that one category label would conceal.",
+    "limit": "The masks inherit the distinctions made by annotators. A drawn boundary is not self-justifying.",
+    "takeaway": "When does grouping two cases hide the outcome you need to measure?",
+    "sources": [
+      {
+        "title": "Mask R-CNN",
+        "url": "https://arxiv.org/abs/1703.06870",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-23",
+    "title": "Detecting objects in one pass",
+    "by": "Joseph Redmon and colleagues",
+    "period": "2015",
+    "aliases": [
+      "YOLO"
+    ],
+    "concepts": [
+      "speed",
+      "tradeoffs"
+    ],
+    "fit": "YOLO frames detection as a single prediction problem over boxes and class probabilities. Its speed made real-time processing practical in the reported tests.",
+    "bridge": "Execution under a time limit changes which mistakes and delays matter most.",
+    "limit": "Fast output is useful only when its localization and class errors are tolerable in the intended setting.",
+    "takeaway": "What delay can you accept, and what error can you afford?",
+    "sources": [
+      {
+        "title": "You Only Look Once: Unified, Real-Time Object Detection",
+        "url": "https://arxiv.org/abs/1506.02640",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-24",
+    "title": "Learning where a detector should look",
+    "by": "Shaoqing Ren and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Region proposal network"
+    ],
+    "concepts": [
+      "selection",
+      "attention"
+    ],
+    "fit": "Faster R-CNN learns candidate object locations using features it shares with the final detector. The proposal stage is part of the trained system.",
+    "bridge": "A missed case can originate in how evidence was selected before the final judgment.",
+    "limit": "An accurate classifier cannot recover an object its proposal stage never supplied.",
+    "takeaway": "Which cases did the first filter prevent you from judging?",
+    "sources": [
+      {
+        "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+        "url": "https://arxiv.org/abs/1506.01497",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-25",
+    "title": "Scaling depth, width and resolution together",
+    "by": "Mingxing Tan and colleagues",
+    "period": "2019",
+    "aliases": [
+      "EfficientNet"
+    ],
+    "concepts": [
+      "constraints",
+      "resource allocation"
+    ],
+    "fit": "EfficientNet studies how to allocate additional computation among depth, width and input resolution. Its scaling rule balanced those changes under a resource budget.",
+    "bridge": "Power can come from coordinating limited resources instead of maximizing one resource in isolation.",
+    "limit": "The fitted balance depends on architecture, workload and budget. It cannot rank every future design.",
+    "takeaway": "Which part of a task gains least from one more unit of effort?",
+    "sources": [
+      {
+        "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+        "url": "https://arxiv.org/abs/1905.11946",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-26",
+    "title": "Separating spatial and channel operations",
+    "by": "François Chollet",
+    "period": "2016",
+    "aliases": [
+      "Xception"
+    ],
+    "concepts": [
+      "decomposition",
+      "efficiency"
+    ],
+    "fit": "Xception uses depthwise separable convolutions to divide operations across space and channels. The paper compared its performance with Inception using similar parameter counts.",
+    "bridge": "Separating two kinds of work can reveal a simpler allocation of responsibility.",
+    "limit": "A productive engineering decomposition need not correspond to separate processes in a biological mind.",
+    "takeaway": "Which parts of a successful method could be tested independently?",
+    "sources": [
+      {
+        "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
+        "url": "https://arxiv.org/abs/1610.02357",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-27",
+    "title": "Checking the training recipe before replacing the model",
+    "by": "Yinhan Liu and colleagues",
+    "period": "2019",
+    "aliases": [
+      "RoBERTa"
+    ],
+    "concepts": [
+      "replication",
+      "baselines"
+    ],
+    "fit": "RoBERTa revisited BERT’s training conditions and showed that choices including data and training duration materially affected its measured performance.",
+    "bridge": "A fair evaluation of a new idea starts with a well-tuned older alternative.",
+    "limit": "A stronger baseline changes what a comparison shows. It does not establish that architectural research is unnecessary.",
+    "takeaway": "Did both methods receive a serious chance to succeed?",
+    "sources": [
+      {
+        "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+        "url": "https://arxiv.org/abs/1907.11692",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-28",
+    "title": "Learning from different prediction orders",
+    "by": "Zhilin Yang and colleagues",
+    "period": "2019",
+    "aliases": [
+      "XLNet"
+    ],
+    "concepts": [
+      "perspective",
+      "prediction"
+    ],
+    "fit": "XLNet trains an autoregressive objective across permutations of the factorization order, allowing predictions to use context on both sides.",
+    "bridge": "A different order of inquiry can reveal information hidden by a fixed starting point.",
+    "limit": "The permutation concerns the prediction objective. It is not an argument that the order of words carries no meaning.",
+    "takeaway": "Which evidence becomes available when you change the order of inspection?",
+    "sources": [
+      {
+        "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+        "url": "https://arxiv.org/abs/1906.08237",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-29",
+    "title": "Teaching a small model with a larger ensemble",
+    "by": "Geoffrey Hinton and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Knowledge distillation"
+    ],
+    "concepts": [
+      "teaching",
+      "compression"
+    ],
+    "fit": "Distillation trains a smaller model to approximate a larger model’s output distribution. Relative scores among wrong alternatives can carry useful information.",
+    "bridge": "A teacher can convey more by showing why one mistake was nearly plausible than by naming the correct answer alone.",
+    "limit": "A student can inherit its teacher’s systematic errors as well as its useful distinctions.",
+    "takeaway": "What independent test would uncover a shared blind spot?",
+    "sources": [
+      {
+        "title": "Distilling the Knowledge in a Neural Network",
+        "url": "https://arxiv.org/abs/1503.02531",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-01-30",
+    "title": "Designing recognition for a small device",
+    "by": "Andrew G. Howard and colleagues",
+    "period": "2017",
+    "aliases": [
+      "MobileNet"
+    ],
+    "concepts": [
+      "constraints",
+      "deployment"
+    ],
+    "fit": "MobileNets use depthwise separable convolutions and tunable resource tradeoffs to make recognition feasible on mobile hardware.",
+    "bridge": "A capability has practical value when it fits the place where someone must use it.",
+    "limit": "A smaller computational budget can sacrifice accuracy. Deployment changes the measure of an acceptable result.",
+    "takeaway": "Which real device and task define the minimum useful performance?",
+    "sources": [
+      {
+        "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+        "url": "https://arxiv.org/abs/1704.04861",
+        "locator": "Abstract"
+      }
+    ]
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-03-01",
+    "title": "What happens to mortality after 105?",
+    "by": "Elisabetta Barbi and colleagues",
+    "period": "2018",
+    "aliases": [
+      "Italian mortality plateau"
+    ],
+    "concepts": [
+      "mortality",
+      "immortality"
+    ],
+    "fit": "Among 3,836 people in Italy who reached at least 105, estimated mortality hazards were roughly constant beyond that age.",
+    "bridge": "Solist inquiry can turn the desire for immortality into a smaller question about how the risk of dying changes.",
+    "limit": "A constant risk remains a risk. Even a genuine plateau does not imply indefinite survival.",
+    "takeaway": "Distinguish the chance of dying this year from the chance of ever dying.",
+    "sources": [
+      {
+        "title": "The plateau of human mortality: Demography of longevity pioneers",
+        "url": "https://escholarship.org/content/qt8kz608cj/qt8kz608cj_noSplash_d35006d925cc35543836495d57d45fa4.pdf#page=1",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-02",
+    "title": "Reading centuries in a shark's eye",
+    "by": "Julius Nielsen and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Greenland shark longevity"
+    ],
+    "concepts": [
+      "radiocarbon",
+      "age estimation"
+    ],
+    "fit": "Researchers used radiocarbon in eye-lens nuclei to estimate Greenland shark ages, finding evidence of lifespans measured in centuries.",
+    "bridge": "Self-preservation becomes a comparative question when another vertebrate lives on such a different timescale.",
+    "limit": "These are age estimates with substantial uncertainty, rather than birthdays witnessed by observers.",
+    "takeaway": "Read the uncertainty interval beside the oldest age estimate.",
+    "sources": [
+      {
+        "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Somniosus microcephalus).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-03",
+    "title": "Years lived and years lived in health",
+    "by": "Armin Garmany and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Global healthspan gap"
+    ],
+    "concepts": [
+      "healthspan",
+      "population health"
+    ],
+    "fit": "Across 183 countries the authors compared life expectancy with healthy life expectancy and found a sizable gap, wider for women on average.",
+    "bridge": "Lasting joy gives Solists a reason to care about the quality of additional years.",
+    "limit": "National averages conceal disagreement about what makes a year healthy and variation among individuals.",
+    "takeaway": "Ask which measure of health underlies a comparison of lifespans.",
+    "sources": [
+      {
+        "title": "Global Healthspan-Lifespan Gaps Among 183 World Health Organization Member States.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39661386/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-04",
+    "title": "When disease arrives late",
+    "by": "Khadija Ismail and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Compression of morbidity"
+    ],
+    "concepts": [
+      "healthspan",
+      "centenarians"
+    ],
+    "fit": "Two cohorts with exceptional longevity developed several diseases later than comparison groups. More years of life did not simply mean more years with those diseases.",
+    "bridge": "Preservation can concern the length of an active life as well as the date of death.",
+    "limit": "Selecting families and people with unusually long lives limits what the pattern predicts for other groups.",
+    "takeaway": "Check both age at disease onset and time lived afterward.",
+    "sources": [
+      {
+        "title": "Compression of Morbidity Is Observed Across Cohorts with Exceptional Longevity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27377170/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-05",
+    "title": "A clock built from biological associations",
+    "by": "Morgan E Levine and colleagues",
+    "period": "2018",
+    "aliases": [
+      "DNAm PhenoAge"
+    ],
+    "concepts": [
+      "biomarkers",
+      "prediction"
+    ],
+    "fit": "Researchers developed a methylation-based biomarker associated with age-related outcomes and examined its relationship to activity in cells and tissues.",
+    "bridge": "A clock earns practical value by predicting an outcome that matters beyond the clock itself.",
+    "limit": "An association with risk does not demonstrate that changing a measured score extends life.",
+    "takeaway": "Look for the outcome used to validate a biological clock.",
+    "sources": [
+      {
+        "title": "An epigenetic biomarker of aging for lifespan and healthspan.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29676998/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-06",
+    "title": "When a molecular clock forecasts mortality",
+    "by": "Ake T Lu and colleagues",
+    "period": "2019",
+    "aliases": [
+      "GrimAge"
+    ],
+    "concepts": [
+      "risk prediction",
+      "biological age"
+    ],
+    "fit": "GrimAge combined methylation-based estimates and showed associations with future survival and age-related disease.",
+    "bridge": "This illustrates the Solist distinction between computing a forecast and choosing an action based on it.",
+    "limit": "A mortality predictor can work without identifying which of its components causes a death.",
+    "takeaway": "Compare the clock against a simple predictor such as chronological age.",
+    "sources": [
+      {
+        "title": "DNA methylation GrimAge strongly predicts lifespan and healthspan.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30669119/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-07",
+    "title": "Measuring a pace instead of an age",
+    "by": "Arun Balachandran and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Longitudinal pace of aging"
+    ],
+    "concepts": [
+      "change over time",
+      "function"
+    ],
+    "fit": "Repeated biomarkers, physical measurements and functional tests in two large aging studies yielded a pace measure associated with later disability and mortality.",
+    "bridge": "Repeated observations let Solists ask how quickly a condition changes.",
+    "limit": "Associations across groups do not turn a pace estimate into an individual's countdown.",
+    "takeaway": "Check how many observations and which time interval define a reported pace.",
+    "sources": [
+      {
+        "title": "Pace of Aging analysis of healthspan and lifespan in older adults in the US and UK.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40419803/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-08",
+    "title": "Longer lives can include more frail days",
+    "by": "Ankita Bansal and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Nematode healthspan trajectories"
+    ],
+    "concepts": [
+      "frailty",
+      "lifespan"
+    ],
+    "fit": "Several long-lived worm lines performed better at some chronological ages yet spent a larger fraction of life frail.",
+    "bridge": "Solist evaluation can track the share of life with a valued capacity alongside total days.",
+    "limit": "The chosen measures describe worm function. Human priorities include experiences those tests cannot capture.",
+    "takeaway": "Compare days healthy, fraction healthy and total survival separately.",
+    "sources": [
+      {
+        "title": "Uncoupling lifespan and healthspan in Caenorhabditis elegans longevity mutants.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25561524/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-09",
+    "title": "An early advantage measured late in life",
+    "by": "Mengya Feng and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Early activity in mice"
+    ],
+    "concepts": [
+      "healthspan",
+      "longitudinal evidence"
+    ],
+    "fit": "Early-life exercise in mice improved later measures including muscle strength and frailty without extending lifespan in the study.",
+    "bridge": "An activity can support a valued capacity even when longevity is unchanged.",
+    "limit": "Results depend on the animals and training studied and do not specify an exercise prescription for people.",
+    "takeaway": "Name the functional outcome before judging the intervention a success.",
+    "sources": [
+      {
+        "title": "Early-life exercise extends healthspan but not lifespan in mice.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40634291/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-10",
+    "title": "Blood measurements before age 100",
+    "by": "Shunsuke Murata and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Centenarian biomarker histories"
+    ],
+    "concepts": [
+      "cohort studies",
+      "survival"
+    ],
+    "fit": "Longitudinal records showed differences in several earlier-life blood measurements between eventual centenarians and peers.",
+    "bridge": "Looking backward from a verified outcome can identify questions for a prospective Solist inquiry.",
+    "limit": "Selection, health history and other factors complicate causal interpretation of those differences.",
+    "takeaway": "Ask whether an observed marker predicts the outcome in an independent cohort.",
+    "sources": [
+      {
+        "title": "Blood biomarker profiles and exceptional longevity: comparison of centenarians and non-centenarians in a 35-year follow-up of the Swedish AMORIS cohort.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37726432/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-11",
+    "title": "A microbial signature in centenarians",
+    "by": "Shifu Pang and colleagues",
+    "period": "2023",
+    "aliases": [
+      "Centenarian microbiome stability"
+    ],
+    "concepts": [
+      "microbiome",
+      "association"
+    ],
+    "fit": "The study reported gut-community features in centenarians and followed changes in a subset over time.",
+    "bridge": "Time-series data make a distinction between an enduring characteristic and a single unusual sample.",
+    "limit": "Microbial similarity to a younger group does not establish why a person survived to 100.",
+    "takeaway": "Separate findings observed once from findings that persisted on follow-up.",
+    "sources": [
+      {
+        "title": "Longevity of centenarians is reflected by the gut microbiome with youth-associated signatures.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37117794/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-12",
+    "title": "Rare variants among people reaching 100",
+    "by": "Kejun Ying and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Loss-of-function burden"
+    ],
+    "concepts": [
+      "genetics",
+      "exceptional longevity"
+    ],
+    "fit": "Centenarians had a lower burden of certain potentially damaging genetic variants in this analysis.",
+    "bridge": "An account of preservation can consider avoided disadvantages alongside proposed protective features.",
+    "limit": "A group-level genetic difference provides no deterministic prediction for a particular person.",
+    "takeaway": "Ask what comparison population was used to estimate variant burden.",
+    "sources": [
+      {
+        "title": "Depletion of loss-of-function germline mutations in centenarians reveals longevity genes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39424787/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-13",
+    "title": "Comparing lifespans across primate species",
+    "by": "Hillary F Huber and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Primate survival records"
+    ],
+    "concepts": [
+      "animal welfare",
+      "comparison"
+    ],
+    "fit": "Researchers compiled age-at-death distributions for 12 primate species used in research and considered how humane endpoints shape those records.",
+    "bridge": "Source conditions matter before a Solist compares lifespans across species.",
+    "limit": "An age recorded at a welfare endpoint may differ from the age of natural death.",
+    "takeaway": "Check the endpoint definition in every species before comparing medians.",
+    "sources": [
+      {
+        "title": "Comparative lifespan and healthspan of nonhuman primate species common to biomedical research.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39585646/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-14",
+    "title": "What lies inside a regional health gap?",
+    "by": "Armin Garmany and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Regional burdens of morbidity"
+    ],
+    "concepts": [
+      "inequality",
+      "healthspan"
+    ],
+    "fit": "Researchers grouped countries by disease burden and found different patterns beneath the gap between lifespan and healthy lifespan.",
+    "bridge": "Local causes deserve attention when a single global number guides a decision.",
+    "limit": "Regional clusters summarize shared patterns while leaving substantial differences within them.",
+    "takeaway": "Compare two regions with similar gaps and inspect which conditions account for each.",
+    "sources": [
+      {
+        "title": "Healthspan-lifespan gap differs in magnitude and disease contribution across world regions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40890374/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-15",
+    "title": "Asking centenarians about a good life",
+    "by": "M Dello Buono and colleagues",
+    "period": "1998",
+    "aliases": [
+      "Centenarian quality-of-life interviews"
+    ],
+    "concepts": [
+      "joy",
+      "self-report"
+    ],
+    "fit": "Centenarians interviewed in this study reported greater satisfaction with life and relationships than the younger comparison groups.",
+    "bridge": "For a teaching that values enduring joy, asking people directly adds information beyond their age.",
+    "limit": "Survivors able and willing to be interviewed represent a selected group.",
+    "takeaway": "Read the satisfaction questions before equating a score with happiness.",
+    "sources": [
+      {
+        "title": "Quality of life and longevity: a study of centenarians.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16296681/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-16",
+    "title": "Mapping Colombians aged 95 and over",
+    "by": "Clímaco de Jesús Pérez-Molina and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Geography of exceptional age"
+    ],
+    "concepts": [
+      "geography",
+      "demography"
+    ],
+    "fit": "The investigators mapped 43,427 Colombians aged 95 and older in the 2018 census. Their geographic clusters include people in their late nineties as well as centenarians.",
+    "bridge": "A map can identify a place for further inquiry while leaving an explanation open.",
+    "limit": "A cluster alone cannot separate population structure, registration practices and local living conditions.",
+    "takeaway": "Check the population denominator behind a highlighted region.",
+    "sources": [
+      {
+        "title": "Colombian centenarians: A Geohealth approach to longevity study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39982866/",
+        "locator": "Methods and results · Colombian census, 2018"
+      }
+    ]
+  },
+  {
+    "id": "st-03-17",
+    "title": "Reading a combined lifestyle forecast",
+    "by": "Nicholas A Koemel and colleagues",
+    "period": "2026",
+    "aliases": [
+      "Sleep, activity and diet cohort"
+    ],
+    "concepts": [
+      "confounding",
+      "model estimates"
+    ],
+    "fit": "A cohort analysis associated combinations of sleep, physical activity and diet with estimated differences in healthy years and survival.",
+    "bridge": "The combined model invites a Solist to consider interdependent conditions instead of isolating one favored habit.",
+    "limit": "Model-estimated years are not years shown to have been added by assigning a regimen.",
+    "takeaway": "Identify the reference group before repeating any projected gain.",
+    "sources": [
+      {
+        "title": "Minimum combined sleep, physical activity, and nutrition variations associated with lifeSPAN and healthSPAN improvements: a population cohort study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41768982/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-18",
+    "title": "Reproductive histories and exceptional survival",
+    "by": "Shuo Zhang and colleagues",
+    "period": "2023",
+    "aliases": [
+      "Chinese centenarian histories"
+    ],
+    "concepts": [
+      "demography",
+      "life course"
+    ],
+    "fit": "Chinese centenarians in this comparison differed from people who died younger in the timing of parenthood.",
+    "bridge": "A life-course comparison can reveal a pattern worth explaining across generations.",
+    "limit": "Family circumstances and health can affect both reproduction and survival. The result offers no reproductive prescription.",
+    "takeaway": "Ask which historical conditions the comparison groups shared.",
+    "sources": [
+      {
+        "title": "Reproductive behaviour and longevity: Evidence from Chinese centenarians.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36752673/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-19",
+    "title": "How diagnoses accumulate over a century",
+    "by": "Yuge Zhang and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Swedish disease trajectories"
+    ],
+    "concepts": [
+      "multimorbidity",
+      "timing"
+    ],
+    "fit": "Swedish centenarians accumulated multiple diagnosed conditions later and had fewer co-occurring diseases over time than comparison participants.",
+    "bridge": "A sequence of events tells a Solist more about a long life than a single count at its end.",
+    "limit": "Recorded diagnoses depend on contact with health services and the available period of observation.",
+    "takeaway": "Compare trajectories at the same ages before comparing final totals.",
+    "sources": [
+      {
+        "title": "Disease accumulation and distribution across the lifespan in Swedish centenarians and non-centenarians: a nationwide life course comparison of longevity and health resilience.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40808965/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-20",
+    "title": "The lifespan difference within a twin pair",
+    "by": "Shenghui Wu and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Twin microRNA comparison"
+    ],
+    "concepts": [
+      "twins",
+      "variation"
+    ],
+    "fit": "Identical twins whose survival differed also differed in many circulating microRNAs, despite sharing much of their inherited background.",
+    "bridge": "Variation within a pair gives inquiry a tighter starting comparison.",
+    "limit": "Differences sampled later in life could reflect illness or exposure as well as processes relevant to survival.",
+    "takeaway": "Check when the sample was taken relative to each twin's health history.",
+    "sources": [
+      {
+        "title": "Circulating MicroRNAs and Life Expectancy Among Identical Twins.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27402348/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-21",
+    "title": "Longevity across Olympic events",
+    "by": "Jeffrey Lee-Heidenreich and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Historical athlete survival"
+    ],
+    "concepts": [
+      "selection",
+      "survival analysis"
+    ],
+    "fit": "Historical high jumpers and marathoners in the sample outlived discus throwers and sprinters on average. Adjustment for weight changed some comparisons.",
+    "bridge": "Comparing highly selected groups makes hidden differences in starting conditions visible.",
+    "limit": "The athletes chose and qualified for their events. Event type was never assigned at random.",
+    "takeaway": "Ask which differences between athletes preceded their competition years.",
+    "sources": [
+      {
+        "title": "Differences in life expectancy between olympic high jumpers, discus throwers, marathon and 100 meter runners.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28149523/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-22",
+    "title": "Two rodents and the search for shared adaptations",
+    "by": "Xuming Zhou and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Beaver and naked mole-rat comparison"
+    ],
+    "concepts": [
+      "comparative genomics",
+      "evolution"
+    ],
+    "fit": "Beaver and naked mole-rat genomes shared signals of selection in pathways including energy and fatty-acid metabolism.",
+    "bridge": "Two long-lived lineages offer a way to test whether an explanation travels across species.",
+    "limit": "A signal of selection points to an evolutionary history, not proof that a change lengthens life.",
+    "takeaway": "Look for an independent line of evidence linking a shared signal to survival.",
+    "sources": [
+      {
+        "title": "Beaver and Naked Mole Rat Genomes Reveal Common Paths to Longevity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32726638/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-23",
+    "title": "A changing geographical gap in mortality",
+    "by": "Arun S Hendi and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Smoking-attributable mortality"
+    ],
+    "concepts": [
+      "geography",
+      "exposure history"
+    ],
+    "fit": "Estimated mortality attributable to smoking declined at different rates across US metropolitan and nonmetropolitan areas, contributing to divergence in survival.",
+    "bridge": "Self-preservation has a collective dimension when the history of exposure differs by place.",
+    "limit": "The analysis attributes part of a geographic difference and leaves room for other causes.",
+    "takeaway": "Check the years and birth cohorts behind an urban–rural comparison.",
+    "sources": [
+      {
+        "title": "Smoking and the widening inequality in life expectancy between metropolitan and nonmetropolitan areas of the United States.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36159248/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-24",
+    "title": "Income distribution and state life expectancy",
+    "by": "Terrence D Hill and colleagues",
+    "period": "2018",
+    "aliases": [
+      "US state inequality panel"
+    ],
+    "concepts": [
+      "inequality",
+      "life expectancy"
+    ],
+    "fit": "A longitudinal US state analysis found lower life expectancy associated with greater income inequality across several measures.",
+    "bridge": "The distribution of resources can enter an account of opportunity alongside an individual's choices.",
+    "limit": "State-level associations cannot identify an individual's lifespan from their income.",
+    "takeaway": "Distinguish a state's average outcome from the fate of a resident.",
+    "sources": [
+      {
+        "title": "Bring out your dead!: A study of income inequality and life expectancy in the United States, 2000-2010.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29128719/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-25",
+    "title": "Air quality in unequal places",
+    "by": "Terrence D Hill and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Particulate exposure and income"
+    ],
+    "concepts": [
+      "environment",
+      "interaction"
+    ],
+    "fit": "US state data associated fine particulate concentrations with lower average life expectancy, with a stronger association in more unequal states.",
+    "bridge": "Context can change what an exposure means for a population's capacity to preserve health.",
+    "limit": "State averages leave personal exposure and residential histories uncertain.",
+    "takeaway": "Check whether the result describes exposure in individuals or across places.",
+    "sources": [
+      {
+        "title": "Air quality and life expectancy in the United States: An analysis of the moderating effect of income inequality.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30627626/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-26",
+    "title": "Comparing two countries' survival gradients",
+    "by": "Luis Rosero-Bixby and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Costa Rica and the United States"
+    ],
+    "concepts": [
+      "social gradients",
+      "population comparison"
+    ],
+    "fit": "Costa Rica and the United States showed different socioeconomic gradients in causes of death and risk factors in this comparison.",
+    "bridge": "A Solist inquiry can examine who shares in a national advantage in life expectancy.",
+    "limit": "Differences between nations combine many institutions and exposures that the comparison cannot isolate.",
+    "takeaway": "Compare the gradients within countries alongside their national averages.",
+    "sources": [
+      {
+        "title": "Exploring why Costa Rica outperforms the United States in life expectancy: A tale of two inequality gradients.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26729886/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-27",
+    "title": "Testing a simple antioxidant explanation",
+    "by": "Blazej Andziak and colleagues",
+    "period": "2005",
+    "aliases": [
+      "Naked mole-rat antioxidant comparison"
+    ],
+    "concepts": [
+      "negative evidence",
+      "comparative physiology"
+    ],
+    "fit": "Measured antioxidant defenses did not support a simple explanation for the striking lifespan difference between mice and naked mole-rats.",
+    "bridge": "Evidence that weakens an attractive explanation is still progress toward knowledge.",
+    "limit": "The comparison tested particular defenses and does not rule out every role for oxidative processes.",
+    "takeaway": "State which prediction failed before proposing a substitute mechanism.",
+    "sources": [
+      {
+        "title": "Antioxidants do not explain the disparate longevity between mice and the longest-living rodent, the naked mole-rat.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16087218/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-28",
+    "title": "When extra years are active years",
+    "by": "A T Geronimus and colleagues",
+    "period": "2001",
+    "aliases": [
+      "Active life expectancy"
+    ],
+    "concepts": [
+      "disability",
+      "distribution"
+    ],
+    "fit": "In selected US populations, longer survival sometimes meant more active years and sometimes mainly additional years with limitations.",
+    "bridge": "Freedom to pursue a chosen activity gives a concrete meaning to one kind of healthspan.",
+    "limit": "The study's classification of activity measures a particular dimension of function.",
+    "takeaway": "Read the activity definition before comparing a group's additional years.",
+    "sources": [
+      {
+        "title": "Inequality in life expectancy, functional status, and active life expectancy across selected black and white populations in the United States.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11392910/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-29",
+    "title": "Stress tolerance and a worm's lifespan",
+    "by": "Gordon J. Lithgow and colleagues",
+    "period": "1994",
+    "aliases": [
+      "Age-1 thermotolerance"
+    ],
+    "concepts": [
+      "trade-offs",
+      "model organisms"
+    ],
+    "fit": "A long-lived worm line showed increased tolerance in some measures, and unstressed mutants also showed a fertility deficit.",
+    "bridge": "One valued trait can change alongside a cost, so a Solist account should track both.",
+    "limit": "The authors proposed a mechanism linking stress response and mortality. The comparison alone did not establish that mechanism.",
+    "takeaway": "List the observed benefit and cost beside the proposed explanation.",
+    "sources": [
+      {
+        "title": "Thermotolerance of a Long-lived Mutant of Caenorhabditis elegans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7963273/",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-03-30",
+    "title": "Metabolites and microbes in very old age",
+    "by": "Xiaorou Qiu and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Centenarian metabolic profiles"
+    ],
+    "concepts": [
+      "metabolism",
+      "correlation"
+    ],
+    "fit": "Centenarians in this study differed in both serum metabolites and microbial communities. The authors identified tryptophan-related processes for further study.",
+    "bridge": "Combining distinct forms of data can turn a broad longevity claim into a testable question.",
+    "limit": "Correlated profiles cannot establish which change came first or caused survival.",
+    "takeaway": "Identify which parts of a proposed pathway were measured directly.",
+    "sources": [
+      {
+        "title": "Serum metabolic and microbial profiling yields insights into promoting effect of tryptophan-related metabolites for health longevity in centenarians.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40469513/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  }
+]

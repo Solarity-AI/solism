@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-04-01",
+    "title": "Missing the gorilla during a counting task",
+    "by": "Daniel J. Simons and colleagues",
+    "period": "1999",
+    "aliases": [
+      "Inattentional blindness"
+    ],
+    "concepts": [
+      "attention",
+      "observation"
+    ],
+    "fit": "Observers monitoring a ball-passing sequence often missed an unexpected figure. Detection varied with the demands of the assigned task.",
+    "bridge": "A Solist record of what happened should include what the observer was busy counting.",
+    "limit": "Overlooking an unexpected event in a designed display does not measure an observer's general attentiveness.",
+    "takeaway": "Before comparing eyewitness accounts, ask what each person was trying to do.",
+    "sources": [
+      {
+        "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+        "url": "https://chabris.com/Simons1999.pdf",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-02",
+    "title": "When experts look without noticing",
+    "by": "Trafton W. Drew and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Radiologist gorilla experiment"
+    ],
+    "concepts": [
+      "expertise",
+      "visual search"
+    ],
+    "fit": "Most radiologists searching scans for nodules missed a superimposed gorilla. Eye tracking showed that many looked at its location.",
+    "bridge": "Directing one's eyes and noticing the unexpected are separate steps in gathering data.",
+    "limit": "The inserted figure was deliberately unrelated to the diagnostic search target.",
+    "takeaway": "Describe both the target of a search and the evidence a second, differently tasked observer might notice.",
+    "sources": [
+      {
+        "title": "The Invisible Gorilla Strikes Again: Sustained Inattentional Blindness in Expert Observers",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612/",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-03",
+    "title": "Changes hidden by a flicker",
+    "by": "Ronald A. Rensink and colleagues",
+    "period": "1997",
+    "aliases": [
+      "Change blindness"
+    ],
+    "concepts": [
+      "attention",
+      "scene perception"
+    ],
+    "fit": "Alternating scenes with a brief interruption made differences hard to locate. Changes to objects judged important tended to be found sooner.",
+    "bridge": "Inspection improves when it names a particular feature to compare across observations.",
+    "limit": "A laboratory interruption removes motion cues that would normally help someone notice a change.",
+    "takeaway": "Compare two still images once freely and once while tracking a fixed feature.",
+    "sources": [
+      {
+        "title": "To See or not to See: The Need for Attention to Perceive Changes in Scenes",
+        "url": "https://www2.psych.ubc.ca/~rensink/publications/download/PsychSci97-RR.pdf",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-04",
+    "title": "A house and a face compete for awareness",
+    "by": "F Tong and colleagues",
+    "period": "1998",
+    "aliases": [
+      "Face–house rivalry"
+    ],
+    "concepts": [
+      "perception",
+      "brain activity"
+    ],
+    "fit": "With different images shown to the two eyes, activity in face- and place-sensitive regions tracked which image the viewer reported perceiving.",
+    "bridge": "The incoming data can stay constant while a person's account of the scene changes.",
+    "limit": "An activity pattern correlated with a percept does not explain every step that produced it.",
+    "takeaway": "Keep the displayed images and the reported image in separate columns.",
+    "sources": [
+      {
+        "title": "Binocular rivalry and visual awareness in human extrastriate cortex.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9808462/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-05",
+    "title": "Two ways for a visible target to vanish",
+    "by": "Katarzyna Jaworska and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Motion-induced blindness and rivalry"
+    ],
+    "concepts": [
+      "visibility",
+      "time"
+    ],
+    "fit": "The authors combined motion-induced disappearance with competition between the eyes. Their temporal results challenged a single common oscillator.",
+    "bridge": "Solist inquiry compares mechanisms even when two experiences sound alike.",
+    "limit": "Shared timing characteristics do not establish a shared origin.",
+    "takeaway": "Ask what observation would distinguish two proposed causes of disappearance.",
+    "sources": [
+      {
+        "title": "Fluctuations of visual awareness: combining motion-induced blindness with binocular rivalry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25240063/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-06",
+    "title": "Expectation can narrow what enters awareness",
+    "by": "Stefano Lasaponara and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Temporal expectancy"
+    ],
+    "concepts": [
+      "attention",
+      "surprise"
+    ],
+    "fit": "Looser expectations about whether and when a visual event would occur favored detection under the particular conditions tested.",
+    "bridge": "A focused search can leave room for an observation outside its expected timing.",
+    "limit": "The result concerns a structured laboratory task. Constantly lowering expectations carries different costs in ordinary work.",
+    "takeaway": "Record the search window alongside the event that was missed.",
+    "sources": [
+      {
+        "title": "The \"serendipitous brain\": Low expectancy and timing uncertainty of conscious events improve awareness of unconscious ones (evidence from the Attentional Blink).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26142182/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-07",
+    "title": "Seeing one feature while missing another",
+    "by": "James C Elliott and colleagues",
+    "period": "2016",
+    "aliases": [
+      "Partial awareness"
+    ],
+    "concepts": [
+      "attentional blink",
+      "object features"
+    ],
+    "fit": "When targets appeared in rapid sequence, participants sometimes correctly reported one feature of the second target while another feature remained difficult to report.",
+    "bridge": "Clarity can improve by asking which part of an event someone actually noticed.",
+    "limit": "The finding depends on the particular features and report task. It does not assign one level of awareness to a whole person.",
+    "takeaway": "Replace a yes-or-no recognition question with questions about individual features.",
+    "sources": [
+      {
+        "title": "Consciousness isn't all-or-none: Evidence for partial awareness during the attentional blink.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26766117/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-08",
+    "title": "A correct judgment with low confidence",
+    "by": "Daniel H Baker and colleagues",
+    "period": "2013",
+    "aliases": [
+      "Rivalry and confidence"
+    ],
+    "concepts": [
+      "confidence",
+      "accuracy"
+    ],
+    "fit": "During visual suppression, participants sometimes made accurate judgments while reporting less awareness, even after checks for perceptual switches.",
+    "bridge": "A Solist can record correctness and felt certainty separately, then compare them over repeated observations.",
+    "limit": "Above-chance performance does not mean every correct response was consciously seen.",
+    "takeaway": "Track confidence before revealing the answer.",
+    "sources": [
+      {
+        "title": "A dissociation of performance and awareness during binocular rivalry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24154972/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-09",
+    "title": "The moment one percept replaces another",
+    "by": "Brian A Metzger and colleagues",
+    "period": "2017",
+    "aliases": [
+      "P3b and perceptual reversal"
+    ],
+    "concepts": [
+      "brain signals",
+      "transition"
+    ],
+    "fit": "During perceptual reversals, the amplitude of an electrical brain response was related to the duration of a mixed stage when both percepts coexisted.",
+    "bridge": "An observation can include a transition period where a simple choice between two descriptions loses information.",
+    "limit": "The signal's association with an update leaves its causal role unresolved.",
+    "takeaway": "Give mixed or transitional reports a distinct place in a record.",
+    "sources": [
+      {
+        "title": "Regulating the Access to Awareness: Brain Activity Related to Probe-related and Spontaneous Reversals in Binocular Rivalry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28195526/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-10",
+    "title": "Alternation without a visible switch",
+    "by": "Artem Platonov and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Eye dominance below awareness"
+    ],
+    "concepts": [
+      "binocular rivalry",
+      "awareness"
+    ],
+    "fit": "Conflicting motion displays produced alternating dominance even when participants lacked visual awareness of the change.",
+    "bridge": "A Solist description of experience should distinguish a process influencing behavior from a change someone can report.",
+    "limit": "Evidence of alternation under these stimulus conditions cannot establish that awareness is unnecessary for every rivalry process.",
+    "takeaway": "Ask how researchers detected a switch the observer did not describe.",
+    "sources": [
+      {
+        "title": "Eye dominance alternations in binocular rivalry do not require visual awareness.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25183877/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-11",
+    "title": "Testing whether fear changes an attentional blink",
+    "by": "Jelena Galojan and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Emotional modulation experiment"
+    ],
+    "concepts": [
+      "replication",
+      "temporal attention"
+    ],
+    "fit": "Pooling experiments yielded no support for the predicted awareness-dependent emotional modulation, although other effects of fearful faces and practice appeared.",
+    "bridge": "A failed prediction can narrow a theory even when secondary patterns remain interesting.",
+    "limit": "The absence of this interaction does not settle every question about fear and attention.",
+    "takeaway": "Identify the predicted interaction before interpreting incidental patterns.",
+    "sources": [
+      {
+        "title": "No Evidence for an Awareness-Dependent Emotional Modulation of the Attentional Blink.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31749738/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-12",
+    "title": "A suggested shape breaks through suppression",
+    "by": "Mar S Nikiforova and colleagues",
+    "period": "2023",
+    "aliases": [
+      "Gestalt grouping"
+    ],
+    "concepts": [
+      "grouping",
+      "visual awareness"
+    ],
+    "fit": "Aligned fragments forming an illusory shape affected reports during visual suppression. Modeling favored joint perception of multiple fragments.",
+    "bridge": "Relations between pieces of data can affect what comes into view at all.",
+    "limit": "The inferred shape comes from a specific display and report pattern.",
+    "takeaway": "Compare an aligned arrangement with a rearrangement containing the same pieces.",
+    "sources": [
+      {
+        "title": "Gestalt formation promotes awareness of suppressed visual stimuli during binocular rivalry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38108038/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-13",
+    "title": "Enjoying a story without a mind's eye",
+    "by": "Laura J Speed and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Aphantasia and literature"
+    ],
+    "concepts": [
+      "imagery",
+      "enjoyment"
+    ],
+    "fit": "Readers with and without aphantasia differed in aspects of their experience of a story while reporting similar enjoyment and appreciation.",
+    "bridge": "A teaching aimed at joy can offer verbal or conceptual routes alongside visualization.",
+    "limit": "The experiment used a particular story and compared groups. Individual reading preferences still vary.",
+    "takeaway": "Ask what made a passage absorbing without assuming the reader pictured it.",
+    "sources": [
+      {
+        "title": "The role of visual imagery in story reading: Evidence from aphantasia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38241954/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-14",
+    "title": "Fearful words and the body's response",
+    "by": "Marcus Wicken and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Imagery and emotional amplification"
+    ],
+    "concepts": [
+      "emotion",
+      "imagery"
+    ],
+    "fit": "People with aphantasia showed a dampened physiological response when reading fearful scenarios, with comparison conditions addressing general emotional responsiveness.",
+    "bridge": "Images can contribute to emotion without exhausting the ways a person can respond to a story.",
+    "limit": "A physiological measure captures one response and cannot establish that a reader felt nothing.",
+    "takeaway": "Report the measured bodily signal separately from the reader's own description.",
+    "sources": [
+      {
+        "title": "The critical role of mental imagery in human emotion: insights from fear-based imagery and aphantasia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33715433/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-15",
+    "title": "Describing a face before recognizing it",
+    "by": "Merlin Monzel and colleagues",
+    "period": "2024",
+    "aliases": [
+      "Verbal overshadowing"
+    ],
+    "concepts": [
+      "memory",
+      "language"
+    ],
+    "fit": "The usual disadvantage associated with verbally describing a previously seen stimulus was absent or possibly reversed in the aphantasia group.",
+    "bridge": "The instruction to put an experience into words can change how the next memory test works.",
+    "limit": "Differences in initial recognition performance complicate comparison of the size of this effect.",
+    "takeaway": "Record whether a witness described an image before being asked to identify it.",
+    "sources": [
+      {
+        "title": "No verbal overshadowing in aphantasia: The role of visual imagery for the verbal overshadowing effect.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38325233/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-16",
+    "title": "Drawing objects and positions from memory",
+    "by": "Wilma A Bainbridge and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Aphantasia drawing task"
+    ],
+    "concepts": [
+      "spatial memory",
+      "object memory"
+    ],
+    "fit": "When drawing studied scenes from memory, participants with aphantasia showed object-specific differences while spatial information was comparatively preserved.",
+    "bridge": "An apparently simple request to remember a room calls on several distinguishable abilities.",
+    "limit": "A missing object in a drawing need not mean its position was also forgotten.",
+    "takeaway": "Score the identities of drawn objects separately from their positions.",
+    "sources": [
+      {
+        "title": "Quantifying aphantasia through drawing: Those without visual imagery show deficits in object but not spatial memory.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33383478/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-17",
+    "title": "When imagining brightness changes a pupil",
+    "by": "Lachlan Kay and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Imagery pupillary response"
+    ],
+    "concepts": [
+      "physiology",
+      "subjective report"
+    ],
+    "fit": "Typical imagers showed pupil changes with imagined brightness. The aphantasia group retained responses to actual light but lacked a significant imagery response in this study.",
+    "bridge": "Pairing a first-person account with a physiological measure gives two ways to investigate imagery.",
+    "limit": "A group-level pupil difference is insufficient to diagnose one person's inner experience.",
+    "takeaway": "Check that the response to actual light was tested alongside imagination.",
+    "sources": [
+      {
+        "title": "The pupillary light response as a physiological index of aphantasia, sensory and phenomenological imagery strength.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35356890/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-18",
+    "title": "Counting the mixed responses in an imagery task",
+    "by": "Merlin Monzel and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Indecisive rivalry trials"
+    ],
+    "concepts": [
+      "measurement",
+      "scoring"
+    ],
+    "fit": "Researchers evaluated a revised imagery-priming score that included indecisive rivalry trials and found advantages when few trials were available.",
+    "bridge": "The decision to discard uncertain answers can alter a conclusion before interpretation even starts.",
+    "limit": "A better score for this task does not make it a complete measure of imagination.",
+    "takeaway": "State how uncertain and mixed trials enter the denominator.",
+    "sources": [
+      {
+        "title": "Why indecisive trials matter: Improving the binocular rivalry imagery priming score for the assessment of aphantasia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40759828/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-19",
+    "title": "The image used to search for an object",
+    "by": "Rebecca Keogh and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Attentional templates"
+    ],
+    "concepts": [
+      "anticipation",
+      "imagery"
+    ],
+    "fit": "Experiments compared the sensory strength of an anticipated search target with voluntary imagery, finding functional similarities.",
+    "bridge": "The Solist step of directing attention can include internally representing what one hopes to find.",
+    "limit": "Overlap in task behavior does not prove that preparing a search and consciously picturing an object are identical.",
+    "takeaway": "Describe the anticipated target before seeing the display.",
+    "sources": [
+      {
+        "title": "Attention driven phantom vision: measuring the sensory strength of attentional templates and their relation to visual mental imagery and aphantasia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33308064/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-20",
+    "title": "Worry without a mental picture",
+    "by": "C J Dance and colleagues",
+    "period": "2025",
+    "aliases": [
+      "Conceptual worry in aphantasia"
+    ],
+    "concepts": [
+      "inner experience",
+      "emotion"
+    ],
+    "fit": "People with aphantasia reported worries involving bodily feelings and abstract thought despite little or no sensory imagery.",
+    "bridge": "Reflection need not depend on visualizing an unwelcome outcome.",
+    "limit": "Questionnaire reports characterize participants' experience without identifying a universal mechanism of worry.",
+    "takeaway": "Permit a response in words or bodily descriptions when asking someone about anticipation.",
+    "sources": [
+      {
+        "title": "The role of mental imagery in worry: Insights from aphantasia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40848511/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-21",
+    "title": "Counting people without visual imagery",
+    "by": "Michael J Beran and colleagues",
+    "period": "2023",
+    "aliases": [
+      "Aphantasia prevalence measures"
+    ],
+    "concepts": [
+      "self-report",
+      "classification"
+    ],
+    "fit": "Self-identification and two visual-imagery scales did not classify all respondents alike in a sample of 5,010 US adults.",
+    "bridge": "Data includes the rule used to turn someone's description into a category.",
+    "limit": "A prevalence figure changes with the definition and sampling frame.",
+    "takeaway": "Read the threshold and the question wording before comparing two prevalence estimates.",
+    "sources": [
+      {
+        "title": "Assessing aphantasia prevalence and the relation of self-reported imagery abilities and memory task performance.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37451040/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-22",
+    "title": "Following an instruction without visible movement",
+    "by": "Adrian M Owen and colleagues",
+    "period": "2006",
+    "aliases": [
+      "Mental imagery and covert awareness"
+    ],
+    "concepts": [
+      "agency",
+      "communication"
+    ],
+    "fit": "One clinically unresponsive patient showed different expected brain activity patterns when asked to imagine playing tennis or moving around home.",
+    "bridge": "Respect for agency includes looking for channels of response that an ordinary examination can miss.",
+    "limit": "One positive case cannot establish awareness in every unresponsive patient, and silence in such a test can have many causes.",
+    "takeaway": "Distinguish evidence of following an instruction from an inference based solely on stillness.",
+    "sources": [
+      {
+        "title": "Detecting awareness in the vegetative state.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-23",
+    "title": "A dream report after non-REM sleep",
+    "by": "Francesca Siclari and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Posterior dreaming correlates"
+    ],
+    "concepts": [
+      "sleep",
+      "report"
+    ],
+    "fit": "Researchers linked activity in posterior cortical regions to reports on awakening and predicted whether participants would report an experience during non-REM sleep.",
+    "bridge": "Timing a report close to awakening can connect subjective data to an independently recorded signal.",
+    "limit": "A later report depends partly on recall and cannot give unmediated access to the earlier dream.",
+    "takeaway": "Record when a dream was reported relative to awakening.",
+    "sources": [
+      {
+        "title": "The neural correlates of dreaming.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28394322/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-24",
+    "title": "Complex responses in apparently unresponsive patients",
+    "by": "Dmitry O Sinitsyn and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Perturbational complexity"
+    ],
+    "concepts": [
+      "complexity",
+      "measurement"
+    ],
+    "fit": "Some patients diagnosed with unresponsive wakefulness showed complex brain responses in a study testing a previously proposed measure.",
+    "bridge": "An apparently simple outward state can conceal important differences in how a system responds.",
+    "limit": "A high index suggests a capacity. It cannot reveal the content of someone's experience.",
+    "takeaway": "Distinguish a measure of potential capacity from a demonstration of communication.",
+    "sources": [
+      {
+        "title": "Detecting the Potential for Consciousness in Unresponsive Patients Using the Perturbational Complexity Index.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33260944/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-25",
+    "title": "Wakefulness and the connections supporting awareness",
+    "by": "S Silva and colleagues",
+    "period": "2010",
+    "aliases": [
+      "Brainstem-cortex connectivity"
+    ],
+    "concepts": [
+      "arousal",
+      "connectivity"
+    ],
+    "fit": "Imaging showed altered connectivity between an ascending arousal system and the precuneus in patients studied for wakefulness without evident awareness.",
+    "bridge": "Keeping arousal and awareness distinct helps a Solist frame a narrower, testable question.",
+    "limit": "Regional metabolism and connectivity do not by themselves establish anyone's subjective experience.",
+    "takeaway": "Name the physiological indicator used for wakefulness and the separate evidence for awareness.",
+    "sources": [
+      {
+        "title": "Wakefulness and loss of awareness: brain and brainstem interaction in the vegetative state.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20101037/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-26",
+    "title": "Lucidity within activated REM sleep",
+    "by": "Benjamin Baird and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Lucid dream recordings"
+    ],
+    "concepts": [
+      "dreaming",
+      "signal artifacts"
+    ],
+    "fit": "Researchers linked higher activation to lucid REM sleep and traced an apparent high-frequency signal near the eyes to eye movements.",
+    "bridge": "A striking signal is worth checking against the recording instrument's response to movement.",
+    "limit": "A physiological signature cannot identify the detailed content of a lucid dream.",
+    "takeaway": "Ask whether a proposed neural signal survives correction for eye movement.",
+    "sources": [
+      {
+        "title": "Lucid dreaming occurs in activated rapid eye movement sleep, not a mixture of sleep and wakefulness.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35167686/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-27",
+    "title": "Unresponsiveness with remembered dreams",
+    "by": "Simone Sarasso and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Disconnected consciousness"
+    ],
+    "concepts": [
+      "responsiveness",
+      "dream reports"
+    ],
+    "fit": "Across studied anesthetic conditions, subjects could be outwardly unresponsive yet later report different experiences, including vivid dreams in one condition.",
+    "bridge": "A person's inability to act at a given moment and the absence of experience are different claims.",
+    "limit": "Retrospective reports depend on memory, and this controlled comparison is not a guide to personal experimentation.",
+    "takeaway": "Separate behavioral response, later recollection and measured brain complexity.",
+    "sources": [
+      {
+        "title": "Consciousness and Complexity during Unresponsiveness Induced by Propofol, Xenon, and Ketamine.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26752078/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-28",
+    "title": "Energy use during sleep and dreaming",
+    "by": "W D Heiss and colleagues",
+    "period": "1985",
+    "aliases": [
+      "Regional glucose metabolism"
+    ],
+    "concepts": [
+      "sleep stages",
+      "brain metabolism"
+    ],
+    "fit": "Measurements of cerebral glucose use differed across wakefulness, slow-wave sleep and dreaming, with regional differences inside the overall pattern.",
+    "bridge": "Compute has an energetic dimension, but a single total can mask where activity changes.",
+    "limit": "A regional energy measure cannot decode what a sleeper was dreaming about.",
+    "takeaway": "Compare the regional map and whole-brain average before describing a state as active.",
+    "sources": [
+      {
+        "title": "Regional cerebral glucose metabolism in man during wakefulness, sleep, and dreaming.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3872693/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-29",
+    "title": "Networks engaged during voluntary imagery",
+    "by": "Jianghao Liu and colleagues",
+    "period": "2025",
+    "aliases": [
+      "High-field imagery study"
+    ],
+    "concepts": [
+      "neural networks",
+      "imagery"
+    ],
+    "fit": "High-resolution imaging compared typical imagers and people with aphantasia and implicated coordinated activity in visual and frontoparietal regions.",
+    "bridge": "A faculty described in one word can depend on communication among several parts of a system.",
+    "limit": "The authors' network interpretation does not make a brain scan equivalent to a first-person account.",
+    "takeaway": "Inspect the task and the connectivity measure supporting each network claim.",
+    "sources": [
+      {
+        "title": "Visual mental imagery in typical imagers and in aphantasia: A millimeter-scale 7-T fMRI study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40031090/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-04-30",
+    "title": "When an unseen adaptor changes the competition",
+    "by": "Sarah Hancock and colleagues",
+    "period": "2008",
+    "aliases": [
+      "Orientation adaptation and rivalry"
+    ],
+    "concepts": [
+      "stimulus history",
+      "visibility"
+    ],
+    "fit": "When participants were unaware of an adaptor grating's orientation, it did not bias initial rivalry dominance in the reported experiment.",
+    "bridge": "The history of what was consciously distinguished can influence interpretation of a later percept.",
+    "limit": "An initial dominance effect tests a different stage from subsequent switches between the eyes.",
+    "takeaway": "Ask whether a study measures the first percept or later alternations.",
+    "sources": [
+      {
+        "title": "The initial interactions underlying binocular rivalry require visual awareness.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18318606/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  }
+]

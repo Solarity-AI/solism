@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-12-01",
+    "title": "World represented by line and circle",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Dee's first theorem"
+    ],
+    "concepts": [
+      "geometry",
+      "representation"
+    ],
+    "fit": "Dee opens with the straight line and circle as basic means by which things can be represented.",
+    "bridge": "A limited visual alphabet can force a reader to say which distinctions matter.",
+    "limit": "The ability to depict a thing does not establish the occult relations Dee later assigns it.",
+    "takeaway": "What would an adequate representation still have to leave out?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=It%20is%20by%20the%20straight%20line%20and",
+        "locator": "Hieroglyphic Monad, theorem I"
+      }
+    ]
+  },
+  {
+    "id": "es-12-02",
+    "title": "The point before line and circle",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Geometrical priority"
+    ],
+    "concepts": [
+      "point",
+      "construction"
+    ],
+    "fit": "Dee reasons that a drawn circle presupposes a line and a line a point, giving the center logical priority.",
+    "bridge": "A construction can be examined by identifying the smallest dependency it requires.",
+    "limit": "Logical priority in a diagram is distinct from temporal priority in the universe.",
+    "takeaway": "What must the geometer already have chosen?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=Neither%20the%20circle%20without%20the%20line%2C%20nor",
+        "locator": "Hieroglyphic Monad, theorem II"
+      }
+    ]
+  },
+  {
+    "id": "es-12-03",
+    "title": "Earth at the center of the monad",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Central Earth"
+    ],
+    "concepts": [
+      "cosmology",
+      "diagram"
+    ],
+    "fit": "Dee identifies the point at the emblem's center with Earth and relates it to the apparent courses of heavenly bodies.",
+    "bridge": "A diagram's center can encode the worldview of its maker.",
+    "limit": "Geometric centrality on a page does not establish physical centrality in space.",
+    "takeaway": "What has the author chosen as the observer's frame?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=Therefore%2C%20the%20central%20point%20which%20we%20see",
+        "locator": "Hieroglyphic Monad, theorem III"
+      }
+    ]
+  },
+  {
+    "id": "es-12-04",
+    "title": "A crescent above its supposed ruler",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Lunar semicircle"
+    ],
+    "concepts": [
+      "hierarchy",
+      "symbol"
+    ],
+    "fit": "The lunar semicircle sits above the solar circle, yet Dee explicitly denies that vertical placement gives the Moon supremacy.",
+    "bridge": "Visual position can conflict with a symbol's intended hierarchy.",
+    "limit": "The interpretation depends on the author's solar symbolism, not a universal code of higher and lower.",
+    "takeaway": "What error would a reader make by reading height literally?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=Although%20the%20semicircle%20of%20the%20Moon%20is",
+        "locator": "Hieroglyphic Monad, theorem IV"
+      }
+    ]
+  },
+  {
+    "id": "es-12-05",
+    "title": "Four directions read into a cross",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Elemental cross"
+    ],
+    "concepts": [
+      "elements",
+      "quaternity"
+    ],
+    "fit": "Dee reads a right-angled cross supporting Sun and Moon through a fourfold elemental scheme.",
+    "bridge": "A visible count can show how an author builds an analogy from geometry.",
+    "limit": "Counting four arms cannot establish four elemental substances.",
+    "takeaway": "Which part can be verified by inspection alone?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=We%20see%20here%20that%20the%20Sun%20and",
+        "locator": "Hieroglyphic Monad, theorem VI"
+      }
+    ]
+  },
+  {
+    "id": "es-12-06",
+    "title": "Aries built from two curves",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Sign of the Ram"
+    ],
+    "concepts": [
+      "zodiac",
+      "composition"
+    ],
+    "fit": "Dee incorporates the conventional sign of Aries into his emblem and considers its curved construction.",
+    "bridge": "A complex sign can carry an inherited convention alongside newly assigned meanings.",
+    "limit": "The conventional astronomical glyph does not validate the alchemical meaning Dee adds.",
+    "takeaway": "Which part of the mark would another astronomer already recognize?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=The%20following%20figure%20of%20the%20zodiacal%20sign",
+        "locator": "Hieroglyphic Monad, theorem X"
+      }
+    ]
+  },
+  {
+    "id": "es-12-07",
+    "title": "The world as a sphere",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Platonic world sphere"
+    ],
+    "concepts": [
+      "symmetry",
+      "cosmos"
+    ],
+    "fit": "The account gives the spherical world a motion suited to its form and its character as a self-contained whole.",
+    "bridge": "It shows how a criterion of fittingness can guide the selection of a model.",
+    "limit": "Plato is offering a cosmological argument, not a measured outline of the universe.",
+    "takeaway": "What property makes the sphere fitting within this account?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=suited%20to%20his%20spherical%20form%20was%20assigned",
+        "locator": "Timaeus 33b–34a, shape and motion of the cosmos; digital edition, line 4616"
+      }
+    ]
+  },
+  {
+    "id": "es-12-08",
+    "title": "Crossing bands in the shape of chi",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Circles of Same and Different"
+    ],
+    "concepts": [
+      "motion",
+      "world soul"
+    ],
+    "fit": "The maker crosses two bands like the letter X and bends them into circles in forming the world soul.",
+    "bridge": "Geometry here allows the reader to keep two distinct motions in one mental picture.",
+    "limit": "The bands belong to a philosophical narrative, not material tracks found in the sky.",
+    "takeaway": "What distinction do two circles express that one could not?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=the%20letter%20X%2C%20and%20bent%20them%20into",
+        "locator": "Timaeus 36b–d, formation of the world soul; digital edition, line 4688"
+      }
+    ]
+  },
+  {
+    "id": "es-12-09",
+    "title": "A solid built from twenty bases",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Icosahedral form"
+    ],
+    "concepts": [
+      "faces",
+      "construction"
+    ],
+    "fit": "The dialogue composes a solid with twenty triangular bases from smaller triangular pieces.",
+    "bridge": "A detailed construction permits inspection of how a complex figure depends on repeated units.",
+    "limit": "Its geometric structure is separable from Plato's subsequent elemental assignment.",
+    "takeaway": "Which property follows from the construction itself?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=triangles%2C%20having%20altogether%20twenty%20bases%2C%20each%20of",
+        "locator": "Timaeus 54d–55b, triangular faces; digital edition, line 5469"
+      }
+    ]
+  },
+  {
+    "id": "es-12-10",
+    "title": "Why earth receives the cube",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Cube of earth"
+    ],
+    "concepts": [
+      "stability",
+      "elements"
+    ],
+    "fit": "The cube is assembled from square faces and later associated with earth's relative stability.",
+    "bridge": "The association makes explicit which physical intuition motivates the symbolic choice.",
+    "limit": "A stable-looking solid does not imply that earth consists of cubes.",
+    "takeaway": "Which observation about a cube motivates the comparison?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=a%20cube%2C%20having%20six%20plane%20quadrangular%20equilateral",
+        "locator": "Timaeus 55b–c, solid with six square bases; digital edition, line 5478"
+      }
+    ]
+  },
+  {
+    "id": "es-12-11",
+    "title": "The fifth figure left for the whole",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Fifth Platonic solid"
+    ],
+    "concepts": [
+      "cosmic order",
+      "exception"
+    ],
+    "fit": "After the elemental constructions, the text leaves a fifth figure for the delineation of the whole world.",
+    "bridge": "A leftover case can reveal the organizing limits of a classification.",
+    "limit": "The famous interpretation of the fifth solid extends beyond the brief wording of this passage.",
+    "takeaway": "What does the dialogue actually say about its use?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=was%20yet%20a%20fifth%20combination%20which%20God",
+        "locator": "Timaeus 55c, fifth construction; digital edition, line 5479"
+      }
+    ]
+  },
+  {
+    "id": "es-12-12",
+    "title": "A sharp shape assigned to fire",
+    "by": "Plato, translated by Benjamin Jowett",
+    "period": "4th century BCE; Jowett translation",
+    "aliases": [
+      "Fire tetrahedron"
+    ],
+    "concepts": [
+      "shape",
+      "analogy"
+    ],
+    "fit": "The speaker assigns the pyramid-like body to fire in a comparison involving mobility, cutting and scale.",
+    "bridge": "A model gains clarity when the properties behind an analogy are named.",
+    "limit": "Ancient elemental geometry should not be read as modern particle physics.",
+    "takeaway": "Which feature of fire is the sharp figure meant to explain?",
+    "sources": [
+      {
+        "title": "Timaeus",
+        "url": "https://www.gutenberg.org/cache/epub/1572/pg1572.txt#:~:text=reason%20and%20according%20to%20probability%2C%20that%20the",
+        "locator": "Timaeus 56a–b, assignment of figures; digital edition, line 5516"
+      }
+    ]
+  },
+  {
+    "id": "es-12-13",
+    "title": "A circle centered on the navel",
+    "by": "Vitruvius, translated by Morris Hicky Morgan",
+    "period": "1st century BCE; Morgan translation",
+    "aliases": [
+      "Vitruvian proportion"
+    ],
+    "concepts": [
+      "body",
+      "proportion"
+    ],
+    "fit": "Vitruvius describes a human figure with hands and feet reaching a circle centered at the navel while discussing temple proportion.",
+    "bridge": "A chosen reference point makes a measurement convention explicit.",
+    "limit": "The idealized body is a design argument, not a universal norm for judging bodies.",
+    "takeaway": "Which point fixes the circle?",
+    "sources": [
+      {
+        "title": "The Ten Books on Architecture",
+        "url": "https://www.gutenberg.org/cache/epub/20239/pg20239.txt#:~:text=central%20point%20is%20naturally%20the%20navel.%20For",
+        "locator": "Ten Books on Architecture III.1, the human figure; digital edition, line 2746"
+      }
+    ]
+  },
+  {
+    "id": "es-12-14",
+    "title": "A square from height and reach",
+    "by": "Vitruvius, translated by Morris Hicky Morgan",
+    "period": "1st century BCE; Morgan translation",
+    "aliases": [
+      "Vitruvian square"
+    ],
+    "concepts": [
+      "measure",
+      "architecture"
+    ],
+    "fit": "The chapter compares a person's height with the span of the outstretched arms to describe a square alongside the circle.",
+    "bridge": "A standard based on one relation can be compared with a different relation drawn from the same subject.",
+    "limit": "Real bodies vary and a proportional ideal cannot determine human value.",
+    "takeaway": "Do the square and circle depend on the same measurement?",
+    "sources": [
+      {
+        "title": "The Ten Books on Architecture",
+        "url": "https://www.gutenberg.org/cache/epub/20239/pg20239.txt#:~:text=body%20yields%20a%20circular%20outline%2C%20so%20too",
+        "locator": "Ten Books on Architecture III.1, height and span; digital edition, line 2750"
+      }
+    ]
+  },
+  {
+    "id": "es-12-15",
+    "title": "A circle used to find directions",
+    "by": "Vitruvius, translated by Morris Hicky Morgan",
+    "period": "1st century BCE; Morgan translation",
+    "aliases": [
+      "Cardinal orientation"
+    ],
+    "concepts": [
+      "orientation",
+      "observation"
+    ],
+    "fit": "Vitruvius describes dividing a circle to locate cardinal quarters in a discussion of laying out settlements.",
+    "bridge": "The geometry distinguishes a reproducible direction from an impression of orientation.",
+    "limit": "A practical method of alignment need not have an esoteric significance in every building.",
+    "takeaway": "Which question is architectural before it becomes symbolic?",
+    "sources": [
+      {
+        "title": "The Ten Books on Architecture",
+        "url": "https://www.gutenberg.org/cache/epub/20239/pg20239.txt#:~:text=circumference%20of%20the%20circle%20to%20give%20us",
+        "locator": "Ten Books on Architecture I.6, orientation; digital edition, line 1383"
+      }
+    ]
+  },
+  {
+    "id": "es-12-16",
+    "title": "Unfinished stone as a moral figure",
+    "by": "Albert G. Mackey",
+    "period": "19th-century Masonic interpretation",
+    "aliases": [
+      "Rough ashlar"
+    ],
+    "concepts": [
+      "craft",
+      "formation"
+    ],
+    "fit": "Mackey describes the rough ashlar before it has been brought into the desired form and reads it symbolically.",
+    "bridge": "An unfinished state can be named without pretending that progress has already been made.",
+    "limit": "Human growth need not follow a single imposed shape, unlike a stone cut to specification.",
+    "takeaway": "Who decides what finished would mean?",
+    "sources": [
+      {
+        "title": "The symbolism of Freemasonry",
+        "url": "https://www.gutenberg.org/cache/epub/11937/pg11937.txt#:~:text=temple.%20There%20was%2C%20for%20instance%2C%20the%20_rough",
+        "locator": "Symbolism of Freemasonry, the rough ashlar; digital edition, line 2072"
+      }
+    ]
+  },
+  {
+    "id": "es-12-17",
+    "title": "A stone fitted to its place",
+    "by": "Albert G. Mackey",
+    "period": "19th-century Masonic interpretation",
+    "aliases": [
+      "Perfect ashlar"
+    ],
+    "concepts": [
+      "fitness",
+      "completion"
+    ],
+    "fit": "The worked ashlar is described as fit for its intended place, tying perfection to a relation within a structure.",
+    "bridge": "A part can be assessed by whether it functions in the whole that needs it.",
+    "limit": "The symbol expresses a nineteenth-century Masonic moral interpretation, not a ranking of people.",
+    "takeaway": "What property matters only in relation to neighboring stones?",
+    "sources": [
+      {
+        "title": "The symbolism of Freemasonry",
+        "url": "https://www.gutenberg.org/cache/epub/11937/pg11937.txt#:~:text=The%20perfect%20ashlar%2C%20therefore%2C--the%20stone%20thus%20fitted",
+        "locator": "Symbolism of Freemasonry, the perfect ashlar; digital edition, line 2104"
+      }
+    ]
+  },
+  {
+    "id": "es-12-18",
+    "title": "A lodge's length and breadth",
+    "by": "Albert G. Mackey",
+    "period": "19th-century Masonic interpretation",
+    "aliases": [
+      "Oblong lodge"
+    ],
+    "concepts": [
+      "orientation",
+      "space"
+    ],
+    "fit": "Mackey discusses the lodge's prescribed form and orientation, contrasting it with several other possible shapes.",
+    "bridge": "Choosing a spatial form can express a community's account of its world.",
+    "limit": "His explanation of symbolic form is distinct from archaeological proof of its origin.",
+    "takeaway": "Which alternatives does the author explicitly reject?",
+    "sources": [
+      {
+        "title": "The symbolism of Freemasonry",
+        "url": "https://www.gutenberg.org/cache/epub/11937/pg11937.txt#:~:text=north%20to%20south.%20A%20square%2C%20a%20circle%2C",
+        "locator": "Symbolism of Freemasonry, the form of the lodge; digital edition, line 2373"
+      }
+    ]
+  },
+  {
+    "id": "es-12-19",
+    "title": "One point bounded by a circle",
+    "by": "Albert G. Mackey",
+    "period": "19th-century Masonic interpretation",
+    "aliases": [
+      "Masonic point within a circle"
+    ],
+    "concepts": [
+      "boundary",
+      "self-command"
+    ],
+    "fit": "Mackey discusses a point within a circumscribing line as an established Masonic symbol and explores its associations.",
+    "bridge": "A boundary around a center offers a concrete way to discuss limits on conduct.",
+    "limit": "Mackey's historical comparisons require evidence beyond the recurrence of a simple shape.",
+    "takeaway": "What does the boundary do that the point alone cannot?",
+    "sources": [
+      {
+        "title": "The symbolism of Freemasonry",
+        "url": "https://www.gutenberg.org/cache/epub/11937/pg11937.txt#:~:text=The%20point%20within%20a%20Circle%20is%20another",
+        "locator": "Symbolism of Freemasonry, The Point Within a Circle; digital edition, line 2523"
+      }
+    ]
+  },
+  {
+    "id": "es-12-20",
+    "title": "A ladder linking earthly and heavenly levels",
+    "by": "Albert G. Mackey",
+    "period": "19th-century Masonic interpretation",
+    "aliases": [
+      "Theological ladder"
+    ],
+    "concepts": [
+      "ascent",
+      "stages"
+    ],
+    "fit": "Mackey relates the lodge's symbolic ladder to Jacob's vision and compares ladders of spiritual ascent.",
+    "bridge": "A succession of rungs makes progress visible as a series of transitions.",
+    "limit": "Similar vertical forms need not imply that every tradition borrowed from one source.",
+    "takeaway": "How would one identify the meaning of a particular rung?",
+    "sources": [
+      {
+        "title": "The symbolism of Freemasonry",
+        "url": "https://www.gutenberg.org/cache/epub/11937/pg11937.txt#:~:text=ladder%2C%20which%20Jacob%20in%20his%20vision%20saw%2C",
+        "locator": "Symbolism of Freemasonry, theological ladder; digital edition, line 2655"
+      }
+    ]
+  },
+  {
+    "id": "es-12-21",
+    "title": "A white disk on a dark ground",
+    "by": "Helena Petrovna Blavatsky",
+    "period": "Late 19th-century Theosophy",
+    "aliases": [
+      "Disk of primordial space"
+    ],
+    "concepts": [
+      "manifestation",
+      "contrast"
+    ],
+    "fit": "Blavatsky's proem opens with a white disk against darkness and then adds a central point on the next page.",
+    "bridge": "A minimal visual change lets a writer distinguish two cosmological states.",
+    "limit": "The proem's asserted ancient record is presented through Blavatsky's account, not independently established here.",
+    "takeaway": "What can be represented only after the point appears?",
+    "sources": [
+      {
+        "title": "The Secret Doctrine, Vol. 1 of 4",
+        "url": "https://www.gutenberg.org/cache/epub/54824/pg54824.txt#:~:text=writer%E2%80%99s%20eye.%20On%20the%20first%20page%20is",
+        "locator": "Secret Doctrine, proem, first two pages of the visionary record; digital edition, line 1481"
+      }
+    ]
+  },
+  {
+    "id": "es-12-22",
+    "title": "From a diameter to a cross",
+    "by": "Helena Petrovna Blavatsky",
+    "period": "Late 19th-century Theosophy",
+    "aliases": [
+      "Divided cosmological disk"
+    ],
+    "concepts": [
+      "division",
+      "symbol"
+    ],
+    "fit": "Blavatsky describes successive marks within a circle and assigns the resulting forms changing meanings in her cosmogenesis.",
+    "bridge": "Changing one line demonstrates how a graphic vocabulary can encode a sequence.",
+    "limit": "The historical and cosmic stages she assigns are Theosophical speculation.",
+    "takeaway": "Which part of the sequence is visible without accepting its cosmology?",
+    "sources": [
+      {
+        "title": "The Secret Doctrine, Vol. 1 of 4",
+        "url": "https://www.gutenberg.org/cache/epub/54824/pg54824.txt#:~:text=diameter%2C%20%5Bcircle%20with%20line%5D.%20It%20now%20symbolizes",
+        "locator": "Secret Doctrine, proem, diameter and crossed diameter; digital edition, line 1598"
+      }
+    ]
+  },
+  {
+    "id": "es-12-23",
+    "title": "Unity as the starting point of number",
+    "by": "Heinrich Cornelius Agrippa, J. F. translation",
+    "period": "1533 Latin work; 1651 English edition",
+    "aliases": [
+      "Scale of unity"
+    ],
+    "concepts": [
+      "number",
+      "unity"
+    ],
+    "fit": "Agrippa treats number as a repetition of unity and extends that starting point into a layered set of correspondences.",
+    "bridge": "A basic operation and its later interpretation can be inspected separately.",
+    "limit": "Theological unity does not follow simply from one's ability to count.",
+    "takeaway": "Which use of one is arithmetic and which is interpretive?",
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, Book II",
+        "url": "https://www.esotericarchives.com/agrippa/agrippa2.htm#:~:text=Now%20let%20us%20treat%20particularly%20of%20numbers",
+        "locator": "Occult Philosophy II.4, unity"
+      }
+    ]
+  },
+  {
+    "id": "es-12-24",
+    "title": "Two as the first multitude",
+    "by": "Heinrich Cornelius Agrippa, J. F. translation",
+    "period": "1533 Latin work; 1651 English edition",
+    "aliases": [
+      "Dyad"
+    ],
+    "concepts": [
+      "difference",
+      "number"
+    ],
+    "fit": "Agrippa calls two the first multitude and elaborates paired qualities from that point.",
+    "bridge": "The transition from one to two gives a reader a precise place to ask how difference enters a scheme.",
+    "limit": "Existence of pairs cannot establish that all phenomena must be organized into opposites.",
+    "takeaway": "What would a third item do to the proposed pairing?",
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, Book II",
+        "url": "https://www.esotericarchives.com/agrippa/agrippa2.htm#:~:text=The%20first%20Number%20is%20of%20two%2C%20because",
+        "locator": "Occult Philosophy II.5, binary"
+      }
+    ]
+  },
+  {
+    "id": "es-12-25",
+    "title": "Four read through the tetractys",
+    "by": "Heinrich Cornelius Agrippa, J. F. translation",
+    "period": "1533 Latin work; 1651 English edition",
+    "aliases": [
+      "Quaternary"
+    ],
+    "concepts": [
+      "number",
+      "correspondence"
+    ],
+    "fit": "Agrippa invokes Pythagorean esteem for four before collecting groups of four across different domains.",
+    "bridge": "Patterns across lists become assessable when the author shows how the lists were selected.",
+    "limit": "Equal group size by itself establishes no causal connection.",
+    "takeaway": "Which fourfold set would challenge the author's choice?",
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, Book II",
+        "url": "https://www.esotericarchives.com/agrippa/agrippa2.htm#:~:text=The%20Pythagorians%20call%20the%20Number%20of%20four",
+        "locator": "Occult Philosophy II.7, number four"
+      }
+    ]
+  },
+  {
+    "id": "es-12-26",
+    "title": "Six as a perfect number",
+    "by": "Heinrich Cornelius Agrippa, J. F. translation",
+    "period": "1533 Latin work; 1651 English edition",
+    "aliases": [
+      "Perfect six"
+    ],
+    "concepts": [
+      "number",
+      "perfection"
+    ],
+    "fit": "Agrippa treats six as perfect and moves between numerical relations and examples in nature.",
+    "bridge": "One can distinguish a precise numerical property from a broader judgment of completeness.",
+    "limit": "The moral or cosmic sense of perfect does not follow automatically from the mathematical term.",
+    "takeaway": "Where does perfect change meaning in the argument?",
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, Book II",
+        "url": "https://www.esotericarchives.com/agrippa/agrippa2.htm#:~:text=Six%20is%20the%20number%20of%20perfection%2C%20because",
+        "locator": "Occult Philosophy II.9, six"
+      }
+    ]
+  },
+  {
+    "id": "es-12-27",
+    "title": "Gates distributed around a city",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Twelve gates"
+    ],
+    "concepts": [
+      "orientation",
+      "belonging"
+    ],
+    "fit": "In the vision, named gates are grouped on the city's four sides, placing identity in an ordered perimeter.",
+    "bridge": "A spatial arrangement can make an account of membership visible.",
+    "limit": "This is the geometry of a vision, not a blueprint establishing how an actual city must be built.",
+    "takeaway": "What does distributing gates across all four sides express?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=twelve%20gates%2C%20and%20at%20the%20gates%20twelve",
+        "locator": "Revelation 21:12–13; digital edition, line 99491"
+      }
+    ]
+  },
+  {
+    "id": "es-12-28",
+    "title": "Names inscribed on foundations",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Twelve foundations"
+    ],
+    "concepts": [
+      "memory",
+      "structure"
+    ],
+    "fit": "The city wall's foundations bear names, connecting a structural layer with the memory of the apostles.",
+    "bridge": "A foundation can describe both what holds something up and whose work it recalls.",
+    "limit": "Apocalyptic symbolism gives names a significance beyond engineering load-bearing roles.",
+    "takeaway": "Which community story is placed literally beneath the wall?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=21%3A14%20And%20the%20wall%20of%20the%20city",
+        "locator": "Revelation 21:14; digital edition, line 99496"
+      }
+    ]
+  },
+  {
+    "id": "es-12-29",
+    "title": "A city with equal dimensions",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Cubic New Jerusalem"
+    ],
+    "concepts": [
+      "measure",
+      "wholeness"
+    ],
+    "fit": "The angel measures a city whose length, breadth and height agree, extending equality from plan into depth.",
+    "bridge": "A distinct three-dimensional constraint can make an otherwise vague idea of completeness precise.",
+    "limit": "The visionary dimensions do not describe a practical urban design requirement.",
+    "takeaway": "What changes when height is included alongside width and length?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=21%3A16%20And%20the%20city%20lieth%20foursquare%2C%20and",
+        "locator": "Revelation 21:15–17; digital edition, line 99502"
+      }
+    ]
+  },
+  {
+    "id": "es-12-30",
+    "title": "The folded square of the breastplate",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Priestly breastplate"
+    ],
+    "concepts": [
+      "garment",
+      "order"
+    ],
+    "fit": "The account calls the folded breastplate square and describes stones arranged in rows bearing tribal identities.",
+    "bridge": "A regular form can organize a set without erasing the distinct names within it.",
+    "limit": "The object represents a particular priestly office, rather than a generic system of healing stones.",
+    "takeaway": "What does the grid preserve about the names?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=39%3A9%20It%20was%20foursquare%3B%20they%20made%20the",
+        "locator": "Exodus 39:8–14; digital edition, line 8710"
+      }
+    ]
+  }
+]

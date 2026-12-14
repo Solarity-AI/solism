@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-14-01",
+    "title": "A middle way defined by what it avoids",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Middle way"
+    ],
+    "concepts": [
+      "balance",
+      "liberation"
+    ],
+    "fit": "The first discourse sets the path apart from indulgence and self-mortification, then names the eightfold training.",
+    "bridge": "A worthwhile pursuit may require refusing both gratification at any cost and needless suffering.",
+    "limit": "The middle way is a specific Buddhist path, not an instruction always to split the difference.",
+    "takeaway": "Which alternatives are rejected, and what affirmative path replaces them?",
+    "sources": [
+      {
+        "title": "SN56.11, SuttaCentral",
+        "url": "https://suttacentral.net/sn56.11/en/sujato#2.4",
+        "locator": "SN 56.11, avoidance of two extremes, 2.4"
+      }
+    ]
+  },
+  {
+    "id": "es-14-02",
+    "title": "Craving identified as a condition",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Origin of suffering"
+    ],
+    "concepts": [
+      "craving",
+      "causation"
+    ],
+    "fit": "The discourse identifies craving as an origin of suffering and distinguishes its forms instead of simply declaring all wants equivalent.",
+    "bridge": "A Solist examination of desire can ask what keeps a recurring dissatisfaction going.",
+    "limit": "The Buddhist analysis of craving is distinct from the view that fulfilling an individual's chosen desires is sufficient.",
+    "takeaway": "Which kind of craving is at issue in a particular example?",
+    "sources": [
+      {
+        "title": "SN56.11, SuttaCentral",
+        "url": "https://suttacentral.net/sn56.11/en/sujato#4.3",
+        "locator": "SN 56.11, noble truth of the origin of suffering, 4.3–4.5"
+      }
+    ]
+  },
+  {
+    "id": "es-14-03",
+    "title": "Cessation described as relinquishment",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Nirodha"
+    ],
+    "concepts": [
+      "release",
+      "craving"
+    ],
+    "fit": "The text explains cessation in terms of giving up and releasing the craving just identified.",
+    "bridge": "A difficulty can sometimes end through changing one's relationship to its incentive rather than obtaining the desired thing.",
+    "limit": "The discourse situates this release in a path to awakening, beyond temporary relief.",
+    "takeaway": "What is being relinquished: an object, a feeling, or a relation to it?",
+    "sources": [
+      {
+        "title": "SN56.11, SuttaCentral",
+        "url": "https://suttacentral.net/sn56.11/en/sujato#4.6",
+        "locator": "SN 56.11, noble truth of cessation, 4.6–4.7"
+      }
+    ]
+  },
+  {
+    "id": "es-14-04",
+    "title": "A teaching for crossing, not carrying",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Raft simile"
+    ],
+    "concepts": [
+      "means",
+      "attachment"
+    ],
+    "fit": "A raft lets a traveler cross dangerous water. The teaching is compared with it to distinguish appropriate use from continued clinging.",
+    "bridge": "A tool should be reconsidered once the purpose that justified it has been served.",
+    "limit": "The simile cannot justify discarding a discipline before it has accomplished its purpose.",
+    "takeaway": "On which bank is the traveler when leaving the raft becomes reasonable?",
+    "sources": [
+      {
+        "title": "MN22, SuttaCentral",
+        "url": "https://suttacentral.net/mn22/en/sujato#13.1",
+        "locator": "MN 22, raft simile, 13.1 onward"
+      }
+    ]
+  },
+  {
+    "id": "es-14-05",
+    "title": "What can a searcher reasonably seek?",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Noble search"
+    ],
+    "concepts": [
+      "aging",
+      "liberation"
+    ],
+    "fit": "The future Buddha asks why someone subject to aging, illness and death seeks only things subject to the same conditions.",
+    "bridge": "A goal merits examination if it promises a kind of permanence it cannot provide.",
+    "limit": "The discourse proposes an unconditioned liberation, not a biological extension of lifespan.",
+    "takeaway": "What assumption about the desired object drives the search?",
+    "sources": [
+      {
+        "title": "MN26, SuttaCentral",
+        "url": "https://suttacentral.net/mn26/en/sujato#13.3",
+        "locator": "MN 26, the noble search, question about liability to aging and death"
+      }
+    ]
+  },
+  {
+    "id": "es-14-06",
+    "title": "Which direction did the flame go?",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Vacchagotta's fire"
+    ],
+    "concepts": [
+      "categories",
+      "release"
+    ],
+    "fit": "Vacchagotta agrees that asking which direction a fire went after its fuel was exhausted misapplies the question.",
+    "bridge": "Some disagreements persist because the available choices all presuppose the wrong model.",
+    "limit": "The simile should not be simplified into a categorical declaration of either survival or annihilation.",
+    "takeaway": "Can the question be answered without accepting its hidden premise?",
+    "sources": [
+      {
+        "title": "MN72, SuttaCentral",
+        "url": "https://suttacentral.net/mn72/en/sujato#19.18",
+        "locator": "MN 72, extinguished fire simile, response to Vacchagotta"
+      }
+    ]
+  },
+  {
+    "id": "es-14-07",
+    "title": "A body that resists command",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Anatta and form"
+    ],
+    "concepts": [
+      "selfhood",
+      "control"
+    ],
+    "fit": "The argument about form and not-self asks whether form can be commanded to be exactly as one wishes.",
+    "bridge": "Self-mastery benefits from an honest distinction between influence over a condition and total command of it.",
+    "limit": "The discourse advances not-self, which differs from refining a permanent controlling ego.",
+    "takeaway": "What does the inability to command a condition establish in the argument?",
+    "sources": [
+      {
+        "title": "SN22.59, SuttaCentral",
+        "url": "https://suttacentral.net/sn22.59/en/sujato#2.1",
+        "locator": "SN 22.59, discussion of form and control"
+      }
+    ]
+  },
+  {
+    "id": "es-14-08",
+    "title": "A walker who has already stopped",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Angulimala's turning"
+    ],
+    "concepts": [
+      "restraint",
+      "change"
+    ],
+    "fit": "The Buddha contrasts physical motion with having stopped harmful conduct. The exchange turns Angulimala's challenge into a question about his own behavior.",
+    "bridge": "Stopping a pattern can be an act of agency even while a person remains physically in motion.",
+    "limit": "The narrative concerns ethical transformation and does not erase responsibility for earlier harm.",
+    "takeaway": "What has stopped in the Buddha's sense of the word?",
+    "sources": [
+      {
+        "title": "MN86, SuttaCentral",
+        "url": "https://suttacentral.net/mn86/en/sujato#6.9",
+        "locator": "MN 86, the Buddha's reply on stopping"
+      }
+    ]
+  },
+  {
+    "id": "es-14-09",
+    "title": "An island with a teaching as refuge",
+    "by": "Early Buddhist discourse, translated by Bhikkhu Sujato",
+    "period": "Early Buddhist Pali canon; Sujato translation",
+    "aliases": [
+      "Island and refuge"
+    ],
+    "concepts": [
+      "independence",
+      "guidance"
+    ],
+    "fit": "The Buddha instructs Ananda to live as his own refuge while also naming the teaching as refuge.",
+    "bridge": "A person can take responsibility for practice without assuming they need no guidance.",
+    "limit": "The paired expressions qualify an interpretation of self-reliance as doing anything one chooses.",
+    "takeaway": "What does the second refuge add to the first?",
+    "sources": [
+      {
+        "title": "DN16, SuttaCentral",
+        "url": "https://suttacentral.net/dn16/en/sujato#2.26.1",
+        "locator": "DN 16, counsel to Ananda on taking refuge"
+      }
+    ]
+  },
+  {
+    "id": "es-14-10",
+    "title": "The difficult crossing to the other shore",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Further shore"
+    ],
+    "concepts": [
+      "release",
+      "effort"
+    ],
+    "fit": "The verses contrast the few who reach a farther shore with those who keep to the near side.",
+    "bridge": "The image invites a distinction between rehearsing familiar concerns and actually leaving them.",
+    "limit": "The farther shore represents Buddhist liberation, not a competition in which rarity proves superiority.",
+    "takeaway": "What would count as crossing rather than circling the near bank?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=85.%20Few%20are%20there%20among%20men%20who",
+        "locator": "Dhammapada 85–86; digital edition, line 418"
+      }
+    ]
+  },
+  {
+    "id": "es-14-11",
+    "title": "A path as hard to track as a bird's",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Trackless flight"
+    ],
+    "concepts": [
+      "nonattachment",
+      "release"
+    ],
+    "fit": "The liberated person's course is compared with the track of a bird in the air, in verses about possessions and nourishment.",
+    "bridge": "An absence of visible accumulation can challenge common ways of judging accomplishment.",
+    "limit": "The image does not claim the person physically disappears or cannot be held accountable.",
+    "takeaway": "Which usual signs of progress does the comparison remove?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=perceived%20void%20and%20unconditioned%20freedom%20%28Nirvana%29%2C%20their",
+        "locator": "Dhammapada 92–93; digital edition, line 451"
+      }
+    ]
+  },
+  {
+    "id": "es-14-12",
+    "title": "The builder recognized at last",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "House-builder verse"
+    ],
+    "concepts": [
+      "rebirth",
+      "craving"
+    ],
+    "fit": "The speaker addresses a house-builder who will build no more and speaks of its structure broken, using construction as an image of repeated becoming.",
+    "bridge": "Finding what keeps rebuilding a problem may matter more than dismantling one instance.",
+    "limit": "The verse describes liberation from rebirth rather than a literal house or a general instruction to destroy things.",
+    "takeaway": "What does recognizing the builder change?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=hast%20been%20seen%3B%20thou%20shalt%20not%20make",
+        "locator": "Dhammapada 153–154; digital edition, line 688"
+      }
+    ]
+  },
+  {
+    "id": "es-14-13",
+    "title": "A cut tree with a living root",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Root of thirst"
+    ],
+    "concepts": [
+      "recurrence",
+      "craving"
+    ],
+    "fit": "A cut tree grows again if its root remains. The passage compares recurring suffering with craving left intact.",
+    "bridge": "Treating a visible expression can leave its sustaining condition in place.",
+    "limit": "A living root is an analogy and need not imply one cause behind every form of suffering.",
+    "takeaway": "Which evidence would distinguish recurrence from a new problem?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=338.%20As%20a%20tree%2C%20even%20though%20it",
+        "locator": "Dhammapada 338; digital edition, line 1393"
+      }
+    ]
+  },
+  {
+    "id": "es-14-14",
+    "title": "Crossing death through a paired teaching",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Vidya and avidya"
+    ],
+    "concepts": [
+      "immortality",
+      "knowledge"
+    ],
+    "fit": "Paramananda's rendering gives knowledge and nonknowledge different roles in crossing death and attaining immortality.",
+    "bridge": "An apparent opposition can conceal a distinction between tasks in a larger argument.",
+    "limit": "Immortality here is spiritual realization, rather than a measured extension of biological life.",
+    "takeaway": "Why does the verse mention both terms?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=death%20by%20Avidya%20and%20attains%20immortality%20through",
+        "locator": "Isha Upanishad XI, knowledge and nonknowledge; digital edition, line 483"
+      }
+    ]
+  },
+  {
+    "id": "es-14-15",
+    "title": "Immortality in the release of desires",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Desires of the heart"
+    ],
+    "concepts": [
+      "immortality",
+      "liberation"
+    ],
+    "fit": "The mortal is said to become immortal when desires lodged in the heart fall away, placing the decisive moment in the present.",
+    "bridge": "The promise invites comparison between possessing more future time and being less governed by wanting.",
+    "limit": "The teaching does not assert that the body stops aging.",
+    "takeaway": "Which understanding of immortality can be realized here according to the text?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=When%20all%20desires%20dwelling%20in%20the%20heart",
+        "locator": "Katha Upanishad VI.14; digital edition, line 2042"
+      }
+    ]
+  },
+  {
+    "id": "es-14-16",
+    "title": "The knots of the heart loosened",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Heart knots"
+    ],
+    "concepts": [
+      "bondage",
+      "release"
+    ],
+    "fit": "The cutting of the heart's ties images the passage from mortality to immortality in this Upanishadic teaching.",
+    "bridge": "A knot helps distinguish a binding relation from the person or object caught in it.",
+    "limit": "This spiritual image must not be read as a physical action on the body.",
+    "takeaway": "What kind of bond can the metaphor explain?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=When%20all%20the%20ties%20of%20the%20heart",
+        "locator": "Katha Upanishad VI.15; digital edition, line 2048"
+      }
+    ]
+  },
+  {
+    "id": "es-14-17",
+    "title": "Knowing through each awareness",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Pratibodha"
+    ],
+    "concepts": [
+      "knowledge",
+      "Self"
+    ],
+    "fit": "The teacher connects immortality with recognizing Brahman through awareness, shifting attention from acquiring an unusual object to how knowing occurs.",
+    "bridge": "A person can inspect the assumptions behind ordinary acts of perception rather than chasing ever more exotic experiences.",
+    "limit": "Brahman is a specific Upanishadic conclusion that does not follow from introspection alone.",
+    "takeaway": "What is supposed to be recognized in each act of knowing?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=consciousness.%20%28Through%20such%20knowledge%29%20one%20attains%20immortality.",
+        "locator": "Kena Upanishad II, insight in acts of knowing; digital edition, line 2354"
+      }
+    ]
+  },
+  {
+    "id": "es-14-18",
+    "title": "Liberation while still engaged",
+    "by": "Yoga Vasistha, translated by Vihari-Lala Mitra",
+    "period": "Sanskrit philosophical narrative; Mitra translation",
+    "aliases": [
+      "Jivanmukti"
+    ],
+    "concepts": [
+      "action",
+      "liberation"
+    ],
+    "fit": "The text describes a living liberated person whose body and mind remain engaged, separating freedom from a complete halt in outward activity.",
+    "bridge": "Outward busyness need not reveal whether an action is compulsive or chosen.",
+    "limit": "The source's metaphysical liberation is more than successful time management.",
+    "takeaway": "Which outward actions might remain after an inward change?",
+    "sources": [
+      {
+        "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)",
+        "url": "https://www.gutenberg.org/cache/epub/46531/pg46531.txt#:~:text=43.%20The%20body%20of%20the%20living%20liberated",
+        "locator": "Yoga Vasistha, verse on the living liberated person's engaged mind; digital edition, line 1171"
+      }
+    ]
+  },
+  {
+    "id": "es-14-19",
+    "title": "How would freedom show up in conduct?",
+    "by": "Yoga Vasistha, translated by Vihari-Lala Mitra",
+    "period": "Sanskrit philosophical narrative; Mitra translation",
+    "aliases": [
+      "Conduct of the jivanmukta"
+    ],
+    "concepts": [
+      "behavior",
+      "freedom"
+    ],
+    "fit": "Rama asks for a description of how living liberated people act, turning a metaphysical term into a question about life among others.",
+    "bridge": "An ideal should permit some account of what changes in ordinary choices.",
+    "limit": "Visible conduct alone need not prove attainment of an inner state.",
+    "takeaway": "Which part of the answer would another person be able to witness?",
+    "sources": [
+      {
+        "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)",
+        "url": "https://www.gutenberg.org/cache/epub/46531/pg46531.txt#:~:text=25.%20Now%20sir%2C%20please%20tell%20me%2C%20how",
+        "locator": "Yoga Vasistha, Rama asks how living liberated people conduct themselves; digital edition, line 22583"
+      }
+    ]
+  },
+  {
+    "id": "es-14-20",
+    "title": "Discerning mind from the spiritual person",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Distinction of seer and mind"
+    ],
+    "concepts": [
+      "discernment",
+      "selfhood"
+    ],
+    "fit": "Johnston's rendering makes the distinction between mind and spiritual person decisive for a change in how identity is regarded.",
+    "bridge": "An inner narrative can be examined without treating every thought as an instruction.",
+    "limit": "Classical yoga's seer differs from Buddhist not-self and should not be silently equated with it.",
+    "takeaway": "What does the text still treat as the seer?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=25.%20For%20him%20who%20discerns%20between%20the",
+        "locator": "Yoga Sutras IV.25, Johnston numbering; digital edition, line 3233"
+      }
+    ]
+  },
+  {
+    "id": "es-14-21",
+    "title": "A further relinquishment after attainment",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Dharma-megha"
+    ],
+    "concepts": [
+      "attainment",
+      "detachment"
+    ],
+    "fit": "The aphorism describes a culmination linked to not appropriating even advanced attainment for oneself.",
+    "bridge": "Recognition can become a new form of attachment after a difficult goal is reached.",
+    "limit": "The named spiritual condition is not an empirically established stage that every practitioner can expect.",
+    "takeaway": "What could a person still be grasping after succeeding?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=29.%20He%20who%2C%20after%20he%20has%20attained%2C",
+        "locator": "Yoga Sutras IV.29, Johnston numbering; digital edition, line 3309"
+      }
+    ]
+  },
+  {
+    "id": "es-14-22",
+    "title": "When the qualities have served their purpose",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Completion of the gunas"
+    ],
+    "concepts": [
+      "purpose",
+      "release"
+    ],
+    "fit": "The transformations of the qualities are described as coming to completion when their purpose has been served.",
+    "bridge": "A process need not continue merely because it can continue.",
+    "limit": "The conclusion belongs to the metaphysics of yoga, beyond the practical question of when to stop a task.",
+    "takeaway": "Whose purpose is being fulfilled in the original account?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=32.%20Thereafter%20comes%20the%20completion%20of%20the",
+        "locator": "Yoga Sutras IV.32, Johnston numbering; digital edition, line 3348"
+      }
+    ]
+  },
+  {
+    "id": "es-14-23",
+    "title": "Serenity without grieving or craving",
+    "by": "Bhagavad Gita, translated by Edwin Arnold",
+    "period": "Ancient Indian epic; 1885 translation",
+    "aliases": [
+      "Brahma-bhuta"
+    ],
+    "concepts": [
+      "equanimity",
+      "devotion"
+    ],
+    "fit": "Arnold's rendering associates oneness with Brahman with serenity, changed desire and a relation to devotion.",
+    "bridge": "It offers concrete qualities by which the poem characterizes an abstract end.",
+    "limit": "The poem situates serenity in devotion and metaphysical realization rather than treating composure as sufficient.",
+    "takeaway": "Which quality describes a relation to other beings?",
+    "sources": [
+      {
+        "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt#:~:text=Such%20an%20one%20grows%20to%20oneness%20with",
+        "locator": "Bhagavad Gita XVIII, serene relation to Brahman; digital edition, line 3132"
+      }
+    ]
+  },
+  {
+    "id": "es-14-24",
+    "title": "Watching things return to their root",
+    "by": "Laozi, translated by James Legge",
+    "period": "Classical Chinese text; 1891 translation",
+    "aliases": [
+      "Returning to the root"
+    ],
+    "concepts": [
+      "cycles",
+      "stillness"
+    ],
+    "fit": "The Way is approached through witnessing things flourish and return, with return linked to stillness.",
+    "bridge": "Attention to endings can correct a habit of treating growth as the only significant change.",
+    "limit": "This image of return should not be treated as an alternative name for Buddhist nirvana.",
+    "takeaway": "What does flourishing conceal that return makes visible?",
+    "sources": [
+      {
+        "title": "The Tao Teh King, or the Tao and its Characteristics",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt#:~:text=return%20%28to%20their%20original%20state%29.%20When%20things",
+        "locator": "Tao Teh King 16; digital edition, line 303"
+      }
+    ]
+  },
+  {
+    "id": "es-14-25",
+    "title": "Knowing the children, keeping to the mother",
+    "by": "Laozi, translated by James Legge",
+    "period": "Classical Chinese text; 1891 translation",
+    "aliases": [
+      "Mother and offspring"
+    ],
+    "concepts": [
+      "source",
+      "preservation"
+    ],
+    "fit": "The text uses a mother and her children to distinguish knowing manifestations from remaining oriented to their source.",
+    "bridge": "Holding details together can require remembering the question that first made them relevant.",
+    "limit": "Mother is a figure for the Way, not a prescription about family roles.",
+    "takeaway": "How does returning to the source change one's reading of the particulars?",
+    "sources": [
+      {
+        "title": "The Tao Teh King, or the Tao and its Characteristics",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt#:~:text=2.%20When%20the%20mother%20is%20found%2C%20we",
+        "locator": "Tao Teh King 52; digital edition, line 953"
+      }
+    ]
+  },
+  {
+    "id": "es-14-26",
+    "title": "Virtue as removing what obscures beauty",
+    "by": "Plotinus, translated by Kenneth Sylvan Guthrie",
+    "period": "3rd century CE; Guthrie edition",
+    "aliases": [
+      "Plotinian purification"
+    ],
+    "concepts": [
+      "virtue",
+      "beauty"
+    ],
+    "fit": "Plotinus presents the virtues as purifications that turn the soul toward an intelligible beauty.",
+    "bridge": "A reader can distinguish removing an impediment from manufacturing a desirable appearance.",
+    "limit": "The source sets this work in a hierarchy of soul and intelligible form, not physical appearance or cleanliness.",
+    "takeaway": "What is removed and what is understood to be present already?",
+    "sources": [
+      {
+        "title": "Plotinos: Complete Works, v. 1",
+        "url": "https://www.gutenberg.org/cache/epub/42930/pg42930.txt#:~:text=VIRTUES%20ARE%20ONLY%20PURIFICATIONS.",
+        "locator": "Ennead I.6, virtues as purifications; digital edition, line 1728"
+      }
+    ]
+  },
+  {
+    "id": "es-14-27",
+    "title": "The soul's turning toward itself",
+    "by": "Plotinus, translated by Kenneth Sylvan Guthrie",
+    "period": "3rd century CE; Guthrie edition",
+    "aliases": [
+      "Plotinian conversion"
+    ],
+    "concepts": [
+      "happiness",
+      "inwardness"
+    ],
+    "fit": "Guthrie's headings and translation treat the virtuous will as a turning of the soul toward itself within a discussion of happiness.",
+    "bridge": "The direction of attention can matter alongside the number of external options available.",
+    "limit": "Its philosophical good is not identical with whichever inner preference is strongest.",
+    "takeaway": "What makes this turn count as virtuous for Plotinus?",
+    "sources": [
+      {
+        "title": "Plotinos: Complete Works, v. 4",
+        "url": "https://www.gutenberg.org/cache/epub/42933/pg42933.txt#:~:text=THE%20ONLY%20OBJECT%20OF%20THE%20VIRTUOUS%20WILL",
+        "locator": "Ennead I.4, the virtuous will; digital edition, line 564"
+      }
+    ]
+  },
+  {
+    "id": "es-14-28",
+    "title": "Freedom joined to continuing in a word",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Truth and freedom"
+    ],
+    "concepts": [
+      "truth",
+      "discipleship"
+    ],
+    "fit": "Jesus' statement about truth and freedom follows a condition of continuing in his word and leads to a discussion of bondage.",
+    "bridge": "A well-known sentence changes meaning when its explicit conditions are restored.",
+    "limit": "John's account identifies freedom through a relationship with Christ, not through information alone.",
+    "takeaway": "Which condition is lost when only the famous sentence is quoted?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=shall%20know%20the%20truth%2C%20and%20the%20truth",
+        "locator": "John 8:31–36; digital edition, line 85794"
+      }
+    ]
+  },
+  {
+    "id": "es-14-29",
+    "title": "A changed image in an unveiled mirror",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Transformation in glory"
+    ],
+    "concepts": [
+      "freedom",
+      "transformation"
+    ],
+    "fit": "Paul links liberty with the Spirit and describes unveiled beholding as connected with transformation.",
+    "bridge": "A model of freedom can include what a person becomes able to perceive as well as what they can do.",
+    "limit": "The change is attributed to the Spirit within Paul's theology.",
+    "takeaway": "How does seeing enter the passage's account of change?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=3%3A18%20But%20we%20all%2C%20with%20open%20face",
+        "locator": "2 Corinthians 3:17–18; digital edition, line 92996"
+      }
+    ]
+  },
+  {
+    "id": "es-14-30",
+    "title": "A law called liberty",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Law of liberty"
+    ],
+    "concepts": [
+      "action",
+      "freedom"
+    ],
+    "fit": "James 1:25 calls a law perfect and connects it with liberty. The reader who stays with it and acts is blessed in the doing. The preceding mirror image makes the contrast with a momentary glance clear.",
+    "bridge": "An acknowledged commitment can enlarge practical freedom when it guides action one would otherwise abandon.",
+    "limit": "The letter's law is a theological and moral category, not a justification for every imposed rule.",
+    "takeaway": "What makes continuing in this law different from passive compliance?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=1%3A25%20But%20whoso%20looketh%20into%20the%20perfect",
+        "locator": "James 1:25; digital edition, line 96948"
+      }
+    ]
+  }
+]

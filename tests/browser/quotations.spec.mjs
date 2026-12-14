@@ -178,7 +178,7 @@ test('the practice readings stay outside the timer and its live regions', async 
   await page.locator('details[data-reading="act"] summary').click();
   await page.clock.fastForward(60000);
   await expect(page.locator('#clock')).toHaveText('04:00');
-  await expect(page.locator('#phase-name')).toContainText('Observe');
+  await expect(page.locator('#phase-name')).toContainText('Compute');
   await expect(page.locator('#session')).toHaveValue('plan');
 });
 

@@ -1,10 +1,13 @@
 ---
+import taxonomy from '../../docs/solism/taxonomy.json';
+import { invitation } from '../lib/brotherhood';
 import Layout from '../layouts/Layout.astro';
 import Quotation from '../components/Quotation.astro';
 import { quoteById } from '../lib/quotes';
 
 // A contextual citation, outside the featured-placement map: S07 is already the Chapter 6 epigraph.
 const citation = quoteById('S07');
+const group = invitation(taxonomy.brotherhood);
 const chapterSix = '/codex/brotherhood-and-leadership/';
 
 const perspectives = [
@@ -78,6 +81,12 @@ const code = [
     </ol>
   </section>
 
+  <section class="container bh-group" aria-labelledby="bh-group-title">
+    <h2 id="bh-group-title">Solarity Brotherhood</h2>
+    <p>Bring a question, a skill you can teach or a result others can test. Give credit for the work you draw on, share the evidence behind a correction, and hear a challenge before answering it.</p>
+    {group && <a class="button" href={group.href}>{group.action}</a>}
+  </section>
+
   <section class="bh-leads" aria-labelledby="leads-title">
     <div class="container bh-leads-inner">
       <div class="bh-leads-intro">
@@ -105,6 +114,9 @@ const code = [
 </Layout>
 <script>import '../scripts/perspectives';</script>
 <style>
+  .bh-group { padding-block-end: clamp(3rem, 6vw, 5rem); }
+  .bh-group p { max-width: 58ch; }
+  .bh-group a {margin-top:var(--s-4)}
   /* Opening spread: the tide band of the Brotherhood, as on the Home card. Title and actions first, the plate beside them. */
   .bh-opening { padding-block: var(--s-16); }
   .bh-opening-inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: var(--s-12); }

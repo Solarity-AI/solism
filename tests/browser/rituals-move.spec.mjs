@@ -21,6 +21,6 @@ test.describe('without JavaScript', () => {
   test('the old address still leads to the rituals', async ({ page }) => {
     await page.goto('/practice/?session=review#timer');
     await expect(page).toHaveURL(/\/rituals\/$/);
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Five moments of clarity');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Daily Rituals');
   });
 });

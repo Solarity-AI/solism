@@ -91,6 +91,21 @@ Dense material is a native `<details>` card (no JavaScript): closed, it shows th
 
 ## Reading and print
 
-Use short headings, generous margins and 1 uninterrupted column for chapter text. Keep navigation and ritual controls reachable by keyboard. The masthead holds 7 items; Comparisons and Quotes open native disclosure menus, and narrow screens fold everything into 1 Menu.
+Use short headings, generous margins and 1 uninterrupted column for chapter text. Keep navigation and ritual controls reachable by keyboard. The sun and wordmark return home. Teachings, Library and Lab open 1 level of disclosure with 15, 8 and 6 links respectively. Brotherhood and Search take readers straight to their destinations. Narrow screens keep these choices inside 1 Menu.
 
 In print, remove controls and colour: black text on white paper, every collapsed card printed in full.
+
+## Study and practice
+
+Keep the introduction and the 2 primary actions above the Library and Lab invitations. Daily Rituals uses the reader’s local time to suggest a session. A chosen session stays put. Data, Compute, Algorithm and Act share the 5 minutes in a 1, 2, 1, 1 minute sequence.
+
+| Surface | Reading order | Interaction |
+| --- | --- | --- |
+| Library | Section, category, entry | Filter, then open a comparison |
+| Concept Index | Letter, idea, related readings | Return to a specific passage |
+| Search | Query, scope, ordered results | Browse by letter without scripts |
+| Lab | Question, method, trial, outcome | Save only on request |
+
+Keep the Library’s original headings, evidence and interpretation visible in print. A direct entry link reveals its details. Each explanation belongs in a comfortable reading column. Color accompanies the labels for trial conditions. Never depend on color alone to convey a response.
+
+The 6 Library sections use tide, solar, lagoon, forest, sky and meadow in reading order. Keep Solar Horizon typography and spacing consistent with the neighboring teaching pages.

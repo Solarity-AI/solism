@@ -7,9 +7,10 @@ interface Props {
   title: string;
   description: string;
   notFound?: boolean;
+  noindex?: boolean;
   socialType?: 'website' | 'article' | 'book';
 }
-const { title, description, notFound = false, socialType = 'website' } = Astro.props;
+const { title, description, notFound = false, noindex = false, socialType = 'website' } = Astro.props;
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site ?? 'https://solism.solarityai.com/');
 const social = new URL('/social.png', canonical);
@@ -42,7 +43,7 @@ const current = (url: string) => path.startsWith(url) ? (path === url ? 'page' :
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={social} />
     <meta name="twitter:image:alt" content={socialAlt} />
-    {notFound && <meta name="robots" content="noindex" />}
+    {(notFound || noindex) && <meta name="robots" content="noindex" />}
   </head>
   <body>
     <a class="skip" href="#main-content">Skip to content</a>
@@ -60,7 +61,7 @@ const current = (url: string) => path.startsWith(url) ? (path === url ? 'page' :
               ) : (
                 <li class="nav-item">
                   <details class="nav-menu" name="primary-menu" data-nav-menu>
-                    <summary class:list={['nav-link', 'nav-trigger', { 'is-current': path.startsWith(item.prefix) }]}>{item.name}<span class="nav-caret" aria-hidden="true"></span></summary>
+                    <summary class:list={['nav-link', 'nav-trigger', { 'is-current': item.prefixes.some(prefix => path.startsWith(prefix)) }]}>{item.name}<span class="nav-caret" aria-hidden="true"></span></summary>
                     <div class:list={['nav-panel', `nav-panel--${item.id}`]}>
                       {item.groups.map((group, index) => (
                         <div class="nav-group" role="group" aria-labelledby={item.groups.length > 1 ? `nav-${item.id}-${index}` : undefined} aria-label={item.groups.length > 1 ? undefined : item.name}>
@@ -79,6 +80,7 @@ const current = (url: string) => path.startsWith(url) ? (path === url ? 'page' :
             </ul>
           </details>
         </nav>
+        <a class="nav-search" href="/search/" aria-label="Search" aria-current={current("/search/")}><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>
       </div>
     </header>
     <main id="main-content" tabindex="-1"><slot /></main>

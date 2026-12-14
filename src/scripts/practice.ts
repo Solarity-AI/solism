@@ -1,11 +1,12 @@
 import { replaceHistory } from '../lib/history';
-import { SessionTimer, sessions, phases, localDay, readMarks, saveMarks, markKey } from '../lib/practice';
+import { SessionTimer, sessions, phases, localDay, readMarks, saveMarks, markKey, readTimer, saveTimer } from '../lib/practice';
 
 const timer = new SessionTimer();
 const select = document.querySelector<HTMLSelectElement>('#session')!;
 const title = document.querySelector<HTMLElement>('#session-title')!;
 const moment = document.querySelector<HTMLElement>('#session-moment')!;
 const reflection = document.querySelector<HTMLElement>('#reflection')!;
+const output = document.querySelector<HTMLElement>('#session-output')!;
 const clock = document.querySelector<HTMLElement>('#clock')!;
 const phaseLabel = document.querySelector<HTMLElement>('#phase-name')!;
 const phasePrompt = document.querySelector<HTMLElement>('#phase-prompt')!;
@@ -17,7 +18,11 @@ const storageNote = document.querySelector<HTMLElement>('#storage-note')!;
 const phaseItems = [...document.querySelectorAll<HTMLElement>('[data-phase]')];
 const sessionMarks = [...document.querySelectorAll<HTMLElement>('[data-session-mark]')];
 const requested = new URL(location.href).searchParams.get('session');
-let selected = sessions.find(s => s.id === requested) ?? sessions[0];
+let tab: Storage | null = null;
+try { tab = window.sessionStorage; } catch { /* Private or restricted storage. */ }
+const saved = readTimer(tab);
+const selectedId = requested ?? saved?.id;
+let selected = sessions.find(s => s.id === selectedId) ?? sessions[0];
 let store: Storage | null = null;
 let today = localDay(new Date());
 let marks = new Set<string>();
@@ -72,7 +77,7 @@ function render() {
   const phaseText = `Phase ${phaseNumber} of ${phases.length} · ${state.phase.name}`;
   const label = complete ? 'Session complete' : timer.status === 'paused' ? `Paused · ${phaseText}` : phaseText;
   setText(phaseLabel, label);
-  setText(phasePrompt, complete ? 'Take your next step when you are ready.' : state.phase.name === 'Commit' && selected.id === 'act' ? 'Begin the action you named. Give it this final minute.' : state.phase.prompt);
+  setText(phasePrompt, complete ? selected.output : state.phase.prompt);
   for (const item of phaseItems) {
     const current = !complete && item.dataset.phase === state.phase.name;
     if (current && !item.hasAttribute('aria-current')) item.setAttribute('aria-current', 'step');
@@ -90,13 +95,21 @@ function stopInterval() {
   window.clearInterval(interval);
   interval = undefined;
 }
-function selectSession() {
+function checkpoint() {
+  saveTimer(tab, { id: selected.id, status: timer.status, elapsed: timer.elapsed(performance.now()), savedAt: Date.now() });
+}
+function selectSession(restore = false) {
   select.value = selected.id;
   title.textContent = selected.name;
-  moment.textContent = selected.moment;
+  moment.textContent = selected.moment + " · " + selected.time;
   reflection.textContent = selected.reflection;
+  output.textContent = selected.output;
   timer.reset();
   stopInterval();
+  if (restore && saved?.id === selected.id) {
+    timer.restore(saved, performance.now(), Date.now());
+    if (timer.status === 'running') interval = window.setInterval(render, 250);
+  }
   render();
   renderMarks();
 }
@@ -110,6 +123,7 @@ function chooseSession(id: string, fromList = false) {
   url.searchParams.set('session', selected.id);
   if (fromList) url.hash = 'timer';
   replaceHistory(null, url);
+  checkpoint();
 }
 select.addEventListener('change', () => chooseSession(select.value));
 for (const button of document.querySelectorAll<HTMLButtonElement>('[data-select-session]')) {
@@ -136,8 +150,9 @@ toggle.addEventListener('click', () => {
     interval = window.setInterval(render, 250);
   }
   render();
+  checkpoint();
 });
-reset.addEventListener('click', () => { timer.reset(); stopInterval(); render(); });
+reset.addEventListener('click', () => { timer.reset(); stopInterval(); render(); checkpoint(); });
 mark.addEventListener('change', () => {
   const checked = mark.checked;
   syncDay();
@@ -156,9 +171,11 @@ window.addEventListener('storage', event => {
     syncMarks();
   }
 });
-document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) checkpoint(); else render(); });
+window.addEventListener('pagehide', checkpoint);
 window.addEventListener('focus', render);
 window.setInterval(syncDay, 1000);
 syncMarks();
-selectSession();
+selectSession(true);
+checkpoint();
 document.querySelectorAll<HTMLElement>('[data-enhanced]').forEach(node => { node.hidden = false; });

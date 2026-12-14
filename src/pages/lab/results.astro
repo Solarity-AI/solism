@@ -1,0 +1,18 @@
+---
+import LabPage from '../../components/LabPage.astro';
+---
+<LabPage title="Personal Results" description="Inspect, export or remove the attempts you chose to keep in this browser." hue="tide" noindex>
+  <section class="lab-reading" aria-labelledby="stored" data-results>
+    <h2 id="stored">Saved on this device</h2>
+    <p data-status role="status"></p>
+    <p><a href="/lab/">Choose an experiment</a></p>
+    <p>Unsaved attempts disappear when you leave their page. Saved attempts stay in this browser profile until removed or the browser clears site data. Other people using the same profile can read them.</p>
+    <p>Exports are separate files on your device. Clearing Lab results leaves downloaded copies and ritual checkmarks alone.</p>
+    <noscript><p>Enable JavaScript in the browser where you saved an attempt to inspect, export or delete it. The public page contains no personal records.</p></noscript>
+    <div class="lab-actions" data-tools></div>
+    <div data-history></div>
+  </section>
+  <script>
+    import '../../scripts/lab';
+  </script>
+</LabPage>

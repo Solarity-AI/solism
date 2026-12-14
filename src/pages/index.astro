@@ -1,4 +1,5 @@
 ---
+import RitualShortcut from '../components/RitualShortcut.astro';
 import Layout from '../layouts/Layout.astro';
 import { chapterUrl, getChapters } from '../lib/codex';
 import { featured, quotes } from '../lib/quotes';
@@ -34,7 +35,7 @@ const stageHues = ['forest', 'sky', 'lagoon', 'meadow', 'solar'] as const;
       <p class="lead">What if the universe began with limitless power and no understanding of how to use it? Solism imagines a universe that learns through us. Its ultimate aim is the freedom to create and play without suffering.</p>
       <div class="actions">
         <a class="button primary" href={chapterUrl(firstChapter)}>Read the Codex <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="button secondary" href="/rituals/?session=plan#timer"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Begin 5 minutes</a>
+        <RitualShortcut class="button secondary" />
       </div>
     </div>
   </section>
@@ -55,6 +56,10 @@ const stageHues = ['forest', 'sky', 'lagoon', 'meadow', 'solar'] as const;
       </li>)}
     </ul>
   </section>
+  <nav class="container onward" aria-label="Study and experiment">
+    <a href="/library/">Explore the Library <span aria-hidden="true">↗</span></a>
+    <a href="/lab/">Try an experiment <span aria-hidden="true">↗</span></a>
+  </nav>
   <section class="journey" aria-labelledby="journey-title">
     <div class="journey-band" data-hue="forest">
       <div class="container">
@@ -89,6 +94,7 @@ const stageHues = ['forest', 'sky', 'lagoon', 'meadow', 'solar'] as const;
 </Layout>
 
 <style>
+.onward{display:flex;flex-wrap:wrap;gap:1rem 2rem;padding-bottom:2rem}.onward a{display:flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600}
 /* Hero: the illustrated sky spans the viewport and ends where the hills end. The sky is night blue outside the sun's glow,
    so the text keeps 7:1 or more; the sun sits right of the text column. */
 .opening{position:relative;isolation:isolate;min-height:clamp(540px,36.5vw,940px);padding-block:var(--s-16) var(--s-24)}

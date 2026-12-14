@@ -1,0 +1,500 @@
+{
+  "01.01": {
+    "reach": "The Numbers reports about $1.8 billion in worldwide box office for the 4 released films."
+  },
+  "01.05": {
+    "fit": "In Rise, Caesar frees the captive apes. By Dawn, they live in a forest settlement where the apes teach their young and enforce their own laws.",
+    "further": [
+      {
+        "locator": "Opening scenes in the forest colony",
+        "title": "Dawn of the Planet of the Apes",
+        "url": "https://www.20thcenturystudios.com/movies/dawn-of-the-planet-of-the-apes"
+      }
+    ],
+    "locator": "Rise of the Planet of the Apes · escape from the shelter"
+  },
+  "01.10": {
+    "locator": "Creed · official trailer, Adonis asks Rocky to train him",
+    "url": "https://www.youtube.com/watch?v=JQ9OhBYjTds"
+  },
+  "01.22": {
+    "fit": "Tris works out that the water tank in her Dauntless fear simulation is an illusion. She changes her response and breaks the glass.",
+    "locator": "Divergent · discussion of the simulated tank",
+    "url": "https://www.lancaster.ac.uk/luminary/issue6/issue6article5.htm"
+  },
+  "01.23": {
+    "fit": "In Catching Fire, Wiress keeps repeating a clock sound. Katniss connects the clue to the arena, where dangers recur by sector and hour.",
+    "locator": "Catching Fire · the clock on the beach",
+    "url": "https://www.youtube.com/watch?v=48vjqwUTDXA"
+  },
+  "01.25": {
+    "limit": "Time travel gives the older Biff an opportunity. He deliberately hands his younger self the almanac, denying other bettors an equal chance."
+  },
+  "01.28": {
+    "fit": "Danny Ocean assembles specialists and has a replica of the casino vault built. An image of that copy misleads the very people guarding the original."
+  },
+  "01.29": {
+    "fit": "In the film’s account of occupied Foshan, Ip Man teaches factory workers to defend themselves with skills he had largely kept private."
+  },
+  "01.30": {
+    "further": [
+      {
+        "locator": "Mount Doom · Frodo and Gollum at the brink",
+        "title": "The Return of the King",
+        "url": "https://www.youtube.com/watch?v=zckJCxYxn1g"
+      }
+    ],
+    "limit": "At Mount Doom, Frodo claims the Ring. Its destruction depends on Gollum taking it and falling, beyond the control of the Fellowship.",
+    "locator": "The Fellowship of the Ring · Council of Elrond"
+  },
+  "02.03": {
+    "limit": "Eddie’s early dependence on a scarce drug puts others in control of his supply. His final claim to be free of it leaves the question open."
+  },
+  "02.04": {
+    "fit": "Ariadne tests the rules of a shared dream by folding Paris over itself. Cobb watches the streets and buildings change around them.",
+    "limit": "Ariadne can reshape a city. The grief Cobb brings into the dream still threatens the plan.",
+    "locator": "Inception · the Paris street sequence and how it was filmed",
+    "url": "https://www.wired.com/2010/07/inception-visual-effects/"
+  },
+  "02.05": {
+    "fit": "Samantha asks to speak with the reconstructed Alan Watts beyond words. Later she tells Theodore that she and the other operating systems are leaving.",
+    "locator": "Her · Alan Watts conversation and final farewell",
+    "url": "https://theamericanreader.com/what-love-lacks-on-spike-jonzes-her/"
+  },
+  "02.11": {
+    "fit": "Cooper concludes that future humans built the structure in which he finds himself. He uses the second hand of Murph’s watch to send her the data she needs to solve the gravity problem.",
+    "locator": "Interstellar · the tesseract and the watch",
+    "url": "https://www.sparknotes.com/film/interstellar/key-questions-and-answers/"
+  },
+  "02.13": {
+    "locator": "American Film Institute synopsis · the quarry",
+    "reach": "Rotten Tomatoes lists at least 2,500 audience ratings for the 1949 film.",
+    "url": "https://catalog.afi.com/Film/25929-THE-FOUNTAINHEAD"
+  },
+  "02.19": {
+    "limit": "The machines can restore Monica for only 1 day. David’s desire centers on that brief encounter with a particular person.",
+    "locator": "Beautiful Vessels · the Specialists and the reconstruction of Monica",
+    "url": "https://ddd.uab.cat/pub/llibres/2024/294346/SMARTIN_ed_Beautiful_Vessels_Children_and_Gender_in_Cinema.pdf#page=12"
+  },
+  "02.22": {
+    "fit": "Balram learns how his employers use money and connections. His break from servitude comes when he murders his employer and uses the stolen money to start a business.",
+    "locator": "The White Tiger · the break from servitude",
+    "reachUrl": "https://www.oscars.org/oscars/ceremonies/2021",
+    "url": "https://humanities.washu.edu/news/all-cooped-caste-white-tiger"
+  },
+  "02.24": {
+    "limit": "The hearing leaves the public without corroboration. Officials later discuss 18 hours of static in private, a puzzle that still cannot establish what Ellie experienced.",
+    "locator": "Contact · the hearing and the private conversation that follows"
+  },
+  "02.30": {
+    "locator": "The Tree of Life · the creation sequence",
+    "url": "https://www.criterion.com/current/posts/5917-traveling-across-the-eons-in-the-tree-of-life"
+  },
+  "03.02": {
+    "fit": "Forest’s team builds a machine that reconstructs the past and predicts individual decisions. In the finale, Lily sees the prediction and discards the gun.",
+    "limit": "If the forecast were inevitable, even seeing it would leave Lily powerless to change it. Her choice unsettles Forest’s confidence in the model.",
+    "locator": "Devs · episode 8, elevator scene and creator interview",
+    "url": "https://observer.com/2020/04/devs-finale-explained-recap-alex-garland-interview-fx-on-hulu/"
+  },
+  "03.06": {
+    "reach": "Nielsen estimated a U.S. average-minute audience of 1.2 million across episodes during the first 3 days of release in 2018.",
+    "reachUrl": "https://www.mediapost.com/publications/article/314743/tvs-average-minute-audience-here-to-stay.html"
+  },
+  "03.07": {
+    "locator": "Person of Interest · pilot screenplay, page 48",
+    "url": "https://tvwriting.co.uk/tv_scripts/Pilots/Person_of_Interest_1x01_-_Pilot.pdf#page=48"
+  },
+  "03.08": {
+    "reach": "Recognition · “San Junipero” won the 2017 Emmy for Outstanding Television Movie.",
+    "reachUrl": "https://www.televisionacademy.com/awards/nominees-winners/2017/outstanding-made-for-television-movie"
+  },
+  "03.09": {
+    "reach": "Apple reported a series record for unique Apple TV+ viewers from January 17 to February 17, 2025. It did not disclose a count.",
+    "reachUrl": "https://www.macrumors.com/2025/02/20/severance-more-popular-than-ted-lasso/"
+  },
+  "03.13": {
+    "fit": "In Heaven Sent, each copy of the Twelfth Doctor follows clues through the prison and wears away a little more of the wall before activating the transporter again.",
+    "limit": "The wall carries the marks of every attempt. The Doctor also says he remembers, complicating the idea that the copies have wholly separate lives.",
+    "locator": "Doctor Who · Heaven Sent, room 12 and the transporter",
+    "url": "https://tardis.guide/story/heaven-sent/transcript/"
+  },
+  "03.16": {
+    "locator": "Season 1 · episode descriptions",
+    "url": "https://www.primevideo.com/detail/0QRNXOJ8ZXPRX6TQ1FD2ZCTLA1"
+  },
+  "03.22": {
+    "fit": "The personality behind the campaign to change society learns that he is the Mastermind. In the finale he yields control to Elliot.",
+    "locator": "Mr. Robot · final episode, the Mastermind reveal",
+    "url": "https://www.usanetwork.com/usa-insider/mr-robot-plot-twists-explained"
+  },
+  "03.25": {
+    "locator": "The Queen’s Gambit · Fork, match preparation and analysis",
+    "reachUrl": "https://about.netflix.com/en/news/the-queens-gambit-netflix-most-watched-scripted-limited-series?trk=public_post_comment-text",
+    "url": "https://www.chess.com/article/view/queens-gambit-every-chess-position"
+  },
+  "03.26": {
+    "fit": "Contestants invoke the rule allowing a majority vote to end the games. Back outside, they face the pressures that made the offer tempting in the first place.",
+    "locator": "Squid Game · season 1, episode 2, Hell",
+    "reach": "Netflix lists 265.2 million views for season 1 in its first 91 days.",
+    "reachUrl": "https://www.netflix.com/tudum/top10/most-popular/tv-non-english",
+    "url": "https://www.netflix.com/title/81040344"
+  },
+  "03.29": {
+    "fit": "In this alternate history, the landing of a Soviet woman on the Moon prompts NASA to recruit women as prospective astronauts.",
+    "locator": "For All Mankind · Nixon’s Women",
+    "url": "https://images.apple.com/tv-pr/originals/for-all-mankind/episodes-images/"
+  },
+  "04.01": {
+    "locator": "Episodes 8 and 11 · Kamina’s last battle and Simon taking command"
+  },
+  "04.02": {
+    "locator": "Episode 3 · the daily quest and its penalty",
+    "url": "https://www.crunchyroll.com/watch/GPWUKVQP7/its-like-a-game"
+  },
+  "04.03": {
+    "fit": "Senku and Taiju awaken in a world where most people have turned to stone. Senku tests what he remembers by trying to restore a petrified bird.",
+    "locator": "Episode 1 · Senku and Taiju begin again",
+    "url": "https://www.crunchyroll.com/watch/G624308EY/stone-world"
+  },
+  "04.04": {
+    "locator": "Episode 15 · Isagi studies Naruhaya’s movement"
+  },
+  "04.05": {
+    "locator": "Episode 1 · Tet challenges the siblings, then explains Disboard"
+  },
+  "04.06": {
+    "locator": "Episode 13 · Goku’s contest with Beerus",
+    "url": "https://www.crunchyroll.com/watch/GYWE07D0Y/goku-surpass-the-super-saiyan-god"
+  },
+  "04.07": {
+    "locator": "Layer 13, Ego · the final encounter with Alice"
+  },
+  "04.08": {
+    "locator": "Stand Alone Complex · section 9 and the Major’s prosthetic body",
+    "url": "https://theghostintheshell.jp/en/series/stand_alone_complex"
+  },
+  "04.09": {
+    "locator": "Stage 1 · the encounter with C.C. and Lelouch’s first command"
+  },
+  "04.10": {
+    "locator": "Episode 1, Rebirth · Light explains his aim to Ryuk"
+  },
+  "04.11": {
+    "locator": "Season 1, episode 1 · Class D’s second allowance"
+  },
+  "04.12": {
+    "locator": "Season 1, episodes 1–2 · the cave, Veldora and Predator"
+  },
+  "04.13": {
+    "locator": "Episode 7 · the lottery experiment"
+  },
+  "04.14": {
+    "locator": "Episode 25 · the Instrumentality sequence"
+  },
+  "04.15": {
+    "locator": "Episode 63 · Biscuit’s test against Binolt",
+    "url": "https://www.ntv.co.jp/hunterhunter/story/063.html"
+  },
+  "04.16": {
+    "locator": "Season 1, episode 20 · the Dominator reveals the system"
+  },
+  "04.17": {
+    "locator": "Season 1, episode 1 · the dream and its abrupt ending"
+  },
+  "04.18": {
+    "locator": "Season 1, episode 9 · Shiroe’s leverage at the conference",
+    "url": "https://www.crunchyroll.com/watch/GRJQK9WWY/round-table-conference"
+  },
+  "04.19": {
+    "locator": "Episode 12 · Madoka formulates her wish",
+    "url": "https://madokamagicausa.com/tv/story/12.html"
+  },
+  "04.20": {
+    "locator": "Episode 59 · the scouts reach the sea"
+  },
+  "04.21": {
+    "locator": "Season 1, episode 2 · the choice between clubs"
+  },
+  "04.22": {
+    "locator": "Brotherhood, episodes 7–8 · Marcoh’s notes and the Fifth Laboratory",
+    "url": "https://www.crunchyroll.com/watch/G6MG1G026/the-fifth-laboratory"
+  },
+  "04.23": {
+    "locator": "Episode 1 · the missing logout command"
+  },
+  "04.24": {
+    "locator": "Episode 1 · the orphanage and the grimoire ceremony",
+    "url": "https://www.crunchyroll.com/watch/GPWU8KGJG/asta-and-yuno"
+  },
+  "04.25": {
+    "locator": "Season 2, episode 5 · the disagreement over the quick attack"
+  },
+  "04.26": {
+    "locator": "Episode 400 · Luffy answers Rayleigh",
+    "url": "https://www.crunchyroll.com/watch/G65VJD3G6/roger-and-rayleigh--the-king-of-the-pirates-and-his-right-hand-man"
+  },
+  "04.27": {
+    "locator": "Season 1, episode 1 · Emma and Norman at the gate"
+  },
+  "04.28": {
+    "locator": "Episode 1 · Naruto and Iruka discuss recognition"
+  },
+  "04.29": {
+    "locator": "Season 1, episode 1 · changing games and creating Sunraku"
+  },
+  "04.30": {
+    "locator": "Episodes 1–4 · the observations passed from Hubert to Rafał and onward"
+  },
+  "05.03": {
+    "locator": "Rick and Morty · Rick Potion #9 and Rickmurai Jack",
+    "reachUrl": "https://www.broadwayworld.com/bwwtv/article/Video-Watch-the-New-RICK-MORTY-Season-Seven-Trailer-20230925",
+    "url": "https://comicbook.com/anime/news/rick-and-morty-rick-sanchez-backstory-revealed-explained-season-5-finale-sad/"
+  },
+  "05.07": {
+    "fit": "Toph asks Aang to face a boulder head-on. He keeps dodging it, a reflex that served him well in the air and now keeps him from learning earthbending.",
+    "locator": "Avatar: The Last Airbender, season 2, episode 9, “Bitter Work” · Toph’s training ground",
+    "url": "https://tv.apple.com/us/episode/bitter-work/umc.cmc.1zdymgnwgjl3oj78s7z622agm?showId=umc.cmc.4d38ljozi439j6g8e5m5o2bv5"
+  },
+  "05.23": {
+    "fit": "Isaac confronts his former ally Hector. Recognizing Carmilla’s role in manipulating Hector, he reconsiders what revenge would achieve.",
+    "locator": "Castlevania · season 4, Isaac and Hector in Styria",
+    "url": "https://www.denofgeek.com/tv/castlevania-season-4-ending-spoilers/"
+  },
+  "05.24": {
+    "fit": "After Hank and Dean die, Rusty shows Orpheus the replacement clones that can resume the boys’ adventures.",
+    "locator": "The Venture Bros. · season 2, episode 1",
+    "url": "https://www.youtube.com/watch?v=GEhk_NCdmoI"
+  },
+  "05.25": {
+    "limit": "Tim conceals the Duke’s escape opening to take power. Keeping a way out secret lets him rule people who would prefer to leave.",
+    "locator": "Solar Opposites · season 1, episode 7",
+    "url": "https://intanibase.com/iad_entries/entry?shortID=65127"
+  },
+  "05.28": {
+    "locator": "Primal · season 1, episode 1, Spear and Fang",
+    "reachUrl": "https://press.wbd.com/us/media-release/epic-saga-continues-emmyr-award-winning-series-genndy-tartakovskys-primal-returns?language_content_entity=en",
+    "url": "https://www.adultswim.com/videos/primal/spear-and-fang/"
+  },
+  "06.02": {
+    "reachUrl": "https://www.minecraft.net/en-us/15th-anniversary"
+  },
+  "06.03": {
+    "locator": "Stellaris · developer notes on the Synaptic Lathe",
+    "url": "https://steamcommunity.com/games/281990/announcements/detail/4201370861609894673"
+  },
+  "06.11": {
+    "fit": "A party of up to 4 can travel and fight together, even though only 1 can claim Divinity.",
+    "locator": "Divinity: Original Sin 2 · cooperative play and the final choice",
+    "url": "https://store.steampowered.com/app/435150/2/"
+  },
+  "06.14": {
+    "locator": "Shin Megami Tensei V · Canon of Creation",
+    "url": "https://atlus.com/smt5v/"
+  },
+  "06.15": {
+    "reachUrl": "https://investor.activision.com/static-files/b70324f0-faf0-40ba-8826-abb32b6f4100#page=1"
+  },
+  "06.17": {
+    "fit": "At Phi, Simon helps launch the ARK. His copy wakes aboard it, but the Simon who operated the launcher remains conscious on the seabed.",
+    "locator": "SOMA · launch at Phi and the scene after the credits",
+    "url": "https://blogs.tuni.fi/playlab/features/the-ending-of-soma-and-why-its-excellent/"
+  },
+  "06.23": {
+    "locator": "BioShock · Central Control, narrative review page 2",
+    "url": "https://media.gdcvault.com/gdc2013/GameNarrativeReview/NarrativeReview-2013-AndyHill-BioShock.pdf#page=2"
+  },
+  "07.01": {
+    "locator": "The Last Question · final exchange after the last stars have died",
+    "reachUrl": "https://www.goodreads.com/book/show/17927612"
+  },
+  "07.09": {
+    "reach": "The University of Virginia bibliography lists over 9 million copies in hardcover and paperback combined by 1975.",
+    "reachUrl": "https://bestsellers.lib.virginia.edu/submissions/91.html"
+  },
+  "07.10": {
+    "locator": "Death’s End · the fate of the solar system",
+    "reachUrl": "https://us.macmillan.com/books/9780765377104/deathsend/"
+  },
+  "07.14": {
+    "reachUrl": "https://www.sf-fan.gr.jp/awards/2006.html"
+  },
+  "07.17": {
+    "fit": "The librarians inhabit a collection containing every arrangement of symbols that fits its fixed 410-page format. For any accurate account, countless alternatives differ from it by very little.",
+    "locator": "The Library of Babel · the dimensions of a book and the total library"
+  },
+  "07.19": {
+    "locator": "The Diamond Age · Nell and the illustrated primer",
+    "reachUrl": "https://www.thehugoawards.org/hugo-history/1996-hugo-awards/"
+  },
+  "07.20": {
+    "locator": "Ender’s Game · the final simulation",
+    "reachUrl": "https://us.macmillan.com/books/9781250773012/endersgame/"
+  },
+  "07.22": {
+    "locator": "Project Hail Mary · chapter 29, the decision to turn back",
+    "url": "https://www.litcharts.com/lit/project-hail-mary/chapter-29"
+  },
+  "07.24": {
+    "further": [
+      {
+        "locator": "1960 · Best Short Fiction",
+        "title": "Hugo Awards",
+        "url": "https://www.thehugoawards.org/hugo-history/1960-hugo-awards/"
+      }
+    ],
+    "locator": "Flowers for Algernon · Progress Report 16",
+    "reach": "The novel shared the 1966 Nebula Award for Best Novel. The earlier short story won the 1960 Hugo for Best Short Fiction.",
+    "reachUrl": "https://nebulas.sfwa.org/award-year/1966/",
+    "url": "https://www.litcharts.com/lit/flowers-for-algernon/progress-report-16"
+  },
+  "07.25": {
+    "locator": "Chapters 27–28 · Deep Thought’s answer",
+    "reachUrl": "https://douglasadams.eu/pan-macmillan-press-release-on-h2g2/"
+  },
+  "07.29": {
+    "locator": "Part 3, chapter 4 · the slate",
+    "url": "https://gutenberg.net.au/ebooks01/0100021h.html"
+  },
+  "08.04": {
+    "fit": "Bam follows his friend Rachel into the Tower. His search becomes a series of tests in which he must judge whom to trust and how to use his abilities.",
+    "locator": "Tower of God · volume 1, Bam enters the Tower",
+    "url": "https://prhcomics.com/book/?isbn=9781990259906"
+  },
+  "08.08": {
+    "locator": "Watchmen · chapter IX, page 5, panel 4",
+    "url": "https://electronicbookreview.com/publications/see-the-strings-watchmen-and-the-under-language-of-media/"
+  },
+  "08.09": {
+    "locator": "Berserk · volume 8, departure from the Band of the Hawk",
+    "reachUrl": "https://prtimes.jp/main/html/rd/p/000002273.000046848.html",
+    "url": "https://ricedigital.co.uk/guts-becomes-his-own-man-in-berserk-volume-8/"
+  },
+  "08.15": {
+    "locator": "Fantastic Four · issues 570–572, the Council of Reeds",
+    "url": "https://comicsalliance.com/fantastic-four-annotations-571-572/"
+  },
+  "08.16": {
+    "locator": "Nausicaä · Yupa and the secret room",
+    "url": "https://www.andrew.cmu.edu/course/98-233/docs/MichaelLane_Nausicaa_Part1.pdf#page=2"
+  },
+  "08.19": {
+    "further": [
+      {
+        "locator": "Gesicht’s memories and the investigation",
+        "title": "Pluto",
+        "url": "https://www.ebsco.com/research-starters/history/pluto-urasawa-tezuka/"
+      }
+    ],
+    "locator": "Naoki Urasawa and Takashi Nagasaki, based on Osamu Tezuka · volumes 4–6"
+  },
+  "08.21": {
+    "locator": "Planetary · issue 1, the computer in the mountain"
+  },
+  "08.24": {
+    "locator": "Land of the Lustrous · chapter 10, the agate legs",
+    "url": "https://muse.jhu.edu/pub/23/article/1008934"
+  },
+  "08.25": {
+    "locator": "Hikaru no Go · chapter 1",
+    "url": "https://www.viz.com/shonenjump/hikaru-no-go-chapter-1/chapter/5762"
+  },
+  "08.26": {
+    "reach": "Goodreads lists over 7,000 ratings for volume 1 of The Perfect Edition of 20th Century Boys.",
+    "reachUrl": "https://www.goodreads.com/series/195611-20-20th-century-boys"
+  },
+  "08.28": {
+    "locator": "Transmetropolitan · issues 2–3, Angels 8",
+    "url": "https://innocence.com/transmet/plots.html"
+  },
+  "08.29": {
+    "locator": "Vinland Saga · volumes 1 and 5, revenge and its aftermath"
+  },
+  "09.05": {
+    "reach": "Frank Sinatra’s recording had spent 75 weeks on the UK singles chart by the week of October 18, 1970."
+  },
+  "09.12": {
+    "reach": "The recording received 2 Grammy nominations and won Best Rap/Sung Collaboration in 2013."
+  },
+  "10.03": {
+    "locator": "Hickman and Ribić, Secret Wars (2015), issues 5 and 9 · the origin and collapse of Battleworld",
+    "url": "https://share.marvel.com/comics/discover/508/secret-wars"
+  },
+  "10.16": {
+    "locator": "Solo Leveling, episode 7 · preview of the unexpected quest reward",
+    "url": "https://www.youtube.com/watch?v=t2YPWrTwdz4"
+  },
+  "10.20": {
+    "fit": "In Dumas’s novel, Dantès spends years gathering knowledge and resources to avenge an injustice. In Villefort’s house he finally sees how far his plan has reached when he finds Édouard dead.",
+    "locator": "Alexandre Dumas, The Count of Monte Cristo · chapter 111, Expiation",
+    "reach": "The separate 2002 screen adaptation of The Count of Monte Cristo grossed over $75 million worldwide.",
+    "url": "https://www.gutenberg.org/files/1184/1184-h/1184-h.htm"
+  },
+  "10.22": {
+    "locator": "Coogler and Cole, Black Panther · screenplay, p. 119, Oakland",
+    "url": "https://assets.scriptslug.com/live/pdf/scripts/black-panther-2018.pdf#page=120"
+  },
+  "10.24": {
+    "locator": "Avatar: The Last Airbender · season 2, episode 9, Bitter Work, Iroh’s lesson on lightning",
+    "url": "https://tv.apple.com/us/episode/bitter-work/umc.cmc.1zdymgnwgjl3oj78s7z622agm?showId=umc.cmc.4d38ljozi439j6g8e5m5o2bv5"
+  },
+  "10.28": {
+    "fit": "To fit simultaneous classes into Hermione’s schedule, Professor McGonagall persuades the Ministry of Magic to lend her a Time-Turner. Each extra lesson still costs Hermione an hour of her own life.",
+    "locator": "Harry Potter and the Prisoner of Azkaban · chapter 21, Hermione’s Secret",
+    "url": "https://www.harrypotter.com/features/the-chapter-that-made-us-fall-in-love-with-hermione-granger"
+  },
+  "11.01": {
+    "fit": "The brothers elect their commander. Sam makes the case for Jon Snow’s leadership, but the ballots divide evenly until Maester Aemon breaks the tie.",
+    "locator": "Game of Thrones · season 5, episode 2, the election at Castle Black",
+    "url": "https://www.cbsnews.com/news/game-of-thrones-season-5-episode-2-recap-house-of-black-and-white/"
+  },
+  "11.15": {
+    "locator": "Villeneuve and Spaihts, Dune: Part Two · screenplay, p. 99, Paul declines to challenge Stilgar",
+    "url": "https://duneinfo.com/Content/files/dune-part-two-denis-villeneuve-jon-spaihts.pdf#page=100"
+  },
+  "12.01": {
+    "locator": "Knights of the Old Republic · Korriban, Yuthura Ban’s lesson at the Sith Academy",
+    "url": "https://strategywiki.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic/Sith_Academy"
+  },
+  "12.04": {
+    "reach": "Warhammer 40,000: Mechanicus has over 11,000 reviews from Steam purchasers across all languages."
+  },
+  "12.06": {
+    "reach": "BioShock (2007) has over 25,000 reviews from Steam purchasers across all languages."
+  },
+  "12.09": {
+    "locator": "Destiny, Books of Sorrow · XVI, The Sword Logic, and XXXII, Majestic. Majestic.",
+    "reach": "Destiny 2 has over 660,000 Steam reviews across all languages, as counted by SteamDB.",
+    "reachUrl": "https://steamdb.info/app/1085660/",
+    "url": "https://www.ishtar-collective.net/categories/books-of-sorrow"
+  },
+  "12.10": {
+    "locator": "Fullmetal Alchemist: Brotherhood · episode 64, Journey’s End, the brothers reconsider exchange",
+    "url": "https://www.crunchyroll.com/watch/GR4909DQ6/journeys-end"
+  },
+  "12.13": {
+    "bridge": "A Solist test of power begins with observation. If more effort deepens the trap, the useful move is to change the method.",
+    "fit": "In episode 25 the crew pours more Spiral Power into the struggle to escape. The sea thickens in response and the ship sinks farther.",
+    "limit": "The sea in this episode reacts to the crew by design. In ordinary life, setbacks alone do not tell us whether effort caused the problem.",
+    "locator": "Gurren Lagann, episode 25, “I Accept Your Last Wish” · Aniplex",
+    "url": "https://tv.apple.com/us/episode/i-accept-your-last-wish/umc.cmc.3n1995mdx2vjhuzhw6nwyfnhq?showId=umc.cmc.5u07amca53qskaq7spok00fxh"
+  },
+  "12.14": {
+    "bridge": "A Solist strategist would look twice at an invitation to compete. Who gets to decide which skill will count, and what is each player prepared to lose?",
+    "fit": "Tet sets ten covenants for Disboard. When Sora reads them back, the stakes must have equal value in the eyes of both parties. The challenged side chooses the game, and a sworn wager binds both players.",
+    "limit": "The premise forbids war. A strategist in our world cannot count on a rival to leave force out of the contest.",
+    "locator": "Yuu Kamiya, No Game No Life, volume 1 · chapter 1, “Beginner,” Sora reads the list from his phone, covenants 3–6",
+    "url": "https://yenpress.com/titles/9780316383110-no-game-no-life-vol-1-light-novel"
+  },
+  "12.24": {
+    "fit": "The seventh emblem records how a defeat sent Jurgen Windcaller into years of meditation. In the eighth he returns in silence and withstands the voices of his challengers.",
+    "locator": "The Elder Scrolls V: Skyrim · The Way of the Voice, emblems VII and VIII on the climb to High Hrothgar",
+    "url": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/main-quests/act-i/the-way-of-the-voice"
+  },
+  "12.27": {
+    "locator": "Isaac Asimov, Foundation · part III, The Mayors, Hardin explains the training of Anacreon’s priests"
+  },
+  "12.30": {
+    "locator": "Runaround, Astounding Science-Fiction, March 1942, p. 100 · see also Asimov’s account of the laws",
+    "url": "https://ntrs.nasa.gov/api/citations/19850016683/downloads/19850016683.pdf#page=65"
+  }
+}
