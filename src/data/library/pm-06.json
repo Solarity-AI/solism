@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "pm-06-01",
+    "title": "Choosing a card for the question",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Significator"
+    ],
+    "fit": "The manual uses different cards to represent a dispute itself and a person asking about its outcome.",
+    "bridge": "Solist clarity depends on knowing exactly what a question concerns.",
+    "limit": "A selected symbol already reflects its interpreter’s judgment.",
+    "takeaway": "What did you decide before drawing anything?",
+    "concepts": [
+      "tarot",
+      "framing"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 7, choice of the Significator"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish a situation from the person involved.",
+      "provenance": "Modern adaptation. Use two labeled slips without fortune-telling.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a fictional project on one slip and its organizer’s role on another.",
+        "Place each at the center in turn. Write one question prompted by each position."
+      ],
+      "stop": "End with two different questions.",
+      "experiences": "Attention may shift from process to motive.",
+      "limitations": "A card cannot reveal private thoughts.",
+      "risks": "Use fictional cases without accusations.",
+      "record": "Both questions and their subjects.",
+      "test": "Would the same evidence answer both?"
+    }
+  },
+  {
+    "id": "pm-06-02",
+    "title": "A crossing card for obstacles",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Celtic spread"
+    ],
+    "fit": "The opening pair of cards represents a prevailing influence and a crossing obstacle, which may itself seem favorable.",
+    "bridge": "Solist judgment can recognize a useful resource becoming a distraction.",
+    "limit": "Placement alone cannot diagnose the cause of delay.",
+    "takeaway": "When does a helpful option get in the way?",
+    "concepts": [
+      "tarot",
+      "obstacles"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 7, first and second cards"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Read two positions as competing demands.",
+      "provenance": "Modern adaptation. Use a two-slip excerpt from a longer spread.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a current aim on one slip and an attractive invitation on another.",
+        "Lay the invitation across the aim. Describe how accepting it could help and hinder."
+      ],
+      "stop": "Finish after both possibilities are stated.",
+      "experiences": "The invitation may feel different in context.",
+      "limitations": "The layout supplies no forecast.",
+      "risks": "Base consequential choices on facts beyond this exercise.",
+      "record": "Benefit, delay and remaining uncertainty.",
+      "test": "Which effect can you check against a real schedule?"
+    }
+  },
+  {
+    "id": "pm-06-03",
+    "title": "Ships from the headland",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Three of Wands"
+    ],
+    "fit": "A watcher surveys ships from a height. The manual reads enterprise and established strength in the figure.",
+    "bridge": "Solist planning can distinguish seeing an opportunity from being able to reach it.",
+    "limit": "A broad view gives no guarantee of successful trade.",
+    "takeaway": "Which resource is missing below the horizon?",
+    "concepts": [
+      "tarot",
+      "enterprise"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Three of Wands"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify a gap between an idea and its execution.",
+      "provenance": "Modern adaptation. Use the described scene as a planning prompt.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a line separating observer and ship.",
+        "Put a desired project on the ship. Write what you can access now beside the observer."
+      ],
+      "stop": "Stop at one missing resource.",
+      "experiences": "A distant aim may become more concrete.",
+      "limitations": "The image predicts no commercial result.",
+      "risks": "No investment or travel is involved.",
+      "record": "Project and missing resource.",
+      "test": "What evidence shows the resource is really necessary?"
+    }
+  },
+  {
+    "id": "pm-06-04",
+    "title": "Reading the weight of a bundle",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Ten of Wands"
+    ],
+    "fit": "The burdened carrier prompts an interpretation of oppression, though the author acknowledges incompatible readings.",
+    "bridge": "Solist power can turn into a burden when every new capability brings another demand.",
+    "limit": "The picture leaves the value of the work uncertain.",
+    "takeaway": "Which responsibility still serves your purpose?",
+    "concepts": [
+      "tarot",
+      "workload"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Ten of Wands"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish burden from worthwhile effort.",
+      "provenance": "Modern adaptation. Use tally marks in place of a card draw.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a stroke for each small obligation in a typical morning.",
+        "Circle the duties you would choose again. Mark one that could be simplified."
+      ],
+      "stop": "Stop after reviewing a single morning.",
+      "experiences": "A heavy-looking list can include welcome tasks.",
+      "limitations": "The number of marks ignores unequal effort.",
+      "risks": "Keep essential duties and care arrangements in place.",
+      "record": "Chosen tasks and possible simplification.",
+      "test": "Did the change reduce effort without shifting it onto someone else?"
+    }
+  },
+  {
+    "id": "pm-06-05",
+    "title": "What the turned figure misses",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Five of Cups"
+    ],
+    "fit": "A figure faces three fallen cups while two stand behind. The reading pairs loss with a remainder.",
+    "bridge": "Solist preservation can begin with inventorying resources still available after a setback.",
+    "limit": "A count says little about how much the lost items mattered.",
+    "takeaway": "What did you overlook on the first pass?",
+    "concepts": [
+      "tarot",
+      "loss"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Five of Cups"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice remaining choices after a small disappointment.",
+      "provenance": "Modern adaptation. Use five circles instead of reading a personal fortune.",
+      "prerequisites": "Choose a minor fictional setback.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Cross out three circles for canceled parts of an imagined outing.",
+        "Label the remaining two with activities still possible. Pick one you would enjoy."
+      ],
+      "stop": "Stop if the image recalls painful loss.",
+      "experiences": "Alternatives may remain unappealing.",
+      "limitations": "A tally does not measure grief.",
+      "risks": "Avoid using this to minimize anyone’s distress.",
+      "record": "Two available options.",
+      "test": "Could either option proceed without restoring a canceled part?"
+    }
+  },
+  {
+    "id": "pm-06-06",
+    "title": "Flowers in the old garden",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Six of Cups"
+    ],
+    "fit": "Children with flower-filled cups appear in an old garden. The guide associates the scene with looking back.",
+    "bridge": "Solist clarity can separate a memory from what a present image contributed.",
+    "limit": "A vivid association cannot certify a recollection.",
+    "takeaway": "Which detail came from the picture?",
+    "concepts": [
+      "tarot",
+      "memory"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Six of Cups"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Trace how a prompt colors a recollection.",
+      "provenance": "Modern adaptation. Use a neutral memory and a written garden scene.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "List two remembered details of an ordinary outdoor space.",
+        "Read the flower image again. Put any newly imagined details in a separate column."
+      ],
+      "stop": "Stop at the first new detail or note none.",
+      "experiences": "A remembered setting may seem richer.",
+      "limitations": "Prompted imagery gives no proof of a past event.",
+      "risks": "Avoid attempts to recover distressing memories.",
+      "record": "Original details and later additions.",
+      "test": "Which details were present before the prompt?"
+    }
+  },
+  {
+    "id": "pm-06-07",
+    "title": "The fish that looks back",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Page of Cups"
+    ],
+    "fit": "The page watches a fish rise from a cup. The text reads this as mental pictures taking form.",
+    "bridge": "Solist observation can catch the point where interpretation begins.",
+    "limit": "A surprising mental image gives no evidence of an external message.",
+    "takeaway": "Who supplied the fish’s meaning?",
+    "concepts": [
+      "imagination",
+      "tarot"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Page of Cups"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Watch an unexpected association form.",
+      "provenance": "Modern adaptation. A paper outline replaces any prolonged gaze.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw an empty cup and add the first harmless shape that occurs to you.",
+        "Give it one ordinary explanation and one playful explanation."
+      ],
+      "stop": "Finish when both are written or leave the cup empty.",
+      "experiences": "An odd image may arise, or none at all.",
+      "limitations": "The exercise measures neither prediction nor contact.",
+      "risks": "Stop at discomfort and avoid fixed staring.",
+      "record": "Shape and interpretations.",
+      "test": "Can one shape comfortably support incompatible stories?"
+    }
+  },
+  {
+    "id": "pm-06-08",
+    "title": "The ferryman’s manageable load",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Six of Swords"
+    ],
+    "fit": "A ferryman takes passengers across smooth water. The guide judges the load within his strength.",
+    "bridge": "Solist execution requires matching an undertaking to actual capacity.",
+    "limit": "An illustrated crossing cannot assess real conditions.",
+    "takeaway": "Which assumption makes the trip look easy?",
+    "concepts": [
+      "tarot",
+      "capacity"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Six of Swords"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify what makes a transition manageable.",
+      "provenance": "Modern adaptation. Read the crossing as a metaphor for changing routines.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Name a harmless habit you want to move to another time.",
+        "Write what must travel with it and what can stay behind."
+      ],
+      "stop": "Finish after spotting a dependency that could make the change harder.",
+      "experiences": "A small transition may have hidden costs.",
+      "limitations": "The scene supplies no travel or safety advice.",
+      "risks": "Test only reversible schedule changes.",
+      "record": "Habit and required supports.",
+      "test": "Can you maintain the habit in its new slot once?"
+    }
+  },
+  {
+    "id": "pm-06-09",
+    "title": "The giver’s scales",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Six of Pentacles"
+    ],
+    "fit": "The card shows a merchant weighing money while distributing it to people in need.",
+    "bridge": "Solist justice asks how a person with resources chooses among competing claims.",
+    "limit": "The scales suggest measurement while leaving the rule of allocation obscure.",
+    "takeaway": "Would fairness mean equal shares?",
+    "concepts": [
+      "tarot",
+      "fairness"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Six of Pentacles"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Compare equal and need-based sharing.",
+      "provenance": "Modern adaptation. A pencil allocation replaces an actual financial reading.",
+      "prerequisites": "Use fictional resources only.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw six marks for available study hours and three imaginary learners.",
+        "Share the hours equally. Repeat with a learner who needs extra time."
+      ],
+      "stop": "Stop after naming the reason for the change.",
+      "experiences": "The fairest arrangement may be disputed.",
+      "limitations": "A fictional example misses individual preferences.",
+      "risks": "Allocate no real benefits without consultation.",
+      "record": "Two distributions and their reasons.",
+      "test": "Who lost time under the second rule?"
+    }
+  },
+  {
+    "id": "pm-06-10",
+    "title": "The apprentice and the commission",
+    "by": "Tarot, Pamela Colman Smith’s illustrated tradition",
+    "period": "1918 Chicago edition",
+    "aliases": [
+      "Three of Pentacles",
+      "Eight of Pentacles"
+    ],
+    "fit": "The guide compares a sculptor at a monastery with an earlier image of a worker displaying stonework.",
+    "bridge": "A Solist pupil needs evidence of progress from rehearsal to entrusted work.",
+    "limit": "The cards cannot certify readiness for a commission.",
+    "takeaway": "What responsibility changes when somebody relies on you?",
+    "concepts": [
+      "skill",
+      "tarot"
+    ],
+    "sources": [
+      {
+        "title": "The Illustrated Key to the Tarot, 1918 de Laurence edition, text attributed to A. E. Waite by Project Gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt",
+        "locator": "Part III, section 2, Three and Eight of Pentacles"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Define a transition from practice to service.",
+      "provenance": "Modern adaptation. Compare the two card descriptions without drawing a fortune.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a skill you practice privately.",
+        "Describe the same work for another person and add one check they would need."
+      ],
+      "stop": "Finish when the check can be demonstrated.",
+      "experiences": "A new standard may emerge from a familiar task.",
+      "limitations": "One demonstration cannot establish reliability over time.",
+      "risks": "Avoid offering unqualified professional services.",
+      "record": "Skill and proposed check.",
+      "test": "Would the check expose an error invisible to the maker?"
+    }
+  },
+  {
+    "id": "pm-06-11",
+    "title": "The hidden dragon and the field",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Qian",
+      "I Ching"
+    ],
+    "fit": "The first line places a dragon out of sight and counsels delay. The second brings it into the field.",
+    "bridge": "Solist judgment can ask when skill is ready for public scrutiny.",
+    "limit": "A symbolic change of scene supplies no date for action.",
+    "takeaway": "What would justify leaving rehearsal?",
+    "concepts": [
+      "Yijing",
+      "timing"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_1",
+        "locator": "Hexagram 1, first and second lines"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Set a threshold for showing unfinished work.",
+      "provenance": "Modern adaptation. Read two lines in order without casting a hexagram.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write Hidden over a draft and Field over a proposed public version.",
+        "Name a check the draft must pass before it moves across."
+      ],
+      "stop": "Stop when the check has a clear outcome.",
+      "experiences": "Readiness may feel different once defined.",
+      "limitations": "The lines cannot forecast reception.",
+      "risks": "Keep unreviewed private material off public channels.",
+      "record": "Check and present status.",
+      "test": "Could someone else apply your threshold consistently?"
+    }
+  },
+  {
+    "id": "pm-06-12",
+    "title": "Hoarfrost before ice",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Kun",
+      "I Ching"
+    ],
+    "fit": "In the opening line, frost underfoot precedes solid ice.",
+    "bridge": "Solist self-preservation can use an early sign to investigate a developing problem.",
+    "limit": "The text’s sequence can feel more certain than a real forecast.",
+    "takeaway": "When has an early sign proved misleading?",
+    "concepts": [
+      "Yijing",
+      "warning"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_2",
+        "locator": "Hexagram 2, first line"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Test the usefulness of a warning sign.",
+      "provenance": "Modern adaptation. Use an ordinary scheduling example without weather divination.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Choose a minor sign of a delayed project.",
+        "Recall one time it preceded a delay and another time it did not."
+      ],
+      "stop": "End with an exception or note that you cannot recall one.",
+      "experiences": "A vivid success may come to mind first.",
+      "limitations": "Memory favors striking examples.",
+      "risks": "Never rely on symbolism for weather safety.",
+      "record": "Sign, match and possible exception.",
+      "test": "Could a future record include every occurrence of the sign?"
+    }
+  },
+  {
+    "id": "pm-06-13",
+    "title": "Difficulty at the outset",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Zhun",
+      "I Ching"
+    ],
+    "fit": "The judgment counsels care before advancing. The first line pictures someone finding progress difficult.",
+    "bridge": "Solist execution can start by naming an obstacle without forcing progress.",
+    "limit": "The text links steadfastness with good fortune.",
+    "takeaway": "Which delay would change the outcome?",
+    "concepts": [
+      "Yijing",
+      "obstacles"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_3",
+        "locator": "Hexagram 3, judgment and first line"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish a real obstruction from hesitation.",
+      "provenance": "Modern adaptation. Use the first line as a prompt without an oracle cast.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a task you keep deferring.",
+        "Name a missing prerequisite and one part possible without it. Attempt that part briefly."
+      ],
+      "stop": "Stop if the prerequisite is essential.",
+      "experiences": "You may discover the task has already begun.",
+      "limitations": "One attempt cannot reveal whether persistence will pay.",
+      "risks": "Keep safety requirements intact.",
+      "record": "Obstacle and attempted part.",
+      "test": "Did the obstacle block every part of the task?"
+    }
+  },
+  {
+    "id": "pm-06-14",
+    "title": "The first consultation",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Meng",
+      "I Ching"
+    ],
+    "fit": "The judgment describes a novice coming to consult and distinguishes the first sincere inquiry from repeated asking.",
+    "bridge": "Solist clarity requires recognizing when further inquiry has become a search for permission.",
+    "limit": "A learner can still have good reasons to challenge an initial answer.",
+    "takeaway": "What new fact would make another question worthwhile?",
+    "concepts": [
+      "Yijing",
+      "questions"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_4",
+        "locator": "Hexagram 4, opening judgment, the inexperienced questioner"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Prevent a question from drifting toward a preferred answer.",
+      "provenance": "Modern adaptation. Keep a single written prompt in place of repeated divination.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write one low-stakes question and your preferred response.",
+        "Write what new information could warrant asking again. Fold the note."
+      ],
+      "stop": "Finish without drawing another answer.",
+      "experiences": "The urge to rephrase may linger.",
+      "limitations": "Limits on repeated asking should never block needed advice.",
+      "risks": "Seek qualified help for important decisions.",
+      "record": "Initial question and reopening condition.",
+      "test": "Did new evidence arrive before the question changed?"
+    }
+  },
+  {
+    "id": "pm-06-15",
+    "title": "Waiting at the border and on sand",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Xu",
+      "I Ching"
+    ],
+    "fit": "The first two lines place waiting figures in different settings, a distant border and sand beside a stream.",
+    "bridge": "A Solist can compare how much freedom remains at different stages of a commitment.",
+    "limit": "The lines predict fortune that a change in position cannot ensure.",
+    "takeaway": "Where is waiting easiest to reverse?",
+    "concepts": [
+      "Yijing",
+      "waiting"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_5",
+        "locator": "Hexagram 5, first and second lines"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare two ways to wait for a decision.",
+      "provenance": "Modern adaptation. Use two paper positions without approaching water.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a border and a shore for early and late stages of an invitation.",
+        "At each position list an option still open. Mark what expires between them."
+      ],
+      "stop": "End after naming a deadline or its absence.",
+      "experiences": "Delay may prove more costly in one position.",
+      "limitations": "The drawing cannot reveal an unknown future decision.",
+      "risks": "Avoid postponing essential responses.",
+      "record": "Remaining options and expiry point.",
+      "test": "Which position preserves more choices?"
+    }
+  },
+  {
+    "id": "pm-06-16",
+    "title": "Modesty that becomes visible",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Qian modesty",
+      "I Ching"
+    ],
+    "fit": "The first line doubles the image of humility. The second describes humility that others recognize.",
+    "bridge": "Solist earned standing becomes complicated when a capable person declines to advertise the work.",
+    "limit": "The text treats recognized humility as fortunate in itself.",
+    "takeaway": "How could a quiet contribution remain visible?",
+    "concepts": [
+      "Yijing",
+      "humility"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_15",
+        "locator": "Hexagram 15, judgment and first two lines"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Describe achievement without exaggeration or erasure.",
+      "provenance": "Modern adaptation. Use the two lines as paired writing prompts.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a modest account of something you helped complete.",
+        "Add one verifiable detail about your contribution and acknowledge another person’s part."
+      ],
+      "stop": "Finish at an account both could recognize.",
+      "experiences": "Accuracy may feel like boasting at first.",
+      "limitations": "A measured description cannot guarantee recognition.",
+      "risks": "Claim no one else’s work.",
+      "record": "Original account and detail added.",
+      "test": "Does the new version identify who did what?"
+    }
+  },
+  {
+    "id": "pm-06-17",
+    "title": "Turning back after a small error",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Fu",
+      "I Ching"
+    ],
+    "fit": "The first line presents an early return from a minor error as auspicious.",
+    "bridge": "Solist execution benefits when feedback can change direction before costs accumulate.",
+    "limit": "An early reversal can also abandon something promising.",
+    "takeaway": "What tells you the first step was wrong?",
+    "concepts": [
+      "Yijing",
+      "correction"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_24",
+        "locator": "Hexagram 24, first line"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Set a reversible checkpoint.",
+      "provenance": "Modern adaptation. Use a short draft in place of a predictive reading.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a heading for an intended paragraph.",
+        "Draft one sentence and compare it with the heading. Revise either one if they diverge."
+      ],
+      "stop": "End after a single comparison.",
+      "experiences": "The sentence may be better than the heading.",
+      "limitations": "Agreement between them cannot establish accuracy.",
+      "risks": "Avoid treating every deviation as failure.",
+      "record": "Mismatch and correction selected.",
+      "test": "Does the sentence now address the stated topic?"
+    }
+  },
+  {
+    "id": "pm-06-18",
+    "title": "What receives nourishment?",
+    "by": "Zhouyi, Chinese divination",
+    "period": "Ancient China, 1882 English edition",
+    "aliases": [
+      "Yi",
+      "I Ching"
+    ],
+    "fit": "The judgment directs attention both to what is being nourished and to the choice of suitable nourishment.",
+    "bridge": "Solist knowledge depends on choosing inputs that serve a particular capability.",
+    "limit": "The oracle’s assurance of good fortune extends beyond the evidence a lesson supplies.",
+    "takeaway": "What skill does your reading actually feed?",
+    "concepts": [
+      "Yijing",
+      "nourishment"
+    ],
+    "sources": [
+      {
+        "title": "The Yî King, translated by James Legge, Sacred Books of the East, volume 16",
+        "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Hexagram_27",
+        "locator": "Hexagram 27, opening judgment"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Match a study resource to an intended ability.",
+      "provenance": "Modern adaptation. Use nourishment as a metaphor for learning without dietary changes.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write one skill at the top of the page.",
+        "List two possible resources. Under each write an exercise the resource would enable."
+      ],
+      "stop": "Finish when a resource matches a specific exercise.",
+      "experiences": "An impressive title may offer little practical help.",
+      "limitations": "Matching a book to a goal cannot replace practice.",
+      "risks": "Keep food and health decisions outside the reading.",
+      "record": "Selected skill and exercise.",
+      "test": "After reading, can you attempt the exercise unaided?"
+    }
+  },
+  {
+    "id": "pm-06-19",
+    "title": "The mirror at Patrae",
+    "by": "Pausanias on Greek divination",
+    "period": "2nd century CE account",
+    "aliases": [
+      "Catoptromancy"
+    ],
+    "fit": "Pausanias describes a mirror lowered to a spring for a supposed oracle concerning illness.",
+    "bridge": "Solist clarity calls for keeping a visible reflection distinct from a prediction.",
+    "limit": "A reflected image cannot diagnose illness or reveal a prognosis.",
+    "takeaway": "How much of an image depends on position?",
+    "concepts": [
+      "reflection",
+      "scrying"
+    ],
+    "sources": [
+      {
+        "title": "Pausanias, Description of Greece, translated by W. H. S. Jones",
+        "url": "https://www.theoi.com/Text/Pausanias7B.html",
+        "locator": "Description of Greece 7.21.12"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Observe how the field of view changes.",
+      "provenance": "Modern adaptation. Use a dry mirror and ordinary objects, omitting water, ritual and health questions.",
+      "prerequisites": "Work in ordinary light with a stable household mirror.",
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Stationary mirror"
+      ],
+      "minutes": 3,
+      "frequency": "One brief comparison.",
+      "steps": [
+        "Notice a nearby object in the mirror without staring.",
+        "Change your viewpoint slightly. List what entered or left the reflection."
+      ],
+      "stop": "Stop after two brief looks or immediately at discomfort.",
+      "experiences": "An edge can appear or disappear unexpectedly.",
+      "limitations": "The change comes from viewing geometry.",
+      "risks": "Never use reflected sunlight, medical questions or unstable glass.",
+      "record": "Object and two viewpoints.",
+      "test": "Does the first view return when you return to the first position?"
+    }
+  },
+  {
+    "id": "pm-06-20",
+    "title": "The wished-for picture at Cyaneae",
+    "by": "Pausanias on Greek divination",
+    "period": "2nd century CE account",
+    "aliases": [
+      "Apollo Thyrxeus"
+    ],
+    "fit": "Pausanias reports that visitors could see what they wished for in the spring near Cyaneae.",
+    "bridge": "A Solist can test whether a wish shapes the interpretation of an ambiguous form.",
+    "limit": "Seeing a resemblance cannot establish a message from Apollo.",
+    "takeaway": "What did expectation add?",
+    "concepts": [
+      "expectation",
+      "scrying"
+    ],
+    "sources": [
+      {
+        "title": "Pausanias, Description of Greece, translated by W. H. S. Jones",
+        "url": "https://www.theoi.com/Text/Pausanias7B.html",
+        "locator": "Description of Greece 7.21.13"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare an ambiguous mark before and after a prompt.",
+      "provenance": "Modern adaptation. Use a pencil squiggle instead of a sacred spring.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a loose line and name any shape you notice.",
+        "Think of a bird and look once more. Record whether a bird now seems plausible."
+      ],
+      "stop": "Stop after the second look or at unease.",
+      "experiences": "The line may stay meaningless.",
+      "limitations": "You know the prompt, so the comparison is unblinded.",
+      "risks": "Avoid prolonged staring or reading personal omens.",
+      "record": "First description and prompted description.",
+      "test": "Did any physical feature of the line change?"
+    }
+  },
+  {
+    "id": "pm-06-21",
+    "title": "The first words outside Pharae",
+    "by": "Pausanias on Greek divination",
+    "period": "2nd century CE account",
+    "aliases": [
+      "Kledonomancy"
+    ],
+    "fit": "A visitor asked Hermes a question and treated the first speech heard after leaving the marketplace as an answer.",
+    "bridge": "A Solist can investigate how readily an unrelated phrase acquires personal significance.",
+    "limit": "A coincidence gives the phrase no authority over a decision.",
+    "takeaway": "Would the next words have fit equally well?",
+    "concepts": [
+      "Hermes",
+      "chance"
+    ],
+    "sources": [
+      {
+        "title": "Pausanias, Description of Greece, translated by W. H. S. Jones",
+        "url": "https://www.theoi.com/Text/Pausanias7B.html",
+        "locator": "Description of Greece 7.22.2–3"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare interpretations of chance words.",
+      "provenance": "Modern adaptation. Use printed text without listening to strangers or blocking your hearing.",
+      "prerequisites": "Choose a public-domain book.",
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Book"
+      ],
+      "minutes": 4,
+      "frequency": "Once per fictional question.",
+      "steps": [
+        "Write a harmless fictional question. Open a book to any page.",
+        "Copy the first short phrase you notice and the next one. Interpret each against the question."
+      ],
+      "stop": "End after both interpretations without selecting another page.",
+      "experiences": "Either phrase might seem apt.",
+      "limitations": "Picking phrases by eye can introduce selection bias.",
+      "risks": "Keep important decisions outside the exercise.",
+      "record": "Question and both interpretations.",
+      "test": "Could the second phrase have seemed equally decisive if it came first?"
+    }
+  },
+  {
+    "id": "pm-06-22",
+    "title": "The chair of Memory",
+    "by": "Greek ritual described by Pausanias",
+    "period": "2nd century CE account",
+    "aliases": [
+      "Trophonius"
+    ],
+    "fit": "Returning visitors answered questions from a special chair and left a written account of what they had experienced.",
+    "bridge": "Solist inquiry benefits from comparing a first recollection with a later account.",
+    "limit": "The historical ordeal could terrify participants.",
+    "takeaway": "How does a question change a recollection?",
+    "concepts": [
+      "recall",
+      "oracle"
+    ],
+    "sources": [
+      {
+        "title": "Pausanias, Description of Greece, translated by W. H. S. Jones",
+        "url": "https://www.theoi.com/Text/Pausanias9B.html",
+        "locator": "Description of Greece 9.39.13–14"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare free recall with prompted recall.",
+      "provenance": "Modern adaptation. Use an everyday picture in a familiar room with no ordeal or altered state.",
+      "prerequisites": "Choose a neutral picture with several objects.",
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Printed picture"
+      ],
+      "minutes": 5,
+      "frequency": "One comparison.",
+      "steps": [
+        "View the picture briefly and hide it. List remembered objects.",
+        "Ask what was near the left edge. Add any new detail in a second column."
+      ],
+      "stop": "Reveal the picture after one question and stop at discomfort.",
+      "experiences": "A prompted detail may feel especially vivid.",
+      "limitations": "Confidence alone cannot confirm accuracy.",
+      "risks": "Avoid personal or distressing memories.",
+      "record": "Unprompted details, additions and errors.",
+      "test": "Was the additional detail present in the picture?"
+    }
+  },
+  {
+    "id": "pm-06-23",
+    "title": "A handle for the reader",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Tasseography"
+    ],
+    "fit": "The handbook makes the cup’s handle stand for the person consulting it.",
+    "bridge": "Solist clarity includes identifying the reference point behind an interpretation.",
+    "limit": "A convention fixes an orientation without predicting events.",
+    "takeaway": "Whose perspective anchors this reading?",
+    "concepts": [
+      "orientation",
+      "perspective"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter II, handle as reference point"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "See how a reference point changes a reading.",
+      "provenance": "Modern adaptation. Use a paper circle without tea or hot liquids.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a cup seen from above with three dots and a handle.",
+        "Move only the handle to the other side. Identify the closest dot each time."
+      ],
+      "stop": "Finish at two positions.",
+      "experiences": "A different dot may become prominent.",
+      "limitations": "The marks have no inherent relationship to a person.",
+      "risks": "Do not infer another person’s intentions.",
+      "record": "Original and revised nearest dot.",
+      "test": "Which fact changed besides the assigned viewpoint?"
+    }
+  },
+  {
+    "id": "pm-06-24",
+    "title": "Time from rim to base",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Cup reading"
+    ],
+    "fit": "The manual places nearer events by the rim and more remote ones at the bottom.",
+    "bridge": "Solist planning can borrow the spatial distinction while demanding actual dates.",
+    "limit": "A symbol’s location cannot establish when something will happen.",
+    "takeaway": "What makes a deadline credible?",
+    "concepts": [
+      "timing",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter II, paragraph on the bottom, side and rim"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Translate symbolic distance into explicit timing.",
+      "provenance": "Modern adaptation. Draw a cross-section of a cup as a planning tool.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Place three tasks at the rim, side and base.",
+        "Write the earliest feasible date for each. Check for conflicts with the original order."
+      ],
+      "stop": "Stop when all three have dates or a stated unknown.",
+      "experiences": "An appealing sequence may prove impractical.",
+      "limitations": "Dates remain estimates until checked.",
+      "risks": "Use actual deadlines for time-sensitive work.",
+      "record": "Symbolic order and feasible dates.",
+      "test": "Did the earliest task stay nearest the rim?"
+    }
+  },
+  {
+    "id": "pm-06-25",
+    "title": "The dotted journey",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Tea leaves"
+    ],
+    "fit": "The handbook reads dotted paths as journeys and assigns south to the handle.",
+    "bridge": "A Solist can examine how a chosen convention controls an apparent answer.",
+    "limit": "A tea pattern has no navigational authority.",
+    "takeaway": "What remains when the compass changes?",
+    "concepts": [
+      "journey",
+      "direction"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter III, dotted lines and the handle as south"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Decode one path under two orientations.",
+      "provenance": "Modern adaptation. Use a diagram in place of wet leaves.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch a dotted curve from a handle toward the opposite edge.",
+        "Label the handle south, then east. Note the resulting destination direction each time."
+      ],
+      "stop": "End after both labels.",
+      "experiences": "The shape may look unchanged despite a new reading.",
+      "limitations": "Rotating labels predicts no travel.",
+      "risks": "Use ordinary maps for real navigation.",
+      "record": "Directions and shared path shape.",
+      "test": "Which conclusion depended entirely on the initial label?"
+    }
+  },
+  {
+    "id": "pm-06-26",
+    "title": "A boat and a possible visitor",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Boat omen"
+    ],
+    "fit": "The handbook treats a boat shape as a sign that a friend will visit.",
+    "bridge": "Solist clarity asks for a stated outcome before seeing what happens.",
+    "limit": "Without a deadline almost any eventual visit could seem to fit.",
+    "takeaway": "When would this prediction miss?",
+    "concepts": [
+      "forecast",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter IV, Boat"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Define a fair limit for an open-ended prediction.",
+      "provenance": "Modern adaptation. Use a hypothetical calendar and a drawn boat without predicting a real visit.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Mark a three-day window before inventing a visit on day four.",
+        "Score the visit using the original window. Notice the temptation to extend it."
+      ],
+      "stop": "End with the original score intact.",
+      "experiences": "A near match may feel like a success.",
+      "limitations": "An invented example illustrates scoring only.",
+      "risks": "Never make plans based on an omen.",
+      "record": "Window, event day and score.",
+      "test": "Would you count day four as a miss? Use the Lab for an independent binary forecast test.",
+      "protocol": "psychic"
+    }
+  },
+  {
+    "id": "pm-06-27",
+    "title": "Which span did you see?",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Bridge omen"
+    ],
+    "fit": "The list connects a bridge with a favorable journey and an arch with travel abroad.",
+    "bridge": "Solist observation comes before interpretation. The same curved line might receive either label.",
+    "limit": "The meanings come from a glossary whose categories can overlap.",
+    "takeaway": "What detail would decide between the two?",
+    "concepts": [
+      "classification",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter IV, Bridge and Arch"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Test how sensitive a reading is to labels.",
+      "provenance": "Modern adaptation. Use a pencil arch instead of patterns left in a cup.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw an arch without its surroundings.",
+        "Add a river on one copy and a doorway on another. Assign the two readings."
+      ],
+      "stop": "Finish when you can identify the decisive addition.",
+      "experiences": "Context may settle an ambiguous shape immediately.",
+      "limitations": "An altered drawing cannot forecast a journey.",
+      "risks": "Never use symbolic readings to plan travel.",
+      "record": "Labels and contextual clues.",
+      "test": "Could you defend either original reading before adding detail?"
+    }
+  },
+  {
+    "id": "pm-06-28",
+    "title": "News in a rectangle",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Letter omen"
+    ],
+    "fit": "The glossary associates rectangular leaves with news and nearby initials with a sender.",
+    "bridge": "Solist clarity asks how much information the reader adds to an ambiguous sign.",
+    "limit": "Initials rarely identify a person uniquely.",
+    "takeaway": "How many possible senders fit one clue?",
+    "concepts": [
+      "news",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter IV, Letters"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Measure how broad an apparent identification is.",
+      "provenance": "Modern adaptation. Use fictional initials and envelope shapes without personal messages.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a small rectangle and place an initial beside it.",
+        "Invent three different names beginning with that letter. Write a different message for each."
+      ],
+      "stop": "Stop at three without seeking a real sender.",
+      "experiences": "Several stories may fit easily.",
+      "limitations": "Plausibility cannot identify a correspondent.",
+      "risks": "Avoid recording other people’s private details.",
+      "record": "Initial and candidate count.",
+      "test": "What additional evidence would discriminate among the stories?"
+    }
+  },
+  {
+    "id": "pm-06-29",
+    "title": "One mountain or many?",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Mountain omen"
+    ],
+    "fit": "The list reverses the meaning from powerful friends to powerful enemies when one mountain becomes several.",
+    "bridge": "Solist judgment can test whether a conclusion depends on a fragile distinction.",
+    "limit": "A jagged edge gives no reliable information about anyone’s loyalty.",
+    "takeaway": "Where does one peak end?",
+    "concepts": [
+      "ambiguity",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter IV, Mountain"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Find a counting rule before interpreting marks.",
+      "provenance": "Modern adaptation. Use an invented skyline and no personal prediction.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw three peaks joined by shallow dips.",
+        "Count connected shapes and then local peaks. Apply the glossary under both counts."
+      ],
+      "stop": "End after recording the disagreement.",
+      "experiences": "The same drawing may yield opposite readings.",
+      "limitations": "A counting rule cannot identify an enemy.",
+      "risks": "Never infer hostility from a pattern.",
+      "record": "Both counts and assigned meanings.",
+      "test": "Which counting rule did the text actually specify?"
+    }
+  },
+  {
+    "id": "pm-06-30",
+    "title": "Moving the lily",
+    "by": "A Highland Seer",
+    "period": "George Sully and Company edition",
+    "aliases": [
+      "Lily omen"
+    ],
+    "fit": "A lily near the top receives a favorable reading. At the bottom the handbook associates it with conflict.",
+    "bridge": "A Solist can isolate the contribution of position by holding the sign constant.",
+    "limit": "The contrast belongs to the manual’s code and provides no diagnosis.",
+    "takeaway": "What changed beyond the flower’s location?",
+    "concepts": [
+      "position",
+      "tasseography"
+    ],
+    "sources": [
+      {
+        "title": "Tea-Cup Reading and Fortune-Telling by Tea Leaves, A Highland Seer",
+        "url": "https://www.gutenberg.org/cache/epub/18241/pg18241.txt",
+        "locator": "Chapter IV, Lily"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Observe a reading that changes with position.",
+      "provenance": "Modern adaptation. Move a paper flower across a sketched cup without making predictions.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a small lily on a slip and a cup on a page.",
+        "Place the lily at the top and then bottom. Write the assigned mood at each position."
+      ],
+      "stop": "Stop after both placements without applying them to people.",
+      "experiences": "The same image may feel different under each caption.",
+      "limitations": "No placement establishes health or relationship outcomes.",
+      "risks": "Ignore ominous interpretations if they cause unease.",
+      "record": "Positions and assigned moods.",
+      "test": "Would your own interpretation change without the glossary?"
+    }
+  }
+]
