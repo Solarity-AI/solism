@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "pm-07-01",
+    "title": "Light and heavy breath",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Breath recognition"
+    ],
+    "fit": "The discourse asks meditators to recognize both heavy and light breathing as they occur.",
+    "bridge": "A Solist can observe variation before choosing a description.",
+    "limit": "The discourse puts this skill inside a path of liberation.",
+    "takeaway": "What did you feel before you named it?",
+    "concepts": [
+      "sensation",
+      "attention"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 4.4–5"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice the texture of ordinary breathing.",
+      "provenance": "Modern adaptation. Replace extended meditation with three observations.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 2,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sit comfortably and leave your breathing alone.",
+        "For three ordinary breaths note light, heavy or unclear."
+      ],
+      "stop": "Finish after three or stop immediately if uncomfortable.",
+      "experiences": "The difference may be hard to tell.",
+      "limitations": "These are personal categories without measured airflow.",
+      "risks": "Avoid changing your breathing. Switch to nearby sounds if uneasy.",
+      "record": "Three descriptions in order.",
+      "test": "Did the labels vary? Compare attention in a separate Lab session.",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-02",
+    "title": "A posture in words",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Posture awareness"
+    ],
+    "fit": "Walking, standing, sitting and lying down all appear as postures to recognize.",
+    "bridge": "A Solist can check an abstract body label against points of support.",
+    "limit": "The Buddhist instruction extends through daily activity beyond this stationary check.",
+    "takeaway": "What supports you right now?",
+    "concepts": [
+      "body",
+      "orientation"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 6.1"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Describe present posture in concrete terms.",
+      "provenance": "Modern adaptation. Use one supported position of your choice.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 2,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Name your current position.",
+        "List two surfaces that support you and where you meet them."
+      ],
+      "stop": "Finish without holding or changing the pose.",
+      "experiences": "One point of contact may stand out.",
+      "limitations": "Contact cannot determine an ideal posture.",
+      "risks": "Move freely if anything hurts.",
+      "record": "Posture and contact points.",
+      "test": "Could someone reconstruct your position from the contact notes?"
+    }
+  },
+  {
+    "id": "pm-07-03",
+    "title": "The side glance",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Situational awareness"
+    ],
+    "fit": "The text includes looking ahead and to the side among actions undertaken with awareness.",
+    "bridge": "Solist observation can separate an intention to look from what appears.",
+    "limit": "The larger monastic discipline covers an entire daily routine.",
+    "takeaway": "What prompted the shift of view?",
+    "concepts": [
+      "vision",
+      "orientation"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 8.1, looking ahead and aside"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Catch the moment attention moves.",
+      "provenance": "Modern adaptation. Use two marks on a sheet as destinations.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 2,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw two dots a comfortable distance apart.",
+        "Notice the intention to look across and then the second dot."
+      ],
+      "stop": "End on a relaxed gaze.",
+      "experiences": "The decision may seem simultaneous with the shift.",
+      "limitations": "Introspection cannot time eye movements.",
+      "risks": "Avoid sustained staring or strain.",
+      "record": "Whether an intention was noticeable.",
+      "test": "Reverse direction once. Is the sequence any clearer?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-04",
+    "title": "A neutral feeling counts",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Vedanā"
+    ],
+    "fit": "The discourse distinguishes pleasant, painful and neither-painful-nor-pleasant feeling.",
+    "bridge": "Solism can keep a neutral observation distinct from missing data.",
+    "limit": "Buddhist feeling tone has a wider contemplative role than this rating.",
+    "takeaway": "Can you distinguish neutral from uncertain?",
+    "concepts": [
+      "feeling tone",
+      "classification"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 32.2–4"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Classify ordinary sensation without forcing a preference.",
+      "provenance": "Modern adaptation. Include an explicit uncertain option.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Rest a hand comfortably on paper.",
+        "Name the contact and mark pleasant, unpleasant, neutral or unclear."
+      ],
+      "stop": "Lift the hand whenever you wish.",
+      "experiences": "An ordinary texture may attract little reaction.",
+      "limitations": "One contact says little about overall mood.",
+      "risks": "Never seek painful stimulation.",
+      "record": "Texture, category and confidence.",
+      "test": "Would you still use neutral if unclear were unavailable?"
+    }
+  },
+  {
+    "id": "pm-07-05",
+    "title": "When doubt arrives",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Hindrance of doubt"
+    ],
+    "fit": "The meditator recognizes doubt, its appearance, its abandonment and the conditions for avoiding recurrence.",
+    "bridge": "Solism can trace a question to the event that raised it.",
+    "limit": "The Buddhist goal of abandoning a hindrance differs from encouraging useful skepticism.",
+    "takeaway": "Which doubt deserves investigation?",
+    "concepts": [
+      "uncertainty",
+      "attention"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 36.8"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Separate uncertainty from distraction.",
+      "provenance": "Modern adaptation. Apply the sequence to a minor unfinished choice.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write two possible titles for a sketch.",
+        "Notice when indecision begins. Specify what information would help."
+      ],
+      "stop": "Leave the choice open after a single comparison.",
+      "experiences": "A missing criterion may become apparent.",
+      "limitations": "Some uncertainty remains useful.",
+      "risks": "Use a trivial choice to avoid rumination.",
+      "record": "Moment of doubt and missing criterion.",
+      "test": "Could a single observation answer your question?"
+    }
+  },
+  {
+    "id": "pm-07-06",
+    "title": "Ear, sound and attachment",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Sense bases"
+    ],
+    "fit": "The discourse invites attention to the ear, its objects and the binding reaction associated with them.",
+    "bridge": "A Solist can separate a sound from wanting it to continue or cease.",
+    "limit": "The text treats attachment as an obstacle to liberation.",
+    "takeaway": "Which part of hearing was a preference?",
+    "concepts": [
+      "hearing",
+      "desire"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 40.3–4"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish sound from response.",
+      "provenance": "Modern adaptation. Use a quiet ambient sound without adding a stimulus.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Name one ordinary sound and describe its rhythm.",
+        "Separately note any wish for change."
+      ],
+      "stop": "End when the sound fades or after one description.",
+      "experiences": "The wish may emerge before the sound is identified.",
+      "limitations": "A self-report cannot locate a neural cause.",
+      "risks": "Leave intrusive or distressing noise behind.",
+      "record": "Rhythm and preference in separate columns.",
+      "test": "Does another sound with a similar rhythm evoke the same preference?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-07",
+    "title": "Curiosity and energy",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Awakening factor of energy"
+    ],
+    "fit": "In the discourse, sustained investigation with wisdom rouses energy.",
+    "bridge": "A Solist can ask whether a precise question changes willingness to continue observing.",
+    "limit": "Energy here is an awakening factor without a physical unit.",
+    "takeaway": "What question makes a dull detail worth revisiting?",
+    "concepts": [
+      "investigation",
+      "effort"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness of Breathing, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn118/en/sujato",
+        "locator": "MN 118, 31–32"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice effort during close observation.",
+      "provenance": "Modern adaptation. Use a pencil as a small subject of inquiry.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Rate interest in the pencil from zero to four.",
+        "Ask how wear differs across its sides. Inspect it and rate interest again."
+      ],
+      "stop": "Finish once both ratings are down.",
+      "experiences": "A question may make wear marks more interesting.",
+      "limitations": "Novelty can also change the rating.",
+      "risks": "Do not force concentration when tired.",
+      "record": "Question, wear marks and interest ratings.",
+      "test": "Did interest increase even if you learned little about the pencil?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-08",
+    "title": "From delight to quiet",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Tranquility factor"
+    ],
+    "fit": "The text places tranquility of body and mind after rapture and before immersion.",
+    "bridge": "Solist notes can preserve the order in which different qualities appear.",
+    "limit": "An ordinary pleasant moment cannot establish the stages described in the discourse.",
+    "takeaway": "Did enjoyment and quiet coincide?",
+    "concepts": [
+      "rapture",
+      "settling"
+    ],
+    "sources": [
+      {
+        "title": "Mindfulness of Breathing, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn118/en/sujato",
+        "locator": "MN 118, 33–35"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Observe whether a pleasant response settles.",
+      "provenance": "Modern adaptation. Use a pleasing pencil pattern in place of intensive contemplation.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch a pattern you enjoy.",
+        "Rest your gaze nearby and note any change in excitement and quiet separately."
+      ],
+      "stop": "End at the first comfortable pause.",
+      "experiences": "Enjoyment and restlessness may coexist.",
+      "limitations": "Two sensations cannot certify meditative attainment.",
+      "risks": "Skip anything emotionally intense.",
+      "record": "Initial and later qualities, including no change.",
+      "test": "Which quality changed first, if either?"
+    }
+  },
+  {
+    "id": "pm-07-09",
+    "title": "Goodwill beyond the visible",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Mettā"
+    ],
+    "fit": "The discourse extends wishes for happiness to beings near and far, seen and unseen.",
+    "bridge": "A Solist can widen the circle considered before making a decision.",
+    "limit": "The text extends loving concern to all beings beyond familiar human groups.",
+    "takeaway": "Who is easy to overlook?",
+    "concepts": [
+      "goodwill",
+      "inclusion"
+    ],
+    "sources": [
+      {
+        "title": "The Discourse on Love, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/kp9/en/sujato",
+        "locator": "Kp 9, 3.3–5.4"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Include a distant beneficiary in a kind intention.",
+      "provenance": "Modern adaptation. Write a private wish and a possible local action.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Choose someone nearby and someone distant without naming them.",
+        "Wish both safety. Note a courtesy within your reach."
+      ],
+      "stop": "Finish without contacting anyone.",
+      "experiences": "Goodwill may feel easier for the familiar person.",
+      "limitations": "A private wish cannot guarantee another person’s safety.",
+      "risks": "Avoid difficult personal relationships.",
+      "record": "Two groups and a feasible courtesy.",
+      "test": "Would that courtesy reach anyone beyond your immediate circle?"
+    }
+  },
+  {
+    "id": "pm-07-10",
+    "title": "Goodwill in every direction",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
+    "aliases": [
+      "Boundless heart"
+    ],
+    "fit": "Love extends above, below and all around, with the teaching held in mind in different postures.",
+    "bridge": "Solism can use direction as a reminder to consider shared space.",
+    "limit": "A spatial sketch captures only a fraction of the text’s boundless aspiration.",
+    "takeaway": "Whose surroundings overlap yours?",
+    "concepts": [
+      "direction",
+      "kindness"
+    ],
+    "sources": [
+      {
+        "title": "The Discourse on Love, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/kp9/en/sujato",
+        "locator": "Kp 9, 8.1–9.4"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Connect goodwill with an ordinary shared space.",
+      "provenance": "Modern adaptation. Map neighboring spaces on paper.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Mark your location and draw arrows up, down and outward.",
+        "For each direction imagine a possible neighbor and a small way to reduce disturbance."
+      ],
+      "stop": "Stop at three arrows.",
+      "experiences": "Empty spaces may be easier to imagine than occupants.",
+      "limitations": "A sketch gives no knowledge of who lives nearby.",
+      "risks": "Avoid recording addresses or identities.",
+      "record": "Three directions and considerate actions.",
+      "test": "Which action would still make sense if the space were empty?"
+    }
+  },
+  {
+    "id": "pm-07-11",
+    "title": "A word and its meaning",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Japa"
+    ],
+    "fit": "Johnston renders the instruction as silent repetition of Om together with meditation on it.",
+    "bridge": "Solism can compare the rhythm of repetition with attention to meaning.",
+    "limit": "Om has sacred significance that a neutral cue cannot reproduce.",
+    "takeaway": "What disappears when the word becomes familiar?",
+    "concepts": [
+      "repetition",
+      "meaning"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.27–28"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish sound from sense in silent repetition.",
+      "provenance": "Modern adaptation. Use a familiar everyday word in place of a sacred syllable.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write the word shelter and repeat it silently three times.",
+        "Recall one specific place that offers shelter and repeat the word once more."
+      ],
+      "stop": "Finish with a look around the room.",
+      "experiences": "A verbal rhythm may yield to an image.",
+      "limitations": "The experience says little about traditional mantra practice.",
+      "risks": "Choose a different word if the memory is uncomfortable.",
+      "record": "Word, rhythm and associated image.",
+      "test": "Did the last repetition draw attention to different details?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-12",
+    "title": "One principle amid distractions",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Eka-tattva"
+    ],
+    "fit": "The sūtras list barriers including doubt and recommend steady application to a single principle.",
+    "bridge": "A Solist can choose a criterion for returning to an unfinished task.",
+    "limit": "The text addresses obstacles to spiritual practice beyond everyday interruptions.",
+    "takeaway": "What helps you resume without starting over?",
+    "concepts": [
+      "steadiness",
+      "distraction"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.30–32"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Recover a simple focus after distraction.",
+      "provenance": "Modern adaptation. Let a written rule guide a short drawing task.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write the rule that every line should meet a circle.",
+        "Draw a circle and five lines, rereading the rule if you drift."
+      ],
+      "stop": "End on the fifth line.",
+      "experiences": "Remembering the rule may feel easier than suppressing other thoughts.",
+      "limitations": "A tidy drawing cannot establish mastery of attention.",
+      "risks": "Leave errors in place to avoid perfectionism.",
+      "record": "Number of returns and lines meeting the circle.",
+      "test": "Did the rule help you notice a missed connection?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-13",
+    "title": "Sharing another’s happiness",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Muditā and friendship"
+    ],
+    "fit": "Johnston’s translation pairs sympathy for the happy with compassion for the sorrowful among four attitudes.",
+    "bridge": "A Solist can ask which response suits the experience being described.",
+    "limit": "The sūtra aims at clarity of mind beyond conversational skill.",
+    "takeaway": "When does advice crowd out shared joy?",
+    "concepts": [
+      "sympathy",
+      "compassion"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.33"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Practice responding differently to joy and difficulty.",
+      "provenance": "Modern adaptation. Use two imaginary pieces of news.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Imagine a friend finishing a project and then a friend missing a deadline.",
+        "Draft one sentence of shared pleasure and one of compassion."
+      ],
+      "stop": "Finish before offering solutions.",
+      "experiences": "One kind of response may come more readily.",
+      "limitations": "Imagined replies cannot establish a real person’s needs.",
+      "risks": "Keep scenarios fictional and low stakes.",
+      "record": "Two replies and which felt easier.",
+      "test": "Swap the replies. What makes the mismatch apparent?"
+    }
+  },
+  {
+    "id": "pm-07-14",
+    "title": "Holding a single object",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Object meditation"
+    ],
+    "fit": "Johnston describes sustained application to an object as a way to steady the mind.",
+    "bridge": "Solist observation can revisit one detail without adding a new subject.",
+    "limit": "The translation’s full attainment exceeds any brief exercise.",
+    "takeaway": "Which detail stayed clear after a pause?",
+    "concepts": [
+      "focus",
+      "persistence"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.35"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Revisit a stable feature of an object.",
+      "provenance": "Modern adaptation. Use a pencil’s outline as a visual anchor.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Choose a small feature along the pencil edge.",
+        "Look away briefly and find it again twice, allowing normal blinking."
+      ],
+      "stop": "Let your eyes rest after the second return.",
+      "experiences": "The same feature may look subtly different.",
+      "limitations": "Lighting and viewing angle can alter the detail.",
+      "risks": "Never force a fixed gaze.",
+      "record": "Feature and ease of finding it twice.",
+      "test": "Did knowing the location help more than recalling its shape?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-15",
+    "title": "A cherished subject",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Chosen meditation"
+    ],
+    "fit": "Johnston offers meditation on something especially dear to the heart as an option.",
+    "bridge": "Solism can make the choice of focus part of the observation.",
+    "limit": "Personal preference alone cannot establish the spiritual end of yoga.",
+    "takeaway": "What makes this subject easy to return to?",
+    "concepts": [
+      "affection",
+      "recall"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.39"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify a focus that invites attention.",
+      "provenance": "Modern adaptation. Recall an enjoyable ordinary pastime.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Name the pastime and picture one familiar action.",
+        "Notice the first detail that appears without trying. Add a second deliberately."
+      ],
+      "stop": "Close with a factual description of the room.",
+      "experiences": "A sound or texture may precede a picture.",
+      "limitations": "Familiarity and affection can be hard to separate.",
+      "risks": "Use an emotionally uncomplicated activity.",
+      "record": "Spontaneous and deliberate details.",
+      "test": "Which detail was easier to revisit without effort?"
+    }
+  },
+  {
+    "id": "pm-07-16",
+    "title": "The clear crystal analogy",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Samāpatti"
+    ],
+    "fit": "The sūtra compares settled consciousness to a clear crystal taking on what it rests upon.",
+    "bridge": "A Solist can distinguish the observer, the act of looking and the object in one scene.",
+    "limit": "The analogy belongs to a theory of meditative absorption beyond descriptive analysis.",
+    "takeaway": "Which words reveal the observer’s contribution?",
+    "concepts": [
+      "observer",
+      "object"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.41"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Separate viewpoint from visible properties.",
+      "provenance": "Modern adaptation. Divide a visual description into three parts.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a triangle and describe it from your seat.",
+        "Write separate lines for your position, your act of looking and the drawn form."
+      ],
+      "stop": "Finish after identifying one detail per line.",
+      "experiences": "A slant may depend on where you sit.",
+      "limitations": "Sorting descriptions cannot demonstrate absorption.",
+      "risks": "Avoid prolonged self-scrutiny.",
+      "record": "Viewpoint, act and form.",
+      "test": "Turn the page. Which statement needs revision?"
+    }
+  },
+  {
+    "id": "pm-07-17",
+    "title": "Name, thing and idea",
+    "by": "Patañjali’s Yoga Sūtras",
+    "period": "Classical Indian yoga",
+    "aliases": [
+      "Savitarka"
+    ],
+    "fit": "This sūtra describes a contemplative state blending an object, its name and an idea.",
+    "bridge": "Solism can examine when an interpretation gets mistaken for a feature.",
+    "limit": "The categories illuminate a specific contemplative state in the text.",
+    "takeaway": "What could you see before you supplied a use?",
+    "concepts": [
+      "name",
+      "concept"
+    ],
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
+        "locator": "Yoga Sūtras I.42"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Separate an object’s name from an inference.",
+      "provenance": "Modern adaptation. Treat paper as a subject for three descriptions.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write paper in the first column and its visible properties in the second.",
+        "List possible uses in the third, then underline anything assumed."
+      ],
+      "stop": "End after two uses.",
+      "experiences": "One familiar function may dominate the list.",
+      "limitations": "Language already shapes the description of properties.",
+      "risks": "Avoid judging the number of ideas as a score.",
+      "record": "Name, features and imagined uses.",
+      "test": "Can you change a proposed use without changing the object?"
+    }
+  },
+  {
+    "id": "pm-07-18",
+    "title": "Measured effort",
+    "by": "Bhagavad Gītā",
+    "period": "Classical Sanskrit tradition",
+    "aliases": [
+      "Moderation"
+    ],
+    "fit": "Krishna advises moderation in ordinary activities and warns against exhausting vigils.",
+    "bridge": "Solism can fit a practice within real limits on time and energy.",
+    "limit": "The Gītā situates moderation within disciplined devotion.",
+    "takeaway": "What can you practice without sacrificing rest?",
+    "concepts": [
+      "balance",
+      "practice"
+    ],
+    "sources": [
+      {
+        "title": "The Song Celestial, translated by Edwin Arnold",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+        "locator": "Bhagavad Gītā, chapter VI, moderation in eating, resting and activity"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Set a sustainable boundary for meditation.",
+      "provenance": "Modern adaptation. Write a schedule that protects ordinary rest.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Find a short unclaimed interval in a normal day.",
+        "Choose a quiet observation that fits it with time left over."
+      ],
+      "stop": "Cancel the plan if it would displace a basic need.",
+      "experiences": "A shorter plan may feel more inviting.",
+      "limitations": "A schedule alone reveals little about future practice.",
+      "risks": "Keep ordinary meals and sleep unchanged.",
+      "record": "Available interval and chosen stopping cue.",
+      "test": "Did your proposed activity leave a margin before the next obligation?"
+    }
+  },
+  {
+    "id": "pm-07-19",
+    "title": "Sheltering the lamp",
+    "by": "Bhagavad Gītā",
+    "period": "Classical Sanskrit tradition",
+    "aliases": [
+      "Lamp simile"
+    ],
+    "fit": "A lamp burning steadily out of the wind illustrates the yogi’s concentrated mind.",
+    "bridge": "A Solist can identify a changeable source of interruption around a task.",
+    "limit": "The poem describes inward steadiness that a quiet desk alone cannot provide.",
+    "takeaway": "Which interruption is within your control?",
+    "concepts": [
+      "attention",
+      "environment"
+    ],
+    "sources": [
+      {
+        "title": "The Song Celestial, translated by Edwin Arnold",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+        "locator": "Bhagavad Gītā, chapter VI, lamp sheltered from the wind"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice how visual surroundings affect focus.",
+      "provenance": "Modern adaptation. A drawn lamp replaces any use of fire.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a small lamp beside a cluster of pencil marks.",
+        "Attend to the lamp first with the marks visible and then with them covered by your hand."
+      ],
+      "stop": "Stop after the two views.",
+      "experiences": "The outline may seem clearer with fewer surrounding marks.",
+      "limitations": "The second look also benefits from familiarity.",
+      "risks": "Use ordinary room light and avoid actual flames.",
+      "record": "Conditions and perceived ease of focus.",
+      "test": "Reverse the order another day to see whether the impression persists.",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-20",
+    "title": "The wider field of life",
+    "by": "Bhagavad Gītā",
+    "period": "Classical Sanskrit tradition",
+    "aliases": [
+      "Equal vision"
+    ],
+    "fit": "The yogi sees the Life-Soul in living things and living things within it.",
+    "bridge": "Solism can widen attention to lives affected by a routine choice.",
+    "limit": "The Gītā affirms a spiritual unity that an impact list cannot establish.",
+    "takeaway": "Whose well-being rarely enters this decision?",
+    "concepts": [
+      "interdependence",
+      "ethics"
+    ],
+    "sources": [
+      {
+        "title": "The Song Celestial, translated by Edwin Arnold",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+        "locator": "Bhagavad Gītā, chapter VI, vision of the Life-Soul in all beings"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice a neglected effect of daily activity.",
+      "provenance": "Modern adaptation. Use a concrete choice as the subject of reflection.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Imagine selecting a quiet place to sit outside.",
+        "List one human and one nonhuman user of the space. Picture how each might be disturbed."
+      ],
+      "stop": "Close with a way to leave the place undisturbed.",
+      "experiences": "An overlooked use of the space may occur to you.",
+      "limitations": "Imagined effects need local observation.",
+      "risks": "Keep a respectful distance from wildlife.",
+      "record": "Users, possible disturbance and adjustment.",
+      "test": "Would the adjustment help both users or favor only one?"
+    }
+  },
+  {
+    "id": "pm-07-21",
+    "title": "The bellows and the pause",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Bellows analogy"
+    ],
+    "fit": "The text compares the space between heaven and earth to a bellows, then warns of exhaustion through much speech.",
+    "bridge": "A Solist can check what remains to say after a pause.",
+    "limit": "The cosmological analogy supplies no physiological account of energy.",
+    "takeaway": "What does a pause leave available?",
+    "concepts": [
+      "space",
+      "speech"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter5, bellows and speech"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice the impulse to fill silence.",
+      "provenance": "Modern adaptation. Use a short spoken description without manipulating breath.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Describe a familiar room in one sentence.",
+        "Pause comfortably and notice the next detail you want to add."
+      ],
+      "stop": "Finish after one further sentence or stay silent.",
+      "experiences": "A pause may reveal a detail or simply feel awkward.",
+      "limitations": "Silence alone cannot measure reserves of energy.",
+      "risks": "Skip speaking aloud in an unsuitable setting.",
+      "record": "First sentence and next impulse.",
+      "test": "Did the second sentence add information or repeat the first?"
+    }
+  },
+  {
+    "id": "pm-07-22",
+    "title": "The open valley",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Valley spirit"
+    ],
+    "fit": "The enduring valley spirit and the mysterious feminine appear in an image of cosmic origin.",
+    "bridge": "Solism can borrow the shape of a valley to direct attention toward what it receives.",
+    "limit": "The text’s generative mystery exceeds the geography of a sketch.",
+    "takeaway": "What enters the valley without your arranging it?",
+    "concepts": [
+      "receptivity",
+      "imagery"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter6, spirit of the valley"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Practice receptive listening.",
+      "provenance": "Modern adaptation. Represent a valley as a place to collect ambient sounds.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch two slopes with a gap between them.",
+        "Write each sound you happen to notice in the gap, up to three."
+      ],
+      "stop": "Put the pencil down after three sounds or a quiet minute.",
+      "experiences": "Silence between sounds may become noticeable.",
+      "limitations": "The metaphor does not identify a source of hidden power.",
+      "risks": "Stay aware of your surroundings and avoid loud settings.",
+      "record": "Sounds and any gaps you noticed.",
+      "test": "Did anticipating the next sound distract you from the present one?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-23",
+    "title": "Still water and a useful place",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Water image"
+    ],
+    "fit": "Water benefits things without contention, and the chapter associates excellence of mind with depth and stillness.",
+    "bridge": "A Solist can turn contemplation toward a quiet contribution.",
+    "limit": "The text’s account of the Way extends beyond practical helpfulness.",
+    "takeaway": "What could be useful without attracting notice?",
+    "concepts": [
+      "stillness",
+      "service"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter8, water and the excellence of the mind"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Carry a moment of stillness into a modest action.",
+      "provenance": "Modern adaptation. Consider a small shared task.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch a low spot where water might collect.",
+        "Pause and identify a simple task you can do quietly with permission."
+      ],
+      "stop": "Stop before committing anyone else’s time.",
+      "experiences": "A less visible task may come to mind.",
+      "limitations": "Quiet actions can still be unwelcome.",
+      "risks": "Leave other people’s belongings alone.",
+      "record": "Task and who might benefit.",
+      "test": "How could you verify that the task is wanted?"
+    }
+  },
+  {
+    "id": "pm-07-24",
+    "title": "Pliancy without force",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Vital breath"
+    ],
+    "fit": "Legge’s translation links undivided attention to vital breath and pliancy with the image of an infant.",
+    "bridge": "Solism can treat effort itself as a feature worth observing.",
+    "limit": "The traditional analogy makes no calibrated claim about respiratory function.",
+    "takeaway": "Does paying attention introduce effort?",
+    "concepts": [
+      "softness",
+      "effort"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter10, attention to vital breath"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice any urge to manage ordinary breathing.",
+      "provenance": "Modern adaptation. Omit all attempts to train or alter respiration.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 2,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sit with support and first notice an external sound.",
+        "Briefly turn to naturally occurring breath and notice any urge to direct it."
+      ],
+      "stop": "Return to the sound immediately if effort or discomfort appears.",
+      "experiences": "Attention alone may change how spontaneous breathing feels.",
+      "limitations": "There is no separate measurement of effort here.",
+      "risks": "Never hold, deepen or pace the breath. Skip if breath attention is unsettling.",
+      "record": "Presence or absence of a controlling impulse.",
+      "test": "Did the impulse also arise when listening?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-25",
+    "title": "The useful hollow",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Emptiness"
+    ],
+    "fit": "A vessel’s hollow and openings in a room illustrate how absence enables use.",
+    "bridge": "A Solist can notice a missing element that makes an action possible.",
+    "limit": "The analogy concerns usefulness and being beyond a drawing technique.",
+    "takeaway": "What must stay open for this to work?",
+    "concepts": [
+      "negative space",
+      "utility"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter11, vessel and room"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Attend to functional empty space.",
+      "provenance": "Modern adaptation. Study a vessel on paper.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a cup and trace the space inside its outline.",
+        "Imagine filling that interior with solid clay. List which uses remain."
+      ],
+      "stop": "End when you find one use that disappears.",
+      "experiences": "The hollow may become more salient than the rim.",
+      "limitations": "A drawn cup tests imagination alone.",
+      "risks": "Use a sketch without handling breakable objects.",
+      "record": "Lost use and surviving use, if any.",
+      "test": "Can you find a similar opening elsewhere with a different function?"
+    }
+  },
+  {
+    "id": "pm-07-26",
+    "title": "Waiting for clarity",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Muddy water"
+    ],
+    "fit": "The chapter asks how muddy water clears and proposes allowing it to settle gradually.",
+    "bridge": "Solism can separate a first impression from a considered observation.",
+    "limit": "The image cannot guarantee that delay improves every decision.",
+    "takeaway": "What became clearer without extra information?",
+    "concepts": [
+      "patience",
+      "judgment"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter15.3, settling muddy water"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish a pause from new evidence.",
+      "provenance": "Modern adaptation. Use a harmless ambiguous doodle.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Make a loose scribble and name a possible shape.",
+        "Look elsewhere for a short pause, then draw attention to a second possible outline."
+      ],
+      "stop": "End without deciding which reading is correct.",
+      "experiences": "The original interpretation may persist.",
+      "limitations": "Familiarity can explain a clearer second look.",
+      "risks": "Keep urgent decisions outside this exercise.",
+      "record": "First and later outlines.",
+      "test": "Did confidence change even though no lines were added?"
+    }
+  },
+  {
+    "id": "pm-07-27",
+    "title": "Returning to rest",
+    "by": "Laozi tradition",
+    "period": "Classical Chinese philosophy",
+    "aliases": [
+      "Return to the root"
+    ],
+    "fit": "Active growth and return to the root illustrate the chapter’s treatment of stillness.",
+    "bridge": "Solism can observe where an ordinary activity gives way to rest.",
+    "limit": "The text describes a general order of things beyond a single movement.",
+    "takeaway": "Where does the activity seem to end?",
+    "concepts": [
+      "stillness",
+      "cycles"
+    ],
+    "sources": [
+      {
+        "title": "Tao Teh King, translated by James Legge",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+        "locator": "Chapter16, activity and return to the root"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Recognize a transition from movement to stillness.",
+      "provenance": "Modern adaptation. Observe a familiar action while seated.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a short wavy line at a comfortable speed.",
+        "Put the pencil down and notice whether the urge to continue lingers."
+      ],
+      "stop": "End when you can describe that transition.",
+      "experiences": "The sense of movement may outlast the drawing.",
+      "limitations": "A remembered urge has no precise time stamp.",
+      "risks": "Avoid repetitive motion or painful positions.",
+      "record": "Physical endpoint and any lingering intention.",
+      "test": "Did the intention end before, with or after the line?",
+      "protocol": "consciousness"
+    }
+  },
+  {
+    "id": "pm-07-28",
+    "title": "An island of attention",
+    "by": "Dhammapada",
+    "period": "Early Buddhist verse tradition",
+    "aliases": [
+      "Island simile"
+    ],
+    "fit": "Müller’s translation presents earnest effort and self-restraint as building an island beyond a flood’s reach.",
+    "bridge": "Solism can name a boundary that makes room for observation.",
+    "limit": "The verse promises a spiritual security beyond a protected moment.",
+    "takeaway": "What is allowed onto your island?",
+    "concepts": [
+      "restraint",
+      "effort"
+    ],
+    "sources": [
+      {
+        "title": "Dhammapada, translated by F. Max Müller",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
+        "locator": "Dhammapada, verse 25"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Protect a short interval for reflection.",
+      "provenance": "Modern adaptation. Draw a boundary around a single chosen task.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch an island and write a quiet activity inside it.",
+        "Outside, list a distraction you can postpone and an important signal you must still hear."
+      ],
+      "stop": "End after checking that the signal stays available.",
+      "experiences": "A boundary may seem more practical once exceptions are clear.",
+      "limitations": "Written rules alone cannot prevent interruptions.",
+      "risks": "Keep safety alerts and urgent contacts accessible.",
+      "record": "Chosen activity, distraction and exception.",
+      "test": "Could you follow your rule while remaining reachable?"
+    }
+  },
+  {
+    "id": "pm-07-29",
+    "title": "One speck at a time",
+    "by": "Dhammapada",
+    "period": "Early Buddhist verse tradition",
+    "aliases": [
+      "Silver purification"
+    ],
+    "fit": "The wise person removes impurities little by little, compared to a worker refining silver.",
+    "bridge": "Solism can make small corrections visible by isolating a single action.",
+    "limit": "The verse concerns ethical purification beyond tidying up words.",
+    "takeaway": "Which small change improves the whole observation?",
+    "concepts": [
+      "gradual practice",
+      "discernment"
+    ],
+    "sources": [
+      {
+        "title": "Dhammapada, translated by F. Max Müller",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
+        "locator": "Dhammapada, verse 239"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify one avoidable judgment in a description.",
+      "provenance": "Modern adaptation. Move the refining image to a written observation.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a sentence about a familiar sound.",
+        "Replace one evaluative word with a specific sensory detail. Read both versions slowly."
+      ],
+      "stop": "Leave all other words untouched.",
+      "experiences": "The new sentence may feel less vivid but more exact.",
+      "limitations": "No wording is entirely free of interpretation.",
+      "risks": "Revise the sentence without criticizing yourself.",
+      "record": "Original and revised word in context.",
+      "test": "Which version would help a listener recognize the sound?"
+    }
+  },
+  {
+    "id": "pm-07-30",
+    "title": "Energy for learning",
+    "by": "Dhammapada",
+    "period": "Early Buddhist verse tradition",
+    "aliases": [
+      "Zeal and wisdom"
+    ],
+    "fit": "The verse links the growth and loss of knowledge to the presence and absence of zeal.",
+    "bridge": "A Solist can ask where effort helps a practice become informative.",
+    "limit": "The verse concerns wisdom beyond the ability to recall marks.",
+    "takeaway": "When did deliberate effort help you see more?",
+    "concepts": [
+      "energy",
+      "learning"
+    ],
+    "sources": [
+      {
+        "title": "Dhammapada, translated by F. Max Müller",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
+        "locator": "Dhammapada, verse 282"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare casual and deliberate observation.",
+      "provenance": "Modern adaptation. Use two small drawn patterns to examine effort.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw two groups of five different marks and put the page aside briefly.",
+        "Glance at the first and study the second carefully. Cover both and recall their features."
+      ],
+      "stop": "Finish after one recall attempt.",
+      "experiences": "Deliberate grouping may make some marks easier to describe.",
+      "limitations": "Different patterns and viewing times confound comparison.",
+      "risks": "Treat imperfect recall as ordinary and avoid repeated scoring.",
+      "record": "Marks recalled from each group and strategy used.",
+      "test": "Would swapping the groups change your conclusion about effort?",
+      "protocol": "consciousness"
+    }
+  }
+]
