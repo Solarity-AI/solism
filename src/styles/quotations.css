@@ -1,23 +1,23 @@
 /* Quotations: printed inscriptions, never cards. Every rule is scoped to .quotation or its placements. */
-.quotation { margin: 0; color: var(--navy); }
+.quotation { margin: 0; color: var(--ink); }
 .quotation blockquote { margin: 0; }
 .quotation blockquote p { margin: 0; }
-.quotation figcaption { font: 500 .8rem/1.5 var(--sans); color: var(--muted); }
+.quotation figcaption { font: 500 var(--t-meta)/1.5 var(--font-ui); color: var(--muted); }
 .quotation cite { font-style: italic; }
-.quotation .quote-mark { color: var(--copper); }
+.quotation .quote-mark { color: var(--link); }
 
 /* Featured placements share one treatment: an italic line set against a fine rule, its source as a quiet caption. */
-.quotation--feature { padding-left: 1.3rem; border-left: 1px solid #c9bda8; }
-.quotation--feature blockquote p { font: italic 500 1.5rem/1.3 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
-.quotation--feature figcaption { margin-top: .65rem; }
-/* A credit first, a link second: an em dash, the name in spaced capitals and a fine rule beneath it. */
-.quotation--feature .quote-dash { margin-right: .4em; color: var(--copper); }
-.quotation--feature .quote-source { color: var(--navy); font-size: .74rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; text-decoration: underline; text-decoration-color: #cdbfa6; text-decoration-thickness: 1px; text-underline-offset: .38em; }
-.quotation--feature .quote-source:hover { color: var(--copper); text-decoration-color: currentColor; }
+.quotation--feature { padding-left: var(--s-6); border-left: 2px solid var(--line); }
+.quotation--feature blockquote p { font: italic 500 var(--t-sub)/1.3 var(--font-voice); text-wrap: balance; }
+.quotation--feature figcaption { margin-top: var(--s-3); }
+/* A credit first, a link second: an em dash, then the name in sentence case with a fine rule beneath it. */
+.quotation--feature .quote-dash { margin-right: var(--s-2); color: var(--muted); }
+.quotation--feature .quote-source { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-size: var(--t-ui); font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.quotation--feature .quote-source:hover { text-decoration-thickness: 2px; }
 .quote-keep { white-space: nowrap; }
 /* The work sits on its own line under the name, so a long title never outgrows the quotation. */
 .quotation--feature figcaption { max-width: 34rem; }
-.quotation--feature figcaption cite { display: block; margin-top: .25rem; font: italic 500 1.05rem/1.35 var(--serif); }
+.quotation--feature figcaption cite { display: block; margin-top: var(--s-1); font: italic 400 var(--t-ui)/1.5 var(--font-reading); }
 .quotation--feature .quote-sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .quotation--inscription figcaption { margin-inline: auto; }
 
@@ -28,8 +28,9 @@
 /* Home: the closing inscription after the journey, centred without a rule. */
 .quotation--inscription { padding: 0; border: 0; text-align: center; }
 /* rem, not ch: a ch width changes when the web font loads, which starts a transition under reduced motion. */
-.quotation--inscription blockquote p { font-size: clamp(1.65rem, 3.1vw, 2.55rem); line-height: 1.24; max-width: 34rem; margin-inline: auto; }
-.quotation--inscription figcaption { margin-top: 1.1rem; }
+.quotation--inscription blockquote p { font-size: var(--t-sec); line-height: 1.3; max-width: 36rem; margin-inline: auto; }
+.quotation--inscription figcaption { margin-top: var(--s-4); }
+.quotation--inscription .quote-mark { color: var(--solar); }
 
 /* Practice: a quiet reading inside a disclosure. */
 .quotation--reading { margin: .35rem 0 .3rem; padding-left: 1rem; }
@@ -40,32 +41,32 @@
 .quotation--coda blockquote p { font-size: clamp(1.3rem, 2vw, 1.55rem); line-height: 1.32; }
 
 /* Brotherhood: warm ivory type on the navy plate. */
-.quotation--plate { padding-left: 0; border-left: 0; color: #f6efe0; }
-.quotation--plate .quote-mark { color: var(--gold); }
+.quotation--plate { padding-left: 0; border-left: 0; color: var(--ink); }
+.quotation--plate .quote-mark { color: var(--solar); }
 .quotation--plate blockquote p { font-size: clamp(1.45rem, 2.3vw, 1.95rem); line-height: 1.3; }
-.quotation--plate figcaption { margin-top: 1rem; color: #d9cfbd; }
+.quotation--plate figcaption { margin-top: 1rem; color: var(--muted); }
 .quotation--plate .quote-source { font-size: .8rem; }
-.quotation--plate figcaption a, .quotation--plate .quote-source, .quotation--plate .quote-dash { color: var(--gold); text-decoration-color: rgba(240, 192, 104, .45); }
-.quotation--plate figcaption a:hover, .quotation--plate .quote-source:hover { color: #ffe1a6; }
-.quotation--plate :focus-visible { outline-color: var(--gold); }
+.quotation--plate figcaption a, .quotation--plate .quote-source, .quotation--plate .quote-dash { color: var(--solar); text-decoration-color: currentColor; }
+.quotation--plate figcaption a:hover, .quotation--plate .quote-source:hover { color: var(--ink); }
+.quotation--plate :focus-visible { outline-color: var(--solar); }
 
 /* The collection */
 .quotation--entry { padding-block: 1.9rem 1.6rem; border-top: 1px solid var(--line); scroll-margin-top: 2.5rem; }
-.quote-meta { display: flex; gap: .9rem; align-items: baseline; margin: 0 0 .7rem; font: 600 .68rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
+.quote-meta { display: flex; gap: .9rem; align-items: baseline; margin: 0 0 .7rem; font: 600 var(--t-meta)/1.4 var(--font-ui); letter-spacing: .06em; text-transform: uppercase; color: var(--link); }
 .quote-n { font-variant-numeric: tabular-nums; letter-spacing: .06em; color: var(--muted); }
-.quotation--entry blockquote p { font: 400 1.2rem/1.62 var(--reading); text-wrap: pretty; }
+.quotation--entry blockquote p { font: 400 1.2rem/1.62 var(--font-reading); text-wrap: pretty; }
 .quotation--entry figcaption { display: flex; flex-direction: column; gap: .15rem; margin-top: .9rem; font-size: .86rem; }
-.quotation--entry .quote-credit { color: var(--navy); font-weight: 500; letter-spacing: .01em; }
-.quotation--entry cite { color: #4b4740; }
-.quotation--entry cite a { color: inherit; text-decoration-color: #b9ac96; }
-.quotation--entry cite a:hover { color: var(--copper); text-decoration-color: currentColor; }
-.quote-context { font: italic 400 .95rem/1.55 var(--reading); color: var(--muted); margin-block: .35rem .3rem; }
+.quotation--entry .quote-credit { color: var(--ink); font-weight: 500; letter-spacing: .01em; }
+.quotation--entry cite { color: var(--muted); }
+.quotation--entry cite a { color: inherit; text-decoration-color: var(--line); }
+.quotation--entry cite a:hover { color: var(--link); text-decoration-color: currentColor; }
+.quote-context { font: italic 400 .95rem/1.55 var(--font-reading); color: var(--muted); margin-block: .35rem .3rem; }
 .quote-links { display: flex; align-items: center; justify-content: space-between; column-gap: 1.2rem; margin-top: .3rem; }
 .quote-links a { display: inline-block; padding-block: .72rem; line-height: 1.35; font-weight: 500; text-decoration: none; }
 .quote-links a:hover { text-decoration: underline; }
-.quote-chapter { color: var(--copper); }
+.quote-chapter { color: var(--link); }
 .quote-permalink { flex: none; color: var(--muted); font-size: .78rem; }
-.quotation--entry:target { background: linear-gradient(90deg, rgba(140, 81, 30, .07), rgba(140, 81, 30, 0) 75%); box-shadow: inset 2px 0 var(--copper); padding-left: 1rem; }
+.quotation--entry:target { box-shadow: inset 2px 0 var(--link); padding-left: var(--s-4); }
 
 @media (max-width: 520px) {
   .quotation--feature:not(.quotation--inscription) { padding-left: 1rem; }
@@ -79,5 +80,5 @@
   .quote-permalink { display: none !important; }
   .quote-links a { padding-block: 0; }
   .quotation--entry cite a { text-decoration: none; }
-  .quotation--entry cite a::after { content: " (" attr(href) ")"; font: 400 8pt/1.3 var(--sans); word-break: break-all; }
+  .quotation--entry cite a::after { content: " (" attr(href) ")"; font: 400 8pt/1.3 var(--font-ui); word-break: break-all; }
 }

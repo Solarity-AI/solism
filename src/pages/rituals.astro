@@ -62,59 +62,59 @@ import Quotation from '../components/Quotation.astro';
   .rhythm-example { margin-block: 1.5rem; max-width: 62ch; }
   .rhythm-example summary { display: list-item; cursor: pointer; padding-block: .8rem; font-weight: 600; }
   .rhythm-example p { margin-block: .75rem; }
-  .ritual {color:var(--navy); padding-bottom:clamp(3rem,7vw,7rem)}
+  .ritual {color:var(--ink); padding-bottom:clamp(3rem,7vw,7rem)}
   .ritual-intro {padding:clamp(3rem,7vw,6.5rem) 0 2.5rem}
-  .ritual-intro h1 {margin:.4rem 0 1rem; font:400 clamp(3rem,7vw,6.1rem)/1.01 var(--serif); letter-spacing:-.05em}
-  .ritual-intro > p:last-child,.reflections > div > p:last-child {max-width:54ch;font:400 1.2rem/1.55 var(--reading);margin:0}
-  .timer {display:grid;grid-template-columns:1fr 1fr;background:var(--navy);color:var(--ivory);scroll-margin-top:1rem}
+  .ritual-intro h1 {margin:.4rem 0 1rem; font:400 clamp(3rem,7vw,6.1rem)/1.01 var(--font-display); letter-spacing:-.05em}
+  .ritual-intro > p:last-child,.reflections > div > p:last-child {max-width:54ch;font:400 1.2rem/1.55 var(--font-reading);margin:0}
+  .timer {display:grid;grid-template-columns:1fr 1fr;background:var(--tide);color:var(--ink);scroll-margin-top:1rem}
   [hidden] {display:none!important}
   .timer-text,.clock-panel {padding:clamp(1.7rem,4vw,4rem)}
   .timer-text {display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-  .timer label,.timer-moment,#phase-name,.rhythm li>span {font:600 .72rem/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase}
-  .timer label,.timer-moment,#phase-name {color:var(--gold)}
-  #session {margin:.5rem 0 2.5rem;font:inherit;font-family:var(--sans);font-size:.93rem;color:var(--ivory);background:var(--navy);border:1px solid #9798a7;padding:.65rem;max-width:100%;border-radius:0;min-height:44px}
+  .timer label,.timer-moment,#phase-name,.rhythm li>span {font:600 .72rem/1.4 var(--font-ui);letter-spacing:.12em;text-transform:uppercase}
+  .timer label,.timer-moment,#phase-name {color:var(--solar)}
+  #session {margin:.5rem 0 2.5rem;font:inherit;font-family:var(--font-ui);font-size:.93rem;color:var(--ink);background:var(--tide);border:1px solid var(--control-line);padding:.65rem;max-width:100%;border-radius:0;min-height:44px}
   .timer-moment {margin:0}
-  .timer h2 {font:400 clamp(2.8rem,6vw,5.5rem)/1 var(--serif);letter-spacing:-.045em;margin:.4rem 0 1rem;color:var(--ivory)}
-  #reflection {font:400 clamp(1.2rem,2.25vw,1.65rem)/1.42 var(--serif);margin:0;max-width:36ch;color:var(--ivory)}
-  .clock-panel {border-left:1px solid #575968;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
-  .phase-divider {display:flex;align-items:center;gap:.75rem;color:var(--gold);width:7.5rem;line-height:1}
-  .phase-divider span {flex:1;border-bottom:1px solid #9e855d}
+  .timer h2 {font:400 clamp(2.8rem,6vw,5.5rem)/1 var(--font-display);letter-spacing:-.045em;margin:.4rem 0 1rem;color:var(--ink)}
+  #reflection {font:400 clamp(1.2rem,2.25vw,1.65rem)/1.42 var(--font-display);margin:0;max-width:36ch;color:var(--ink)}
+  .clock-panel {border-left:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+  .phase-divider {display:flex;align-items:center;gap:.75rem;color:var(--solar);width:7.5rem;line-height:1}
+  .phase-divider span {flex:1;border-bottom:1px solid var(--line)}
   #phase-name {margin:1.25rem 0 .5rem}
-  #clock {font:400 clamp(4rem,8.5vw,7rem)/1 var(--serif);letter-spacing:-.045em;font-variant-numeric:lining-nums tabular-nums}
-  #phase-prompt {max-width:35ch;font:400 1rem/1.45 var(--reading);min-height:3em;margin:1rem 0;color:var(--ivory)}
+  #clock {font:400 clamp(4rem,8.5vw,7rem)/1 var(--font-display);letter-spacing:-.045em;font-variant-numeric:lining-nums tabular-nums}
+  #phase-prompt {max-width:35ch;font:400 1rem/1.45 var(--font-reading);min-height:3em;margin:1rem 0;color:var(--ink)}
   .controls {display:flex;gap:.6rem}
-  .controls button {min-width:6rem;min-height:44px;padding:.65rem 1rem;border:1px solid var(--gold);font:600 .85rem var(--sans);cursor:pointer}
-  #timer-toggle {color:var(--navy);background:var(--gold)}
-  #timer-reset {color:var(--ivory);background:transparent;border-color:#aaaab4}
+  .controls button {min-width:6rem;min-height:44px;padding:.65rem 1rem;border:1px solid var(--solar);font:600 .85rem var(--font-ui);cursor:pointer}
+  #timer-toggle {color:var(--on-action);background:var(--action)}
+  #timer-reset {color:var(--ink);background:transparent;border-color:var(--control-line)}
   button:disabled {opacity:.55;cursor:default}
-  .timer :focus-visible {outline:3px solid var(--ivory);outline-offset:4px}
-  .checkmarks {display:flex;align-items:center;column-gap:1.5rem;row-gap:.35rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid #cfc4b1;font:400 .88rem/1.5 var(--sans)}
+  .timer :focus-visible {outline:3px solid var(--focus);outline-offset:4px}
+  .checkmarks {display:flex;align-items:center;column-gap:1.5rem;row-gap:.35rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line);font:400 .88rem/1.5 var(--font-ui)}
   .checkmarks label {display:flex;align-items:center;gap:.65rem;min-height:36px}
-  .checkmarks input {width:1.15rem;height:1.15rem;accent-color:var(--copper)}
-  .checkmarks button {color:var(--copper);text-decoration:underline;text-underline-offset:.2em;font:inherit;border:0;background:transparent;padding:.55rem 0;cursor:pointer}
+  .checkmarks input {width:1.15rem;height:1.15rem;accent-color:var(--link)}
+  .checkmarks button {color:var(--link);text-decoration:underline;text-underline-offset:.2em;font:inherit;border:0;background:transparent;padding:.55rem 0;cursor:pointer}
   .checkmarks p {flex-basis:100%;font-size:.8rem;margin:0}
   .rhythm,.reflections {margin:clamp(3rem,7vw,6rem) 0 0}
-  .rhythm h2,.reflections h2 {font:400 clamp(2.15rem,4.5vw,3.65rem)/1.05 var(--serif);letter-spacing:-.04em;margin:.4rem 0 1.5rem}
+  .rhythm h2,.reflections h2 {font:400 clamp(2.15rem,4.5vw,3.65rem)/1.05 var(--font-display);letter-spacing:-.04em;margin:.4rem 0 1.5rem}
   .rhythm ol,.reflections ol {list-style:none;margin:0;padding:0}
   .rhythm ol {display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
-  .rhythm li,.reflections li {border-top:1px solid #c9bda8;padding:1rem 0}
-  .rhythm li[aria-current="step"] {border-color:var(--copper);box-shadow:inset 0 2px var(--copper)}
+  .rhythm li,.reflections li {border-top:1px solid var(--line);padding:1rem 0}
+  .rhythm li[aria-current="step"] {border-color:var(--link);box-shadow:inset 0 2px var(--link)}
   .rhythm li[aria-current="step"] > span::before {content:"";display:inline-block;width:.45rem;height:.45rem;margin-inline-end:.45rem;vertical-align:.08em;border-radius:50%;background:currentColor}
-  .rhythm li>span {color:var(--copper)}
-  .rhythm h3,.reflections h3 {margin:.5rem 0 .4rem;font:400 1.65rem/1.15 var(--serif)}
-  .rhythm li p,.reflections li>p:not(.eyebrow) {font:400 1.03rem/1.5 var(--reading);margin:0}
+  .rhythm li>span {color:var(--link)}
+  .rhythm h3,.reflections h3 {margin:.5rem 0 .4rem;font:400 1.65rem/1.15 var(--font-display)}
+  .rhythm li p,.reflections li>p:not(.eyebrow) {font:400 1.03rem/1.5 var(--font-reading);margin:0}
   /* The heading spans the page and the five reflections sit in columns below it, like the rhythm above. */
   .reflections {display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem}
   .reflections ol {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));column-gap:clamp(1.6rem,3vw,2.6rem);align-items:start}
   .reflections li {padding:1.15rem 0 1.45rem}
   .reflections .eyebrow {margin:0}
   .session-reading {margin-top:-.35rem}
-  .session-reading summary {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer;color:var(--muted);font:italic 400 1rem/1.4 var(--reading);list-style:none}
+  .session-reading summary {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer;color:var(--muted);font:italic 400 1rem/1.4 var(--font-reading);list-style:none}
   .session-reading summary::-webkit-details-marker {display:none}
-  .session-reading summary::before {content:'+';display:inline-block;width:.8em;color:var(--copper);font:500 1.05rem/1 var(--sans)}
+  .session-reading summary::before {content:'+';display:inline-block;width:.8em;color:var(--link);font:500 1.05rem/1 var(--font-ui)}
   .session-reading[open] summary::before {content:'−'}
-  .session-reading summary:hover {color:var(--navy);text-decoration:underline;text-underline-offset:.22em}
-  .reflections button {min-height:44px;padding:0;border:0;background:none;color:var(--copper);font:600 .87rem/1.5 var(--sans);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+  .session-reading summary:hover {color:var(--ink);text-decoration:underline;text-underline-offset:.22em}
+  .reflections button {min-height:44px;padding:0;border:0;background:none;color:var(--link);font:600 .87rem/1.5 var(--font-ui);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
   @media(max-width:760px){.timer{grid-template-columns:minmax(0,1fr)}.timer-text,.clock-panel{min-width:0;overflow-wrap:anywhere}.controls{flex-wrap:wrap;justify-content:center}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{gap:1.5rem}#session{margin-bottom:1.5rem}}
   @media(max-width:420px){.timer-text,.clock-panel{padding-inline:1rem}.rhythm ol{column-gap:1rem}.ritual-intro h1{font-size:2.75rem}}
   @media print {.timer,.checkmarks{display:none!important}.session-reading summary::before{display:none}::details-content{display:block!important;content-visibility:visible!important}.rhythm,.reflections{break-inside:avoid}}

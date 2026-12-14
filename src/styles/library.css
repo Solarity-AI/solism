@@ -7,7 +7,7 @@
 .library .credit{font-style:italic;margin:.4rem 0 1.2rem}
 .library .book-links,.book-tools:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;margin-block:1.5rem}
 .library .book-links a,.library summary{display:inline-flex;align-items:center;min-height:44px}
-.library summary{cursor:pointer;font-weight:600;color:var(--link,var(--copper))}
+.library summary{cursor:pointer;font-weight:600;color:var(--link)}
 .library summary::before{content:'+';margin-right:.6rem}
 .library details[open] summary::before{content:'−'}
 .library .shelves{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));padding:0;gap:1.5rem}
@@ -15,7 +15,7 @@
 .library .shelves a{color:inherit}
 .library .articles,.library .concept,.search-results{max-width:48rem;margin-inline:auto}
 .library article,.library .concept,.search-results li{border-top:1px solid var(--control-line,var(--line));padding-block:2rem;scroll-margin-top:1.5rem}
-.library :target{border-color:var(--solar,var(--copper))}
+.library :target{border-color:var(--solar)}
 .book-tools label{display:grid;min-width:min(100%,10rem);gap:.5rem;max-width:100%}
 .book-tools input,.book-tools select,.book-tools button{min-height:46px;font:inherit;padding:.6rem .85rem;max-width:100%;min-width:0;border:1px solid var(--control-line,currentColor);border-radius:var(--r-control,.25rem);background:var(--canvas,transparent);color:inherit}
 .book-tools button{align-self:end;cursor:pointer}

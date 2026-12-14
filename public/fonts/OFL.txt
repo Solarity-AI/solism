@@ -1,5 +1,9 @@
 Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant) CormorantGaramond-Italic[wght].ttf: Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
 
+Bricolage Grotesque (bricolage-grotesque-latin-500.woff2, bricolage-grotesque-latin-700.woff2): Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+Source Serif 4 (source-serif-4-latin-400.woff2, source-serif-4-latin-400-italic.woff2, source-serif-4-latin-600.woff2): Copyright 2014 - 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
