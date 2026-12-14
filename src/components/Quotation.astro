@@ -8,7 +8,7 @@ import '../styles/quotations.css';
 interface Props {
   id: string;
   variant?: 'feature' | 'entry';
-  /** Featured placements and contextual citations: epigraph (chapters), inscription (home), reading (rituals), coda, or plate (light type on the navy Brotherhood plate). */
+  /** Featured placements and contextual citations: epigraph (chapters), inscription (home), reading (rituals), coda, or plate (the Brotherhood plate's citation). */
   tone?: 'epigraph' | 'inscription' | 'reading' | 'coda' | 'plate';
   /** Collection entries only: the chapter paired with this quotation. */
   chapter?: Chapter;
@@ -29,7 +29,7 @@ if (variant === 'entry' && chapter?.data.number !== quote.chapter) throw new Err
         : <><span class="quote-credit" data-search>{quote.author}</span><cite><a href={quote.url} data-search>{quote.work}</a></cite></>}
       {quote.context && <span class="quote-context">{quote.context}</span>}
       <span class="quote-links">
-        <a href={chapterUrl(chapter!)} class="quote-chapter">Read chapter {chapterNumber(chapter!)} · {chapter!.data.title}&nbsp;<span aria-hidden="true">→</span></a>
+        <a href={chapterUrl(chapter!)} class="quote-chapter">Read chapter {chapterNumber(chapter!)}<span class="quote-chapter-sep"> · </span>{chapter!.data.title}&nbsp;<span aria-hidden="true">→</span></a>
         <a href={permalink(quote)} class="quote-permalink" aria-label={`Permalink to ${aphorism ? aphorismLabel(quote) : `the quotation from ${quote.author}`}`}>Permalink</a>
       </span>
     </figcaption>
