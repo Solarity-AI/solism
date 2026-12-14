@@ -47,6 +47,12 @@ test('share previews identify the complete book, its individual chapters and the
     assert.equal($('meta[property="og:type"]').attr('content'), types.get(path) ?? 'website', path);
     assert.equal($('meta[property="og:url"]').attr('content'), origin + path);
     assert.equal($('meta[property="og:title"]').attr('content'), $('title').text());
+    assert.equal($('meta[property="og:image"]').attr('content'), origin + '/social.png', path);
+    assert.equal($('meta[property="og:image:type"]').attr('content'), 'image/png', path);
+    assert.equal($('meta[name="twitter:image"]').attr('content'), origin + '/social.png', path);
+    const description = $('meta[property="og:image:alt"]').attr('content');
+    assert.ok(description?.trim(), path);
+    assert.equal($('meta[name="twitter:image:alt"]').attr('content'), description, path);
   }
 });
 
@@ -99,6 +105,28 @@ test('all eight complete chapters appear identically in both reading views', () 
     if (index > 0) assert.equal(article.find('[rel=prev]').attr('href'), `/codex/${orderedSlugs[index - 1]}/`);
     if (index < orderedSlugs.length - 1) assert.equal(article.find('[rel=next]').attr('href'), `/codex/${orderedSlugs[index + 1]}/`);
   }
+});
+
+test('the complete book and standalone chapters share permanent identities and reading order', () => {
+  const bookPath = '/codex/read-all/';
+  const $ = document(bookPath);
+  const book = $('[itemscope][itemtype="https://schema.org/Book"]');
+  assert.equal(book.attr('itemid'), origin + bookPath);
+  assert.equal(book.find('h1[itemprop="name"]').text(), 'The Solist Codex');
+  const parts = book.find('[itemprop="hasPart"]');
+  assert.equal(parts.length, chapters.length);
+  parts.each((index, el) => {
+    const part = $(el);
+    const path = '/codex/' + part.attr('id') + '/';
+    const chapter = document(path)('article');
+    for (const entry of [part, chapter]) {
+      assert.ok(entry.is('[itemscope][itemtype="https://schema.org/Chapter"]'), path);
+      assert.equal(entry.attr('itemid'), origin + path);
+      assert.equal(entry.find('[itemprop="position"]').attr('content'), String(index + 1));
+      assert.equal(entry.find('[itemprop="name"]').text(), chapter.find('h1').text());
+    }
+    assert.equal(chapter.find('link[itemprop="isPartOf"]').attr('href'), bookPath);
+  });
 });
 
 test('sitemap covers the reading routes and the social image has the promised dimensions', () => {

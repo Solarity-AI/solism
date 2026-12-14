@@ -6,19 +6,21 @@ import '../../styles/edition.css';
 const chapters = await getChapters();
 ---
 <Layout socialType="book" title="Read all eight chapters · The Solist Codex · Solism" description="The complete Solist Codex in one continuous, print-friendly reading view, with all eight chapters of the first public edition.">
-  <div class="container continuous">
+  <div class="container continuous" itemscope itemtype="https://schema.org/Book" itemid={new URL(Astro.url.pathname, Astro.site).href}>
     <header class="continuous-head">
       <p class="eyebrow">First public edition · Read all</p>
-      <h1>The Solist Codex</h1>
+      <h1 itemprop="name">The Solist Codex</h1>
       <nav aria-label="Jump to a chapter">
         <h2 id="contents">Contents</h2>
         <ol>{chapters.map(chapter => <li><a href={`#${chapter.id}`}>{chapter.data.title}</a></li>)}</ol>
       </nav>
     </header>
-    {chapters.map((chapter, index) => <article class="book-page continuous-chapter" id={chapter.id}>
+    {chapters.map((chapter, index) => <article class="book-page continuous-chapter" id={chapter.id}
+      itemprop="hasPart" itemscope itemtype="https://schema.org/Chapter" itemid={new URL(chapterUrl(chapter), Astro.site).href}>
+      <meta itemprop="position" content={String(chapter.data.number)} />
       <header>
         <p class="eyebrow"><a href={chapterUrl(chapter)}>Chapter {chapterNumber(chapter)}</a></p>
-        <h2>{chapter.data.title}</h2>
+        <h2 itemprop="name">{chapter.data.title}</h2>
       </header>
       <ChapterText chapter={chapter}/>
       <div class="continuous-links">
