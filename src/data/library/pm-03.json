@@ -47,31 +47,31 @@
   },
   {
     "id": "pm-03-02",
-    "title": "A chorus for the Mother",
-    "by": "Greek hymnic poetry",
-    "period": "Ancient Greece",
+    "title": "A request for a gentler wind",
+    "by": "Orphic hymn tradition",
+    "period": "Roman imperial period",
     "aliases": [
-      "Mother of the Gods"
+      "Zephyros"
     ],
-    "fit": "The hymn asks a Muse to sing of a goddess delighted by instruments, animals and echoing hills.",
-    "bridge": "Solist observation can begin with an ordinary sound before interpreting it.",
-    "limit": "The hymn attributes pleasure to a deity.",
-    "takeaway": "Which sounds did you overlook?",
+    "fit": "The hymn addresses western breezes that bring workers rest and carry ships toward their destination.",
+    "bridge": "A Solist can name the kind of support that lets effort ease without losing direction.",
+    "limit": "The hymn petitions divine winds for a favorable passage.",
+    "takeaway": "What help would lighten a task without changing its aim?",
     "concepts": [
-      "sound",
-      "attention"
+      "invocation",
+      "rest"
     ],
     "sources": [
       {
-        "title": "Homeric Hymns, translated by H. G. Evelyn-White",
-        "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
-        "locator": "Homeric Hymn XIV, lines 1–6"
+        "title": "Orphic Hymns, translated by Thomas Taylor, 1792",
+        "url": "https://www.theoi.com/Text/OrphicHymns2.html",
+        "locator": "Taylor’s hymn LXXX, To the West Wind"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Build an invocation from nearby sounds.",
-      "provenance": "Modern adaptation. Listen indoors without producing ritual noise.",
+      "purpose": "Compose an invocation built around two related benefits.",
+      "provenance": "Modern adaptation. Use a written image in place of incense or outdoor ritual.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -80,16 +80,15 @@
       "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Note a human sound and a sound from your surroundings.",
-        "Write an opening call that names both. Read it silently."
+        "Draw a sail and shade beneath it a place of rest.",
+        "Write two lines addressing the wind, one for movement and one for respite."
       ],
-      "stop": "End after two sounds, or use silence if none occur.",
-      "experiences": "One background sound may become prominent.",
-      "limitations": "An impression of harmony is subjective.",
-      "risks": "Avoid loud sound and recording private speech.",
-      "record": "Sounds and the line they suggested.",
-      "test": "Try listening again without writing. The Lab offers a separate attention comparison.",
-      "protocol": "consciousness"
+      "stop": "Finish by naming a practical equivalent for the second request.",
+      "experiences": "The wish for rest may be easier to name through an image.",
+      "limitations": "A poem cannot direct the weather.",
+      "risks": "Remain indoors and use no smoke or flames.",
+      "record": "Paired appeals and a concrete form of respite.",
+      "test": "Could the same practical change support both requests?"
     }
   },
   {

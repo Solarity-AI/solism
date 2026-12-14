@@ -465,31 +465,31 @@
   },
   {
     "id": "pm-07-11",
-    "title": "A word and its meaning",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "A taste of understanding",
+    "by": "Dhammapada",
+    "period": "Early Buddhist verse tradition",
     "aliases": [
-      "Japa"
+      "Tongue and soup"
     ],
-    "fit": "Johnston renders the instruction as silent repetition of Om together with meditation on it.",
-    "bridge": "Solism can compare the rhythm of repetition with attention to meaning.",
-    "limit": "Om has sacred significance that a neutral cue cannot reproduce.",
-    "takeaway": "What disappears when the word becomes familiar?",
+    "fit": "The verse compares quickly learning from someone wise to the tongue recognizing the taste of soup.",
+    "bridge": "Solism can ask how attention turns a short encounter into usable knowledge.",
+    "limit": "The image concerns receptivity to wisdom beyond memorizing instructions.",
+    "takeaway": "What is the smallest sign that you understood?",
     "concepts": [
-      "repetition",
-      "meaning"
+      "discernment",
+      "learning"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras I.27–28"
+        "title": "Dhammapada, translated by F. Max Müller",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
+        "locator": "Dhammapada, verse 65"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Distinguish sound from sense in silent repetition.",
-      "provenance": "Modern adaptation. Use a familiar everyday word in place of a sacred syllable.",
+      "purpose": "Distinguish repeating a line from applying it.",
+      "provenance": "Modern adaptation. Reflect on a familiar instruction without using food.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -498,109 +498,108 @@
       "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Write the word shelter and repeat it silently three times.",
-        "Recall one specific place that offers shelter and repeat the word once more."
+        "Recall one simple piece of advice about listening.",
+        "Sit quietly, then imagine an occasion when applying the advice would change your response."
       ],
-      "stop": "Finish with a look around the room.",
-      "experiences": "A verbal rhythm may yield to an image.",
-      "limitations": "The experience says little about traditional mantra practice.",
-      "risks": "Choose a different word if the memory is uncomfortable.",
-      "record": "Word, rhythm and associated image.",
-      "test": "Did the last repetition draw attention to different details?",
-      "protocol": "consciousness"
+      "stop": "Finish once you can name the change.",
+      "experiences": "An example may come more slowly than the words.",
+      "limitations": "One imagined use cannot establish wisdom.",
+      "risks": "Choose a benign example without private details.",
+      "record": "Advice and an observable change in response.",
+      "test": "Could you show the lesson without repeating its wording?"
     }
   },
   {
     "id": "pm-07-12",
-    "title": "One principle amid distractions",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "Narrow, scattered or open",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
     "aliases": [
-      "Eka-tattva"
+      "States of mind"
     ],
-    "fit": "The sūtras list barriers including doubt and recommend steady application to a single principle.",
-    "bridge": "A Solist can choose a criterion for returning to an unfinished task.",
-    "limit": "The text addresses obstacles to spiritual practice beyond everyday interruptions.",
-    "takeaway": "What helps you resume without starting over?",
+    "fit": "The discourse distinguishes a constricted mind from a scattered one and recognizes expansive and unexpansive states.",
+    "bridge": "A Solist can describe the scope of attention separately from its steadiness.",
+    "limit": "The text concerns sustained contemplation of mind beyond an informal snapshot.",
+    "takeaway": "Can attention be broad and settled at once?",
     "concepts": [
-      "steadiness",
-      "distraction"
+      "awareness",
+      "scope"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras I.30–32"
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 34.8–11"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Recover a simple focus after distraction.",
-      "provenance": "Modern adaptation. Let a written rule guide a short drawing task.",
+      "purpose": "Differentiate two qualities of attention.",
+      "provenance": "Modern adaptation. Use a small drawing to compare the center with the whole page.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
+      "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Write the rule that every line should meet a circle.",
-        "Draw a circle and five lines, rereading the rule if you drift."
+        "Mark a dot and a loose border. Attend first to the dot and then to the page.",
+        "For each view describe breadth and steadiness in separate words."
       ],
-      "stop": "End on the fifth line.",
-      "experiences": "Remembering the rule may feel easier than suppressing other thoughts.",
-      "limitations": "A tidy drawing cannot establish mastery of attention.",
-      "risks": "Leave errors in place to avoid perfectionism.",
-      "record": "Number of returns and lines meeting the circle.",
-      "test": "Did the rule help you notice a missed connection?",
+      "stop": "Stop after two comfortable views.",
+      "experiences": "Looking widely may feel steady or scattered.",
+      "limitations": "The shape of the drawing can influence the report.",
+      "risks": "Blink normally and stop if your eyes feel tired.",
+      "record": "Two views with separate ratings of breadth and steadiness.",
+      "test": "Did the qualities move together? The Lab offers an independent attention comparison.",
       "protocol": "consciousness"
     }
   },
   {
     "id": "pm-07-13",
-    "title": "Sharing another’s happiness",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "The moment goodwill slips",
+    "by": "Early Buddhist meditation",
+    "period": "Pāli canon",
     "aliases": [
-      "Muditā and friendship"
+      "Ill will"
     ],
-    "fit": "Johnston’s translation pairs sympathy for the happy with compassion for the sorrowful among four attitudes.",
-    "bridge": "A Solist can ask which response suits the experience being described.",
-    "limit": "The sūtra aims at clarity of mind beyond conversational skill.",
-    "takeaway": "When does advice crowd out shared joy?",
+    "fit": "The meditator recognizes the presence or absence of ill will and investigates how it arises and passes.",
+    "bridge": "Solism can observe a reaction before it becomes an unexamined decision.",
+    "limit": "A brief observation cannot show permanent freedom from a hindrance.",
+    "takeaway": "Which assumption gave the irritation its force?",
     "concepts": [
-      "sympathy",
-      "compassion"
+      "hindrance",
+      "recognition"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras I.33"
+        "title": "Mindfulness Meditation, translated by Bhikkhu Sujato",
+        "url": "https://suttacentral.net/mn10/en/sujato",
+        "locator": "MN 10, 36.5"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Practice responding differently to joy and difficulty.",
-      "provenance": "Modern adaptation. Use two imaginary pieces of news.",
+      "purpose": "Identify an unspoken assumption behind mild annoyance.",
+      "provenance": "Modern adaptation. Use a fictional delay and allow an absent reaction.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
+      "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Imagine a friend finishing a project and then a friend missing a deadline.",
-        "Draft one sentence of shared pleasure and one of compassion."
+        "Imagine a fictional queue moving slowly. Notice whether irritation arises.",
+        "List one neutral explanation for the delay and check whether anything shifted."
       ],
-      "stop": "Finish before offering solutions.",
-      "experiences": "One kind of response may come more readily.",
-      "limitations": "Imagined replies cannot establish a real person’s needs.",
-      "risks": "Keep scenarios fictional and low stakes.",
-      "record": "Two replies and which felt easier.",
-      "test": "Swap the replies. What makes the mismatch apparent?"
+      "stop": "Stop at the first sign of distress or after one comparison.",
+      "experiences": "The imagined delay may have no emotional effect.",
+      "limitations": "A change of explanation supplies no facts about a real queue.",
+      "risks": "Skip charged encounters and never force a feeling.",
+      "record": "Initial reaction, explanation and later reaction.",
+      "test": "Would another plausible explanation change the reaction differently?"
     }
   },
   {
@@ -790,31 +789,31 @@
   },
   {
     "id": "pm-07-18",
-    "title": "Measured effort",
+    "title": "The wandering heart returns",
     "by": "Bhagavad Gītā",
     "period": "Classical Sanskrit tradition",
     "aliases": [
-      "Moderation"
+      "Return of attention"
     ],
-    "fit": "Krishna advises moderation in ordinary activities and warns against exhausting vigils.",
-    "bridge": "Solism can fit a practice within real limits on time and energy.",
-    "limit": "The Gītā situates moderation within disciplined devotion.",
-    "takeaway": "What can you practice without sacrificing rest?",
+    "fit": "Krishna directs the practitioner to bring the wavering mind back each time it strays.",
+    "bridge": "Solism can treat the moment of noticing a departure as a fresh opportunity to act.",
+    "limit": "The poem directs the mind back to the Self within a spiritual discipline.",
+    "takeaway": "What cue first told you that your attention had moved?",
     "concepts": [
-      "balance",
+      "distraction",
       "practice"
     ],
     "sources": [
       {
         "title": "The Song Celestial, translated by Edwin Arnold",
         "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
-        "locator": "Bhagavad Gītā, chapter VI, moderation in eating, resting and activity"
+        "locator": "Bhagavad Gītā, chapter VI.26, returning the wavering heart"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Set a sustainable boundary for meditation.",
-      "provenance": "Modern adaptation. Write a schedule that protects ordinary rest.",
+      "purpose": "Recognize the transition from wandering to returning.",
+      "provenance": "Modern adaptation. Use an ordinary written line in place of devotional absorption.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -823,15 +822,16 @@
       "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Find a short unclaimed interval in a normal day.",
-        "Choose a quiet observation that fits it with time left over."
+        "Write a short sentence describing your surroundings and read it slowly twice.",
+        "If attention moves elsewhere, note the last word you remember and resume there."
       ],
-      "stop": "Cancel the plan if it would displace a basic need.",
-      "experiences": "A shorter plan may feel more inviting.",
-      "limitations": "A schedule alone reveals little about future practice.",
-      "risks": "Keep ordinary meals and sleep unchanged.",
-      "record": "Available interval and chosen stopping cue.",
-      "test": "Did your proposed activity leave a margin before the next obligation?"
+      "stop": "Finish after the second reading, allowing zero departures.",
+      "experiences": "A lapse may become obvious only once the sentence stops making sense.",
+      "limitations": "Counting remembered lapses misses unnoticed ones.",
+      "risks": "Avoid attempts to suppress thoughts or punish distraction.",
+      "record": "Last remembered word and the cue for returning.",
+      "test": "Did noticing a lapse help you recover the meaning of the sentence?",
+      "protocol": "consciousness"
     }
   },
   {
@@ -1300,48 +1300,48 @@
   },
   {
     "id": "pm-07-29",
-    "title": "One speck at a time",
+    "title": "A lake after listening",
     "by": "Dhammapada",
     "period": "Early Buddhist verse tradition",
     "aliases": [
-      "Silver purification"
+      "Lake simile"
     ],
-    "fit": "The wise person removes impurities little by little, compared to a worker refining silver.",
-    "bridge": "Solism can make small corrections visible by isolating a single action.",
-    "limit": "The verse concerns ethical purification beyond tidying up words.",
-    "takeaway": "Which small change improves the whole observation?",
+    "fit": "The verse likens the serenity of the wise after hearing the teaching to a deep, smooth lake.",
+    "bridge": "Solism can examine the effect of listening separately from agreement with an idea.",
+    "limit": "A feeling of quiet cannot establish the truth of a teaching.",
+    "takeaway": "Can a sentence calm you while leaving you unconvinced?",
     "concepts": [
-      "gradual practice",
-      "discernment"
+      "teaching",
+      "serenity"
     ],
     "sources": [
       {
         "title": "Dhammapada, translated by F. Max Müller",
         "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
-        "locator": "Dhammapada, verse 239"
+        "locator": "Dhammapada, verse 82"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Identify one avoidable judgment in a description.",
-      "provenance": "Modern adaptation. Move the refining image to a written observation.",
+      "purpose": "Keep felt calm distinct from conviction.",
+      "provenance": "Modern adaptation. Read a familiar saying quietly to yourself.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
+      "minutes": 3,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Write a sentence about a familiar sound.",
-        "Replace one evaluative word with a specific sensory detail. Read both versions slowly."
+        "Choose a harmless proverb. Rate calm and agreement separately from zero to four.",
+        "Read it slowly once. Rate calm on its own scale and check whether agreement changed."
       ],
-      "stop": "Leave all other words untouched.",
-      "experiences": "The new sentence may feel less vivid but more exact.",
-      "limitations": "No wording is entirely free of interpretation.",
-      "risks": "Revise the sentence without criticizing yourself.",
-      "record": "Original and revised word in context.",
-      "test": "Which version would help a listener recognize the sound?"
+      "stop": "Finish with the two scales labeled separately.",
+      "experiences": "A familiar cadence may feel soothing even when the claim seems doubtful.",
+      "limitations": "The comparison cannot separate cadence from meaning.",
+      "risks": "Skip sayings tied to difficult memories.",
+      "record": "Proverb, calm and agreement before and after reading.",
+      "test": "Would the argument remain convincing if its rhythm were lost?"
     }
   },
   {
