@@ -4,23 +4,23 @@ test('five-minute practice reaches the proper phases, pauses, resumes, and reset
   await page.clock.install({ time: new Date(2026, 3, 15, 9, 0) });
   await page.goto('/rituals/?session=act#timer');
   await expect(page.locator('#session')).toHaveValue('act');
-  await expect(page.locator('#reflection')).toHaveText('What do I already know how to do but keep postponing? Start it in the final minute.');
+  await expect(page.locator('#reflection')).toHaveText('What is the best move available now? Which impulse is getting in the way?');
   const control = page.getByRole('button', { name: 'Start', exact: true });
   await control.focus();
   await page.keyboard.press('Enter');
   await page.clock.fastForward(60000);
-  await expect(page.locator('#phase-name')).toHaveText('Phase 2 of 4 · Observe');
+  await expect(page.locator('#phase-name')).toHaveText('Phase 2 of 4 · Compute');
   await expect(page.locator('#clock')).toHaveText('04:00');
   await page.getByRole('button', { name: 'Pause' }).click();
-  await expect(page.locator('#phase-name')).toHaveText('Paused · Phase 2 of 4 · Observe');
+  await expect(page.locator('#phase-name')).toHaveText('Paused · Phase 2 of 4 · Compute');
   await page.clock.fastForward(110000);
   await expect(page.locator('#clock')).toHaveText('04:00');
   await page.getByRole('button', { name: 'Resume' }).click();
-  await page.clock.fastForward(60000);
-  await expect(page.locator('#phase-name')).toContainText('Reflect');
   await page.clock.fastForward(120000);
-  await expect(page.locator('#phase-name')).toContainText('Commit');
-  await expect(page.locator('#phase-prompt')).toContainText('Begin the action');
+  await expect(page.locator('#phase-name')).toContainText('Algorithm');
+  await page.clock.fastForward(60000);
+  await expect(page.locator('#phase-name')).toContainText('Act');
+  await expect(page.locator('#phase-prompt')).toContainText('Start the next move');
   await page.clock.fastForward(60000);
   await expect(page.locator('#phase-name')).toHaveText('Session complete');
   await expect(page.locator('#clock')).toHaveText('00:00');
@@ -122,6 +122,34 @@ test.describe('static reading', () => {
     await expect(page.locator('.reflections li')).toHaveCount(5);
     await expect(page.locator('.rhythm li')).toHaveCount(4);
     await expect(page.locator('#timer')).toBeHidden();
-    await expect(page.getByText('Where did I err?', { exact: false }).last()).toBeVisible();
+    await expect(page.getByText('What did I expect, what happened,', { exact: false }).last()).toBeVisible();
   });
 });
+
+for (const id of ['plan', 'see-clearly', 'master-yourself', 'act', 'review']) {
+  test(`the ${id} ritual reaches every scheduled boundary`, async ({ page }) => {
+    const start = new Date('2026-04-15T10:00:00Z');
+    await page.clock.install({ time: start });
+    await page.clock.pauseAt(start);
+    await page.goto('/rituals/?session=' + id + '#timer');
+    await page.getByRole('button', { name: 'Start', exact: true }).click();
+    let elapsed = 0;
+    for (const step of [
+      { at: 0, label: 'Phase 1 of 4 · Data', clock: '05:00' },
+      { at: 59999, label: 'Phase 1 of 4 · Data', clock: '04:01' },
+      { at: 60000, label: 'Phase 2 of 4 · Compute', clock: '04:00' },
+      { at: 179999, label: 'Phase 2 of 4 · Compute', clock: '02:01' },
+      { at: 180000, label: 'Phase 3 of 4 · Algorithm', clock: '02:00' },
+      { at: 239999, label: 'Phase 3 of 4 · Algorithm', clock: '01:01' },
+      { at: 240000, label: 'Phase 4 of 4 · Act', clock: '01:00' },
+      { at: 299999, label: 'Phase 4 of 4 · Act', clock: '00:01' },
+      { at: 300000, label: 'Session complete', clock: '00:00' },
+    ]) {
+      if (step.at > elapsed) await page.clock.fastForward(step.at - elapsed);
+      await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+      await expect(page.locator('#phase-name')).toHaveText(step.label);
+      await expect(page.locator('#clock')).toHaveText(step.clock);
+      elapsed = step.at;
+    }
+  });
+}

@@ -63,3 +63,32 @@ test('another tab updating storage preserves local changes after a failed write'
   await page.reload();
   await expect(page.locator('[data-session-mark]:visible')).toHaveCount(3);
 });
+
+test('a paused ritual reloads with its elapsed time and a deep link selects a different ritual', async ({ page }) => {
+  const start = new Date('2026-04-15T12:00:00Z');
+  await page.clock.install({ time: start });
+  await page.clock.pauseAt(start);
+  await page.goto('/rituals/?session=master-yourself#timer');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await page.clock.fastForward(65000);
+  await page.getByRole('button', { name:'Pause', exact:true }).click();
+  await page.reload();
+  await expect(page.locator('#session-title')).toHaveText('Learn from Everything');
+  await expect(page.locator('#clock')).toHaveText('03:55');
+  await expect(page.getByRole('button', { name:'Resume', exact:true })).toBeEnabled();
+  await page.goto('/rituals/?session=plan#timer');
+  await expect(page.locator('#session-title')).toHaveText('Plan');
+  await expect(page.locator('#clock')).toHaveText('05:00');
+});
+
+test('home suggests the local ritual, and returns a reader to a manual selection', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 3, 15, 13));
+  await page.goto('/');
+  const link = page.getByRole('link', { name:'Begin a Ritual', exact:true });
+  await expect(link).toHaveAttribute('href', '/rituals/?session=master-yourself#timer');
+  await link.click();
+  await expect(page.getByRole('button', { name:'Start', exact:true })).toBeEnabled();
+  await page.locator('#session').selectOption('review');
+  await page.goto('/');
+  await expect(link).toHaveAttribute('href', '/rituals/?session=review#timer');
+});

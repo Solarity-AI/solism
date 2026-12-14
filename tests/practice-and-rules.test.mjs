@@ -1,14 +1,17 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { SessionTimer, localDay, markKey, readMarks, saveMarks, sessions } from '../src/lib/practice.ts';
+import { readFileSync } from 'node:fs';
+import { invitation } from '../src/lib/brotherhood.ts';
+import { SessionTimer, localDay, markKey, readMarks, saveMarks, sessions, phases, suggestedSession, readTimer, saveTimer } from '../src/lib/practice.ts';
 
 test('phase boundaries follow elapsed time, even if no intermediate tick runs', () => {
   const clock = new SessionTimer();
   const start = 4000;
   clock.start(start);
   for (const [elapsed, seconds, phase] of [
-    [0, 300, 'Settle'], [59999, 241, 'Settle'], [60000, 240, 'Observe'],
-    [120000, 180, 'Reflect'], [239999, 61, 'Reflect'], [240000, 60, 'Commit'],
+    [0, 300, 'Data'], [59999, 241, 'Data'], [60000, 240, 'Compute'],
+    [179999, 121, 'Compute'], [180000, 120, 'Algorithm'], [239999, 61, 'Algorithm'],
+    [240000, 60, 'Act'], [299999, 1, 'Act'], [300000, 0, 'Act'],
   ]) {
     const sample = clock.sample(start + elapsed);
     assert.equal(sample.secondsLeft, seconds);
@@ -155,4 +158,48 @@ test('early samples and partial seconds never shorten the displayed countdown', 
   assert.equal(clock.sample(5999).secondsLeft, 300);
   assert.equal(clock.sample(6000).secondsLeft, 299);
   assert.equal(clock.sample(304999).secondsLeft, 1);
+});
+
+const manifest = JSON.parse(readFileSync(new URL('../docs/solism/taxonomy.json', import.meta.url)));
+test('all five reflections, time focuses, outputs and phase instructions agree with the edition', () => {
+  assert.deepEqual(sessions.map(({reflection, ...rest}) => ({...rest, prompt: reflection})), manifest.dailyRituals.sessions);
+  for (const [i, phase] of phases.entries()) {
+    const specified = manifest.dailyRituals.phases[i];
+    assert.equal(phase.name, specified.name);
+    assert.equal(phase.prompt, specified.prompt);
+    assert.equal((phases[i + 1]?.start ?? 300000) - phase.start, specified.seconds * 1000);
+  }
+});
+
+test('suggestions follow five local windows through midnight', () => {
+  const expected = [[0,'review'],[4,'review'],[5,'plan'],[8,'plan'],[9,'see-clearly'],[11,'see-clearly'],
+    [12,'master-yourself'],[15,'master-yourself'],[16,'act'],[20,'act'],[21,'review'],[23,'review']];
+  for (const [hour, id] of expected) assert.equal(suggestedSession(new Date(2026,3,14,hour)).id,id);
+});
+
+test('elapsed time recovers through a reload or sleep and malformed saved sessions are ignored', () => {
+  const store = memoryStore();
+  const record = { id:'master-yourself', status:'running', elapsed:48000, savedAt:1000000 };
+  saveTimer(store, record);
+  assert.deepEqual(readTimer(store), record);
+  for (const [status, away, expected] of [['running',132000,180000],['running',400000,300000],['paused',400000,48000],['running',-1000,48000]]) {
+    const timer = new SessionTimer();
+    timer.restore({...record, status}, 1000, record.savedAt + away);
+    assert.equal(timer.sample(1000).elapsed,expected);
+    if (expected === 300000) assert.equal(timer.status,'complete');
+  }
+  for (const invalid of [{id:'invalid'},{status:'started'},{elapsed:-1},{elapsed:Infinity},{savedAt:null}]) {
+    saveTimer(store,{...record,...invalid});
+    assert.equal(readTimer(store),null);
+  }
+  assert.equal(readTimer(null), null);
+});
+
+test('only the confirmed Brotherhood invitation can be rendered', () => {
+  const configured = manifest.brotherhood;
+  assert.deepEqual(invitation(configured), {name:'Solarity Brotherhood',href:'https://t.me/solarity_brotherhood',action:'Join on Telegram'});
+  for (const value of [null,{}, {...configured,approvedUrl:'https://t.me.example/solarity_brotherhood'},
+    {...configured,approvedUrl:'javascript:alert(1)'},{...configured,approvedDisplayName:''}]) {
+    assert.equal(invitation(value),null);
+  }
 });

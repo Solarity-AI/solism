@@ -38,8 +38,8 @@ test('Codex, rituals and Brotherhood are readable with JavaScript disabled', asy
   await page.goto('/codex/read-all/');
   await expect(page.locator('article')).toHaveCount(8);
   await page.goto('/rituals/');
-  await expect(page.getByText('Choose tomorrow’s correction.', { exact: false }).last()).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Commit', exact: true })).toBeVisible();
+  await expect(page.getByText('One rule to test tomorrow.', { exact: false }).last()).toBeVisible();
+  await expect(page.locator('.rhythm').getByRole('heading', { name: 'Act', exact: true })).toBeVisible();
   await page.goto('/brotherhood/');
   for (const heading of ['What did I teach him for?', 'What do I owe my teacher?', 'Whose work holds up?']) {
     await expect(page.getByRole('heading', { name: heading })).toBeVisible();
@@ -55,6 +55,6 @@ test('reduced motion keeps the first actions available and usable', async ({ pag
     animations: document.getAnimations().filter(a => a.playState === 'running').length,
   }));
   expect(motion).toEqual({ reduce: true, animations: 0 });
-  await page.getByRole('link', { name: 'Begin 5 minutes' }).click();
+  await page.getByRole('link', { name: 'Begin a Ritual' }).click();
   await expect(page.getByRole('button', { name: 'Start', exact: true })).toBeVisible();
 });

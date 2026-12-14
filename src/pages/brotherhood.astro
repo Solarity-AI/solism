@@ -1,7 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Quotation from '../components/Quotation.astro';
+import taxonomy from '../../docs/solism/taxonomy.json';
+import { invitation } from '../lib/brotherhood';
 import { quoteById } from '../lib/quotes';
+
+const group = invitation(taxonomy.brotherhood);
 
 // A contextual citation, outside the featured-placement map: S07 is already the Chapter 6 epigraph.
 const citation = quoteById('S07');
@@ -76,6 +80,12 @@ const code = [
     </ol>
   </section>
 
+  <section class="container bh-group" aria-labelledby="bh-group-title">
+    <h2 id="bh-group-title">Solarity Brotherhood</h2>
+    <p>Bring a question, a skill you can teach or a result others can test. Give credit for the work you draw on, share the evidence behind a correction, and hear a challenge before answering it.</p>
+    {group && <a class="button" href={group.href}>{group.action}</a>}
+  </section>
+
   <section class="bh-leads" aria-labelledby="leads-title">
     <div class="container bh-leads-inner">
       <div>
@@ -103,6 +113,8 @@ const code = [
 </Layout>
 <script>import '../scripts/perspectives';</script>
 <style>
+  .bh-group { padding-block-end: clamp(3rem, 6vw, 5rem); }
+  .bh-group p { max-width: 58ch; }
   .bh-opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 5.4vw, 5.5rem); }
   .bh-pretitle { display: flex; align-items: center; gap: .55rem; margin: 0; }
   .bh-pretitle > span:first-child { display: block; width: 1.9rem; height: 1px; background: var(--copper); margin-right: .15rem; }

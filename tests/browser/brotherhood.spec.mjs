@@ -53,3 +53,16 @@ for (const width of [320, 390, 768, 1060, 1440]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   });
 }
+
+test('only deliberate navigation can open the invitation following the code', async ({ page }) => {
+  const telegramRequests = [];
+  page.on('request', request => {
+    if (new URL(request.url()).hostname === 't.me') telegramRequests.push(request.url());
+  });
+  await page.goto('/brotherhood/');
+  const invitation = page.locator('#code + section');
+  await expect(invitation.getByRole('heading', { name: 'Solarity Brotherhood', exact: true })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Join on Telegram', exact: true })).toHaveCount(1);
+  await expect(invitation.getByRole('link', { name: 'Join on Telegram' })).toHaveAttribute('href', 'https://t.me/solarity_brotherhood');
+  expect(telegramRequests).toEqual([]);
+});

@@ -1,25 +1,55 @@
 export const sessions = [
-  { id: 'plan', moment: 'Waking', name: 'Plan', reflection: 'What would make today worthwhile? Reserve time and choose the first move.' },
-  { id: 'see-clearly', moment: 'Midmorning', name: 'See clearly', reflection: 'Which assumption is guiding me? What observation would change my mind?' },
-  { id: 'master-yourself', moment: 'Midday', name: 'Master yourself', reflection: 'What am I feeling? What signal does it carry? Choose a response I can defend tomorrow.' },
-  { id: 'act', moment: 'Late afternoon', name: 'Act', reflection: 'What do I already know how to do but keep postponing? Start it in the final minute.' },
-  { id: 'review', moment: 'Before sleep', name: 'Review', reflection: 'Where did I err? What went well? What did I leave undone? Choose tomorrow’s correction.' },
+  {"id": "plan", "moment": "Waking", "name": "Plan", "time": "Future", "reflection": "From the ultimate aim of Godhood, what matters this year, today and in the next hour?", "output": "One priority and a first move."},
+  {"id": "see-clearly", "moment": "Midmorning", "name": "See Clearly", "time": "Present", "reflection": "What is happening within me and around me? Which assumption could be wrong?", "output": "One fact to test before continuing."},
+  {"id": "master-yourself", "moment": "Midday", "name": "Learn from Everything", "time": "Past", "reflection": "What did a success, mistake, rival, stranger or observation of nature teach me today?", "output": "One lesson and a way to test it."},
+  {"id": "act", "moment": "Late afternoon", "name": "Act", "time": "Present", "reflection": "What is the best move available now? Which impulse is getting in the way?", "output": "Begin that move in the final minute."},
+  {"id": "review", "moment": "Before sleep", "name": "Review", "time": "Past", "reflection": "What did I expect, what happened, and what should I repeat or change tomorrow?", "output": "One rule to test tomorrow."}
 ] as const;
 
 export const phases = [
-  { name: 'Settle', duration: '1 minute', start: 0, prompt: 'Let your breathing find its own pace. Feel where your body meets the ground.' },
-  { name: 'Observe', duration: '1 minute', start: 60000, prompt: 'Notice a feeling, a thought, and one detail around you. What can you actually observe?' },
-  { name: 'Reflect', duration: '2 minutes', start: 120000, prompt: 'Return to the chosen reflection. Let a particular moment from your day give it shape.' },
-  { name: 'Commit', duration: '1 minute', start: 240000, prompt: 'Name one action and when you will take it. Carry that decision into the rest of your day.' },
+  {"name": "Data", "duration": "1 minute", "start": 0, "prompt": "Notice a fact from the world and a signal from within. Separate observation from interpretation."},
+  {"name": "Compute", "duration": "2 minutes", "start": 60000, "prompt": "Think it through. Compare the expected and actual outcome. What else might explain it?"},
+  {"name": "Algorithm", "duration": "1 minute", "start": 180000, "prompt": "Keep, revise or test one principle. When this happens, what will I do?"},
+  {"name": "Act", "duration": "1 minute", "start": 240000, "prompt": "Start the next move or give it an exact time. Choose a result you can check."}
 ] as const;
 
 const sessionLength = 300000;
+/** Suggested local windows. Overnight belongs to the previous evening until waking at 05:00. */
+export function suggestedSession(date: Date) {
+  const hour = date.getHours();
+  if (hour < 5 || hour >= 21) return sessions[4];
+  if (hour < 9) return sessions[0];
+  if (hour < 12) return sessions[1];
+  return hour < 16 ? sessions[2] : sessions[3];
+}
+
+const timerKey = 'solism.practice.timer.v1';
+type SessionId = typeof sessions[number]['id'];
+type TimerStatus = 'ready' | 'running' | 'paused' | 'complete';
+type Snapshot = { id: SessionId; status: TimerStatus; elapsed: number; savedAt: number };
+type TabStore = Pick<Storage, 'getItem' | 'setItem'>;
+
+export function readTimer(store: TabStore | null): Snapshot | null {
+  try {
+    const record = JSON.parse(store?.getItem(timerKey) ?? 'null');
+    if (!record || !sessions.some(s => s.id === record.id) ||
+        !['ready', 'running', 'paused', 'complete'].includes(record.status) ||
+        !Number.isFinite(record.elapsed) || record.elapsed < 0 || record.elapsed > sessionLength ||
+        !Number.isFinite(record.savedAt) || record.savedAt < 0) return null;
+    return record;
+  } catch { return null; }
+}
+
+export function saveTimer(store: TabStore | null, record: Snapshot) {
+  try { store?.setItem(timerKey, JSON.stringify(record)); } catch { /* Timer remains usable in memory. */ }
+}
+
 export function phaseAt(elapsed: number) {
   return phases.reduce((current, phase) => elapsed >= phase.start ? phase : current, phases[0] as typeof phases[number]);
 }
 
 export class SessionTimer {
-  status: 'ready' | 'running' | 'paused' | 'complete' = 'ready';
+  status: TimerStatus = 'ready';
   private elapsedBeforeStart = 0;
   private startedAt = 0;
   elapsed(now: number) {
@@ -43,6 +73,14 @@ export class SessionTimer {
     if (this.status !== 'running') return;
     this.elapsedBeforeStart = this.sample(now).elapsed;
     if (this.elapsedBeforeStart < sessionLength) this.status = 'paused';
+  }
+  restore(record: Snapshot, now: number, wallTime: number) {
+    // During a visit, count monotonic time. Across page loads use the saved elapsed time
+    // plus the time spent away, clamping backwards clock adjustments to zero.
+    const timeAway = record.status === 'running' ? Math.max(0, wallTime - record.savedAt) : 0;
+    this.elapsedBeforeStart = Math.min(sessionLength, record.elapsed + timeAway);
+    this.startedAt = now;
+    this.status = this.elapsedBeforeStart >= sessionLength ? 'complete' : record.status;
   }
   reset() {
     this.elapsedBeforeStart = 0;

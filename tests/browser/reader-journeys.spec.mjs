@@ -34,12 +34,13 @@ test.describe('the script-free Codex', () => {
 });
 
 test('each meditation selection produces a shareable address that restores the ready practice', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 3, 15, 7));
   await page.goto('/');
-  await page.getByRole('link', { name: 'Begin 5 minutes' }).click();
+  await page.getByRole('link', { name: 'Begin a Ritual' }).click();
   const selector = page.getByRole('combobox', { name: 'Choose a meditation' });
   await expect(selector).toHaveValue('plan');
   for (const [id, name] of [
-    ['plan', 'Plan'], ['see-clearly', 'See clearly'], ['master-yourself', 'Master yourself'],
+    ['plan', 'Plan'], ['see-clearly', 'See Clearly'], ['master-yourself', 'Learn from Everything'],
     ['act', 'Act'], ['review', 'Review'],
   ]) {
     await selector.selectOption(id);

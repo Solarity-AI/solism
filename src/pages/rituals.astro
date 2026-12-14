@@ -4,11 +4,11 @@ import { sessions, phases } from '../lib/practice';
 import { practiceReading } from '../lib/quotes';
 import Quotation from '../components/Quotation.astro';
 ---
-<Layout title="Daily rituals · Solism" description="Five daily rituals, each a five-minute meditation at a moment in your local day. Choose a Solist reflection and settle, observe, reflect, and commit.">
+<Layout title="Daily Rituals · Solism" description="Five daily rituals, each a five-minute meditation at a moment in your local day. Observe experience, examine your judgment and put a principle into practice.">
   <div class="ritual container">
     <header class="ritual-intro">
-      <p class="eyebrow">Daily rituals</p>
-      <h1>Five moments of clarity</h1>
+      <p class="eyebrow">From waking to sleep</p>
+      <h1>Daily Rituals</h1>
       <p>Solism proposes five daily rituals, from waking to sleep. Give each five minutes, for twenty-five minutes across your day. Begin wherever you are.</p>
     </header>
     <section class="timer" id="timer" aria-labelledby="session-title" data-enhanced hidden>
@@ -18,6 +18,7 @@ import Quotation from '../components/Quotation.astro';
         <p class="timer-moment" id="session-moment">Waking</p>
         <h2 id="session-title">Plan</h2>
         <p id="reflection">{sessions[0].reflection}</p>
+        <p><strong>Leave with</strong> <span id="session-output">{sessions[0].output}</span></p>
       </div>
       <div class="clock-panel">
         <div class="phase-divider" aria-hidden="true"><span></span>☼<span></span></div>
@@ -35,13 +36,21 @@ import Quotation from '../components/Quotation.astro';
     <section class="rhythm" aria-labelledby="rhythm-title">
       <h2 id="rhythm-title">The five-minute rhythm</h2>
       <ol>{phases.map(p => <li data-phase={p.name}><span>{p.duration}</span><h3>{p.name}</h3><p>{p.prompt}</p></li>)}</ol>
+      <details class="rhythm-example">
+        <summary>A worked example</summary>
+        <p><strong>Data.</strong> Water in a stone channel flows past a pebble, then backs up where leaves catch. You notice your own impatience waiting for it to clear.</p>
+        <p><strong>Compute.</strong> Think of a task that stalls every morning while you search for a tool. The channel suggests a question. How much time does that obstacle actually cost?</p>
+        <p><strong>Algorithm.</strong> Try one rule for tomorrow. Put the first tool beside the unfinished work before you leave.</p>
+        <p><strong>Act.</strong> Put it there now. Tomorrow, time the minutes from sitting down to starting work and compare them with today’s delay. Revise the rule in light of the result.</p>
+      </details>
     </section>
     <section class="reflections" aria-labelledby="reflections-title">
-      <div><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>With a clock, you can follow the same rhythm anywhere. Carry the question you choose into the two minutes of reflection.</p></div>
+      <div><p class="eyebrow">From waking to sleep</p><h2 id="reflections-title">The daily reflections</h2><p>With a clock, you can follow the same rhythm anywhere. Choose any session. Spend the two Compute minutes with its question, then name the rule and action you will take away.</p></div>
       <ol>{sessions.map(s => <li>
-        <p class="eyebrow">{s.moment}<span data-session-mark={s.id} hidden> · ✓ Complete today</span></p>
+        <p class="eyebrow">{s.moment} · {s.time}<span data-session-mark={s.id} hidden> · ✓ Complete today</span></p>
         <h3>{s.name}</h3>
         <p>{s.reflection}</p>
+        <p><strong>Leave with</strong> {s.output}</p>
         <button type="button" data-select-session={s.id} data-enhanced hidden>Choose {s.name} <span aria-hidden="true">↑</span></button>
         <details class="session-reading" data-reading={s.id}><summary>Reading for {s.name}</summary><Quotation id={practiceReading(s.id).id} tone="reading" /></details>
       </li>)}</ol>
@@ -50,6 +59,9 @@ import Quotation from '../components/Quotation.astro';
 </Layout>
 <script>import '../scripts/practice';</script>
 <style>
+  .rhythm-example { margin-block: 1.5rem; max-width: 62ch; }
+  .rhythm-example summary { display: list-item; cursor: pointer; padding-block: .8rem; font-weight: 600; }
+  .rhythm-example p { margin-block: .75rem; }
   .ritual {color:var(--navy); padding-bottom:clamp(3rem,7vw,7rem)}
   .ritual-intro {padding:clamp(3rem,7vw,6.5rem) 0 2.5rem}
   .ritual-intro h1 {margin:.4rem 0 1rem; font:400 clamp(3rem,7vw,6.1rem)/1.01 var(--serif); letter-spacing:-.05em}
