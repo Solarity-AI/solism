@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-06-01",
+    "title": "When the universe became transparent",
+    "by": "NASA",
+    "period": "NASA Science, 2026 edition",
+    "aliases": [
+      "Recombination and the dark ages"
+    ],
+    "concepts": [
+      "light",
+      "cosmic history"
+    ],
+    "fit": "NASA's cosmic history describes electrons joining nuclei to form neutral atoms, allowing light to travel much farther. A period before the first stars followed.",
+    "bridge": "Present observations can retain evidence of a transition long before observers existed.",
+    "limit": "A dark age without stars was still filled with matter and radiation. Darkness here describes the lack of stellar light.",
+    "takeaway": "Place recombination and the first stars at separate points on a timeline.",
+    "sources": [
+      {
+        "title": "Overview - NASA Science",
+        "url": "https://science.nasa.gov/universe/overview/",
+        "locator": "Cosmic History, Recombination and Dark Ages"
+      }
+    ]
+  },
+  {
+    "id": "st-06-02",
+    "title": "A map made from ancient microwave light",
+    "by": "NASA",
+    "period": "1989 launch",
+    "aliases": [
+      "Cosmic Background Explorer"
+    ],
+    "concepts": [
+      "background radiation",
+      "observation"
+    ],
+    "fit": "COBE launched in 1989 to map the cosmic microwave background across the sky. Its design shielded instruments from nearby sources of interference.",
+    "bridge": "The quality of data can depend on what an observer successfully keeps out of a measurement.",
+    "limit": "A map of remnant light records a later observable stage of cosmic history, not the beginning itself.",
+    "takeaway": "Identify the incoming signal and one source of interference the instrument had to exclude.",
+    "sources": [
+      {
+        "title": "COBE (Cosmic Background Explorer) - NASA Science",
+        "url": "https://science.nasa.gov/missions/cobe/",
+        "locator": "COBE at Goddard, mission and all-sky map"
+      }
+    ]
+  },
+  {
+    "id": "st-06-03",
+    "title": "Reading peaks in a microwave sky",
+    "by": "G. Hinshaw and colleagues",
+    "period": "2006",
+    "aliases": [
+      "WMAP acoustic peaks"
+    ],
+    "concepts": [
+      "oscillations",
+      "temperature"
+    ],
+    "fit": "Three years of WMAP temperature measurements showed peaks and troughs in fluctuations across angular scales, including a clear rise toward a third peak.",
+    "bridge": "An algorithm can uncover order spread across an entire map that no single sky position displays.",
+    "limit": "These peaks belong to a statistical spectrum. They are not bright individual objects in a photograph.",
+    "takeaway": "Ask whether the horizontal axis shows sky position or angular scale.",
+    "sources": [
+      {
+        "title": "Three-Year Wilkinson Microwave Anisotropy Probe (WMAP) Observations: Temperature Analysis",
+        "url": "https://arxiv.org/abs/astro-ph/0603451",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-04",
+    "title": "Estimating a universe from six parameters",
+    "by": "Planck Collaboration and colleagues",
+    "period": "2018",
+    "aliases": [
+      "Planck base cosmology"
+    ],
+    "concepts": [
+      "models",
+      "cosmic microwave background"
+    ],
+    "fit": "Planck's final analysis found broad agreement between a six-parameter cosmological model and measured temperature, polarization and lensing patterns.",
+    "bridge": "Knowledge grows when a compact explanation survives comparisons with several forms of data.",
+    "limit": "Parameter estimates depend on the model, and the paper reports tensions worth investigating.",
+    "takeaway": "State the model assumptions beside a quoted cosmological parameter.",
+    "sources": [
+      {
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "url": "https://arxiv.org/abs/1807.06209",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-05",
+    "title": "Deuterium as a relic of early nucleosynthesis",
+    "by": "Ryan Cooke and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Primordial deuterium abundance"
+    ],
+    "concepts": [
+      "abundances",
+      "early universe"
+    ],
+    "fit": "A reanalysis of a low-metallicity gas absorber against a distant quasar combined new and archival spectra to refine the primordial deuterium estimate.",
+    "bridge": "A small spectral feature can test an account of the early universe independently of microwave maps.",
+    "limit": "Inferring a cosmic baryon density also requires a nuclear calculation and a judgment about the gas's history.",
+    "takeaway": "Identify the observed abundance separately from the density inferred from it.",
+    "sources": [
+      {
+        "title": "One percent determination of the primordial deuterium abundance",
+        "url": "https://arxiv.org/abs/1710.11129",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-06",
+    "title": "Estimating primordial helium from Leo P",
+    "by": "Erik Aver and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Helium in metal-poor galaxies"
+    ],
+    "concepts": [
+      "helium",
+      "uncertainty"
+    ],
+    "fit": "Improved spectroscopic modeling reduced uncertainty in the helium abundance of Leo P, which researchers combined with other systems to estimate primordial helium.",
+    "bridge": "Reducing a known uncertainty can advance a question without discovering a new kind of object.",
+    "limit": "Gas in a present galaxy has a history. The primordial value is inferred across measurements.",
+    "takeaway": "Track the uncertainty for Leo P separately from the final combined abundance.",
+    "sources": [
+      {
+        "title": "Improving Helium Abundance Determinations with Leo P as a Case Study",
+        "url": "https://arxiv.org/abs/2010.04180",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-07",
+    "title": "A collision separates hot gas from gravitating mass",
+    "by": "Douglas Clowe and colleagues",
+    "period": "2006",
+    "aliases": [
+      "Bullet Cluster lensing"
+    ],
+    "concepts": [
+      "dark matter",
+      "gravitational lensing"
+    ],
+    "fit": "In colliding galaxy clusters, weak lensing located most gravitating mass away from the bright, slowed X-ray gas.",
+    "bridge": "Different instruments can distinguish where matter emits light from where gravity bends it.",
+    "limit": "Lensing constrains the mass distribution but does not identify the underlying dark matter particle.",
+    "takeaway": "Compare the mass map with the gas map before interpreting either one alone.",
+    "sources": [
+      {
+        "title": "A direct empirical proof of the existence of dark matter",
+        "url": "https://arxiv.org/abs/astro-ph/0608407",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-08",
+    "title": "Testing light dark matter with an absorption forest",
+    "by": "Takeshi Kobayashi and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Lyman-alpha forest constraints"
+    ],
+    "concepts": [
+      "structure formation",
+      "dark matter"
+    ],
+    "fit": "Researchers used absorption along distant sightlines to constrain models in which ultralight scalar dark matter alters small-scale structure.",
+    "bridge": "A hypothesis about an invisible constituent can yield a prediction about visible structure.",
+    "limit": "The bounds depend on the assumed dark matter fraction and cosmological model. They do not identify a particle.",
+    "takeaway": "Ask which part of the model family the observations exclude.",
+    "sources": [
+      {
+        "title": "Lyman-alpha Constraints on Ultralight Scalar Dark Matter: Implications for the Early and Late Universe",
+        "url": "https://arxiv.org/abs/1708.00015",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-09",
+    "title": "Supernova distances and an accelerating universe",
+    "by": "Adam G. Riess and colleagues",
+    "period": "1998",
+    "aliases": [
+      "Type Ia expansion evidence"
+    ],
+    "concepts": [
+      "acceleration",
+      "distance"
+    ],
+    "fit": "Distant Type Ia supernovae in this study indicated acceleration when their inferred distances were compared with redshifts. The authors examined several potential systematic errors.",
+    "bridge": "An unexpected mismatch between a measurement and a model can motivate a better account of change.",
+    "limit": "The comparison supplies evidence about expansion, without directly identifying the physical cause of acceleration.",
+    "takeaway": "Separate the distance measurement from the proposed explanation for its trend.",
+    "sources": [
+      {
+        "title": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant",
+        "url": "https://arxiv.org/abs/astro-ph/9805201",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-10",
+    "title": "Building a local cosmic distance ladder",
+    "by": "Adam G. Riess and colleagues",
+    "period": "2021",
+    "aliases": [
+      "Cepheid–supernova calibration"
+    ],
+    "concepts": [
+      "distance ladder",
+      "expansion rate"
+    ],
+    "fit": "The SH0ES team observed Cepheids in galaxies that hosted Type Ia supernovae and used geometric calibrators to infer the local Hubble constant.",
+    "bridge": "Every link in a chain of inference should have an identifiable observation and uncertainty.",
+    "limit": "A discrepancy with early-universe inference can reveal an unresolved problem without establishing its cause.",
+    "takeaway": "Trace a quoted expansion rate backward through its calibrators.",
+    "sources": [
+      {
+        "title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team",
+        "url": "https://arxiv.org/abs/2112.04510",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-11",
+    "title": "Measuring expansion with a standard siren",
+    "by": "B. P. Abbott and colleagues",
+    "period": "2017",
+    "aliases": [
+      "GW170817 Hubble measurement"
+    ],
+    "concepts": [
+      "gravitational waves",
+      "cosmic distance"
+    ],
+    "fit": "The merger wave signal supplied a distance, while identification of the host galaxy supplied redshift information for an independent Hubble-constant estimate.",
+    "bridge": "An independent route tests a conclusion without inheriting every rung of another method's ladder.",
+    "limit": "A single event gave a broad interval and the galaxy's local motion mattered.",
+    "takeaway": "Compare uncertainty as well as the central value when judging agreement between methods.",
+    "sources": [
+      {
+        "title": "A gravitational-wave standard siren measurement of the Hubble constant",
+        "url": "https://arxiv.org/abs/1710.05835",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-12",
+    "title": "Confirming galaxies from cosmic dawn",
+    "by": "Stefano Carniani and colleagues",
+    "period": "2024",
+    "aliases": [
+      "JADES galaxies near redshift 14"
+    ],
+    "concepts": [
+      "galaxy formation",
+      "spectroscopy"
+    ],
+    "fit": "Spectra supported the identification of two luminous galaxies near redshift 14. Their emission presented a challenge to assumptions about bright galaxies at such early times.",
+    "bridge": "A promising candidate becomes stronger evidence when a different measurement tests its distance.",
+    "limit": "Two bright objects cannot by themselves establish how common early galaxies were across the sky.",
+    "takeaway": "Distinguish candidate selection from spectroscopic confirmation.",
+    "sources": [
+      {
+        "title": "Spectroscopic confirmation of two luminous galaxies at $z\\sim14$",
+        "url": "https://arxiv.org/abs/2405.18485",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-13",
+    "title": "Reading the chemistry of an early galaxy",
+    "by": "Marco Castellano and colleagues",
+    "period": "2024",
+    "aliases": [
+      "GHZ2 at redshift 12.34"
+    ],
+    "concepts": [
+      "chemical evolution",
+      "galaxies"
+    ],
+    "fit": "Spectroscopy confirmed GHZ2's redshift and supported a low overall metallicity alongside an unusual pattern of element ratios.",
+    "bridge": "A single label such as metal-poor can conceal information carried by the individual elements.",
+    "limit": "The suggested link to the formation of present globular clusters is an interpretation, not a traced ancestry.",
+    "takeaway": "Compare overall metal content with the ratio between two particular elements.",
+    "sources": [
+      {
+        "title": "JWST NIRSpec Spectroscopy of the Remarkable Bright Galaxy GHZ2/GLASS-z12 at Redshift 12.34",
+        "url": "https://arxiv.org/abs/2403.10238",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-14",
+    "title": "An iron-poor star as a record of an earlier explosion",
+    "by": "S. C. Keller and colleagues",
+    "period": "2014",
+    "aliases": [
+      "SMSS J031300.36−670839.3"
+    ],
+    "concepts": [
+      "stellar archaeology",
+      "enrichment"
+    ],
+    "fit": "The star's exceptional element pattern was consistent with enrichment by a low-energy supernova that contributed little iron.",
+    "bridge": "The remains of one process can become the data used to reconstruct a much earlier event.",
+    "limit": "The proposed progenitor comes from comparing abundances with models, not from observing the explosion.",
+    "takeaway": "Identify the measured stellar abundances before naming the proposed ancestor.",
+    "sources": [
+      {
+        "title": "A single low-energy, iron-poor supernova as the source of metals in the star SMSS J 031300.36-670839.3",
+        "url": "https://arxiv.org/abs/1402.1517",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-15",
+    "title": "From a molecular cloud to a star",
+    "by": "NASA",
+    "period": "NASA Science, 2026 edition",
+    "aliases": [
+      "Protostellar collapse"
+    ],
+    "concepts": [
+      "gravity",
+      "stellar birth"
+    ],
+    "fit": "NASA's account follows relatively dense material within a molecular cloud as it contracts and heats during star formation.",
+    "bridge": "A slowly changing local condition can produce a new source of energy without implying any predetermined purpose.",
+    "limit": "A general account of birth does not predict which individual cloud fragment will become a star.",
+    "takeaway": "Distinguish the initial gas cloud, the contracting object and the later fusion-powered star.",
+    "sources": [
+      {
+        "title": "Stars - NASA Science",
+        "url": "https://science.nasa.gov/universe/stars/",
+        "locator": "Star Basics, Birth"
+      }
+    ]
+  },
+  {
+    "id": "st-06-16",
+    "title": "How gas density relates to stellar birth",
+    "by": "Robert C. Jr. Kennicutt",
+    "period": "1997",
+    "aliases": [
+      "Global Schmidt law"
+    ],
+    "concepts": [
+      "star formation",
+      "empirical scaling"
+    ],
+    "fit": "Kennicutt compared gas and star-formation measurements across ordinary disks and starburst galaxies. A power relation described the disk-averaged data well.",
+    "bridge": "A compact empirical rule can support useful predictions while leaving the underlying mechanism open.",
+    "limit": "A different prescription involving orbital time also fit well, so fit alone could not select the cause.",
+    "takeaway": "Compare two rules on systems where their predictions diverge.",
+    "sources": [
+      {
+        "title": "The Global Schmidt Law in Star Forming Galaxies",
+        "url": "https://arxiv.org/abs/astro-ph/9712213",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-17",
+    "title": "The rise and fall of cosmic star formation",
+    "by": "Piero Madau and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Cosmic star-formation history"
+    ],
+    "concepts": [
+      "cosmic time",
+      "population synthesis"
+    ],
+    "fit": "Madau and Dickinson synthesized galaxy surveys at multiple wavelengths to reconstruct a star-formation rate that rose and then declined across cosmic history.",
+    "bridge": "Combining incomplete viewpoints can reveal a long-term trend that no single galaxy exhibits.",
+    "limit": "The reconstruction corrects for obscured light and uneven samples. It is a synthesis, not a direct movie.",
+    "takeaway": "Ask which populations each observing wavelength tends to miss.",
+    "sources": [
+      {
+        "title": "Cosmic Star Formation History",
+        "url": "https://arxiv.org/abs/1403.0007",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-18",
+    "title": "Rings in the disk around HL Tau",
+    "by": "ALMA Partnership and colleagues",
+    "period": "2015",
+    "aliases": [
+      "ALMA dust continuum image"
+    ],
+    "concepts": [
+      "planet formation",
+      "protoplanetary disks"
+    ],
+    "fit": "High-resolution millimeter observations resolved bright and dark rings in the disk around young HL Tau at several wavelengths.",
+    "bridge": "A pattern can guide a question about what is forming before any proposed cause is confirmed.",
+    "limit": "A dark ring is a measured brightness feature. It does not on its own establish a planet at that location.",
+    "takeaway": "Keep the observed ring and a proposed clearing mechanism separate.",
+    "sources": [
+      {
+        "title": "First Results from High Angular Resolution ALMA Observations Toward the HL Tau Region",
+        "url": "https://arxiv.org/abs/1503.02649",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-19",
+    "title": "Measuring stellar distance by parallax",
+    "by": "NASA",
+    "period": "1989–1993",
+    "aliases": [
+      "Hipparcos astrometry"
+    ],
+    "concepts": [
+      "geometry",
+      "stellar distances"
+    ],
+    "fit": "ESA's Hipparcos measured star positions, parallaxes and proper motions. Parallax uses apparent positional change as the observing viewpoint changes.",
+    "bridge": "Multiple viewpoints can turn a change in appearance into information about distance.",
+    "limit": "A star's own motion must be distinguished from the shift caused by the observer's changing position.",
+    "takeaway": "Identify the two kinds of motion in an astrometric measurement.",
+    "sources": [
+      {
+        "title": "Hipparcos - NASA Science",
+        "url": "https://science.nasa.gov/missions/hipparcos/",
+        "locator": "Mission overview, positions, parallaxes and proper motions"
+      }
+    ]
+  },
+  {
+    "id": "st-06-20",
+    "title": "A dead star that briefly brightens its companion",
+    "by": "Ethan Kruse and colleagues",
+    "period": "2014",
+    "aliases": [
+      "KOI-3278 self-lensing binary"
+    ],
+    "concepts": [
+      "white dwarfs",
+      "lensing"
+    ],
+    "fit": "Kepler data showed a recurring bright pulse in a binary system, interpreted as a white dwarf magnifying its companion's light through gravity.",
+    "bridge": "An observation that reverses the expected sign of a transit can point to a different physical process.",
+    "limit": "The inferred remnant mass depends on interpreting the binary geometry and light curve.",
+    "takeaway": "Ask why a passing companion could brighten a source instead of dimming it.",
+    "sources": [
+      {
+        "title": "KOI-3278: A Self-Lensing Binary Star System",
+        "url": "https://arxiv.org/abs/1404.4379",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-21",
+    "title": "A merger heard through spacetime",
+    "by": "The LIGO Scientific Collaboration and colleagues",
+    "period": "2016",
+    "aliases": [
+      "GW150914"
+    ],
+    "concepts": [
+      "black holes",
+      "gravitational waves"
+    ],
+    "fit": "Two detectors observed a changing gravitational-wave signal matching the inspiral and merger of stellar-mass black holes. The final mass was smaller than the initial total.",
+    "bridge": "A physical account can explain where a measured difference goes: in this case, energy carried by waves.",
+    "limit": "The masses and radiated energy were inferred from the waveform with uncertainties.",
+    "takeaway": "Separate the timing recorded at the detectors from the source parameters reconstructed from it.",
+    "sources": [
+      {
+        "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+        "url": "https://arxiv.org/abs/1602.03837",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-22",
+    "title": "A merger observed in waves and light",
+    "by": "The LIGO Scientific Collaboration and colleagues",
+    "period": "2017",
+    "aliases": [
+      "GW170817 and GRB 170817A"
+    ],
+    "concepts": [
+      "neutron stars",
+      "multimessenger astronomy"
+    ],
+    "fit": "A neutron-star inspiral signal was followed by a short gamma-ray burst about 1.7 seconds after the merger, with later light from the same region.",
+    "bridge": "Independent channels can connect an event to a process previously inferred from only one kind of signal.",
+    "limit": "The observation established a link for a short burst and did not establish a common origin for every gamma-ray burst.",
+    "takeaway": "Compare event time, sky position and physical interpretation as separate lines of evidence.",
+    "sources": [
+      {
+        "title": "GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral",
+        "url": "https://arxiv.org/abs/1710.05832",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-23",
+    "title": "Finding strontium in merger debris",
+    "by": "Darach Watson and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Kilonova element identification"
+    ],
+    "concepts": [
+      "nucleosynthesis",
+      "strontium"
+    ],
+    "fit": "Reanalysis of spectra after the neutron-star merger identified strontium in the ejecta, linking such an event with formation of neutron-capture elements.",
+    "bridge": "A broad prediction about heavy matter became more testable when a particular element could be identified.",
+    "limit": "Identifying strontium does not assign the origin of every heavy element in the universe.",
+    "takeaway": "Name the identified element before drawing conclusions about an entire class of elements.",
+    "sources": [
+      {
+        "title": "Identification of strontium in the merger of two neutron stars",
+        "url": "https://arxiv.org/abs/1910.10510",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-24",
+    "title": "The dark center of M87's radio ring",
+    "by": "The Event Horizon Telescope Collaboration",
+    "period": "2019",
+    "aliases": [
+      "M87 black hole shadow"
+    ],
+    "concepts": [
+      "event horizon",
+      "radio astronomy"
+    ],
+    "fit": "The Event Horizon Telescope resolved a bright asymmetric ring around a central dark region and compared it with simulated emission near a massive black hole.",
+    "bridge": "Instruments and models together can reveal a structure inaccessible to ordinary sight.",
+    "limit": "The radiation comes from material near the hole. The image does not show its interior.",
+    "takeaway": "Identify what emitted the measured radio waves and what was inferred from their pattern.",
+    "sources": [
+      {
+        "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+        "url": "https://arxiv.org/abs/1906.11238",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-25",
+    "title": "Two enormous bubbles above and below the Galaxy",
+    "by": "Meng Su and colleagues",
+    "period": "2010",
+    "aliases": [
+      "Fermi bubbles"
+    ],
+    "concepts": [
+      "galactic history",
+      "gamma rays"
+    ],
+    "fit": "Fermi data revealed two large gamma-ray structures extending above and below the Galactic center. The paper considered earlier nuclear activity and a central starburst as possible origins.",
+    "bridge": "A present structure can retain clues to a violent event in a galaxy's past without choosing among all candidate histories.",
+    "limit": "The shapes and spectra constrain the origin more directly than they identify a unique engine.",
+    "takeaway": "List one measured property a proposed origin must reproduce.",
+    "sources": [
+      {
+        "title": "Giant Gamma-ray Bubbles from Fermi-LAT: AGN Activity or Bipolar Galactic Wind?",
+        "url": "https://arxiv.org/abs/1005.5480",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-26",
+    "title": "Radio jets and their host galaxies",
+    "by": "E. Vardoulaki and colleagues",
+    "period": "2020",
+    "aliases": [
+      "Fanaroff–Riley sources in COSMOS"
+    ],
+    "concepts": [
+      "active galaxies",
+      "environment"
+    ],
+    "fit": "Researchers classified faint radio structures and examined their hosts and surroundings. Most classical radio sources in the sample occupied massive galaxies with little ongoing star formation.",
+    "bridge": "A comparison of structure and surroundings can test whether a local feature tracks a wider history.",
+    "limit": "The authors suggest feedback may suppress star formation. Association across hosts does not demonstrate the mechanism in each galaxy.",
+    "takeaway": "Compare host properties among sources selected with the same radio sensitivity.",
+    "sources": [
+      {
+        "title": "FR-type radio sources at 3 GHz VLA-COSMOS: Relation to physical properties and large-scale environment",
+        "url": "https://arxiv.org/abs/2009.10721",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-27",
+    "title": "A background signal shared by pulsar clocks",
+    "by": "Gabriella Agazie and colleagues",
+    "period": "2023",
+    "aliases": [
+      "NANOGrav 15-year data"
+    ],
+    "concepts": [
+      "pulsars",
+      "gravitational-wave background"
+    ],
+    "fit": "Timing records from 67 pulsars showed correlations across the sky consistent with the pattern expected from a gravitational-wave background.",
+    "bridge": "A signal too weak in a single clock can emerge from relationships across many independent records.",
+    "limit": "Evidence for a background does not itself identify which cosmic population produced it.",
+    "takeaway": "Distinguish a shared variation from the angular correlation predicted for gravitational waves.",
+    "sources": [
+      {
+        "title": "The NANOGrav 15-year Data Set: Evidence for a Gravitational-Wave Background",
+        "url": "https://arxiv.org/abs/2306.16213",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-28",
+    "title": "A high-energy neutrino near a flaring blazar",
+    "by": "The IceCube and colleagues",
+    "period": "2018",
+    "aliases": [
+      "IceCube-170922A"
+    ],
+    "concepts": [
+      "neutrinos",
+      "active galaxies"
+    ],
+    "fit": "A detected high-energy neutrino arrived from a direction consistent with a gamma-ray-emitting blazar during a flare. Observations at other wavelengths followed.",
+    "bridge": "Coordinating observations around an event lets several instruments test one proposed source.",
+    "limit": "A spatial and temporal coincidence supports the source hypothesis without proving every high-energy neutrino comes from blazars.",
+    "takeaway": "Ask what coincidence rate would be expected from unrelated events.",
+    "sources": [
+      {
+        "title": "Multi-messenger observations of a flaring blazar coincident with high-energy neutrino IceCube-170922A",
+        "url": "https://arxiv.org/abs/1807.08816",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-29",
+    "title": "A burst class that may reflect a detection bias",
+    "by": "J. T. Bonnell and colleagues",
+    "period": "1999",
+    "aliases": [
+      "BATSE brightness selection"
+    ],
+    "concepts": [
+      "selection bias",
+      "gamma-ray bursts"
+    ],
+    "fit": "Researchers examined bursts lacking detectable high-energy emission and showed how brightness selection could give an apparent subclass its distribution.",
+    "bridge": "Before naming a new kind of object, ask how the instrument classifies weak examples.",
+    "limit": "The explanation concerns this particular selection rule and does not erase genuine physical diversity among bursts.",
+    "takeaway": "Compare how the same burst spectrum would be classified at lower brightness.",
+    "sources": [
+      {
+        "title": "\"No High Energy Emission\" GRB Class Is Attributable to Brightness Bias",
+        "url": "https://arxiv.org/abs/astro-ph/9905319",
+        "locator": "Abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-06-30",
+    "title": "A proposed observatory for long gravitational waves",
+    "by": "Pau Amaro-Seoane and colleagues",
+    "period": "2017",
+    "aliases": [
+      "Laser Interferometer Space Antenna"
+    ],
+    "concepts": [
+      "future observations",
+      "frequency bands"
+    ],
+    "fit": "The LISA mission proposal describes a space-based interferometer designed to observe a low-frequency band of gravitational radiation and target sources beyond ground-based detectors' range.",
+    "bridge": "Execution begins with defining what an instrument must distinguish and why existing instruments miss it.",
+    "limit": "A design sensitivity and a forecast population are prospective capabilities, not reported detections.",
+    "takeaway": "Label each source in a mission proposal as observed elsewhere or expected in the planned band.",
+    "sources": [
+      {
+        "title": "Laser Interferometer Space Antenna",
+        "url": "https://arxiv.org/abs/1702.00786",
+        "locator": "Abstract"
+      }
+    ]
+  }
+]
