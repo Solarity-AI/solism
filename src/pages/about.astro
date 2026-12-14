@@ -5,8 +5,9 @@ import Quotation from '../components/Quotation.astro';
 import { featured, quotes } from '../lib/quotes';
 ---
 <Layout title="Origins · The name, the symbol and this edition · Solism" description="Origins: what the name Solism means, why a sunrise is its symbol, and the purpose of this first public edition of the Solist Codex. Includes a glossary and references.">
-  <div class="container about-edition">
-    <header class="about-intro">
+  <div class="container about-edition origins">
+    <header class="about-intro spread-head">
+      <img class="origins-mark" src="/art/solar-mark.svg" width="56" height="56" alt="" />
       <p class="eyebrow">The name, the symbol and this edition</p>
       <h1>Origins</h1>
       <p>The name Solism joins the sun and the soul. Its sunrise stands for a little more coming into view each morning. This edition sets out the teaching so that anyone can read it and test it.</p>
@@ -46,14 +47,14 @@ import { featured, quotes } from '../lib/quotes';
         <section id="references">
           <h2>References for further reading</h2>
           <p>These entries in the <cite>Stanford Encyclopedia of Philosophy</cite> give independent accounts of three questions the Codex raises.</p>
-          <ul class="edition-refs">
-            <li><a href="https://plato.stanford.edu/entries/panpsychism/#DefiPanp">Panpsychism</a><p>The definition distinguishes theories about experience throughout nature from theories about thought. This distinction helps frame chapter 1’s account of consciousness.</p></li>
-            <li><a href="https://plato.stanford.edu/entries/determinism-causal/#Int">Causal Determinism</a><p>The discussion of predictability explains why fixed laws and an exact past need not make the future predictable to an observer with limited resources.</p></li>
-            <li><a href="https://plato.stanford.edu/entries/identity-personal/#PsycContView">Personal Identity</a><p>The discussion of copying a person’s memories examines whether psychological continuity is sufficient for a person to survive. Chapter 8 raises that question for a possible upload.</p></li>
+          <ul class="edition-refs ref-cards">
+            <li><details><summary><span class="ref-title">Panpsychism</span><cite>Stanford Encyclopedia of Philosophy</cite></summary><p>The definition distinguishes theories about experience throughout nature from theories about thought. This distinction helps frame chapter 1’s account of consciousness.</p><a href="https://plato.stanford.edu/entries/panpsychism/#DefiPanp">plato.stanford.edu/entries/panpsychism</a></details></li>
+            <li><details><summary><span class="ref-title">Causal Determinism</span><cite>Stanford Encyclopedia of Philosophy</cite></summary><p>The discussion of predictability explains why fixed laws and an exact past need not make the future predictable to an observer with limited resources.</p><a href="https://plato.stanford.edu/entries/determinism-causal/#Int">plato.stanford.edu/entries/determinism-causal</a></details></li>
+            <li><details><summary><span class="ref-title">Personal Identity</span><cite>Stanford Encyclopedia of Philosophy</cite></summary><p>The discussion of copying a person’s memories examines whether psychological continuity is sufficient for a person to survive. Chapter 8 raises that question for a possible upload.</p><a href="https://plato.stanford.edu/entries/identity-personal/#PsycContView">plato.stanford.edu/entries/identity-personal</a></details></li>
           </ul>
           <p>For the history of the terms master morality and slave morality, see the following work. The Solist table and position are the edition’s own and are not attributed to its author.</p>
-          <ul class="edition-refs">
-            <li><a href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm">Friedrich Nietzsche, <cite>Beyond Good and Evil</cite>, §260</a><p>The best-known historical discussion of the two terms, in Helen Zimmern’s translation.</p></li>
+          <ul class="edition-refs ref-cards">
+            <li><details><summary><span class="ref-title"><cite>Beyond Good and Evil</cite>, §260</span><span class="ref-source">Friedrich Nietzsche</span></summary><p>The best-known historical discussion of the two terms, in Helen Zimmern’s translation.</p><a href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm">Friedrich Nietzsche, <cite>Beyond Good and Evil</cite>, §260</a></details></li>
           </ul>
           <p>The quotations that accompany the Codex are collected on their own page.</p>
           <ul class="edition-refs">
@@ -64,4 +65,34 @@ import { featured, quotes } from '../lib/quotes';
     </div>
   </div>
 </Layout>
-<style>.glossary-note{margin:.4rem 0 0;font-size:1rem}</style>
+<style>
+  /* Origins: a header on the night canvas under the solar mark, then the rail and a 64ch reading column. */
+  .origins-mark { width: 56px; height: 56px; margin-bottom: var(--s-6); }
+  .origins .about-intro { border-bottom: 0; padding-bottom: 0; }
+  .origins .about-intro > p:last-child { max-width: 40ch; }
+  .origins .about-copy section + section { margin-top: var(--s-16); }
+  .origins .about-copy h2 { margin-bottom: var(--s-6); }
+  .origins .about-nav { position: sticky; top: var(--s-6); align-self: start; }
+  .origins section { scroll-margin-top: var(--s-6); }
+  @media (max-width: 880px) { .origins .about-nav { position: static; } }
+  .glossary-note { max-width: var(--measure); margin: var(--s-2) 0 0; font-size: var(--t-ui); }
+  .glossary-note a { display: inline-block; padding-block: var(--s-3); }
+
+  /* Secondary references: closed outlined cards whose summary names the work and its source. */
+  .ref-cards { display: grid; gap: var(--space-card-gap); margin-block: var(--s-6) var(--s-8); }
+  .ref-cards li { padding: 0; border: 1px solid var(--control-line); border-radius: var(--r-surface); }
+  .ref-cards summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--s-4); min-height: 44px; padding: var(--s-6); cursor: pointer; list-style: none; }
+  .ref-cards summary::-webkit-details-marker { display: none; }
+  .ref-cards summary::after { content: ""; grid-column: 2; grid-row: 1 / span 2; width: 10px; height: 10px; margin-top: -4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .ref-cards details[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
+  .ref-title { font: 700 var(--t-body)/1.3 var(--font-display); }
+  .ref-title cite { font-style: normal; }
+  .ref-cards summary:hover .ref-title { text-decoration: underline; text-underline-offset: .2em; }
+  .ref-cards summary > cite, .ref-source { grid-column: 1; color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-ui); font-style: normal; }
+  .ref-cards details > p { max-width: var(--measure); margin: 0; padding: 0 var(--s-6); font-size: var(--t-ui); }
+  .ref-cards details > a { display: inline-flex; align-items: center; min-height: 44px; margin: var(--s-2) var(--s-6) var(--s-6); font: 700 var(--t-ui)/1.4 var(--font-ui); overflow-wrap: anywhere; }
+  @media print {
+    .ref-cards li { border: 0; }
+    .ref-cards summary, .ref-cards details > p, .ref-cards details > a { padding: 0; margin: 0; }
+  }
+</style>
