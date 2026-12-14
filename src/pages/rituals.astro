@@ -115,7 +115,7 @@ import Quotation from '../components/Quotation.astro';
   .session-reading[open] summary::before {content:'−'}
   .session-reading summary:hover {color:var(--navy);text-decoration:underline;text-underline-offset:.22em}
   .reflections button {min-height:44px;padding:0;border:0;background:none;color:var(--copper);font:600 .87rem/1.5 var(--sans);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
-  @media(max-width:760px){.timer{grid-template-columns:1fr}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{gap:1.5rem}#session{margin-bottom:1.5rem}}
-  @media(max-width:420px){.rhythm ol{column-gap:1rem}.ritual-intro h1{font-size:2.75rem}}
+  @media(max-width:760px){.timer{grid-template-columns:minmax(0,1fr)}.timer-text,.clock-panel{min-width:0;overflow-wrap:anywhere}.controls{flex-wrap:wrap;justify-content:center}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{gap:1.5rem}#session{margin-bottom:1.5rem}}
+  @media(max-width:420px){.timer-text,.clock-panel{padding-inline:1rem}.rhythm ol{column-gap:1rem}.ritual-intro h1{font-size:2.75rem}}
   @media print {.timer,.checkmarks{display:none!important}.session-reading summary::before{display:none}::details-content{display:block!important;content-visibility:visible!important}.rhythm,.reflections{break-inside:avoid}}
 </style>

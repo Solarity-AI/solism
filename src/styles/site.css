@@ -73,3 +73,27 @@ img,svg{max-width:100%;height:auto}img{display:block}
 @media(max-width:520px){.masthead-inner{min-height:4.2rem;gap:.7rem}.wordmark{font-size:1.65rem;gap:.25rem}.wordmark img{width:1.6rem}.footer-inner{gap:.8rem;padding-block:1.65rem}.signature{font-size:1.6rem}.site-footer a{font-size:.75rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{@page{margin:1.8cm}html,body{background:white;color:black}body{font-size:11pt;line-height:1.5}.masthead,.site-footer,.skip,button,select{display:none!important}.container{width:100%}.page-intro{margin:0 0 1em}a{color:inherit}h1,h2,h3{break-after:avoid}p{orphans:3;widows:3}}
+
+/* Search stays within reach when the disclosure is closed. */
+.masthead-inner .site-nav{margin-left:auto}
+.nav-search{display:inline-grid;place-items:center;min-width:44px;min-height:44px;color:inherit}
+.nav-search:hover,.nav-search[aria-current]{color:var(--solar,var(--copper))}
+@media(min-width:881px){
+  .masthead-inner{position:relative}
+  .nav-menu{position:static}
+  .nav-panel{top:100%;left:auto;right:0;max-width:100%;max-height:calc(100dvh - 6rem);overflow:auto;white-space:normal}
+  .nav-panel--teachings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(56rem,100%);gap:1.3rem}
+  .nav-panel--library{width:min(32rem,100%);justify-content:space-between}
+  .nav-panel--lab{width:min(18rem,100%)}
+  .nav-panel a{white-space:normal}
+}
+@media(max-width:880px){
+  .masthead-inner{gap:.65rem}
+  .nav-list .nav-panel{grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr))}
+}
+@media(max-width:360px){
+  .masthead-inner{gap:.25rem}
+  .wordmark{font-size:1.1rem;gap:.35rem}
+  .wordmark img{width:28px;height:28px}
+}
+@media print{.nav-search,.onward{display:none}}

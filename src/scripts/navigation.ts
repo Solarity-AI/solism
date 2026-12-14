@@ -35,9 +35,19 @@ if (nav && compact) {
     // On desktop a dropdown closes once focus moves beyond it.
     menu.addEventListener('focusout', event => {
       const next = (event as FocusEvent).relatedTarget as Node | null;
-      if (wide.matches && next && !menu.contains(next)) closeMenu(menu);
+      if (next && !menu.contains(next)) closeMenu(menu);
     });
   }
+
+  compact.addEventListener('focusout', event => {
+    const next = event.relatedTarget as Node | null;
+    if (!wide.matches && next && !compact.contains(next)) closeMenu(compact);
+  });
+  nav.addEventListener('click', event => {
+    if (!(event.target instanceof Element) || !event.target.closest('a')) return;
+    menus.forEach(menu => closeMenu(menu));
+    if (!wide.matches) closeMenu(compact);
+  });
 
   compact.addEventListener('toggle', () => {
     if (!compact.open) menus.forEach(menu => closeMenu(menu));

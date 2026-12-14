@@ -13,12 +13,22 @@ const comparisons = ['closest-philosophies', 'closest-religions', 'closest-histo
   'opposing-philosophies', 'opposing-religions', 'opposing-historical-figures'].map(slug => `/comparisons/${slug}/`);
 // 23 canonical routes: the 15 of the reviewed baseline minus Questions, plus Principles, Brotherhood,
 // six comparisons and Selected Quotes. Practice became Rituals, so that rename changes no count.
-const pages = ['/', '/principles/', '/codex/', '/codex/read-all/', '/rituals/', '/brotherhood/', '/about/', '/quotes/',
+const baseline = ['/', '/principles/', '/codex/', '/codex/read-all/', '/rituals/', '/brotherhood/', '/about/', '/quotes/',
   '/quotes/selected/', ...comparisons, ...chapters.map(slug => `/codex/${slug}/`)];
+const taxonomy = JSON.parse(readFileSync(new URL('../docs/solism/taxonomy.json',import.meta.url),'utf8'));
+const panels = taxonomy.masthead.filter(i=>i.disclosure);
+const pages=[...baseline,'/search/','/library/','/library/concepts/',...taxonomy.sections.map(s=>s.path),
+  ...taxonomy.sections.flatMap(s=>s.categories.filter(g=>existsSync(new URL('.'+g.path+'index.html',output))).map(g=>g.path)),
+  '/lab/','/lab/psychic/','/lab/consciousness/','/lab/cognitive/','/lab/methods/'];
 const builtPages = dir => readdirSync(dir, { withFileTypes: true }).flatMap(entry => entry.isDirectory()
   ? builtPages(join(dir, entry.name)) : entry.name.endsWith('.html') ? [join(dir, entry.name)] : []);
 const file = path => new URL(path.replace(/^\//, ''), output);
-const document = path => load(readFileSync(file(path.endsWith('/') ? path + 'index.html' : path), 'utf8'));
+const cache = new Map();
+function document(path) {
+  const key=path.endsWith('/') ? path+'index.html' : path;
+  if (!cache.has(key)) cache.set(key,load(readFileSync(file(key),'utf8')));
+  return cache.get(key);
+}
 
 test('every published page has a distinct title, description, heading and canonical address', () => {
   const titles = new Set();
@@ -34,7 +44,7 @@ test('every published page has a distinct title, description, heading and canoni
     descriptions.add(description);
     titles.add($('title').text());
   }
-  assert.equal(pages.length, 23);
+  assert.equal(baseline.length, 23);
   assert.equal(titles.size, pages.length);
   assert.equal(descriptions.size, pages.length);
 });
@@ -138,10 +148,11 @@ test('sitemap covers the reading routes and the social image has the promised di
   assert.equal(png.readUInt32BE(20), 630);
 });
 
-test('every built page is a canonical route, the 404 page or the /practice/ alias', () => {
+test('all routes accounted for, including private results and the legacy alias', () => {
   const root = fileURLToPath(output).replaceAll('\\', '/');
   const built = builtPages(root).map(path => '/' + path.slice(root.length).replace(/index\.html$/, '')).sort();
-  assert.deepEqual(built, [...pages, '/404.html', '/practice/'].sort());
+  assert.equal(document('/lab/results/')('meta[name=robots]').attr('content'),'noindex');
+  assert.deepEqual(built, [...pages, '/404.html', '/practice/', '/lab/results/'].sort());
 });
 
 test('the retired Questions page is gone from pages, links and the sitemap', () => {
@@ -170,22 +181,20 @@ test('no page carries an inline script or style that the content security policy
   }
 });
 
-test('the masthead has 7 items in order and 11 dropdown links on every page', () => {
-  const expected = ['Principles', 'Codex', 'Rituals', 'Brotherhood', 'Comparisons', 'Quotes', 'Origins'];
-  const dropdown = [
-    ['Closest Philosophies', comparisons[0]], ['Closest Religions', comparisons[1]], ['Closest Historical Figures', comparisons[2]],
-    ['Opposing Philosophies', comparisons[3]], ['Opposing Religions', comparisons[4]], ['Opposing Historical Figures', comparisons[5]],
-    ['Selected Quotes', '/quotes/selected/'], ['Solist Aphorisms', '/quotes/#aphorisms'], ['Great Minds', '/quotes/#voices'],
-    ['Esoteric Scriptures', '/quotes/#texts'], ['All Quotes', '/quotes/'],
-  ];
+test('four pillars and all 29 approved destinations are present across the edition', () => {
+  const expected = ['Teachings','Library','Lab','Brotherhood'];
+  const dropdown=panels.flatMap(p=>p.groups.flatMap(g=>g.links.map(l=>[l.label,l.path])));
+  assert.equal(dropdown.length,29);
   for (const path of [...pages, '/404.html']) {
     const $ = document(path);
     assert.equal($('.masthead .wordmark').attr('href'), '/');
     const items = $('.nav-list > .nav-item').map((_, el) => $(el).find('> a, > details > summary').first().text().trim()).get();
     assert.deepEqual(items, expected, path);
-    assert.equal($('.nav-list > .nav-item > details.nav-menu').length, 2, path);
+    assert.equal($('.nav-list > .nav-item > details.nav-menu').length, 3, path);
+    assert.deepEqual($('.nav-panel').toArray().map(el=>$(el).find('a').length),[15,8,6]);
+    assert.equal($('.masthead .nav-search').attr('href'),'/search/');
     assert.deepEqual($('.nav-panel a').map((_, el) => [[$(el).text().trim(), el.attribs.href]]).get(), dropdown, path);
-    assert.deepEqual($('.nav-panel--comparisons .nav-group-title').map((_, el) => $(el).text()).get(), ['Closest', 'Opposing']);
+    assert.deepEqual($('.nav-panel--teachings .nav-group-title').map((_, el) => $(el).text()).get(), ['Foundations','Closest','Opposing','Quotes']);
     assert.equal($('.masthead a, .masthead summary').filter((_, el) => /sign ?up|join|subscribe/i.test($(el).text())).length, 0);
   }
   const brotherhood = document('/brotherhood/');
@@ -242,7 +251,7 @@ test('Origins keeps its address and anchors, quotes F12 and defines both moralit
   assert.equal($('#glossary dl + p a').attr('href'), '/codex/self-love-loyalty-and-justice/');
   assert.equal($('#references a[href="https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"]').length, 1);
   assert.equal($('#references a[href^="https://plato.stanford.edu/"]').length, 3);
-  assert.equal($('.nav-link[href="/about/"]').text(), 'Origins');
+  assert.equal($('.nav-panel a[href="/about/"]').text(), 'Origins');
   assert.doesNotMatch($('main').text(), /\bAbout Solism\b/);
 });
 

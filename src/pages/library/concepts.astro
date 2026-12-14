@@ -1,0 +1,17 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { entries, concepts, conceptId } from '../../lib/library';
+import '../../styles/library.css';
+---
+<Layout title="Concept Index · Solism Library" description="Compare the same idea in accounts from different periods, traditions and works of fiction.">
+  <div class="container library">
+    <header class="page-intro"><a href="/library/">Library</a><h1>Concept Index</h1>
+      <p>Choose a theme to compare how different authors understand it. Each link leads back to the original entry and its sources.</p>
+    </header>
+    <nav class="book-links" aria-label="Concepts">{concepts.map(c=><a href={'#'+conceptId(c)}>{c}</a>)}</nav>
+    {concepts.map(c=><section id={conceptId(c)} class="concept">
+      <h2>{c}</h2>
+      <ul>{entries.filter(e=>e.concepts.some(key=>key.toLowerCase()===c.toLowerCase())).map(e=><li><a href={e.url}>{e.title}</a> · {e.category}<p>{e.bridge}</p></li>)}</ul>
+    </section>)}
+  </div>
+</Layout>

@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { sections, entries } from '../../lib/library';
+import '../../styles/library.css';
+---
+<Layout title="Library · Solism" description="Read primary accounts alongside Solist interpretations, trace a concept across disciplines and find a practice to try.">
+  <div class="container library">
+    <header class="page-intro"><p class="eyebrow">Study · {entries.length.toLocaleString('en')} entries</p>
+      <h1>Library</h1>
+      <p>Start with an account in its own setting. Follow the connection to Solism, then ask where the comparison breaks down.</p>
+      <nav aria-label="Ways to explore" class="book-links"><a href="/library/concepts/">Concept Index</a><a href="/library/practical-magic/">Find a practice</a><a href="/library/markdown/index.md">Markdown edition</a></nav>
+    </header>
+    <ol class="shelves">
+      {sections.map((s,i)=><li data-hue={['tide','solar','lagoon','forest','sky','meadow'][i]}>
+        <p class="eyebrow">{s.groups.length} categories · {s.count} entries</p>
+        <h2><a href={s.path}>{s.name}</a></h2><p>{s.purpose}</p>
+      </li>)}
+    </ol>
+  </div>
+</Layout>

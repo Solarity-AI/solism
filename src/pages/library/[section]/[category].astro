@@ -1,0 +1,54 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { sections, groups, paragraphs, mdPath, conceptId } from '../../../lib/library';
+import '../../../styles/library.css';
+export const getStaticPaths=()=>groups.map(group=>({params:{section:group.section,category:group.slug},props:{group}}));
+const { group:g }=Astro.props;
+const s=sections.find(s=>s.slug===g.section)!;
+const choice=(values:(string|undefined)[])=>[...new Set(values.filter(Boolean))];
+const filters=[
+  ['Theme','theme',choice(g.entries.map(e=>e.theme))],
+  ['Stance','stance',choice(g.entries.map(e=>e.stance))],
+  ['Level','level',choice(g.entries.map(e=>e.practice?.level))],
+  ['Minutes','minutes',choice(g.entries.map(e=>e.practice?.minutes.toString()))],
+  ['Materials','material',choice(g.entries.flatMap(e=>e.practice?.materials??[]))]
+] as const;
+---
+<Layout title={g.title+' · '+s.name+' · Solism'} description={g.title+' · '+g.question}>
+  <div class="container library">
+    <header class="page-intro">
+      <p class="eyebrow"><a href="/library/">Library</a> / <a href={s.path}>{s.name}</a></p>
+      <h1>{g.title}</h1><p>{g.question}</p><a href={mdPath(g)}>Read this category in Markdown</a>
+    </header>
+    <div class="book-tools" data-tools hidden>
+      <label>Find an entry<input type="search" autocomplete="off" data-entry-search /></label>
+      {g.section==='pop-culture' && <label>Medium or subject<select data-medium>{s.groups.map(x=><option value={x.path} selected={x.code===g.code}>{x.title}</option>)}</select></label>}
+      {filters.map(([label,key,values])=>values.length>0 && <label>{label}<select data-filter={key}><option value="">All</option>{values.map(v=><option>{v}</option>)}</select></label>)}
+      <button type="button" data-reset>Clear</button>
+      <output aria-live="polite" data-count>{g.entries.length} entries</output>
+    </div>
+    <div class="articles">
+      {g.entries.map((e,i)=><article id={e.id} data-entry data-theme={e.theme} data-stance={e.stance}
+          data-level={e.practice?.level} data-minutes={e.practice?.minutes} data-material={e.practice?.materials.join('|')}>
+        <p class="eyebrow">{String(i+1).padStart(2,'0')} · {[e.theme,e.stance,e.practice?.level].filter(Boolean).join(' · ')||g.title}</p>
+        <h2><a href={'#'+e.id}>{e.title}</a></h2>
+        <p class="credit">{[e.by,e.period].filter(Boolean).join(' · ')}</p>
+        <p>{e.practice?.purpose??e.fit}</p>
+        <details><summary>{e.practice?'Follow the practice':'Read the comparison'} <span class="visually-hidden">for {e.title}</span></summary>
+          {paragraphs(e).filter(([label])=>label!==(e.practice?'Purpose':e.rank?'The example':'The account')).map(([label,body])=>
+            <div><h3>{label}</h3><p>{body}</p></div>)}
+          {e.reachUrl && <a href={e.reachUrl} rel="noreferrer">Source for cultural reach</a>}
+          <h3>Sources</h3>
+          <ul>{e.sources.map(source=><li><a href={source.url} rel="noreferrer">{source.title} · {source.locator}</a></li>)}</ul>
+          {e.practice && <p><a href="/lab/methods/">Plan a test before drawing conclusions</a></p>}
+          <nav aria-label="Related concepts" class="book-links">{e.concepts.map(c=><a href={'/library/concepts/#'+conceptId(c)}>{c}</a>)}</nav>
+          <nav aria-label="Adjacent entries" class="book-links">
+            {i>0 && <a href={g.entries[i-1].url}>Previous · {g.entries[i-1].title}</a>}
+            {i<g.entries.length-1 && <a href={g.entries[i+1].url}>Next · {g.entries[i+1].title}</a>}
+          </nav>
+        </details>
+      </article>)}
+    </div>
+  </div>
+  <script>import '../../../scripts/library';</script>
+</Layout>

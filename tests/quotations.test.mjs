@@ -154,7 +154,7 @@ test('contents, footer and the Quotes menu link to the collection', () => {
   assert.equal(contents('.edition-index > .contents-more a[href="/quotes/"]').text(), 'Quotations');
   for (const path of ['/', '/quotes/', '/codex/']) {
     const $ = document(path);
-    assert.equal($('.masthead .nav-panel--quotes a[href="/quotes/"]').text(), 'All Quotes', path);
+    assert.equal($('.masthead .nav-panel--teachings .nav-group:last-child a[href="/quotes/"]').text(), 'All Quotes', path);
     assert.equal($('.site-footer a[href="/quotes/"]').text(), 'Quotes');
     assert.equal($('.site-footer .signature').text(), 'Always Better');
   }
@@ -181,7 +181,7 @@ test('collection sections match the Quotes menu labels', () => {
   assert.deepEqual(sections.map(section => section.title), ['Solist Aphorisms', 'Great Minds', 'Esoteric Scriptures']);
   const $ = document('/quotes/');
   assert.deepEqual(['aphorisms', 'voices', 'texts'].map(id => $(`#${id}-title`).text()), ['Solist Aphorisms', 'Great Minds', 'Esoteric Scriptures']);
-  const menu = $('.masthead .nav-panel--quotes a').map((_, el) => [[$(el).text(), el.attribs.href]]).get();
+  const menu = $('.masthead .nav-panel--teachings .nav-group:last-child a').map((_, el) => [[$(el).text(), el.attribs.href]]).get();
   assert.deepEqual(menu, [
     ['Selected Quotes', '/quotes/selected/'], ['Solist Aphorisms', '/quotes/#aphorisms'], ['Great Minds', '/quotes/#voices'],
     ['Esoteric Scriptures', '/quotes/#texts'], ['All Quotes', '/quotes/'],

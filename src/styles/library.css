@@ -1,0 +1,26 @@
+.library{padding-block:clamp(2rem,5vw,5rem);overflow-wrap:anywhere}
+.library .page-intro{max-width:48rem;margin:0 0 2.5rem}
+.library h1{font-size:clamp(2.5rem,6vw,5.3rem);margin:.25em 0}
+.library h2{font-size:clamp(1.65rem,3.5vw,2.5rem);line-height:1.12;margin:.35em 0}
+.library h3{font-size:1.25rem;margin:1.5rem 0 .5rem}
+.library p{max-width:65ch;line-height:1.65}
+.library .credit{font-style:italic;margin:.4rem 0 1.2rem}
+.library .book-links,.book-tools:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;margin-block:1.5rem}
+.library .book-links a,.library summary{display:inline-flex;align-items:center;min-height:44px}
+.library summary{cursor:pointer;font-weight:600;color:var(--link,var(--copper))}
+.library summary::before{content:'+';margin-right:.6rem}
+.library details[open] summary::before{content:'−'}
+.library .shelves{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));padding:0;gap:1.5rem}
+.library .shelves li{border-radius:var(--r-surface,.5rem);padding:clamp(1.3rem,3vw,2.5rem);border:1px solid var(--line)}
+.library .shelves a{color:inherit}
+.library .articles,.library .concept,.search-results{max-width:48rem;margin-inline:auto}
+.library article,.library .concept,.search-results li{border-top:1px solid var(--control-line,var(--line));padding-block:2rem;scroll-margin-top:1.5rem}
+.library :target{border-color:var(--solar,var(--copper))}
+.book-tools label{display:grid;min-width:min(100%,10rem);gap:.5rem;max-width:100%}
+.book-tools input,.book-tools select,.book-tools button{min-height:46px;font:inherit;padding:.6rem .85rem;max-width:100%;min-width:0;border:1px solid var(--control-line,currentColor);border-radius:var(--r-control,.25rem);background:var(--canvas,transparent);color:inherit}
+.book-tools button{align-self:end;cursor:pointer}
+.library li{line-height:1.6}
+@media print{.book-tools,.library summary,.library .book-links{display:none!important}.library details::details-content{content-visibility:visible;display:contents}.library article[hidden]{display:block}}
+.library [hidden]{display:none!important}
+.library [data-directory] li{padding-block:.5rem}
+.library .search-results p{margin:0}

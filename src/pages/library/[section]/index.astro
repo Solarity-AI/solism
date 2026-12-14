@@ -1,0 +1,24 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { sections } from '../../../lib/library';
+import '../../../styles/library.css';
+export const getStaticPaths=()=>sections.map(section=>({params:{section:section.slug},props:{section}}));
+const {section:s}=Astro.props;
+---
+<Layout title={s.name+' · Solism Library'} description={s.purpose}>
+  <div class="container library">
+    <header class="page-intro">
+      <p class="eyebrow"><a href="/library/">Library</a> / {s.count} entries</p>
+      <h1>{s.name}</h1><p>{s.purpose}</p>
+    </header>
+    {s.slug==='practical-magic' && <p>Choose a method you can stop freely. Record an observation before interpreting it. To test a prediction, use a fixed <a href="/lab/methods/">experimental method</a>.</p>}
+    <ol class="shelves">
+      {s.groups.map((g,i)=><li data-hue={['tide','meadow','sky','forest','solar','lagoon'][i%6]}>
+        <p class="eyebrow">{g.entries.length} entries</p>
+        <h2><a href={g.path}>{g.title}</a></h2>
+        <p>{g.section==='pop-culture'?g.question:g.entries.slice(0,3).map(e=>e.title).join(' · ')}</p>
+      </li>)}
+    </ol>
+    <nav class="book-links" aria-label="Continue reading"><a href="/library/concepts/">Concept Index</a><a href="/search/">Search this edition</a></nav>
+  </div>
+</Layout>
