@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { chapterNumber, chapterUrl, getChapters } from '../../lib/codex';
+import { chapterFor, chapterNumber, chapterUrl, getChapters } from '../../lib/codex';
 import { comparisons } from '../../lib/comparisons';
 import { comparisonPages } from '../../lib/navigation';
 import '../../styles/edition.css';
@@ -11,7 +11,6 @@ export function getStaticPaths() {
 const { page } = Astro.props;
 const comparison = comparisons[page.slug];
 const chapters = await getChapters();
-const chapterFor = (number: number) => chapters.find(chapter => chapter.data.number === number)!;
 const closest = page.kind === 'Closest';
 const others = comparisonPages.filter(other => other.slug !== page.slug);
 ---
@@ -28,7 +27,7 @@ const others = comparisonPages.filter(other => other.slug !== page.slug);
     </aside>
     <ol class="comparison-list">
       {comparison.entries.map(entry => {
-        const chapter = chapterFor(entry.chapter);
+        const chapter = chapterFor(chapters, entry.chapter);
         return <li class="comparison-entry" data-comparison-entry>
           <p class="comparison-rank" aria-hidden="true">{String(entry.rank).padStart(2, '0')}</p>
           <div>
