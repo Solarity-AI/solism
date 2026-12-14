@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Quotation from '../../components/Quotation.astro';
+import { permalink, quoteById, quotes, selectedIds } from '../../lib/quotes';
+import '../../styles/edition.css';
+
+const selection = selectedIds.map(quoteById);
+---
+<Layout title="Selected Quotes · Solism" description="Ten quotations chosen as a first reading of Solism, from the Solist Aphorisms and the Great Minds. Each links to its entry in the full collection.">
+  <div class="container about-edition selected-quotes">
+    <header class="about-intro">
+      <p class="eyebrow">Quotes <span aria-hidden="true">/</span> A first reading</p>
+      <h1>Selected Quotes</h1>
+      <p>Ten quotations to begin with. Each is the same record that appears in the full collection.</p>
+    </header>
+    <ol class="selected-list">
+      {selection.map(quote => <li data-selected={quote.id}>
+        <Quotation id={quote.id} tone="coda" />
+        <a class="selected-entry" href={permalink(quote)}>Read in the collection<span class="visually-hidden"> ({quote.id})</span>&nbsp;<span aria-hidden="true">→</span></a>
+      </li>)}
+    </ol>
+    <p class="selected-more"><a href="/quotes/">All {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a></p>
+  </div>
+</Layout>
+<style>
+  .selected-list { list-style: none; max-width: 44rem; margin: 0; padding: 0; }
+  .selected-list li { padding-block: 2rem 1rem; border-bottom: 1px solid var(--line); }
+  .selected-list li :global(.quotation--coda) { margin-top: 0; }
+  .selected-entry, .selected-more a { display: inline-flex; align-items: center; min-height: 44px; font: 500 .86rem/1.4 var(--sans); }
+  .selected-more { margin: 1.5rem 0 0; }
+  @media print { .selected-entry, .selected-more { display: none; } }
+</style>

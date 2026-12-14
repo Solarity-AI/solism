@@ -1,0 +1,77 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { chapterFor, chapterNumber, chapterUrl, getChapters } from '../../lib/codex';
+import { comparisons } from '../../lib/comparisons';
+import { comparisonPages } from '../../lib/navigation';
+import '../../styles/edition.css';
+
+export function getStaticPaths() {
+  return comparisonPages.map(page => ({ params: { slug: page.slug }, props: { page } }));
+}
+const { page } = Astro.props;
+const comparison = comparisons[page.slug];
+const chapters = await getChapters();
+const closest = page.kind === 'Closest';
+const others = comparisonPages.filter(other => other.slug !== page.slug);
+---
+<Layout title={`${page.title} · Comparisons · Solism`} description={`${page.title}: ten ${closest ? 'close neighbours of' : 'sharp contrasts with'} Solism, ranked by editorial judgment, each with its decisive point of ${closest ? 'difference' : 'disagreement'}, a Codex chapter and a checked source.`}>
+  <div class="container comparison">
+    <header class="about-intro comparison-intro">
+      <p class="eyebrow">Comparisons <span aria-hidden="true">/</span> {page.kind}</p>
+      <h1>{page.title}</h1>
+      <p>{comparison.intro}</p>
+    </header>
+    <aside class="comparison-method" aria-label="How this ranking was made">
+      <p>The order is an editorial judgment, not a measurement. It weighs {closest ? 'overlap' : 'disagreement'} on six questions: cosmic self-knowledge, the status of the individual, self-mastery, knowledge and power, freedom, and the final aim.</p>
+      <p>Each entry states a documented view in its own terms. None of these {page.subject.toLowerCase()} endorsed or answered Solism, which came later.</p>
+    </aside>
+    <ol class="comparison-list">
+      {comparison.entries.map(entry => {
+        const chapter = chapterFor(chapters, entry.chapter);
+        return <li class="comparison-entry" data-comparison-entry>
+          <p class="comparison-rank" aria-hidden="true">{String(entry.rank).padStart(2, '0')}</p>
+          <div>
+            <h2>{entry.name}</h2>
+            <p class="comparison-idea">{entry.idea}</p>
+            <dl>
+              <dt>Where Solism agrees</dt><dd data-agreement>{entry.agreement}</dd>
+              <dt>{closest ? 'The decisive difference' : 'The decisive disagreement'}</dt><dd data-disagreement>{entry.disagreement}</dd>
+            </dl>
+            <p class="comparison-links">
+              <a class="comparison-chapter" href={chapterUrl(chapter)}>Read chapter {chapterNumber(chapter)} · {chapter.data.title}&nbsp;<span aria-hidden="true">→</span></a>
+              <span class="comparison-source">Source: <cite><a href={entry.source.url}>{entry.source.title}</a></cite>, {entry.source.locator}</span>
+            </p>
+          </div>
+        </li>;
+      })}
+    </ol>
+    <nav class="comparison-more" aria-label="Other comparisons">
+      <p class="eyebrow">Other comparisons</p>
+      <ul>{others.map(other => <li><a href={other.url}>{other.title}</a></li>)}</ul>
+    </nav>
+  </div>
+</Layout>
+<style>
+  .comparison { padding-bottom: clamp(3rem, 6.8vw, 6.5rem); }
+  .comparison-intro > p:last-child { max-width: 46ch; }
+  .comparison-method { max-width: 62ch; margin: 2rem 0 1rem; padding-left: 1.3rem; border-left: 1px solid #c9bda8; color: #49464a; font-size: 1rem; }
+  .comparison-method p { margin: 0 0 .6rem; }
+  .comparison-list { list-style: none; margin: 0; padding: 0; max-width: 52rem; }
+  .comparison-entry { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.2rem; padding-block: 2rem 1.4rem; border-top: 1px solid var(--line); }
+  .comparison-rank { margin: 0; font: 500 2.6rem/1 var(--serif); color: var(--copper); font-variant-numeric: lining-nums tabular-nums; }
+  .comparison-entry h2 { margin: 0 0 .45rem; font-size: clamp(1.9rem, 3vw, 2.5rem); }
+  .comparison-idea { margin: 0 0 1rem; font: italic 500 1.32rem/1.35 var(--serif); }
+  .comparison-entry dl { margin: 0; }
+  .comparison-entry dt { margin-top: .8rem; font: 600 .68rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
+  .comparison-entry dd { margin: .25rem 0 0; font-size: 1.02rem; line-height: 1.62; }
+  .comparison-links { display: flex; flex-direction: column; gap: .1rem; margin: 1rem 0 0; font: 500 .86rem/1.45 var(--sans); }
+  .comparison-links a { display: inline-block; padding-block: .6rem; }
+  .comparison-chapter { text-decoration: none; }
+  .comparison-source { color: var(--muted); }
+  .comparison-source a { color: #4b4740; }
+  .comparison-more { max-width: 52rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .comparison-more ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.6rem; margin: .5rem 0 0; padding: 0; font: 500 .9rem/1.4 var(--sans); }
+  .comparison-more a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 560px) { .comparison-entry { grid-template-columns: minmax(0, 1fr); gap: .3rem; } .comparison-rank { font-size: 2rem; } }
+  @media print { .comparison-more { display: none; } .comparison-entry { break-inside: avoid; } .comparison-rank, .comparison-entry dt { color: black; } }
+</style>

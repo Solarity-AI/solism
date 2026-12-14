@@ -8,8 +8,8 @@ import '../styles/quotations.css';
 interface Props {
   id: string;
   variant?: 'feature' | 'entry';
-  /** Featured placements only: epigraph (chapters), inscription (home), reading (practice) or coda. */
-  tone?: 'epigraph' | 'inscription' | 'reading' | 'coda';
+  /** Featured placements and contextual citations: epigraph (chapters), inscription (home), reading (rituals), coda, or plate (light type on the navy Brotherhood plate). */
+  tone?: 'epigraph' | 'inscription' | 'reading' | 'coda' | 'plate';
   /** Collection entries only: the chapter paired with this quotation. */
   chapter?: Chapter;
 }

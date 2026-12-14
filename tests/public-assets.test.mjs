@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -25,22 +25,33 @@ test('release accepts only tracked regular public assets, including when git ign
   assert.match(check().stderr, /untracked or ignored/);
   rmSync(extra);
 
-  const link = join(cwd, 'public', 'linked.txt');
-  symlinkSync('../.gitignore', link);
-  git('add', 'public/linked.txt');
+  // The checker reads Git's index. This also exercises link mode on hosts without symlink privileges.
+  const target = execFileSync('git', ['hash-object', '-w', '--stdin'], {
+    cwd, input: '../.gitignore', encoding: 'utf8',
+  }).trim();
+  git('update-index', '--add', '--cacheinfo', '120000', target, 'public/linked.txt');
   assert.match(check().stderr, /regular tracked files/);
 });
 
-test('all visitor routes require secure transport on this hostname', () => {
-  const headers = readFileSync(new URL('../dist/_headers', import.meta.url), 'utf8');
-  const globalRule = headers.split(/(?=^\S)/m).find(rule => rule.startsWith('/*\n'));
-  assert.match(globalRule, /^\s*Strict-Transport-Security: max-age=31536000\s*$/m);
+function headerRules() {
+  return readFileSync(new URL('../dist/_headers', import.meta.url), 'utf8')
+    .replaceAll('\r\n', '\n').trim().split(/\n(?=\/)/);
+}
+
+test('all visitor routes enforce the reading and privacy policies', () => {
+  const globalRule = headerRules().find(rule => rule.startsWith('/*\n'));
+  assert.ok(globalRule, 'missing site-wide header rule');
+  assert.match(globalRule, /^  Strict-Transport-Security: max-age=31536000$/m);
+  assert.match(globalRule, /^  Content-Security-Policy: default-src 'none'; .*frame-ancestors 'none'; .*connect-src 'none'$/m);
+  assert.match(globalRule, /^  Referrer-Policy: no-referrer$/m);
+  assert.match(globalRule, /^  X-Content-Type-Options: nosniff$/m);
+  assert.match(globalRule, /^  Cross-Origin-Opener-Policy: same-origin$/m);
+  assert.match(globalRule, /^  Permissions-Policy: camera=\(\), microphone=\(\), geolocation=\(\)$/m);
 });
 
 test('only emitted fingerprinted bundles get a long-lived cache rule', () => {
   const dist = new URL('../dist/', import.meta.url);
-  const headers = readFileSync(new URL('_headers', dist), 'utf8');
-  const rules = headers.trim().split(/\n(?=\/)/);
+  const rules = headerRules();
   const immutable = rules.filter(rule => rule.includes('immutable'));
   const targets = immutable.map(rule => rule.split('\n')[0]);
   const expected = readdirSync(new URL('_astro/', dist)).filter(name => /\.(css|js)$/.test(name));

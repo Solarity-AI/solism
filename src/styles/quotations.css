@@ -27,9 +27,18 @@
 .quotation--reading { margin: .35rem 0 .3rem; padding-left: 1rem; }
 .quotation--reading blockquote p { font-size: 1.28rem; line-height: 1.34; }
 
-/* Questions and About: a closing note, set smaller than the headings around it. */
+/* Origins and Selected Quotes: a closing note, set smaller than the headings around it. */
 .quotation--coda { margin-block: 2.5rem 0; }
 .quotation--coda blockquote p { font-size: clamp(1.3rem, 2vw, 1.55rem); line-height: 1.32; }
+
+/* Brotherhood: warm ivory type on the navy plate. */
+.quotation--plate { padding-left: 0; border-left: 0; color: #f6efe0; }
+.quotation--plate .quote-mark { color: var(--gold); }
+.quotation--plate blockquote p { font-size: clamp(1.45rem, 2.3vw, 1.95rem); line-height: 1.3; }
+.quotation--plate figcaption { margin-top: 1rem; color: #d9cfbd; }
+.quotation--plate figcaption a { color: var(--gold); border-color: rgba(240, 192, 104, .45); }
+.quotation--plate figcaption a:hover { color: #ffe1a6; }
+.quotation--plate :focus-visible { outline-color: var(--gold); }
 
 /* The collection */
 .quotation--entry { padding-block: 1.9rem 1.6rem; border-top: 1px solid var(--line); scroll-margin-top: 2.5rem; }

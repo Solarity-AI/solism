@@ -1,5 +1,5 @@
 name: Suggest an edition improvement
-description: Suggest a change to reading, navigation or practice.
+description: Suggest a change to reading, navigation or the rituals.
 labels: ["enhancement"]
 body:
   - type: markdown

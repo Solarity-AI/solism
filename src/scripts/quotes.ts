@@ -1,3 +1,4 @@
+import { replaceHistory } from '../lib/history';
 // Progressive search for /quotes/. Without JavaScript every quotation stays visible and every link works.
 import { normalizeSearch } from '../lib/search-text';
 
@@ -10,34 +11,41 @@ const clear = document.querySelector<HTMLButtonElement>('#quote-clear')!;
 const empty = document.querySelector<HTMLElement>('#quote-empty')!;
 const reset = document.querySelector<HTMLButtonElement>('#quote-reset')!;
 const sourceNote = document.querySelector<HTMLElement>('[data-source-note]');
-const sections = [...document.querySelectorAll<HTMLElement>('[data-section]')];
-const entries = [...document.querySelectorAll<HTMLElement>('[data-quote]')].map(element => ({
-  element,
-  chapter: element.dataset.chapter!,
-  haystack: normalizeSearch([...element.querySelectorAll('[data-search]')].map(node => node.textContent).join(' ')),
+const sections = [...document.querySelectorAll<HTMLElement>('[data-section]')].map(section => ({
+  section,
+  label: document.querySelector<HTMLElement>(`[data-count="${section.id}"]`),
+  entries: [...section.querySelectorAll<HTMLElement>('[data-quote]')].map(element => ({
+    element,
+    chapter: element.dataset.chapter!,
+    haystack: normalizeSearch([...element.querySelectorAll('[data-search]')].map(node => node.textContent).join(' ')),
+  })),
 }));
-const total = entries.length;
+const total = sections.reduce((sum, group) => sum + group.entries.length, 0);
+
+function updateCount(label: HTMLElement | null, text: string) {
+  if (label && label.textContent !== text) label.textContent = text;
+}
 
 function apply({ q, chapter: selected }: Filters, remember = true) {
   const words = normalizeSearch(q).split(' ').filter(Boolean);
   let shown = 0;
-  for (const entry of entries) {
-    const visible = (!selected || entry.chapter === selected) && words.every(word => entry.haystack.includes(word));
-    entry.element.hidden = !visible;
-    if (visible) shown++;
+  for (const { section, label, entries } of sections) {
+    let visible = 0;
+    for (const entry of entries) {
+      const matches = (!selected || entry.chapter === selected) && words.every(word => entry.haystack.includes(word));
+      entry.element.toggleAttribute('hidden', !matches);
+      if (matches) visible++;
+    }
+    shown += visible;
+    section.toggleAttribute('hidden', visible === 0);
+    updateCount(label, String(visible));
   }
-  for (const section of sections) {
-    const visible = section.querySelectorAll('[data-quote]:not([hidden])').length;
-    section.hidden = visible === 0;
-    const label = document.querySelector<HTMLElement>(`[data-count="${section.id}"]`);
-    if (label) label.textContent = String(visible);
-  }
-  if (sourceNote) sourceNote.hidden = Boolean(sourceNote.previousElementSibling?.hasAttribute('hidden'));
+  sourceNote?.toggleAttribute('hidden', Boolean(sourceNote.previousElementSibling?.hasAttribute('hidden')));
   const filtering = words.length > 0 || Boolean(selected);
-  count.textContent = filtering ? `${shown} of ${total} quotations` : `${total} quotations`;
-  clear.hidden = !filtering;
-  empty.hidden = shown > 0;
-  if (remember) history.replaceState({ ...(history.state ?? {}), quoteFilters: filtering ? { q, chapter: selected } : null }, '');
+  updateCount(count, filtering ? `${shown} of ${total} quotations` : `${total} quotations`);
+  clear.toggleAttribute('hidden', !filtering);
+  empty.toggleAttribute('hidden', shown > 0);
+  if (remember) replaceHistory({ ...(history.state ?? {}), quoteFilters: filtering ? { q, chapter: selected } : null });
 }
 
 const current = (): Filters => ({ q: search.value, chapter: chapter.value });

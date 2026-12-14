@@ -17,18 +17,17 @@ test('reading and practice load without external requests or analytics beacons',
   expect(sitemap.status()).toBe(200);
   const xml = load(await sitemap.text(), { xmlMode: true });
   const routes = xml('url > loc').map((_, el) => new URL(xml(el).text()).pathname).get();
-  expect(routes).toEqual(expect.arrayContaining(['/codex/read-all/', '/practice/', '/questions/']));
+  expect(routes).toEqual(expect.arrayContaining(['/codex/read-all/', '/rituals/', '/brotherhood/', '/principles/']));
 
   for (const route of routes) {
     const response = await page.goto(route, { waitUntil: 'networkidle' });
     expect(response?.status(), route).toBe(200);
-    if (route === '/practice/') {
+    if (route === '/rituals/') {
       await page.getByRole('button', { name: 'Start', exact: true }).click();
       await page.getByRole('checkbox').check();
     }
-    if (route === '/questions/') {
-      await page.locator('#example-link').click();
-      await page.getByRole('combobox').selectOption('equal');
+    if (route === '/brotherhood/') {
+      await page.getByRole('link', { name: 'The pupil', exact: true }).click();
     }
   }
 

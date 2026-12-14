@@ -21,8 +21,18 @@ test.describe('without JavaScript', () => {
     await expect(page.locator('#s03')).toBeInViewport();
   });
 
+  test('readers can reach every collection section again without scripts', async ({ page }) => {
+    await page.goto('/quotes/#e10');
+    const index = page.getByRole('navigation', { name: 'Collection index' });
+    await page.locator('#texts').getByRole('link', { name: 'Back to collection index' }).click();
+    await expect(index).toBeFocused();
+    await expect(index.getByRole('link', { name: 'Search quotations' })).toHaveCount(0);
+    await index.getByRole('link', { name: /Great Minds/ }).click();
+    await expect(page.locator('#voices h2')).toBeInViewport();
+  });
+
   test('practice readings open as native disclosures', async ({ page }) => {
-    await page.goto('/practice/');
+    await page.goto('/rituals/');
     const reading = page.locator('details[data-reading="review"]');
     await expect(reading.locator('.quote-text')).toBeHidden();
     await reading.getByText('Reading for Review').click();
@@ -49,6 +59,26 @@ test.describe('search and chapter selection', () => {
     await expect(page.locator('[data-count="aphorisms"]')).toHaveText('0');
   });
 
+  test('equivalent search terms leave results and the live count untouched', async ({ page }) => {
+    const search = page.getByRole('searchbox');
+    await search.fill('seneca');
+    await expect(visibleEntries(page).first()).toBeVisible();
+    const mutations = await search.evaluate(input => {
+      const observer = new MutationObserver(() => {});
+      observer.observe(document.querySelector('.quotes-grid'), {
+        subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden'],
+      });
+      input.value = 'SENECA ';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      const changes = observer.takeRecords().length;
+      observer.disconnect();
+      return changes;
+    });
+    expect(mutations).toBe(0);
+    await expect(search).toHaveValue('SENECA ');
+    await expect(visibleEntries(page).first()).toBeVisible();
+  });
+
   test('author, theme and apostrophe searches, chapter selection and clear', async ({ page }) => {
     const search = page.getByRole('searchbox');
     await search.fill('FEYNMAN');
@@ -64,8 +94,10 @@ test.describe('search and chapter selection', () => {
     await page.getByRole('combobox', { name: 'Related chapter' }).selectOption('7');
     await expect(visibleEntries(page)).toHaveCount(2);
     await expect(page.locator('#s08')).toBeVisible();
+    await expect(page.locator('[data-count="aphorisms"]')).toHaveText('1');
+    await expect(page.locator('#aphorisms .quote-section-head')).not.toContainText('Twenty sayings');
     await expect(page.locator('#f17')).toBeVisible();
-    await page.getByRole('button', { name: 'Clear search' }).click();
+    await page.getByRole('button', { name: 'Clear filters' }).click();
     await expect(visibleEntries(page)).toHaveCount(50);
     await expect(page.getByRole('combobox', { name: 'Related chapter' })).toHaveValue('');
     await expect(search).toBeFocused();
@@ -75,6 +107,7 @@ test.describe('search and chapter selection', () => {
     await page.getByRole('searchbox').fill('xylophone');
     await expect(visibleEntries(page)).toHaveCount(0);
     await expect(page.locator('#quote-count')).toHaveText('0 of 50 quotations');
+    await expect(page.locator('#quote-empty')).toContainText('Check the spelling or try fewer words.');
     await page.getByRole('button', { name: 'Show all 50 quotations' }).click();
     await expect(visibleEntries(page)).toHaveCount(50);
     await expect(page.locator('#quote-empty')).toBeHidden();
@@ -125,7 +158,7 @@ test('keyboard users reach the search, the chapter selector and each entry link 
   await page.keyboard.press('Tab');
   await expect(page.getByRole('combobox', { name: 'Related chapter' })).toBeFocused();
   await page.keyboard.press('Tab');
-  await expect(page.getByRole('button', { name: 'Clear search' })).toBeFocused();
+  await expect(page.getByRole('button', { name: 'Clear filters' })).toBeFocused();
   await page.keyboard.press('Tab');
   const focused = page.locator(':focus');
   await expect(focused).toHaveAttribute('href', /^https:/);
@@ -135,7 +168,7 @@ test('keyboard users reach the search, the chapter selector and each entry link 
 
 test('the practice readings stay outside the timer and its live regions', async ({ page }) => {
   await page.clock.install({ time: new Date(2026, 3, 15, 9, 0) });
-  await page.goto('/practice/');
+  await page.goto('/rituals/');
   await expect(page.locator('#timer details, [aria-live] details, [role=status] details')).toHaveCount(0);
   for (const [id, text] of [['plan', 'deliberately leave untouched'], ['see-clearly', 'I do not understand'],
     ['master-yourself', 'who crowned it emperor'], ['act', 'not knowledge, but action'], ['review', 'we learn by doing them']]) {
@@ -170,3 +203,17 @@ for (const width of [320, 390]) {
     await expect(entries(page)).toHaveCount(50);
   });
 }
+
+test('returning from filtered results keeps the selection and focuses search', async ({ page }) => {
+  await page.goto('/quotes/');
+  await page.locator('#quote-chapter').selectOption('7');
+  const returns = page.getByRole('link', { name: 'Back to collection index' });
+  await expect(returns).toHaveCount(2);
+  await returns.last().click();
+  const index = page.getByRole('navigation', { name: 'Collection index' });
+  await expect(index).toBeFocused();
+  await index.getByRole('link', { name: 'Search quotations' }).click();
+  await expect(page.getByRole('searchbox')).toBeFocused();
+  await expect(page.locator('#quote-chapter')).toHaveValue('7');
+  await expect(visibleEntries(page)).toHaveCount(2);
+});

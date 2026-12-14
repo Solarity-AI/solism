@@ -60,7 +60,7 @@
         "name": "Ayn Rand’s ethics of rational self-interest",
         "idea": "Rand holds that each person’s own life is their ultimate value and condemns altruism, which makes self-sacrifice the highest moral duty.",
         "agreement": "Solism shares the rejection of compulsory self-sacrifice and counts loved ones as part of a person’s long-term interest rather than a claim against it.",
-        "disagreement": "Rand makes the non-initiation of force the basic principle of ethics and politics and counts honesty a virtue. Solism entertains deception or cruelty for a perceived lasting gain and calls revenge necessary for deterrence.",
+        "disagreement": "Rand makes the non-initiation of force the basic moral and political principle for dealing with others and counts honesty a virtue. Solism entertains deception or cruelty for a perceived lasting gain and calls revenge necessary for deterrence.",
         "chapter": 5,
         "source": {
           "title": "“Ayn Rand,” Stanford Encyclopedia of Philosophy",
@@ -103,7 +103,7 @@
         "chapter": 1,
         "source": {
           "title": "“Alfred North Whitehead,” Stanford Encyclopedia of Philosophy",
-          "locator": "Sections on process metaphysics and natural theology (the consequent nature of God)",
+          "locator": "§6 Metaphysics; §7 Religion (the consequent nature of God)",
           "url": "https://plato.stanford.edu/entries/whitehead/"
         }
       },
@@ -161,7 +161,7 @@
         "chapter": 3,
         "source": {
           "title": "“Jain Philosophy,” Internet Encyclopedia of Philosophy",
-          "locator": "Sections on metaphysics (no creator god), epistemology (kevala) and ethics (ahimsa)",
+          "locator": "§1 Metaphysics (no creator god); §2 Epistemology and Logic (kevala); §3 Ethics (ahimsa)",
           "url": "https://iep.utm.edu/jain/"
         }
       },
@@ -188,7 +188,7 @@
         "source": {
           "title": "Thrice-Greatest Hermes, vol. 2, translated by G. R. S. Mead (1906)",
           "locator": "Corpus Hermeticum XI (XII), “Mind unto Hermes,” §20",
-          "url": "https://sacred-texts.com/chr/herm/hermes11.htm"
+          "url": "https://sacred-texts.com/book/the-corpus-hermeticum/xi-mind-unto-hermes"
         }
       },
       {
@@ -200,7 +200,7 @@
         "chapter": 1,
         "source": {
           "title": "“Kashmir Shaivism,” Internet Encyclopedia of Philosophy",
-          "locator": "Sections on the Pratyabhijñā school and the Shaiva myth of play",
+          "locator": "Introduction; §1a Tantra and Kashmiri Shaivism (the myth of play); §§4–5 on the Pratyabhijñā (recognition) system",
           "url": "https://iep.utm.edu/kashmir/"
         }
       },
@@ -214,7 +214,7 @@
         "source": {
           "title": "Liber AL vel Legis (The Book of the Law), 1904",
           "locator": "Chapter 1, verses 3, 7 and 42",
-          "url": "https://sacred-texts.com/oto/engccxx.htm"
+          "url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law"
         }
       },
       {
@@ -227,7 +227,7 @@
         "source": {
           "title": "Haṭha Yoga Pradīpikā, translated by Pancham Sinh (1914)",
           "locator": "Chapter 4, “On Samâdhi,” verses 2, 13 and 108",
-          "url": "https://sacred-texts.com/hin/hyp/hyp06.htm"
+          "url": "https://sacred-texts.com/book/hatha-yoga-pradipika/chapter-iv-on-samadhi"
         }
       },
       {
@@ -239,7 +239,7 @@
         "chapter": 2,
         "source": {
           "title": "“Gnosticism,” Internet Encyclopedia of Philosophy",
-          "locator": "Sections on Gnostic myth (the Demiurge) and salvation",
+          "locator": "Introduction; §2a The Myth of Sophia (the Demiurge and salvation)",
           "url": "https://iep.utm.edu/gnostic/"
         }
       },
@@ -472,7 +472,7 @@
         "chapter": 4,
         "source": {
           "title": "“Epicurus,” Internet Encyclopedia of Philosophy",
-          "locator": "Sections on ethics and on the fear of death",
+          "locator": "§3e The Gods; §5 Ethics (a–c on pleasure and desire, g on death)",
           "url": "https://iep.utm.edu/epicur/"
         }
       },
@@ -524,7 +524,7 @@
         "chapter": 1,
         "source": {
           "title": "“Albert Camus,” Stanford Encyclopedia of Philosophy",
-          "locator": "Sections on the absurd and revolt",
+          "locator": "§2 Nuptials and Camus’s Starting Point; §3 The Myth of Sisyphus; §4.1 Absurdity, Rebellion, and Murder",
           "url": "https://plato.stanford.edu/entries/camus/"
         }
       },
@@ -582,7 +582,7 @@
         "chapter": 3,
         "source": {
           "title": "“Japanese Pure Land Philosophy,” Stanford Encyclopedia of Philosophy",
-          "locator": "Sections on Hōnen and Shinran",
+          "locator": "§§3.1–3.2 (Hōnen on nembutsu and self-power); §§4.1–4.4 (Shinran and Other Power)",
           "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
         }
       },
@@ -608,7 +608,7 @@
         "chapter": 1,
         "source": {
           "title": "“Advaita Vedānta,” Internet Encyclopedia of Philosophy",
-          "locator": "§§ on Brahman, Jīva, Īśvara and Māyā",
+          "locator": "Introduction; §2a Brahman, Jīva, Īśvara, and Māyā",
           "url": "https://iep.utm.edu/advaita-vedanta/"
         }
       },
@@ -705,7 +705,7 @@
         "chapter": 8,
         "source": {
           "title": "“Simone Weil,” Stanford Encyclopedia of Philosophy",
-          "locator": "Sections on attention and decreation",
+          "locator": "§3 Epistemology (attention); §§4–5 Ethics and Metaphysical and Religious Philosophy (decreation)",
           "url": "https://plato.stanford.edu/entries/simone-weil/"
         }
       },
@@ -718,7 +718,7 @@
         "chapter": 3,
         "source": {
           "title": "Athanasius, Life of St. Antony, Nicene and Post-Nicene Fathers, 2nd series, vol. 4",
-          "locator": "§§2–3 and following",
+          "locator": "§§2–3 (renunciation of his inheritance); §§5–12 (struggle with demons)",
           "url": "https://www.newadvent.org/fathers/2811.htm"
         }
       },

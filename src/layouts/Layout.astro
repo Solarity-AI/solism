@@ -1,5 +1,6 @@
 ---
 import '../styles/site.css';
+import { navigation } from '../lib/navigation';
 
 interface Props {
   title: string;
@@ -11,12 +12,8 @@ const { title, description, notFound = false, socialType = 'website' } = Astro.p
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site ?? 'https://solism.solarityai.com/');
 const social = new URL('/social.png', canonical);
-const items = [
-  { name: 'Codex', url: '/codex/' },
-  { name: 'Practice', url: '/practice/' },
-  { name: 'Questions', url: '/questions/' },
-  { name: 'About', url: '/about/' },
-];
+const socialAlt = 'Solism. An engraved golden sunrise above a mountain horizon.';
+const current = (url: string) => path.startsWith(url) ? (path === url ? 'page' : 'location') : undefined;
 ---
 <!doctype html>
 <html lang="en">
@@ -36,10 +33,13 @@ const items = [
     <meta property="og:description" content={description} />
     {!notFound && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={social} />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Solism. An engraved golden sunrise above a mountain horizon." />
+    <meta property="og:image:alt" content={socialAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={social} />
+    <meta name="twitter:image:alt" content={socialAlt} />
     {notFound && <meta name="robots" content="noindex" />}
   </head>
   <body>
@@ -49,8 +49,33 @@ const items = [
         <a href="/" class="wordmark" aria-label="Solism home">
           <img src="/art/solar-mark.svg" width="37" height="37" alt="" />Solism
         </a>
-        <nav aria-label="Primary navigation">
-          {items.map(({ name, url }) => <a href={url} aria-current={path.startsWith(url) ? (path === url ? 'page' : 'location') : undefined}>{name}</a>)}
+        <nav aria-label="Primary navigation" class="site-nav" data-site-nav>
+          <details class="nav-compact" data-nav-compact>
+            <summary class="nav-compact-toggle"><span class="nav-compact-icon" aria-hidden="true"></span><span class="nav-open-label">Menu</span><span class="nav-close-label">Close</span></summary>
+            <ul class="nav-list">
+              {navigation.map(item => item.kind === 'link' ? (
+                <li class="nav-item"><a class="nav-link" href={item.url} aria-current={current(item.url)}>{item.name}</a></li>
+              ) : (
+                <li class="nav-item">
+                  <details class="nav-menu" name="primary-menu" data-nav-menu>
+                    <summary class:list={['nav-link', 'nav-trigger', { 'is-current': path.startsWith(item.prefix) }]}>{item.name}<span class="nav-caret" aria-hidden="true"></span></summary>
+                    <div class:list={['nav-panel', `nav-panel--${item.id}`]}>
+                      {item.groups.map((group, index) => (
+                        <div class="nav-group" role="group" aria-labelledby={item.groups.length > 1 ? `nav-${item.id}-${index}` : undefined} aria-label={item.groups.length > 1 ? undefined : item.name}>
+                          {item.groups.length > 1 && <p class="nav-group-title" id={`nav-${item.id}-${index}`}>{group.name}</p>}
+                          <ul>
+                            {group.links.map(link => (
+                              <li><a href={link.url} aria-current={path === link.url ? 'page' : undefined}>{link.label && link.label !== link.name ? <><span class="visually-hidden">{link.label.slice(0, link.label.length - link.name.length)}</span>{link.name}</> : link.name}</a></li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </details>
+                </li>
+              ))}
+            </ul>
+          </details>
         </nav>
       </div>
     </header>
@@ -64,5 +89,6 @@ const items = [
         </nav>
       </div>
     </footer>
+    <script>import '../scripts/navigation';</script>
   </body>
 </html>
