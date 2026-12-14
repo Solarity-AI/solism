@@ -21,7 +21,7 @@ test('catalog preserves every approved ID and explanation with independently tra
       assert.equal(e.id,'pc-'+r.id.replace('.','-'));
       ids.add(e.id);
       for(const k of ['rank','title','by','stance','theme']) assert.equal(e[k],r[k]);
-      if(['fit','bridge','limit','reach','reachUrl'].some(k=>e[k]!==r[k])||e.sources[0].url!==r.url) changes.add(r.id);
+      if(['fit','bridge','limit','reach','reachUrl'].some(k=>e[k]!==r[k])||e.sources[0].url!==r.url||e.sources[0].locator!==r.by||e.sources.length>1) changes.add(r.id);
     }
   }
   assert.equal(ids.size,360);
