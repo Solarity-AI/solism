@@ -411,14 +411,14 @@
       "abundance",
       "forgiveness"
     ],
-    "fit": "A likeness of the promised Garden sets out four rivers. Water stays pure, milk keeps its taste, and wine and honey are plentiful. Alongside fruit of every kind the passage offers pardon.",
+    "fit": "A likeness of the promised Garden sets out four rivers. Water stays pure, milk keeps its taste, wine delights its drinkers and honey runs clear. Alongside fruit of every kind the passage offers pardon.",
     "bridge": "A Solist considering lasting pleasure might notice how much of the image concerns preservation. The supplies keep their qualities as well as their quantity.",
     "limit": "The final gift concerns a relationship with God. Even an inexhaustible supply of goods could not by itself confer forgiveness.",
     "takeaway": "What do you hope plenty would repair that it could never repair on its own?",
     "sources": [
       {
         "title": "The Meaning of the Glorious Koran, translated by Marmaduke Pickthall",
-        "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-mohammedmarmadu/47.json",
+        "url": "https://www.alim.org/translation/picktal/47/",
         "locator": "Qur’an 47:15"
       }
     ]
@@ -443,7 +443,7 @@
     "sources": [
       {
         "title": "The Meaning of the Glorious Koran, translated by Marmaduke Pickthall",
-        "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/eng-mohammedmarmadu/76.json",
+        "url": "https://www.alim.org/translation/picktal/76/",
         "locator": "Qur’an 76:8–14"
       }
     ]
