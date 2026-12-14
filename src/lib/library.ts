@@ -4,7 +4,14 @@ import taxonomy from '../../docs/solism/taxonomy.json' with { type: 'json' };
 import corrections from '../data/source-corrections.json' with { type: 'json' };
 
 export type Citation = { title: string; locator: string; url: string };
+const experiments={
+  psychic:['Binary prediction','/lab/psychic/'],
+  cognitive:['Color and word interference','/lab/cognitive/'],
+  consciousness:['A comparison of attention conditions','/lab/consciousness/'],
+  methods:['Planning an experiment','/lab/methods/'],
+} as const;
 export type Practice = {
+  protocol?: Exclude<keyof typeof experiments,'methods'>;
   level: string; purpose: string; provenance: string; prerequisites: string; materials: string[];
   minutes: number; frequency: string; steps: string[]; stop: string; experiences: string;
   limitations: string; risks: string; record: string; test: string;
@@ -36,6 +43,10 @@ function aliases(r: Entry) {
   return [...new Set([...r.aliases, ...Object.entries(variants).filter(([key]) => text.includes(key)).flatMap(([,a]) => a)])];
 }
 
+export function practiceLink(p: Practice) {
+  return experiments[p.protocol??'methods'];
+}
+
 function category(g: Group, section: string) {
   check(!paths.has(g.path) && g.path === '/library/' + section + '/' + g.slug + '/', g.code);
   paths.add(g.path);
@@ -50,7 +61,7 @@ function category(g: Group, section: string) {
       const r={...original,...notes[original.id]};
       check(r.id===serial(data.number)+'.'+serial(idx+1) && r.rank===idx+1 && r.section===(idx<10?'original':'new') &&
         [r.theme,r.stance,r.reach].every(meaningful) && web(r.reachUrl),r.id);
-      return {...r, reachChecked:[1,2,3,4,5].includes(data.number)?'2026-12-14':undefined, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
+      return {...r, reachChecked:[1,2,3,4,5,6,9].includes(data.number)?'2026-12-14':undefined, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
         takeaway:question, sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
           ...(r.further??[]),
           ...(r.id==='12.14'?[{title:'No Game No Life',url:'https://ngnl.jp/tv/story/story2.html',locator:'Official adaptation · episode 2, Tet and the Ten Covenants'}]:[])]};
@@ -75,7 +86,9 @@ function category(g: Group, section: string) {
     }
     if (section==='practical-magic') {
       const p=r.practice;
-      check(p && taxonomy.practiceLevels.includes(p.level) && p.minutes>0 && p.steps.length &&
+      check(p && (!p.protocol||['psychic','cognitive','consciousness'].includes(p.protocol)) &&
+        taxonomy.practiceLevels.includes(p.level) && Number.isSafeInteger(p.minutes) && p.minutes>0 &&
+        Array.isArray(p.steps) && p.steps.length && Array.isArray(p.materials) &&
         p.steps.every(meaningful) && p.materials.every(meaningful) &&
         [p.purpose,p.provenance,p.prerequisites,p.frequency,p.stop,p.experiences,p.limitations,p.risks,p.record,p.test].every(meaningful),r.id);
     }
@@ -114,6 +127,7 @@ export function markdown(g:Category) {
   const records=g.entries.map(e=>[
     '## '+md(e.title)+' · '+e.id,md([e.by,e.period,e.theme,e.stance].filter(Boolean).join(' · ')),
     ...paragraphs(e).map(([title,body])=>'**'+title+'**\n\n'+md(body)),
+    ...(e.practice?['[Lab · '+practiceLink(e.practice)[0]+'](https://solism.solarityai.com'+practiceLink(e.practice)[1]+')']:[]),
     'Concepts · '+md(e.concepts.join(', ')),
     ...e.sources.map(s=>'['+md(s.title+' · '+s.locator)+'](<'+s.url+'>)'),
     ...(e.reachUrl?['[Source for cultural reach](<'+e.reachUrl+'>)']:[]),

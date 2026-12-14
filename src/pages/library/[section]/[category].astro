@@ -1,6 +1,6 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
-import { sections, groups, paragraphs, mdPath, conceptId } from '../../../lib/library';
+import { sections, groups, paragraphs, mdPath, conceptId, practiceLink } from '../../../lib/library';
 import '../../../styles/library.css';
 export const getStaticPaths=()=>groups.map(group=>({params:{section:group.section,category:group.slug},props:{group}}));
 const { group:g }=Astro.props;
@@ -40,7 +40,7 @@ const filters=[
           {e.reachUrl && <a href={e.reachUrl} rel="noreferrer">Source for cultural reach</a>}
           <h3>Sources</h3>
           <ul>{e.sources.map(source=><li><a href={source.url} rel="noreferrer">{source.title} · {source.locator}</a></li>)}</ul>
-          {e.practice && <p><a href="/lab/methods/">Plan a test before drawing conclusions</a></p>}
+          {e.practice && <p><a href={practiceLink(e.practice)[1]}>Lab · {practiceLink(e.practice)[0]}</a></p>}
           <nav aria-label="Related concepts" class="book-links">{e.concepts.map(c=><a href={'/library/concepts/#'+conceptId(c)}>{c}</a>)}</nav>
           <nav aria-label="Adjacent entries" class="book-links">
             {i>0 && <a href={g.entries[i-1].url}>Previous · {g.entries[i-1].title}</a>}

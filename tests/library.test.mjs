@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { load } from 'cheerio';
-import { entries, sections, groups, mdPath, markdown, paragraphs, conceptId } from '../src/lib/library.ts';
+import { entries, sections, groups, mdPath, markdown, paragraphs, conceptId, practiceLink } from '../src/lib/library.ts';
 import { searchIndex } from '../src/lib/edition-search.ts';
 const read=p=>readFileSync('dist'+p,'utf8');
 const taxonomy=JSON.parse(readFileSync('docs/solism/taxonomy.json'));
@@ -46,6 +46,11 @@ test('every indexed entry is unique and has matching HTML and Markdown prose and
       for(const [,value] of paragraphs(e)){
         assert.ok(normalized(article.text()).includes(normalized(value)),e.id+' HTML');
         assert.ok(normalized(md.replace(/\\([\\\x60*_[\]<>])/g,'$1')).includes(normalized(value)),e.id+' Markdown');
+      }
+      if(e.practice) {
+        const [label,link]=practiceLink(e.practice);
+        assert.equal(article.find('a[href="'+link+'"]').text(),'Lab · '+label);
+        assert.ok(md.includes('https://solism.solarityai.com'+link));
       }
       for(const source of [...e.sources.map(s=>s.url),...(e.reachUrl?[e.reachUrl]:[])]){
         assert.ok(article.find('a').toArray().some(a=>a.attribs.href===source),e.id);
