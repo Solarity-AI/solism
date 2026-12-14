@@ -189,8 +189,7 @@
     "locator": "Episode 7 · the lottery experiment"
   },
   "04.14": {
-    "locator": "Episode 25 · the Instrumentality sequence",
-    "url": "https://www.criterionchannel.com/videos/neon-genesis-evangelion-episode-25"
+    "locator": "Episode 25 · the Instrumentality sequence"
   },
   "04.15": {
     "locator": "Episode 63 · Biscuit’s test against Binolt",
@@ -292,12 +291,114 @@
   },
   "06.17": {
     "fit": "At Phi, Simon helps launch the ARK. His copy wakes aboard it, but the Simon who operated the launcher remains conscious on the seabed.",
-    "locator": "SOMA · the launch and the scene after the credits",
-    "url": "https://hrcak.srce.hr/file/426853#page=26"
+    "locator": "SOMA · launch at Phi and the scene after the credits",
+    "url": "https://blogs.tuni.fi/playlab/features/the-ending-of-soma-and-why-its-excellent/"
   },
   "06.23": {
     "locator": "BioShock · Central Control, narrative review page 2",
     "url": "https://media.gdcvault.com/gdc2013/GameNarrativeReview/NarrativeReview-2013-AndyHill-BioShock.pdf#page=2"
+  },
+  "07.01": {
+    "locator": "The Last Question · final exchange after the last stars have died",
+    "reachUrl": "https://www.goodreads.com/book/show/17927612"
+  },
+  "07.09": {
+    "reach": "The University of Virginia bibliography lists over 9 million copies in hardcover and paperback combined by 1975.",
+    "reachUrl": "https://bestsellers.lib.virginia.edu/submissions/91.html"
+  },
+  "07.10": {
+    "locator": "Death’s End · the fate of the solar system",
+    "reachUrl": "https://us.macmillan.com/books/9780765377104/deathsend/"
+  },
+  "07.14": {
+    "reachUrl": "https://www.sf-fan.gr.jp/awards/2006.html"
+  },
+  "07.17": {
+    "fit": "The librarians inhabit a collection containing every arrangement of symbols that fits its fixed 410-page format. For any accurate account, countless alternatives differ from it by very little.",
+    "locator": "The Library of Babel · the dimensions of a book and the total library"
+  },
+  "07.19": {
+    "locator": "The Diamond Age · Nell and the illustrated primer",
+    "reachUrl": "https://www.thehugoawards.org/hugo-history/1996-hugo-awards/"
+  },
+  "07.20": {
+    "locator": "Ender’s Game · the final simulation",
+    "reachUrl": "https://us.macmillan.com/books/9781250773012/endersgame/"
+  },
+  "07.22": {
+    "locator": "Project Hail Mary · chapter 29, the decision to turn back",
+    "url": "https://www.litcharts.com/lit/project-hail-mary/chapter-29"
+  },
+  "07.24": {
+    "further": [
+      {
+        "locator": "1960 · Best Short Fiction",
+        "title": "Hugo Awards",
+        "url": "https://www.thehugoawards.org/hugo-history/1960-hugo-awards/"
+      }
+    ],
+    "locator": "Flowers for Algernon · Progress Report 16",
+    "reach": "The novel shared the 1966 Nebula Award for Best Novel. The earlier short story won the 1960 Hugo for Best Short Fiction.",
+    "reachUrl": "https://nebulas.sfwa.org/award-year/1966/",
+    "url": "https://www.litcharts.com/lit/flowers-for-algernon/progress-report-16"
+  },
+  "07.25": {
+    "locator": "Chapters 27–28 · Deep Thought’s answer",
+    "reachUrl": "https://douglasadams.eu/pan-macmillan-press-release-on-h2g2/"
+  },
+  "07.29": {
+    "locator": "Part 3, chapter 4 · the slate",
+    "url": "https://gutenberg.net.au/ebooks01/0100021h.html"
+  },
+  "08.04": {
+    "fit": "Bam follows his friend Rachel into the Tower. His search becomes a series of tests in which he must judge whom to trust and how to use his abilities.",
+    "locator": "Tower of God · volume 1, Bam enters the Tower",
+    "url": "https://prhcomics.com/book/?isbn=9781990259906"
+  },
+  "08.08": {
+    "locator": "Watchmen · chapter IX, page 5, panel 4",
+    "url": "https://electronicbookreview.com/publications/see-the-strings-watchmen-and-the-under-language-of-media/"
+  },
+  "08.09": {
+    "locator": "Berserk · volume 8, departure from the Band of the Hawk",
+    "reachUrl": "https://prtimes.jp/main/html/rd/p/000002273.000046848.html",
+    "url": "https://ricedigital.co.uk/guts-becomes-his-own-man-in-berserk-volume-8/"
+  },
+  "08.15": {
+    "locator": "Fantastic Four · issues 570–572, the Council of Reeds",
+    "url": "https://comicsalliance.com/fantastic-four-annotations-571-572/"
+  },
+  "08.16": {
+    "locator": "Nausicaä · Yupa and the secret room",
+    "url": "https://www.andrew.cmu.edu/course/98-233/docs/MichaelLane_Nausicaa_Part1.pdf#page=2"
+  },
+  "08.19": {
+    "further": [
+      {
+        "locator": "Gesicht’s memories and the investigation",
+        "title": "Pluto",
+        "url": "https://www.ebsco.com/research-starters/history/pluto-urasawa-tezuka/"
+      }
+    ],
+    "locator": "Naoki Urasawa and Takashi Nagasaki, based on Osamu Tezuka · volumes 4–6"
+  },
+  "08.21": {
+    "locator": "Planetary · issue 1, the computer in the mountain"
+  },
+  "08.24": {
+    "locator": "Land of the Lustrous · chapter 10, the agate legs",
+    "url": "https://muse.jhu.edu/pub/23/article/1008934"
+  },
+  "08.25": {
+    "locator": "Hikaru no Go · chapter 1",
+    "url": "https://www.viz.com/shonenjump/hikaru-no-go-chapter-1/chapter/5762"
+  },
+  "08.28": {
+    "locator": "Transmetropolitan · issues 2–3, Angels 8",
+    "url": "https://innocence.com/transmet/plots.html"
+  },
+  "08.29": {
+    "locator": "Vinland Saga · volumes 1 and 5, revenge and its aftermath"
   },
   "09.05": {
     "reach": "Frank Sinatra’s recording had spent 75 weeks on the UK singles chart by the week of October 18, 1970."

@@ -61,7 +61,7 @@ function category(g: Group, section: string) {
       const r={...original,...notes[original.id]};
       check(r.id===serial(data.number)+'.'+serial(idx+1) && r.rank===idx+1 && r.section===(idx<10?'original':'new') &&
         [r.theme,r.stance,r.reach].every(meaningful) && web(r.reachUrl),r.id);
-      return {...r, reachChecked:[1,2,3,4,5,6,9].includes(data.number)?'2026-12-14':undefined, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
+      return {...r, reachChecked:data.number<=9?'2026-12-14':undefined, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
         takeaway:question, sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
           ...(r.further??[]),
           ...(r.id==='12.14'?[{title:'No Game No Life',url:'https://ngnl.jp/tv/story/story2.html',locator:'Official adaptation · episode 2, Tet and the Ten Covenants'}]:[])]};
