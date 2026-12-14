@@ -1,0 +1,722 @@
+[
+  {
+    "id": "st-05-01",
+    "title": "Training, teaming and tracking forecasts",
+    "by": "Barbara Mellers and colleagues",
+    "period": "2014",
+    "aliases": [
+      "Forecast tournament interventions"
+    ],
+    "concepts": [
+      "forecasting",
+      "collaboration"
+    ],
+    "fit": "In a two-year forecasting tournament, probability training, team discussion and tracking individual performance improved forecast accuracy.",
+    "bridge": "Self-mastery can include a record of past estimates that lets teammates challenge how much weight a judgment deserves.",
+    "limit": "A tournament rewards questions that resolve and can be scored. Many consequential choices have no such tidy finish.",
+    "takeaway": "Write a probability and a resolution rule before the outcome arrives.",
+    "sources": [
+      {
+        "title": "Psychological strategies for winning a geopolitical forecasting tournament.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24659192/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-02",
+    "title": "Does good forecasting performance persist?",
+    "by": "Barbara Mellers and colleagues",
+    "period": "2015",
+    "aliases": [
+      "Superforecaster selection"
+    ],
+    "concepts": [
+      "calibration",
+      "selection"
+    ],
+    "fit": "High-performing forecasters selected into teams remained unusually accurate across many questions in subsequent tournament rounds.",
+    "bridge": "Following performance on new questions checks whether an apparent skill survives beyond its selection period.",
+    "limit": "The study implicates motivation and environment as well as individual skills. A high score is no guarantee outside the tournament.",
+    "takeaway": "Distinguish the results used to select a forecaster from the results used to evaluate them.",
+    "sources": [
+      {
+        "title": "Identifying and cultivating superforecasters as a method of improving probabilistic predictions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25987508/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-03",
+    "title": "Translating an argument into a probability",
+    "by": "Barbara Mellers and colleagues",
+    "period": "2019",
+    "aliases": [
+      "Forecasts and intellectual humility"
+    ],
+    "concepts": [
+      "updating",
+      "disagreement"
+    ],
+    "fit": "Researchers studied whether people who translated political beliefs into forecasts and tracked outcomes became more willing to consider the opposing view.",
+    "bridge": "A disagreement can become more tractable once each person states what evidence could change their estimate.",
+    "limit": "Measurable attitude shifts do not resolve value disagreements or prove that either forecast is accurate.",
+    "takeaway": "Ask which observable event would surprise both sides of a dispute.",
+    "sources": [
+      {
+        "title": "Forecasting tournaments, epistemic humility and attitude depolarization.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30389145/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-04",
+    "title": "A forecasting tournament among practitioners",
+    "by": "Nathan Davies and colleagues",
+    "period": "2022",
+    "aliases": [
+      "Public health forecasting feasibility"
+    ],
+    "concepts": [
+      "feasibility",
+      "scoring"
+    ],
+    "fit": "In England, public health practitioners assigned probabilities during two tournaments and researchers evaluated their forecasts and participation.",
+    "bridge": "A Solist practice can begin with a small, scored question that fits into normal work.",
+    "limit": "Feasibility and favorable participant reports leave open which training improves forecasting accuracy.",
+    "takeaway": "Measure time spent as well as forecasting performance when trying the format.",
+    "sources": [
+      {
+        "title": "Human judgement forecasting tournaments: A feasibility study based on the COVID-19 pandemic with public health practitioners in England.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35479262/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-05",
+    "title": "When the starting number changes a valuation",
+    "by": "J van der Pligt and colleagues",
+    "period": "1998",
+    "aliases": [
+      "Environmental valuation anchors"
+    ],
+    "concepts": [
+      "anchoring",
+      "public goods"
+    ],
+    "fit": "Experiments examined how availability and initial numerical anchors affected judgments of environmental causes and willingness to pay.",
+    "bridge": "An estimate recorded as data may already contain a cue supplied by the question itself.",
+    "limit": "A hypothetical willingness-to-pay response is different from a purchase or a public decision.",
+    "takeaway": "Check whether the questionnaire suggested an amount before eliciting a valuation.",
+    "sources": [
+      {
+        "title": "Understanding and valuing environmental issues: the effects of availability and anchoring on judgment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9857823/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-06",
+    "title": "A confidence scale can become an anchor",
+    "by": "Steven R Carroll and colleagues",
+    "period": "2009",
+    "aliases": [
+      "Relative versus absolute confidence"
+    ],
+    "concepts": [
+      "measurement",
+      "confidence"
+    ],
+    "fit": "In sensory detection experiments, an earlier relative-confidence judgment influenced later ratings under particular alignments of the two scales.",
+    "bridge": "The sequence of questions can shape the confidence a Solist later treats as evidence.",
+    "limit": "The dependence on matching scales limits broad claims that any nearby number changes confidence.",
+    "takeaway": "Record the earlier scale when comparing confidence ratings across groups.",
+    "sources": [
+      {
+        "title": "Anchoring effects in the judgment of confidence: semantic or numeric priming?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19304619/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-07",
+    "title": "Wanting to be accurate while judging comprehension",
+    "by": "Qin Zhao",
+    "period": "2012",
+    "aliases": [
+      "Metacomprehension and anchors"
+    ],
+    "concepts": [
+      "self-assessment",
+      "bias"
+    ],
+    "fit": "Experiments tested accuracy motivation and anchors while readers judged their own comprehension. Strong anchors could outweigh the benefit of trying harder.",
+    "bridge": "Self-mastery includes designing a better assessment rather than trusting effort to cancel a known bias.",
+    "limit": "The result concerns judgments about understanding and depends on the strength of the anchor.",
+    "takeaway": "Make an independent estimate of comprehension before seeing a suggested score.",
+    "sources": [
+      {
+        "title": "Effects of accuracy motivation and anchoring on metacomprehension judgment and accuracy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24837018/",
+        "locator": "Indexed research abstract"
+      }
+    ]
+  },
+  {
+    "id": "st-05-08",
+    "title": "The simplest forecast a model should beat",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Naïve and seasonal benchmarks"
+    ],
+    "concepts": [
+      "baseline",
+      "seasonality"
+    ],
+    "fit": "Hyndman and Athanasopoulos compare simple methods using quarterly Australian brick production. A seasonal naïve forecast repeats the latest matching season.",
+    "bridge": "Compute earns its cost when a more elaborate method beats a baseline relevant to the decision.",
+    "limit": "Repeating a season can fail after a structural break even if it performed well in earlier years.",
+    "takeaway": "Score a seasonal repeat alongside a complex forecast on the same dates.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/toolbox.html#sec-simple-methods",
+        "locator": "5.2 Some simple forecasting methods"
+      }
+    ]
+  },
+  {
+    "id": "st-05-09",
+    "title": "Measuring a forecast the model never saw",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Held-out forecast error"
+    ],
+    "concepts": [
+      "evaluation",
+      "forecast accuracy"
+    ],
+    "fit": "The authors distinguish fitted residuals from errors on data held out of estimation. The latter test genuine forecasts.",
+    "bridge": "A claim of foresight calls for evidence from an outcome unavailable when the estimate was made.",
+    "limit": "A single holdout period can be unrepresentative, particularly across a change in conditions.",
+    "takeaway": "Mark the last training date before comparing errors.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/toolbox.html#sec-accuracy",
+        "locator": "5.8 Evaluating point forecast accuracy"
+      }
+    ]
+  },
+  {
+    "id": "st-05-10",
+    "title": "Moving the forecast origin forward",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Rolling-origin evaluation"
+    ],
+    "concepts": [
+      "time series",
+      "validation"
+    ],
+    "fit": "Time-series cross-validation repeatedly forecasts from successively later origins, using only earlier observations at each origin.",
+    "bridge": "A Solist can rehearse what a decision-maker would have known at each point in time.",
+    "limit": "Performance one step ahead can differ sharply from accuracy at a longer planning horizon.",
+    "takeaway": "Match the test horizon to the time when someone must act.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/toolbox.html#sec-tscv",
+        "locator": "5.10 Time series cross-validation"
+      }
+    ]
+  },
+  {
+    "id": "st-05-11",
+    "title": "Putting uncertainty beside a point forecast",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Prediction intervals"
+    ],
+    "concepts": [
+      "uncertainty",
+      "forecast distributions"
+    ],
+    "fit": "A prediction interval describes a range for a future observation under the fitted forecast distribution. The chapter develops intervals for more than one horizon.",
+    "bridge": "A decision can account for possible shortfalls even when its central estimate looks comfortable.",
+    "limit": "A nominal coverage level depends on assumptions and needs checking on later observations.",
+    "takeaway": "Count how often actual outcomes landed inside earlier intervals.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/toolbox.html#sec-prediction-intervals",
+        "locator": "5.5 Distributional forecasts and prediction intervals"
+      }
+    ]
+  },
+  {
+    "id": "st-05-12",
+    "title": "Anonymous rounds of expert judgment",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Delphi method"
+    ],
+    "concepts": [
+      "expert judgment",
+      "group feedback"
+    ],
+    "fit": "The Delphi procedure collects estimates anonymously, summarizes the group's reasoning and gives experts an opportunity to revise in later rounds.",
+    "bridge": "Participants can respond to reasons before a powerful personality sets the room's answer.",
+    "limit": "A facilitator's selection of feedback can still affect the result, and convergence alone cannot verify it.",
+    "takeaway": "Keep first-round estimates beside the final consensus.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/judgmental.html#sec-delphimethod",
+        "locator": "6.3 The Delphi method"
+      }
+    ]
+  },
+  {
+    "id": "st-05-13",
+    "title": "Choosing an analogy for an unfamiliar case",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Structured analogy"
+    ],
+    "concepts": [
+      "reference classes",
+      "comparison"
+    ],
+    "fit": "The authors use property appraisal to illustrate matching an unfamiliar case with observed cases on relevant attributes and recommend considering multiple analogies.",
+    "bridge": "A comparison becomes more transparent when the features justifying the match are written down.",
+    "limit": "The most memorable example may be a poor match, and important attributes may lack observations.",
+    "takeaway": "List one way each comparison case differs from the case at hand.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/judgmental.html#sec-analogies",
+        "locator": "6.4 Forecasting by analogy"
+      }
+    ]
+  },
+  {
+    "id": "st-05-14",
+    "title": "Documenting a judgmental override",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Statistical forecast adjustments"
+    ],
+    "concepts": [
+      "accountability",
+      "local knowledge"
+    ],
+    "fit": "The chapter examines when forecasters adjust a statistical forecast using information absent from the model and calls for documenting the reason.",
+    "bridge": "A new observation can justify changing a plan if its contribution remains visible afterward.",
+    "limit": "Unnecessary adjustments can degrade a strong baseline, especially when they simply repeat information already modeled.",
+    "takeaway": "Store the original forecast, adjustment and reason together.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/judgmental.html#sec-judgmental-adjustments",
+        "locator": "6.7 Judgmental adjustments"
+      }
+    ]
+  },
+  {
+    "id": "st-05-15",
+    "title": "Averaging forecasts for the same event",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Forecast combinations"
+    ],
+    "concepts": [
+      "ensembles",
+      "forecast error"
+    ],
+    "fit": "A worked example combines forecasts from several models. One individual model beat the combination for the example series, while other models performed worse.",
+    "bridge": "Combining perspectives can guard against committing the whole decision to one method.",
+    "limit": "Averaging forecasts that share the same mistake cannot eliminate that common error.",
+    "takeaway": "Compare the combined error with the best and worst constituent errors.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/practical.html#sec-combinations",
+        "locator": "13.4 Forecast combinations"
+      }
+    ]
+  },
+  {
+    "id": "st-05-16",
+    "title": "Making forecasts add up across a hierarchy",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Forecast reconciliation"
+    ],
+    "concepts": [
+      "aggregation",
+      "consistency"
+    ],
+    "fit": "Forecast reconciliation adjusts estimates so that forecasts for component series add up to forecasts at higher levels.",
+    "bridge": "A plan is easier to execute when departmental numbers agree with the total they are meant to deliver.",
+    "limit": "Arithmetic coherence does not establish that the individual forecasts are accurate.",
+    "takeaway": "Check both the sum of the parts and the error at each level.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/hierarchical-forecasting.html#sec-reconciliation",
+        "locator": "11.3 Forecast reconciliation"
+      }
+    ]
+  },
+  {
+    "id": "st-05-17",
+    "title": "Learning from resampled histories",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Block bootstrap and bagging"
+    ],
+    "concepts": [
+      "dependence",
+      "simulation"
+    ],
+    "fit": "The authors construct alternative time series by resampling blocks after decomposition and use the resulting histories to build forecasts.",
+    "bridge": "Compute can expose how sensitive a choice is to other histories compatible with the observations.",
+    "limit": "Simulated histories inherit assumptions of the resampling scheme and cannot establish the frequency of unprecedented events.",
+    "takeaway": "Ask what time dependence the block length preserves.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/advanced.html#sec-bootstrap",
+        "locator": "12.5 Bootstrapping and bagging"
+      }
+    ]
+  },
+  {
+    "id": "st-05-18",
+    "title": "Choosing predictors without rewarding clutter",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Predictor selection"
+    ],
+    "concepts": [
+      "parsimony",
+      "model comparison"
+    ],
+    "fit": "The text compares criteria for selecting regression predictors and explains why a predictor's isolated relationship can be misleading in a multivariable model.",
+    "bridge": "A useful input earns its place by improving the decision model in context.",
+    "limit": "A selected predictor can aid a forecast without being a cause or a lever for action.",
+    "takeaway": "Compare candidate models with a criterion that accounts for extra predictors.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/regression.html#sec-selecting-predictors",
+        "locator": "7.5 Selecting predictors"
+      }
+    ]
+  },
+  {
+    "id": "st-05-19",
+    "title": "An empty sales record on a holiday",
+    "by": "Rob J. Hyndman and George Athanasopoulos",
+    "period": "2021",
+    "aliases": [
+      "Missing observations and outliers"
+    ],
+    "concepts": [
+      "data quality",
+      "context"
+    ],
+    "fit": "A store closed for a public holiday can have missing observations followed by changed demand. The chapter uses this example to distinguish data problems from real events.",
+    "bridge": "Clarity begins by asking why a value is missing before assigning it a number.",
+    "limit": "Deleting a surprising value can erase a signal. Retaining an entry error can distort the model.",
+    "takeaway": "Find out whether the store was closed before imputing that day's sales.",
+    "sources": [
+      {
+        "title": "Forecasting: Principles and Practice, third edition",
+        "url": "https://otexts.com/fpp3/practical.html#sec-missing-outliers",
+        "locator": "13.9 Dealing with outliers and missing values"
+      }
+    ]
+  },
+  {
+    "id": "st-05-20",
+    "title": "Testing the requirement and testing the purpose",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Verification and validation"
+    ],
+    "concepts": [
+      "requirements",
+      "purpose"
+    ],
+    "fit": "NASA distinguishes demonstrating that a product meets specified requirements from establishing that it meets stakeholder expectations in intended use.",
+    "bridge": "A Solist can execute a plan correctly and still need to check whether it serves the chosen end.",
+    "limit": "Passing a specification test covers only the features and conditions that the specification captured.",
+    "takeaway": "Write one test of conformity and one observation of usefulness.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/#hds-sidebar-nav-4",
+        "locator": "2.4 Distinctions between Product Verification and Product Validation"
+      }
+    ]
+  },
+  {
+    "id": "st-05-21",
+    "title": "Tracing a decision's cost across its life",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Life-cycle cost effectiveness"
+    ],
+    "concepts": [
+      "resources",
+      "trade-offs"
+    ],
+    "fit": "NASA's handbook relates early systems choices to the eventual cost of building and operating a mission that achieves its purpose.",
+    "bridge": "Preservation includes conserving the resources needed to keep a useful system working after delivery.",
+    "limit": "An early cost estimate remains uncertain even when its influence on later commitments is large.",
+    "takeaway": "Compare alternatives using their operating costs as well as their purchase prices.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/#hds-sidebar-nav-5",
+        "locator": "2.5 Cost Effectiveness Considerations"
+      }
+    ]
+  },
+  {
+    "id": "st-05-22",
+    "title": "Including the human in the system boundary",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Human systems integration"
+    ],
+    "concepts": [
+      "human factors",
+      "design"
+    ],
+    "fit": "NASA's systems approach treats people, hardware and software as parts of the system and considers human capabilities and constraints throughout development.",
+    "bridge": "Freedom to act depends on whether someone can actually understand, operate and maintain a tool.",
+    "limit": "Including a human in a diagram does not verify usability with the intended people.",
+    "takeaway": "Name the human task most likely to be overlooked in a technical comparison.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/#hds-sidebar-nav-6",
+        "locator": "2.6 Human Systems Integration (HSI) in the SE Process"
+      }
+    ]
+  },
+  {
+    "id": "st-05-23",
+    "title": "Finding whose expectations define success",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Stakeholder expectations"
+    ],
+    "concepts": [
+      "goals",
+      "perspective"
+    ],
+    "fit": "NASA begins system design by identifying stakeholders and establishing the expectations that subsequent requirements must serve.",
+    "bridge": "A purposeful plan starts by naming who benefits and who bears its burdens.",
+    "limit": "Different stakeholders can want incompatible outcomes. Collecting their expectations does not reconcile them.",
+    "takeaway": "Ask whose daily work will change if the plan succeeds.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/4-0-system-design-processes/#hds-sidebar-nav-1",
+        "locator": "4.1 Stakeholder Expectations Definition"
+      }
+    ]
+  },
+  {
+    "id": "st-05-24",
+    "title": "Breaking a purpose into functions",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Logical decomposition"
+    ],
+    "concepts": [
+      "functions",
+      "requirements"
+    ],
+    "fit": "NASA describes deriving detailed functional requirements from stakeholder expectations before committing to a physical implementation.",
+    "bridge": "A Solist can preserve the purpose of a task while considering several ways to carry it out.",
+    "limit": "A decomposition can hide interactions if each part is optimized in isolation.",
+    "takeaway": "Describe what each part must do before naming the device that will do it.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/4-0-system-design-processes/#hds-sidebar-nav-13",
+        "locator": "4.3 Logical Decomposition"
+      }
+    ]
+  },
+  {
+    "id": "st-05-25",
+    "title": "Managing the boundary between teams",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Interface management"
+    ],
+    "concepts": [
+      "coordination",
+      "dependencies"
+    ],
+    "fit": "NASA specifies interface responsibilities and the process for defining and controlling the boundaries between products or organizations.",
+    "bridge": "Execution requires agreement on what crosses a boundary and who verifies receipt.",
+    "limit": "A well-described boundary cannot compensate for a party that never agreed to the interface.",
+    "takeaway": "Write down the producer, consumer and acceptance condition for one handoff.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-13",
+        "locator": "6.3.1.2 Process Activities"
+      }
+    ]
+  },
+  {
+    "id": "st-05-26",
+    "title": "From a named risk to a response",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Technical risk management"
+    ],
+    "concepts": [
+      "risk",
+      "monitoring"
+    ],
+    "fit": "NASA's process proceeds from identifying a technical risk to assessment, mitigation planning and tracking.",
+    "bridge": "Naming a threat becomes actionable when a person can observe its trigger and carry out a response.",
+    "limit": "A filled-in risk register does not show that mitigation worked.",
+    "takeaway": "For one risk, record the observable signal that would activate the response.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-18",
+        "locator": "6.4.1.2 Activities"
+      }
+    ]
+  },
+  {
+    "id": "st-05-27",
+    "title": "Knowing which version a decision evaluated",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Configuration control"
+    ],
+    "concepts": [
+      "traceability",
+      "change"
+    ],
+    "fit": "NASA includes baseline identification, control of changes, status accounting and verification in configuration management.",
+    "bridge": "Judgment can be checked only if the evaluated configuration is identifiable later.",
+    "limit": "A controlled version can still carry an undetected flaw. Traceability establishes identity rather than quality.",
+    "takeaway": "Attach the reviewed version to the observation used to approve it.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-23",
+        "locator": "6.5.1.2 Process Activities"
+      }
+    ]
+  },
+  {
+    "id": "st-05-28",
+    "title": "Assessing progress against a plan",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Technical assessment"
+    ],
+    "concepts": [
+      "feedback",
+      "progress"
+    ],
+    "fit": "NASA uses planned reviews and product or process measures to assess progress, identify variance and feed findings into decisions.",
+    "bridge": "Regular comparison can reveal the moment when execution ceases to serve the original goal.",
+    "limit": "A meeting or a completed report is a weak substitute for evidence about the product.",
+    "takeaway": "Pair every statement of progress with the measure that changed.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-33",
+        "locator": "6.7.1.2 Process Activities"
+      }
+    ]
+  },
+  {
+    "id": "st-05-29",
+    "title": "Choosing criteria before ranking alternatives",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Decision analysis criteria"
+    ],
+    "concepts": [
+      "alternatives",
+      "preferences"
+    ],
+    "fit": "NASA's decision process defines criteria and identifies alternatives before evaluating proposed solutions against the mission's needs.",
+    "bridge": "Explicit criteria make it possible to challenge a ranking without treating disagreement as disloyalty.",
+    "limit": "Scores inherit the decision-maker's values. A numerical rank cannot make a disputed value neutral.",
+    "takeaway": "Write down the criterion that could reverse the ordering of two options.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-38",
+        "locator": "6.8.1.2 Process Activities"
+      }
+    ]
+  },
+  {
+    "id": "st-05-30",
+    "title": "Saving the reason for a decision",
+    "by": "NASA",
+    "period": "2016",
+    "aliases": [
+      "Decision support record"
+    ],
+    "concepts": [
+      "institutional memory",
+      "accountability"
+    ],
+    "fit": "NASA calls for documenting the selected alternative, recommendations and their impacts for the decision-maker and future reference.",
+    "bridge": "Recording the rationale allows later Solists to revisit a decision when its assumptions change.",
+    "limit": "A historical explanation establishes why a choice made sense then, without binding a later choice.",
+    "takeaway": "Keep the rejected option that would become attractive if one assumption changed.",
+    "sources": [
+      {
+        "title": "NASA Systems Engineering Handbook, second edition",
+        "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/#hds-sidebar-nav-39",
+        "locator": "6.8.1.3 Outputs"
+      }
+    ]
+  }
+]
