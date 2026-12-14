@@ -738,48 +738,48 @@
   },
   {
     "id": "pm-08-17",
-    "title": "Recording the substance of a dream",
+    "title": "Daniel locates a voice in the vision",
     "by": "Book of Daniel",
     "period": "Ancient Jewish narrative",
     "aliases": [
-      "Daniel’s written account"
+      "Shushan and the Ulai"
     ],
-    "fit": "Daniel writes his dream and reports its substance before describing winds, sea and four beasts.",
-    "bridge": "Solism can keep a first account separate from a compressed retelling.",
-    "limit": "The narrative treats the dream as a vision of larger historical significance.",
-    "takeaway": "Which detail disappears in a summary?",
+    "fit": "Daniel places himself in a vision at the palace in Shushan and beside the river Ulai. Later a voice between the banks calls to Gabriel to explain what he has seen.",
+    "bridge": "A Solist can ask how placing a voice changes the way a scene is remembered.",
+    "limit": "The book identifies a heavenly interpreter beyond what the location alone can reveal.",
+    "takeaway": "Which location belongs to the voice and which to the observer?",
     "concepts": [
-      "dream journal",
-      "summary"
+      "vision",
+      "spatial memory"
     ],
     "sources": [
       {
         "title": "Daniel, King James Version",
         "url": "https://www.gutenberg.org/cache/epub/8027/pg8027.txt",
-        "locator": "Daniel 7:1–3"
+        "locator": "Daniel 8:1–3, 16, the palace and the banks of the Ulai"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Identify information lost in summarizing a dream.",
-      "provenance": "Modern adaptation. Compare two lengths of description on the same page.",
-      "prerequisites": "Choose an ordinary remembered fragment or the sea scene in Daniel.",
+      "purpose": "Preserve the positions of a visionary scene without inventing distances.",
+      "provenance": "Modern adaptation. Map a short written narrative during ordinary waking hours.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
       "minutes": 4,
-      "frequency": "Once during normal waking hours.",
+      "frequency": "Once, then review your notes.",
       "steps": [
-        "Write three plain sentences about a gentle scene you recall or imagine.",
-        "Reduce them to a six-word headline. Circle one omitted detail."
+        "Read the opening of Daniel 8 and draw the river with two banks.",
+        "Mark the observer and the voice from verse 16. Use a question mark wherever their exact positions are unclear."
       ],
-      "stop": "Close the page before revising the original.",
-      "experiences": "The headline may favor dramatic over quiet details.",
-      "limitations": "Even the longer account is a reconstruction.",
-      "risks": "Use a harmless invented scene when recall feels difficult.",
-      "record": "Original, headline and omitted detail.",
-      "test": "Could a reader recover the omitted detail from the headline alone?"
+      "stop": "Stop after one pass through the account.",
+      "experiences": "A precise image may emerge even when distances are unspecified.",
+      "limitations": "The map reflects a reading of a text and cannot verify a journey.",
+      "risks": "Keep the exercise on paper without attempting to hear voices.",
+      "record": "Sketch with explicit unknown positions.",
+      "test": "Does every distance on your map have support in the passage?"
     }
   },
   {
@@ -1198,48 +1198,48 @@
   },
   {
     "id": "pm-08-27",
-    "title": "A city seen from a mountain",
+    "title": "A vision with an unwritten part",
     "by": "Revelation of John",
     "period": "Early Christianity",
     "aliases": [
-      "New Jerusalem"
+      "Seven thunders"
     ],
-    "fit": "From a high mountain the narrator sees a descending city, later described with equal length, breadth and height.",
-    "bridge": "Solism can compare an imagined view with the dimensions a text provides.",
-    "limit": "The holy city belongs to an apocalyptic vision with theological significance.",
-    "takeaway": "Which dimensions can a single view conceal?",
+    "fit": "An angel descends with an open book. When seven thunders speak, the narrator prepares to write but receives an instruction to keep their words unwritten.",
+    "bridge": "Solism can distinguish an acknowledged gap from an invitation to supply missing knowledge.",
+    "limit": "The text attributes the silence to heavenly authority, a reason different from ordinary uncertainty.",
+    "takeaway": "What can you honestly report about an omitted message?",
     "concepts": [
-      "visionary architecture",
-      "measurement"
+      "vision",
+      "withholding"
     ],
     "sources": [
       {
         "title": "Revelation, King James Version",
         "url": "https://www.gutenberg.org/cache/epub/8066/pg8066.txt",
-        "locator": "Revelation 21:10–16"
+        "locator": "Revelation 10:1–4, the open book and seven thunders"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Distinguish a viewpoint from a stated measurement.",
-      "provenance": "Modern adaptation. Use a small plan and elevation of the imagined city.",
+      "purpose": "Mark the boundary between information present and deliberately withheld.",
+      "provenance": "Modern adaptation. Annotate a written account without seeking a revelation.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 5,
+      "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Draw a square for the city seen from above.",
-        "Add a side view of equal height and width. Mark which dimension the first drawing left out."
+        "Read the scene and draw one box for the visible book and another for the thunders.",
+        "List only the details given. Mark the content of the thunders as withheld without inventing words."
       ],
-      "stop": "Finish after labeling both views.",
-      "experiences": "The height may be surprising after a flat plan.",
-      "limitations": "Two drawings cannot establish the existence of the city.",
-      "risks": "Stay with diagrams if images of heights cause discomfort.",
-      "record": "Plan, elevation and missing dimension.",
-      "test": "Could a city of half the height have the same overhead plan?"
+      "stop": "Close the report with the blank preserved.",
+      "experiences": "The missing message may draw more interest than the visible object.",
+      "limitations": "Attention to a gap cannot recover what the narrator withheld.",
+      "risks": "Use written material alone and avoid treating imagined words as instructions.",
+      "record": "Reported details and one marked omission.",
+      "test": "Could a second reader tell that the missing words were deliberately excluded?"
     }
   },
   {

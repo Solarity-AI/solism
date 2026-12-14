@@ -603,48 +603,48 @@
   },
   {
     "id": "pm-01-14",
-    "title": "Closing the door on applause",
+    "title": "A foundation before the storm",
     "by": "Gospel of Matthew",
     "period": "Early Christianity",
     "aliases": [
-      "Private prayer"
+      "House on rock"
     ],
-    "fit": "The teaching contrasts prayer performed for spectators with prayer behind a closed door.",
-    "bridge": "Solist discipline can be tested when approval is unavailable.",
-    "limit": "The private prayer still has a divine audience.",
-    "takeaway": "Which action would you choose unseen?",
+    "fit": "Jesus compares someone who hears and acts on his teachings to a builder whose house stands through wind and flood because it rests on rock.",
+    "bridge": "Solism can join a preparatory reading to a specific act before the moment of difficulty.",
+    "limit": "The parable directs its hearers to a particular body of religious teaching.",
+    "takeaway": "What would it look like to use the line you just read?",
     "concepts": [
-      "privacy",
-      "motivation"
+      "preparation",
+      "practice"
     ],
     "sources": [
       {
         "title": "Matthew, King James Version",
         "url": "https://www.gutenberg.org/cache/epub/8040/pg8040.txt",
-        "locator": "Matthew 6:5–6"
+        "locator": "Matthew 7:24–25"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Try a small useful act without advertising it.",
-      "provenance": "Modern adaptation. Quiet work stands in for private prayer.",
+      "purpose": "Prepare a practical response to a predictable interruption.",
+      "provenance": "Modern adaptation. Use a paper foundation instead of a physical building.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 3,
+      "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Choose one ordinary task you might announce.",
-        "Complete a small part without posting about it. Note when you wanted to tell someone."
+        "Write a familiar instruction about patience along the bottom of a page.",
+        "Above it draw a house and name one way to apply the instruction during a routine delay."
       ],
-      "stop": "Stop after that part, even if the task remains.",
-      "experiences": "The urge to share may persist.",
-      "limitations": "Privacy cannot certify a selfless motive.",
-      "risks": "Keep anyone who needs an update informed.",
-      "record": "Work completed and urge to announce it.",
-      "test": "Was the task still worthwhile without immediate feedback?"
+      "stop": "Finish after naming an action within your control.",
+      "experiences": "An abstract instruction may become easier to remember as a scene.",
+      "limitations": "An imagined response can still fail under pressure.",
+      "risks": "Use a minor delay and leave actual hazards outside the exercise.",
+      "record": "Instruction and planned response.",
+      "test": "Could a witness tell whether you followed the instruction?"
     }
   },
   {
@@ -975,9 +975,9 @@
     "by": "Patañjali’s Yoga Sūtras",
     "period": "Classical Indian yoga",
     "aliases": [
-      "Yama"
+      "The great obligation"
     ],
-    "fit": "Patañjali describes restraints such as truthfulness as obligations across places and occasions.",
+    "fit": "Patañjali says the great obligation applies regardless of place, time or occasion.",
     "bridge": "Solist discipline is tested when a convenient exception appears.",
     "limit": "A universal vow leaves little room for competing duties.",
     "takeaway": "When might confidentiality change what honesty requires?",
@@ -989,7 +989,7 @@
       {
         "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
         "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras II.30–31"
+        "locator": "Yoga Sūtras II.31"
       }
     ],
     "practice": {
