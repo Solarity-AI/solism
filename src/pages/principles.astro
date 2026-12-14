@@ -87,7 +87,11 @@ const method = [
   .morality-table th { text-align: left; padding: .55rem .8rem .55rem 0; border-bottom: 1px solid var(--navy); font: 500 1.35rem/1.2 var(--serif); }
   .morality-table td { padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--line); vertical-align: top; width: 50%; }
   @media (max-width: 420px) {
-    .morality-table { font-size: .95rem; }
+    .morality-table { font: 400 .94rem/1.45 var(--sans); }
+    .morality-table td { padding: .7rem .4rem .7rem 0; }
+    .morality-table :is(th, td):first-child { padding-right: .65rem; }
+    .morality-table :is(th, td):last-child { border-left: 1px solid var(--line); padding-left: .65rem; padding-right: 0; }
+    .morality-table tr:nth-child(even) { background: #f4efe4; }
     .morality-table th { font-size: 1.15rem; }
   }
   @media print { .principles-commitment { background: none; } }

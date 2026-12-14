@@ -72,7 +72,7 @@ const code = [
       <p>The Brotherhood remains a proposal. Solism imagines a voluntary fellowship of men who study together, test each other’s judgment and help each other grow. It would settle disagreements by peaceful debate and evidence.</p>
     </div>
     <ol class="bh-code-list">
-      {code.map(rule => <li><p><strong>{rule.title}</strong> {rule.text}</p></li>)}
+      {code.map(rule => <li><p><strong>{rule.title}</strong> <span>{rule.text}</span></p></li>)}
     </ol>
   </section>
 
@@ -98,7 +98,7 @@ const code = [
         </details>
       </div>
     </div>
-    <p class="container bh-close"><a href={chapterSix}>Read Chapter 6 · Brotherhood and leadership&nbsp;<span aria-hidden="true">→</span></a></p>
+    <p class="container bh-close"><a href={chapterSix}>Read Chapter 6 · Brotherhood and <span class="bh-close-end">leadership&nbsp;<span aria-hidden="true">→</span></span></a></p>
   </section>
 </Layout>
 <script>import '../scripts/perspectives';</script>
@@ -156,7 +156,19 @@ const code = [
   .bh-details details[open] summary::before { content: '−'; }
   .bh-details p { margin: 0 0 1.1rem 1.6rem; max-width: 52ch; }
   .bh-close { margin-top: 2.5rem; margin-bottom: 0; font: 600 .95rem/1.4 var(--sans); }
-  .bh-close a { display: inline-flex; align-items: center; min-height: 44px; }
+  .bh-close a { display: inline-block; min-height: 44px; padding-block: .7rem; }
+  .bh-close-end { white-space: nowrap; }
+
+  @media screen and (min-width: 861px) {
+    .bh-story-inner { align-items: center; }
+    .bh-story, .bh-code { padding-block: clamp(3rem, 4vw, 4.5rem); }
+    .bh-code { display: block; max-width: 62rem; }
+    .bh-code-intro { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; align-items: start; margin-bottom: 2rem; }
+    .bh-code-intro .eyebrow { grid-column: 1 / -1; margin: 0 0 .6rem; }
+    .bh-code-intro h2 { margin: 0; }
+    .bh-code-list li { align-items: baseline; grid-template-columns: 3rem minmax(0, 1fr); }
+    .bh-code-list p { display: grid; grid-template-columns: minmax(12rem, .85fr) minmax(0, 1.35fr); gap: 2rem; align-items: baseline; }
+  }
 
   @media (max-width: 860px) {
     .bh-opening, .bh-story-inner, .bh-code, .bh-leads-inner { grid-template-columns: minmax(0, 1fr); }
