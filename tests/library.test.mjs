@@ -32,6 +32,12 @@ test('catalog preserves every approved ID and explanation with independently tra
   assert.match(entries.find(e=>e.id==='pc-02-13').reach,/at least 2,500/);
   assert.match(entries.find(e=>e.id==='pc-02-24').limit,/18 hours/);
   assert.match(entries.find(e=>e.id==='pc-03-08').reach,/2017 Emmy/);
+  const lesson=entries.find(e=>e.id==='pc-05-07');
+  assert.match(lesson.sources[0].locator,/season 2, episode 9/);
+  assert.match(lesson.sources[0].url,/\/bitter-work\//);
+  const edition=entries.find(e=>e.id==='pc-08-26');
+  assert.match(edition.reach,/volume 1 of The Perfect Edition/);
+  assert.match(edition.reachUrl,/\/series\/195611-/);
 });
 test('every indexed entry is unique and has matching HTML and Markdown prose and citations',()=>{
   assert.equal(new Set(entries.map(e=>e.id)).size,entries.length);

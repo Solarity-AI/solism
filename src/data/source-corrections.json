@@ -250,6 +250,11 @@
     "reachUrl": "https://www.broadwayworld.com/bwwtv/article/Video-Watch-the-New-RICK-MORTY-Season-Seven-Trailer-20230925",
     "url": "https://comicbook.com/anime/news/rick-and-morty-rick-sanchez-backstory-revealed-explained-season-5-finale-sad/"
   },
+  "05.07": {
+    "fit": "Toph asks Aang to face a boulder head-on. He keeps dodging it, a reflex that served him well in the air and now keeps him from learning earthbending.",
+    "locator": "Avatar: The Last Airbender, season 2, episode 9, “Bitter Work” · Toph’s training ground",
+    "url": "https://tv.apple.com/us/episode/bitter-work/umc.cmc.1zdymgnwgjl3oj78s7z622agm?showId=umc.cmc.4d38ljozi439j6g8e5m5o2bv5"
+  },
   "05.23": {
     "fit": "Isaac confronts his former ally Hector. Recognizing Carmilla’s role in manipulating Hector, he reconsiders what revenge would achieve.",
     "locator": "Castlevania · season 4, Isaac and Hector in Styria",
@@ -392,6 +397,10 @@
   "08.25": {
     "locator": "Hikaru no Go · chapter 1",
     "url": "https://www.viz.com/shonenjump/hikaru-no-go-chapter-1/chapter/5762"
+  },
+  "08.26": {
+    "reach": "Goodreads lists over 7,000 ratings for volume 1 of The Perfect Edition of 20th Century Boys.",
+    "reachUrl": "https://www.goodreads.com/series/195611-20-20th-century-boys"
   },
   "08.28": {
     "locator": "Transmetropolitan · issues 2–3, Angels 8",
