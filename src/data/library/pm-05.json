@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "pm-05-01",
+    "title": "Saturn’s square of fifteen",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Saturn square"
+    ],
+    "fit": "Agrippa assigns Saturn a three-by-three square in which each line sums to fifteen.",
+    "bridge": "Solist clarity favors a claim anyone can verify independently.",
+    "limit": "A correct sum gives no evidence of planetary influence.",
+    "takeaway": "Which lines did you almost forget to check?",
+    "concepts": [
+      "number",
+      "verification"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, first table, Saturn"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Check a small planetary square by hand.",
+      "provenance": "Modern adaptation. Use an equivalent numerical arrangement without consecration.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Copy three rows of digits, 816, 357 and 492, one digit per cell.",
+        "Add rows, columns and both full diagonals. Mark each checked line."
+      ],
+      "stop": "End after all eight sums or pause if tired.",
+      "experiences": "Rotational patterns may become visible.",
+      "limitations": "Checking one square establishes only its arithmetic.",
+      "risks": "A copying error is no omen.",
+      "record": "The eight totals and any correction.",
+      "test": "Does every line total 15 and the full array 45?"
+    }
+  },
+  {
+    "id": "pm-05-02",
+    "title": "Jupiter’s balanced quarters",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Jupiter square"
+    ],
+    "fit": "The Jupiter table uses sixteen numbers in four rows, with thirty-four as the line sum.",
+    "bridge": "Solist inquiry can look for a property beyond the one originally promised.",
+    "limit": "Symmetry in one arrangement need not characterize every square of this order.",
+    "takeaway": "What else adds to the same total?",
+    "concepts": [
+      "number",
+      "symmetry"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, second table, Jupiter"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Compare four smaller blocks within a square.",
+      "provenance": "Modern adaptation. A sample arrangement replaces the source’s engraved table.",
+      "prerequisites": "Allow time for basic addition.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 6,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write rows 16 2 3 13, then 5 11 10 8, then 9 7 6 12, then 4 14 15 1.",
+        "Outline the four two-by-two quarters. Add each separately."
+      ],
+      "stop": "Stop after four totals and one row check.",
+      "experiences": "A repeated total may be surprising.",
+      "limitations": "The additional property belongs to this example.",
+      "risks": "Avoid treating numbers as predictions.",
+      "record": "Quarter totals and first row.",
+      "test": "Do the four quarters together account for all 136 units?"
+    }
+  },
+  {
+    "id": "pm-05-03",
+    "title": "Mars and the stray word",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Mars square"
+    ],
+    "fit": "The English text calls this a square of four while specifying twenty-five numbers and five entries per line.",
+    "bridge": "Solist clarity checks incompatible claims before trusting a manual.",
+    "limit": "Internal consistency cannot identify who introduced the conflicting word.",
+    "takeaway": "Which detail deserves a correction note?",
+    "concepts": [
+      "source criticism",
+      "arithmetic"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, third table, Mars"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Resolve a numerical inconsistency in an edition.",
+      "provenance": "Modern adaptation. Audit the print instead of making a planetary seal.",
+      "prerequisites": "Read the third table’s introductory sentence.",
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Source text"
+      ],
+      "minutes": 5,
+      "frequency": "Once during source study.",
+      "steps": [
+        "Draw grids of four and five cells per side.",
+        "Count their cells. Multiply the stated line total of 65 by each row count."
+      ],
+      "stop": "Finish when one grid satisfies both 25 cells and 325 total.",
+      "experiences": "A small word can change a whole construction.",
+      "limitations": "Other editions could read differently.",
+      "risks": "Preserve the source wording separately from your correction.",
+      "record": "Both grid sizes and the inferred reading.",
+      "test": "Which product matches the printed grand total?"
+    }
+  },
+  {
+    "id": "pm-05-04",
+    "title": "The Sun’s six rows",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Solar square"
+    ],
+    "fit": "The solar table assigns thirty-six places, a line sum of 111 and a grand total of 666.",
+    "bridge": "A Solist can explain a striking number through ordinary constraints.",
+    "limit": "An arresting pattern is no demonstration of occult causation.",
+    "takeaway": "How much of the result follows from the size alone?",
+    "concepts": [
+      "patterns",
+      "number"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, fourth table, Sun"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Derive the solar target without copying the table.",
+      "provenance": "Modern adaptation. Use paired arithmetic instead of a ritual inscription.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "List the first and last numbers from 1 to 36 together, then 2 and 35.",
+        "Continue inward. Multiply one pair’s sum by the number of pairs and divide by six."
+      ],
+      "stop": "Stop after checking that no number was omitted.",
+      "experiences": "Repeated values may acquire a sense of significance.",
+      "limitations": "An average does not prove that every row meets it.",
+      "risks": "Set aside troubling number associations.",
+      "record": "Pair sum, total and row average.",
+      "test": "Do 18 pairs of 37 give the stated total?"
+    }
+  },
+  {
+    "id": "pm-05-05",
+    "title": "The center of Venus’s square",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Venus square"
+    ],
+    "fit": "Agrippa gives Venus forty-nine numbers, with seven per line adding to 175.",
+    "bridge": "Solist investigation can find a simple center beneath a complicated pattern.",
+    "limit": "One balanced line is far short of an entire planetary square.",
+    "takeaway": "How many different rows can meet one rule?",
+    "concepts": [
+      "number",
+      "balance"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, fifth table, Venus"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Construct two balanced rows around a midpoint.",
+      "provenance": "Modern adaptation. Use a number puzzle without claims of attraction.",
+      "prerequisites": "Use integers from 1 through 49 once per row.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Place 25 in the middle of seven spaces.",
+        "Fill opposite spaces with three distinct pairs totaling 50. Repeat with different pairs."
+      ],
+      "stop": "Stop after two complete rows.",
+      "experiences": "Many solutions may satisfy the same total.",
+      "limitations": "A valid row cannot establish a working charm.",
+      "risks": "Do not interpret a total as information about another person.",
+      "record": "Pairs used in each row.",
+      "test": "Does each row sum to 175 without repeating an entry?"
+    }
+  },
+  {
+    "id": "pm-05-06",
+    "title": "Mercury’s complementary numbers",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Mercury square"
+    ],
+    "fit": "Mercury’s eight-by-eight table has a target of 260 per line.",
+    "bridge": "Solist knowledge becomes more useful when a rule works on a new example.",
+    "limit": "A transformation can preserve a sum without preserving symbolic meaning.",
+    "takeaway": "Which property survives changing every number?",
+    "concepts": [
+      "transformation",
+      "proof"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, sixth table, Mercury"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Transform a balanced row without changing its sum.",
+      "provenance": "Modern adaptation. Treat the table as an arithmetic pattern only.",
+      "prerequisites": "Choose a time when you can check subtraction.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write 1, 64, 2, 63, 3, 62, 4 and 61.",
+        "Replace each value with 65 minus that value. Add both rows."
+      ],
+      "stop": "Finish after counting eight values in each row.",
+      "experiences": "The same numbers may return in a new order.",
+      "limitations": "This example checks one row only.",
+      "risks": "Recheck subtraction before drawing conclusions.",
+      "record": "Rows and both sums.",
+      "test": "Why is eight times 65 minus 260 still 260?"
+    }
+  },
+  {
+    "id": "pm-05-07",
+    "title": "A lunar square with a missing entry",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Moon square"
+    ],
+    "fit": "The lunar table contains eighty-one numbers and assigns 369 to a complete line.",
+    "bridge": "Solist execution benefits from a check that can catch a copying lapse.",
+    "limit": "A correct total can conceal two offsetting errors.",
+    "takeaway": "What does a successful check leave uncertain?",
+    "concepts": [
+      "error checking",
+      "number"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+        "locator": "Book II, chapter XXII, seventh table, Moon"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Recover a blank in a lunar sample row.",
+      "provenance": "Modern adaptation. A reconstruction puzzle substitutes for talisman making.",
+      "prerequisites": "Be comfortable adding two-digit numbers.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Copy 1, 81, 2, 80, 3, 79, 4, 78 and a blank.",
+        "Subtract their total from 369. Insert the result and check for repeats."
+      ],
+      "stop": "Stop after adding the completed row once.",
+      "experiences": "The missing midpoint may become obvious.",
+      "limitations": "A matching total cannot authenticate a manuscript.",
+      "risks": "Avoid giving accidental errors special meaning.",
+      "record": "Missing value and final sum.",
+      "test": "Does 41 fill the gap? Try increasing one entry and decreasing another equally."
+    }
+  },
+  {
+    "id": "pm-05-08",
+    "title": "The eighth hour returns",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Planetary hours"
+    ],
+    "fit": "The Key begins Saturday’s hours with Saturn and assigns the eighth hour to Saturn again.",
+    "bridge": "A Solist can test an internal rule before considering a larger claim.",
+    "limit": "Agreement with a cycle is independent of its supposed power over events.",
+    "takeaway": "Where does the cycle start again?",
+    "concepts": [
+      "cycles",
+      "sequence"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, sequence of planetary hours and Saturday example"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Reconstruct a traditional sequence of symbolic hours.",
+      "provenance": "Modern adaptation. Use abstract slots without altering sleep or calculating local dawn.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write Saturn, Jupiter, Mars, Sun, Venus, Mercury and Moon around a ring.",
+        "Move a pencil one place per slot for fifteen slots, starting with Saturn as one."
+      ],
+      "stop": "End at slot fifteen.",
+      "experiences": "A repeated name may become predictable.",
+      "limitations": "The symbolic sequence alone cannot give local clock times.",
+      "risks": "Keep your normal schedule.",
+      "record": "Names at slots one, eight and fifteen.",
+      "test": "Do the same starting names return after seven moves?"
+    }
+  },
+  {
+    "id": "pm-05-09",
+    "title": "Jupiter’s appointment for friendship",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Thursday"
+    ],
+    "fit": "Thursday belongs to Jupiter in this system, and friendship is among its assigned aims.",
+    "bridge": "Solist loyalty can turn a calendar symbol into a reminder of an actual obligation.",
+    "limit": "The text treats timing as favorable in itself.",
+    "takeaway": "What help has someone already asked you for?",
+    "concepts": [
+      "Jupiter",
+      "friendship"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Thursday and Jupiter’s associations"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Recall a promise to a friend.",
+      "provenance": "Modern adaptation. Use the weekday as a memory cue without a claim of influence.",
+      "prerequisites": "Pick a voluntary commitment.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "On a convenient Thursday.",
+      "steps": [
+        "Write Thursday beside a small promise.",
+        "Name what remains under your control and complete one part if still welcome."
+      ],
+      "stop": "Stop at the first completed part or a clear reason to defer.",
+      "experiences": "A forgotten detail may return.",
+      "limitations": "A weekday cannot determine a friendship’s future.",
+      "risks": "Respect changed plans and requests for space.",
+      "record": "Promise and action actually taken.",
+      "test": "Was the action useful independently of the date?"
+    }
+  },
+  {
+    "id": "pm-05-10",
+    "title": "A Tuesday for a small objection",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Tuesday"
+    ],
+    "fit": "The text associates Tuesday with Mars and names courage among the qualities sought.",
+    "bridge": "Solist leadership requires allowing a pupil to question an authority.",
+    "limit": "A weekday grants no assurance that a challenge is wise.",
+    "takeaway": "What needs saying without hostility?",
+    "concepts": [
+      "Mars",
+      "courage"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Tuesday and courage"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Rehearse a courteous objection.",
+      "provenance": "Modern adaptation. A desk exercise retains the courage theme alone.",
+      "prerequisites": "Use a harmless fictional disagreement.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "One Tuesday or another convenient day.",
+      "steps": [
+        "Write a claim you might hesitate to question.",
+        "Draft a polite request for its evidence. Read it in your usual voice."
+      ],
+      "stop": "Finish without arranging a confrontation.",
+      "experiences": "The hardest part may be the first few words.",
+      "limitations": "Rehearsal cannot ensure a receptive audience.",
+      "risks": "Do not confront anyone who feels unsafe.",
+      "record": "Claim and request for evidence.",
+      "test": "Does the objection address the claim without attacking its author?"
+    }
+  },
+  {
+    "id": "pm-05-11",
+    "title": "The Sun’s day of hope",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Sunday"
+    ],
+    "fit": "The Key places hope alongside gain and favor among the Sun’s concerns.",
+    "bridge": "Solist execution can give a hope a first observable consequence.",
+    "limit": "The passage treats solar hours as auspicious.",
+    "takeaway": "How would you know you had begun?",
+    "concepts": [
+      "Sun",
+      "hope"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Sunday and hope"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Give a hopeful statement a starting action.",
+      "provenance": "Modern adaptation. A weekday note replaces a magical operation.",
+      "prerequisites": "Choose an ordinary personal hope.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once on Sunday if convenient.",
+      "steps": [
+        "Write one hope at the top of a page.",
+        "Under it describe the first sign of progress that you could produce yourself. Start there."
+      ],
+      "stop": "End after one concrete action or mark it deferred.",
+      "experiences": "The hope may feel less remote.",
+      "limitations": "A first action cannot ensure an outcome.",
+      "risks": "Avoid treating optimism as a reason to take risks.",
+      "record": "Hope and visible first step.",
+      "test": "Was there evidence of movement by evening?"
+    }
+  },
+  {
+    "id": "pm-05-12",
+    "title": "Friday’s invitation to joy",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Friday"
+    ],
+    "fit": "The Venus paragraph favors friendship, kindness and pleasurable undertakings on the associated day.",
+    "bridge": "Solism treats joy as an aim worth considering deliberately.",
+    "limit": "Venus receives a causal role the exercise cannot verify.",
+    "takeaway": "What remains pleasant without applause?",
+    "concepts": [
+      "Venus",
+      "joy"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Friday and joyful undertakings"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare expected and actual enjoyment.",
+      "provenance": "Modern adaptation. Use the weekday as a reminder to make time for a small pleasure.",
+      "prerequisites": "Select a free activity you enjoy.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "One Friday and a comparison day.",
+      "steps": [
+        "Predict how much you will enjoy sketching for a minute on a scale from zero to five.",
+        "Try it and score the experience using the same scale."
+      ],
+      "stop": "Stop if the task feels unwelcome.",
+      "experiences": "A familiar pleasure may surprise or disappoint.",
+      "limitations": "A single change gives no evidence of a planetary cause.",
+      "risks": "Avoid pressure to report a positive mood.",
+      "record": "Both scores and context.",
+      "test": "Repeat on a different day. Does the original prediction fit any better?"
+    }
+  },
+  {
+    "id": "pm-05-13",
+    "title": "Mercury’s concise explanation",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Wednesday"
+    ],
+    "fit": "The Mercury paragraph connects its times with writing, intelligence and eloquence.",
+    "bridge": "Solist teachers can judge their knowledge by how plainly they explain it.",
+    "limit": "The calendar leaves the listener’s understanding unmeasured.",
+    "takeaway": "Which technical word could you replace?",
+    "concepts": [
+      "Mercury",
+      "eloquence"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Wednesday and eloquence"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Make a short lesson easier to understand.",
+      "provenance": "Modern adaptation. A weekday writing drill takes the place of an operation for eloquence.",
+      "prerequisites": "Choose a familiar topic.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once on Wednesday if useful.",
+      "steps": [
+        "Explain a skill in three sentences.",
+        "Replace the longest unfamiliar term with an everyday example. Read the result without your notes."
+      ],
+      "stop": "Finish after one revision.",
+      "experiences": "The example may reveal a gap in your understanding.",
+      "limitations": "Ease of speech can disguise an error.",
+      "risks": "Use a noncritical subject you can check.",
+      "record": "Original term and replacement.",
+      "test": "Does the example preserve the term’s meaning?"
+    }
+  },
+  {
+    "id": "pm-05-14",
+    "title": "Monday’s messenger",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Monday"
+    ],
+    "fit": "The lunar schedule associates Monday with messengers, voyages and reconciliation.",
+    "bridge": "Solist clarity can preserve a request as it moves between people.",
+    "limit": "The lunar assignment offers no guarantee of accurate delivery.",
+    "takeaway": "What disappears in a retelling?",
+    "concepts": [
+      "Moon",
+      "messages"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Monday, envoys and messages"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Test a message after one round of recall.",
+      "provenance": "Modern adaptation. Use a private mock dispatch without actual recipients.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write a fictional meeting time, place and purpose.",
+        "Turn the page, draw a crescent, then rewrite the message from memory."
+      ],
+      "stop": "Stop after the first attempt and compare both versions.",
+      "experiences": "The purpose may be easier to remember than the time.",
+      "limitations": "An exercise with one person cannot model every relay.",
+      "risks": "Use no real locations or contact information.",
+      "record": "Fields retained and lost.",
+      "test": "Did all three fields survive without additions?"
+    }
+  },
+  {
+    "id": "pm-05-15",
+    "title": "Saturday’s lesson from memory",
+    "by": "Solomonic grimoire tradition",
+    "period": "Mathers edition of 1889",
+    "aliases": [
+      "Saturday"
+    ],
+    "fit": "The text includes acquiring learning among activities associated with Saturn’s days and hours.",
+    "bridge": "Solist knowledge must remain available when an instruction is needed.",
+    "limit": "A student’s schedule can explain a good study session without planetary intervention.",
+    "takeaway": "What survived a short delay?",
+    "concepts": [
+      "Saturn",
+      "learning"
+    ],
+    "sources": [
+      {
+        "title": "The Key of Solomon, S. L. MacGregor Mathers edition with Joseph H. Peterson’s notes",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+        "locator": "The Key of Solomon, Book I, chapter II, Saturn’s hours and learning"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Check recall after a brief interval.",
+      "provenance": "Modern adaptation. A short study session replaces a planetary operation.",
+      "prerequisites": "Select a short factual paragraph.",
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Short text"
+      ],
+      "minutes": 5,
+      "frequency": "One Saturday if convenient.",
+      "steps": [
+        "Read a paragraph once and close it.",
+        "Write a different task for tomorrow. Then reconstruct the paragraph’s main point."
+      ],
+      "stop": "End after checking against the original once.",
+      "experiences": "A vivid detail may crowd out the main claim.",
+      "limitations": "Familiarity and fatigue can alter recall.",
+      "risks": "Keep rest and ordinary obligations intact.",
+      "record": "Claim recalled and important omissions.",
+      "test": "Would a reader draw the same conclusion from your version?"
+    }
+  },
+  {
+    "id": "pm-05-16",
+    "title": "The marigold in the solar list",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Solar correspondences"
+    ],
+    "fit": "Agrippa lists the marigold among plants he considers solar because of their orientation toward the sun.",
+    "bridge": "Solist clarity can separate a proposed resemblance from a verified observation.",
+    "limit": "A Renaissance classification supplies no botanical measurement.",
+    "takeaway": "Which part of the resemblance is visible in a still picture?",
+    "concepts": [
+      "marigold",
+      "analogy"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXIII, solar plants and the marigold"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify a claim a still image cannot test.",
+      "provenance": "Modern adaptation. Use two sketches without handling plants or observing the sun.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a flower and an arrow for a light source.",
+        "Draw a second possible orientation. Mark what evidence would show a change over time."
+      ],
+      "stop": "Stop at a written observation plan.",
+      "experiences": "A plausible drawing may look persuasive.",
+      "limitations": "A sketch records a hypothesis, never observed movement.",
+      "risks": "Avoid direct sun viewing.",
+      "record": "Predicted change and evidence needed.",
+      "test": "Would one photograph establish the direction of movement?"
+    }
+  },
+  {
+    "id": "pm-05-17",
+    "title": "Silver and the lunar palette",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Lunar correspondences"
+    ],
+    "fit": "Silver, crystal and certain white or green stones appear in Agrippa’s lunar list.",
+    "bridge": "A Solist can ask which features make a category recognizable to someone else.",
+    "limit": "An attractive palette need not identify a common influence.",
+    "takeaway": "What belongs by color alone?",
+    "concepts": [
+      "silver",
+      "color"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXIV, lunar metals and stones"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Create a lunar palette from words.",
+      "provenance": "Modern adaptation. Written names replace collecting metals or crystals.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write silver, crystal, white and green on separate lines.",
+        "Sort them into materials and appearances. Add one imagined object fitting both lists."
+      ],
+      "stop": "End after noting one ambiguity.",
+      "experiences": "Silver may fit more than one column.",
+      "limitations": "Grouping words cannot establish a physical connection to the Moon.",
+      "risks": "No purchase or material handling is needed.",
+      "record": "Categories and ambiguous word.",
+      "test": "Could an object match the palette without containing silver?"
+    }
+  },
+  {
+    "id": "pm-05-18",
+    "title": "Gold under two rulers",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Saturnine correspondences"
+    ],
+    "fit": "Agrippa assigns gold to Saturn through weight and to the Sun through brilliance.",
+    "bridge": "Solist judgment benefits from naming the criterion before declaring a match.",
+    "limit": "The same material can support competing correspondences.",
+    "takeaway": "Which feature did you choose first?",
+    "concepts": [
+      "gold",
+      "classification"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXV, Saturnine metals, compared with XXIII"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Classify one item by two independent qualities.",
+      "provenance": "Modern adaptation. A written comparison substitutes for collecting metals.",
+      "prerequisites": "Use familiar objects as examples.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write Gold above columns for heaviness and brightness.",
+        "List a familiar object sharing each quality. Swap the headings and reconsider the matches."
+      ],
+      "stop": "Stop after naming the changed criterion.",
+      "experiences": "An apparently natural association may depend on framing.",
+      "limitations": "A shared trait establishes no planetary cause.",
+      "risks": "Avoid handling heavy objects.",
+      "record": "Feature and resulting classification.",
+      "test": "Does one classification logically exclude the other?"
+    }
+  },
+  {
+    "id": "pm-05-19",
+    "title": "Oak and elephant under Jupiter",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Jovial correspondences"
+    ],
+    "fit": "The chapter includes oak among Jupiter’s trees and elephant among animals associated with stateliness and wisdom.",
+    "bridge": "Solist knowledge grows by checking what a comparison can actually support.",
+    "limit": "Human virtues projected onto an animal are interpretive.",
+    "takeaway": "What quality did the writer supply?",
+    "concepts": [
+      "oak",
+      "analogy"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXVI, Jovial trees and animals"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Identify an unstated link between two symbols.",
+      "provenance": "Modern adaptation. Use names and sketches without gathering specimens.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write Oak and Elephant under Jupiter.",
+        "Suggest one shared feature. Add a counterexample with the same feature that the pair leaves out."
+      ],
+      "stop": "Finish with the counterexample.",
+      "experiences": "The first resemblance may prove too broad.",
+      "limitations": "Your proposed link may differ from Agrippa’s reasoning.",
+      "risks": "Keep wildlife and plants undisturbed.",
+      "record": "Shared quality and counterexample.",
+      "test": "Would your rule admit nearly everything of similar size?"
+    }
+  },
+  {
+    "id": "pm-05-20",
+    "title": "A red mark for Mars",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Martial correspondences"
+    ],
+    "fit": "Agrippa’s martial catalogue includes iron and a broader class of red things.",
+    "bridge": "Solist attention can test whether a learned color association directs the eye.",
+    "limit": "The historical correspondence gives no measurement of perceptual speed.",
+    "takeaway": "Which cue wins when color and meaning disagree?",
+    "concepts": [
+      "Mars",
+      "color"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXVII, martial colors and materials"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Notice expectations about a color label.",
+      "provenance": "Modern adaptation. A word association replaces metalwork and martial ritual.",
+      "prerequisites": "Use words if colors are inaccessible.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once before a separate comparison.",
+      "steps": [
+        "Write Mars beside the words Red and Blue.",
+        "Circle the expected pairing, then reverse the order and note which word attracts attention first."
+      ],
+      "stop": "End after both arrangements.",
+      "experiences": "Knowledge of the expected answer may dominate.",
+      "limitations": "A conscious preference is different from a timed response.",
+      "risks": "Do not draw conclusions about ability from this exercise.",
+      "record": "Expected match and first noticed word.",
+      "test": "Use the Lab’s randomized interference task for a separate comparison of conflicting cues.",
+      "protocol": "cognitive"
+    }
+  },
+  {
+    "id": "pm-05-21",
+    "title": "Venus and the swan",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Venus correspondences"
+    ],
+    "fit": "Agrippa includes swans and pelicans among birds of Venus and associates them with care for their young.",
+    "bridge": "Solist loyalty can be expressed in observable acts of care.",
+    "limit": "The list interprets animal behavior through human categories.",
+    "takeaway": "What makes an action look caring?",
+    "concepts": [
+      "care",
+      "symbolism"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXVIII, birds assigned to Venus"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Separate behavior from a symbolic caption.",
+      "provenance": "Modern adaptation. Use an imagined scene without approaching birds.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw an adult bird near a smaller one.",
+        "Caption only their positions. Write a second caption interpreting the scene as care."
+      ],
+      "stop": "End after identifying the inference.",
+      "experiences": "The second caption may feel more complete.",
+      "limitations": "Proximity alone reveals little about motivation.",
+      "risks": "Do not approach nests or disturb animals.",
+      "record": "Descriptive and interpretive captions.",
+      "test": "Which caption requires knowledge beyond the drawing?"
+    }
+  },
+  {
+    "id": "pm-05-22",
+    "title": "Mercury’s chorus",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Mercurial correspondences"
+    ],
+    "fit": "Agrippa groups nightingales, blackbirds and other songbirds under Mercury through qualities such as melody and changeability.",
+    "bridge": "Solist learning can use variation to separate a pattern from a particular performance.",
+    "limit": "Musical variation cannot establish astrological influence.",
+    "takeaway": "Which change preserves the phrase?",
+    "concepts": [
+      "melody",
+      "variation"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm",
+        "locator": "Book I, chapter XXIX, birds assigned to Mercury"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Build a sound mnemonic for a planetary list.",
+      "provenance": "Modern adaptation. Use ordinary syllables on paper in place of animal calls.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Give three bird names one syllable each.",
+        "Arrange the syllables into two rhythms. Quietly read each while recalling the names."
+      ],
+      "stop": "Stop after two versions.",
+      "experiences": "One pattern may be easier to repeat.",
+      "limitations": "This is a memory aid without predictive force.",
+      "risks": "Read silently if sound would disturb others.",
+      "record": "Patterns and names recalled.",
+      "test": "Can you retrieve all three names without the written list?"
+    }
+  },
+  {
+    "id": "pm-05-23",
+    "title": "Saturn’s composite portrait",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Saturn image"
+    ],
+    "fit": "Agrippa describes a seated figure with a deer’s face and camel’s feet associated with hopes of long life.",
+    "bridge": "Solist interest in longevity calls for separating a memorable picture from evidence of survival.",
+    "limit": "The text reports an aspiration for the image’s effect.",
+    "takeaway": "Which part of the claim is inspectable?",
+    "concepts": [
+      "longevity",
+      "imagination"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XXXVIII, first image of Saturn"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Distinguish an emblem’s features from its alleged power.",
+      "provenance": "Modern adaptation. A partial sketch replaces a carved image and omits hazardous details.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a chair, a deer’s face and two rounded feet.",
+        "Label what the text describes and what it hopes to achieve in different columns."
+      ],
+      "stop": "Finish when the desired effect is clearly separate.",
+      "experiences": "An unusual figure may be easy to recall.",
+      "limitations": "A memory of longevity symbolism cannot lengthen life.",
+      "risks": "Avoid treating images as health measures.",
+      "record": "Features recalled and claim left untested.",
+      "test": "Can you verify the drawing without claiming the effect?"
+    }
+  },
+  {
+    "id": "pm-05-24",
+    "title": "Jupiter’s alternative mounts",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Jupiter image"
+    ],
+    "fit": "A crowned figure in saffron may ride an eagle or a dragon in Agrippa’s account.",
+    "bridge": "Solist inquiry can look for what stays constant when an inherited image has variants.",
+    "limit": "The claimed benefit cannot decide which variant a reader prefers.",
+    "takeaway": "What changes when the mount changes?",
+    "concepts": [
+      "eagle",
+      "dragon"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XXXIX, first image of Jupiter"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare two readings of a shared symbol.",
+      "provenance": "Modern adaptation. Draw only two simple silhouettes and a crown without ritual materials.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Write Eagle and Dragon beneath matching crowns.",
+        "Give each image a caption describing the impression it creates. Exchange the captions."
+      ],
+      "stop": "Stop after naming the unchanging element.",
+      "experiences": "One pairing may seem more familiar.",
+      "limitations": "Familiarity cannot identify an original version.",
+      "risks": "No stones or animal materials are involved.",
+      "record": "Captions and shared feature.",
+      "test": "Which caption still fits both images?"
+    }
+  },
+  {
+    "id": "pm-05-25",
+    "title": "The raven and the solar king",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Solar king"
+    ],
+    "fit": "The solar figure holds a raven near his chest and rests his feet above a globe.",
+    "bridge": "Solist leadership asks what a public symbol of command leaves invisible about ability.",
+    "limit": "Regal imagery can convey status before any test of competence.",
+    "takeaway": "How much authority comes from staging?",
+    "concepts": [
+      "raven",
+      "leadership"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XLI, first image of the Sun"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Change the emphasis of a symbolic portrait.",
+      "provenance": "Modern adaptation. A small paper composition replaces a consecrated image.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a crown, a bird and a circle in a vertical arrangement.",
+        "Rearrange the same three marks without changing their sizes."
+      ],
+      "stop": "End after choosing which arrangement suggests authority more strongly.",
+      "experiences": "Position may influence interpretation.",
+      "limitations": "An impression of command reveals no leadership record.",
+      "risks": "Avoid evaluating actual people by appearance.",
+      "record": "Two arrangements and preferred reading.",
+      "test": "Would you give the same reason if the crown were absent?"
+    }
+  },
+  {
+    "id": "pm-05-26",
+    "title": "A bird-headed figure for goodwill",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Venus image"
+    ],
+    "fit": "The first Venus image gives a human figure a bird’s head and eagle’s feet and associates it with favor.",
+    "bridge": "A Solist can ask whether a hoped-for virtue is visible in a symbol.",
+    "limit": "The historical promise of favor cannot secure another person’s consent.",
+    "takeaway": "Which action would communicate goodwill more plainly?",
+    "concepts": [
+      "benevolence",
+      "imagery"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XLII, first image of Venus"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Translate a visual wish into considerate behavior.",
+      "provenance": "Modern adaptation. Use two animal features on paper without attraction rites.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Sketch a beak and two feet beside the word Goodwill.",
+        "Add one action that makes a visitor’s choice easier. Cover the word and study the sketch."
+      ],
+      "stop": "Stop before making any live invitation.",
+      "experiences": "The intended meaning may depend entirely on the label.",
+      "limitations": "A drawing cannot change another person’s wishes.",
+      "risks": "Do not use a symbol to pressure someone.",
+      "record": "Symbol and considerate action.",
+      "test": "Could a visitor identify the action’s purpose without an explanation?"
+    }
+  },
+  {
+    "id": "pm-05-27",
+    "title": "The messenger’s winged feet",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Mercury image"
+    ],
+    "fit": "Agrippa describes winged feet on a figure credited with aiding knowledge and eloquence.",
+    "bridge": "Solism distinguishes quick execution from the judgment needed for accuracy.",
+    "limit": "The traditional image promises several capacities at once.",
+    "takeaway": "What gets lost when you hurry?",
+    "concepts": [
+      "eloquence",
+      "speed"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XLIII, Mercury ascending in Gemini"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Compare a rapid explanation with a checked one.",
+      "provenance": "Modern adaptation. Use a wing as a cue on paper without an astrological operation.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a wing beside a one-sentence explanation written from memory.",
+        "Review it slowly and underline one assumption you could make explicit."
+      ],
+      "stop": "Stop after one corrected version.",
+      "experiences": "Speed may leave a hidden step.",
+      "limitations": "One revision gives no reliable measure of verbal ability.",
+      "risks": "Avoid using time pressure for consequential messages.",
+      "record": "Original line and assumption.",
+      "test": "Does the revised explanation still fit in one sentence?"
+    }
+  },
+  {
+    "id": "pm-05-28",
+    "title": "The Moon’s resting traveler",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Lunar image"
+    ],
+    "fit": "A traveler leaning on a staff faces a thriving tree in an image intended to ease weariness.",
+    "bridge": "Solist preservation puts actual limits on how long execution should continue.",
+    "limit": "A talisman cannot replace rest.",
+    "takeaway": "What would tell you to stop for today?",
+    "concepts": [
+      "travel",
+      "fatigue"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XLIV, first lunar image for travelers"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Make a visible cue to end a session.",
+      "provenance": "Modern adaptation. A small tree drawing replaces reliance on an image against fatigue.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 3,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw a tree beside the last planned task.",
+        "Write an earlier stopping condition under it. Close the notebook when either point arrives."
+      ],
+      "stop": "Stop sooner if tired.",
+      "experiences": "A planned end may feel reassuring.",
+      "limitations": "The mark cannot determine anyone’s fitness to travel.",
+      "risks": "Never push through fatigue for the exercise.",
+      "record": "Planned endpoint and actual stop.",
+      "test": "Which condition ended the session?"
+    }
+  },
+  {
+    "id": "pm-05-29",
+    "title": "A mansion for returning",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Alchatay",
+      "Albachay"
+    ],
+    "fit": "Agrippa assigns the fifth lunar mansion a favorable role in returning from a journey.",
+    "bridge": "Solist execution can give returning as much thought as setting out.",
+    "limit": "The mansion’s influence remains an astrological attribution.",
+    "takeaway": "What needs to be restored after your return?",
+    "concepts": [
+      "lunar mansion",
+      "return"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XXXIII, fifth lunar mansion, Alchatay"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Plan the end of an ordinary excursion.",
+      "provenance": "Modern adaptation. Use an indexed paper reminder without selecting an auspicious date.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw five empty spaces and mark the last one Return.",
+        "In that space write a task often overlooked after coming home. Add a reminder where you will see it."
+      ],
+      "stop": "End at one realistic task.",
+      "experiences": "The last step may be easier to picture.",
+      "limitations": "A calendar symbol gives no travel assurance.",
+      "risks": "Keep real itinerary details private.",
+      "record": "Overlooked task and reminder location.",
+      "test": "Did you remember it on the next ordinary return?"
+    }
+  },
+  {
+    "id": "pm-05-30",
+    "title": "One mansion, opposite fortunes",
+    "by": "Heinrich Cornelius Agrippa",
+    "period": "Renaissance Europe",
+    "aliases": [
+      "Alzarpha",
+      "Azarpha"
+    ],
+    "fit": "The twelfth mansion is described as favorable to harvests and adverse to sailors.",
+    "bridge": "Solist judgment asks who benefits before labeling a circumstance favorable.",
+    "limit": "The prediction itself gives no evidence about crops or voyages.",
+    "takeaway": "Could the same event help one plan and delay another?",
+    "concepts": [
+      "lunar mansion",
+      "tradeoffs"
+    ],
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, J. F. translation of 1651, digital edition by Joseph H. Peterson",
+        "url": "https://www.esotericarchives.com/agrippa/agripp2c.htm",
+        "locator": "Book II, chapter XXXIII, twelfth lunar mansion, Alzarpha"
+      }
+    ],
+    "practice": {
+      "level": "Intermediate",
+      "purpose": "Map opposite consequences of a shared condition.",
+      "provenance": "Modern adaptation. Use imagined weather without astrological forecasting.",
+      "prerequisites": "Choose two harmless activities with different needs.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 5,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Place a garden and an outdoor drawing session on opposite sides of the page.",
+        "Assume a rainy afternoon. Write one consequence for each activity."
+      ],
+      "stop": "End with two conditional statements.",
+      "experiences": "The preferred outcome may depend on your role.",
+      "limitations": "A hypothetical comparison cannot verify a lunar forecast.",
+      "risks": "Rely on actual forecasts for outdoor planning.",
+      "record": "Condition and two effects.",
+      "test": "Would the judgments reverse under a different condition?"
+    }
+  }
+]
