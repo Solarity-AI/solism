@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-13-01",
+    "title": "What makes an elixir an essence?",
+    "by": "Fabrizio Pregadio, The Golden Elixir",
+    "period": "Modern scholarly presentation of Daoist alchemy",
+    "aliases": [
+      "Dan; jindan"
+    ],
+    "concepts": [
+      "elixir",
+      "essence"
+    ],
+    "fit": "Pregadio explains how dan can name an entity's fundamental nature as well as an elixir, placing the word inside a Daoist account of the world.",
+    "bridge": "A word's range matters when deciding whether a writer means an object, a principle or both.",
+    "limit": "This historical meaning provides no evidence that a substance confers immortality.",
+    "takeaway": "Which meaning of elixir does the quoted passage require?",
+    "sources": [
+      {
+        "title": "Introduction to Taoist Alchemy: External Alchemy (Waidan)",
+        "url": "https://www.goldenelixir.com/jindan/jindan_intro_1.html#:~:text=Chinese%20alchemy%20is%20based%20on%20doctrinal%20principles",
+        "locator": "Pregadio, Introduction to Taoist Alchemy, opening paragraph on dan"
+      }
+    ]
+  },
+  {
+    "id": "es-13-02",
+    "title": "External and internal elixirs",
+    "by": "Fabrizio Pregadio, The Golden Elixir",
+    "period": "Modern scholarly presentation of Daoist alchemy",
+    "aliases": [
+      "Waidan and neidan"
+    ],
+    "concepts": [
+      "transformation",
+      "embodiment"
+    ],
+    "fit": "External alchemy concerns material operations; internal alchemy relocates its ingredients and transformations within a model of cosmos and person.",
+    "bridge": "The distinction prevents two different claims about transformation from being judged as if their objects were identical.",
+    "limit": "Shared vocabulary does not make internal alchemy a physiological treatment.",
+    "takeaway": "Where does each tradition say the change takes place?",
+    "sources": [
+      {
+        "title": "Introduction to Taoist Alchemy: External Alchemy (Waidan)",
+        "url": "https://www.goldenelixir.com/jindan/jindan_intro_1.html#:~:text=Waidan%20and%20Neidan",
+        "locator": "Pregadio, Waidan and Neidan"
+      }
+    ]
+  },
+  {
+    "id": "es-13-03",
+    "title": "An alchemical undertaking inside a ritual order",
+    "by": "Fabrizio Pregadio, The Golden Elixir",
+    "period": "Modern scholarly presentation of Daoist alchemy",
+    "aliases": [
+      "Taiqing"
+    ],
+    "concepts": [
+      "ritual",
+      "authority"
+    ],
+    "fit": "Great Clarity texts place alchemical work in a larger sequence of obligations to masters and deities, making transmission part of the enterprise.",
+    "bridge": "Context can reveal aims omitted when a process is described only as manipulation of matter.",
+    "limit": "These are historical religious practices, and their claimed benefits do not establish safety or efficacy.",
+    "takeaway": "Whose authorization matters within the text's account?",
+    "sources": [
+      {
+        "title": "Introduction to Taoist Alchemy: External Alchemy (Waidan)",
+        "url": "https://www.goldenelixir.com/jindan/jindan_intro_1.html#:~:text=Rituals%20and%20Methods%20of%20the%20Great%20Clarity",
+        "locator": "Pregadio, Rituals and Methods of the Great Clarity"
+      }
+    ]
+  },
+  {
+    "id": "es-13-04",
+    "title": "A named witness to early Chinese alchemy",
+    "by": "Fabrizio Pregadio, The Golden Elixir",
+    "period": "Modern scholarly presentation of Daoist alchemy",
+    "aliases": [
+      "Huangdi jiuding shendan jing"
+    ],
+    "concepts": [
+      "texts",
+      "provenance"
+    ],
+    "fit": "Pregadio identifies the Book of the Nine Elixirs as a central surviving Taiqing witness and distinguishes it from Ge Hong's sometimes abbreviated accounts.",
+    "bridge": "A summary can preserve testimony while omitting distinctions in an earlier witness.",
+    "limit": "Survival of a text verifies that a claim circulated, rather than that the claim worked.",
+    "takeaway": "Which source would one consult to check the abbreviated account?",
+    "sources": [
+      {
+        "title": "Introduction to Taoist Alchemy: External Alchemy (Waidan)",
+        "url": "https://www.goldenelixir.com/jindan/jindan_intro_1.html#:~:text=The%20Book%20of%20the%20Nine%20Elixirs",
+        "locator": "Pregadio, Book of the Nine Elixirs and discussion of extant sources"
+      }
+    ]
+  },
+  {
+    "id": "es-13-05",
+    "title": "Competing definitions at the book's entrance",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Definitions of alchemy"
+    ],
+    "concepts": [
+      "definition",
+      "scope"
+    ],
+    "fit": "The treatise opens with several formulations of alchemy's subject instead of assuming every authority means exactly the same thing.",
+    "bridge": "Defining the desired change is a necessary step before declaring success.",
+    "limit": "The asserted possibility of transmuting metals belongs to the authors' historical framework.",
+    "takeaway": "Which definition would require the strongest evidence?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=saith%20of%20this%20Science%3A%20_Alchimy_%20is%20a",
+        "locator": "Mirror of Alchimy I, definitions; digital edition, line 117"
+      }
+    ]
+  },
+  {
+    "id": "es-13-06",
+    "title": "Art cast as finishing nature's work",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Perfection of metals"
+    ],
+    "concepts": [
+      "nature",
+      "art"
+    ],
+    "fit": "The author describes the art as perfecting something considered imperfect in nature, rather than creating matter independently.",
+    "bridge": "How a goal is defined depends on what the observer counts as an incomplete state.",
+    "limit": "Ranking metals by perfection is a philosophical judgment, not a modern periodic classification.",
+    "takeaway": "What assumption makes one metal another's unfinished form?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=_Alchimy_%20worketh%2C%20whilest%20we%20indeuour%20to%20perfect",
+        "locator": "Mirror of Alchimy, passage on helping imperfect nature; digital edition, line 316"
+      }
+    ]
+  },
+  {
+    "id": "es-13-07",
+    "title": "Above and below in the tablet",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Emerald Tablet correspondence"
+    ],
+    "concepts": [
+      "analogy",
+      "unity"
+    ],
+    "fit": "The tablet pairs what is above with what is below and associates their likeness with an underlying unity.",
+    "bridge": "A proposed analogy becomes clearer when both sides are identified before explaining their significance.",
+    "limit": "The text's correspondence is a Hermetic proposition, not a universal scientific law.",
+    "takeaway": "Which observed facts would remain if the analogy were withdrawn?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=most%20true.%20That%20which%20is%20beneath%20is",
+        "locator": "Smaragdine Table, opening correspondence; digital edition, line 515"
+      }
+    ]
+  },
+  {
+    "id": "es-13-08",
+    "title": "A cosmic family for the work",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Sun and Moon as parents"
+    ],
+    "concepts": [
+      "generation",
+      "symbol"
+    ],
+    "fit": "The tablet makes Sun and Moon parents, wind a bearer and Earth a nurse, describing transformation in the language of kinship.",
+    "bridge": "The roles distinguish origin, transport and nurture within a single image.",
+    "limit": "The metaphor is not a literal genealogy or a material recipe.",
+    "takeaway": "What function belongs to the nurse rather than either parent?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=His%20father%20is%20the%20sun%2C%20his%20mother",
+        "locator": "Smaragdine Table, solar father and lunar mother; digital edition, line 519"
+      }
+    ]
+  },
+  {
+    "id": "es-13-09",
+    "title": "A journey upward and back to earth",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Ascent and descent"
+    ],
+    "concepts": [
+      "return",
+      "transformation"
+    ],
+    "fit": "The text describes a passage upward followed by return, joining higher and lower powers through a round trip.",
+    "bridge": "An account of change can include what returns to ordinary conditions after an exceptional stage.",
+    "limit": "The text gives a cosmological image whose meaning depends on its interpretive tradition.",
+    "takeaway": "What would be missing if the ascent had no return?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=the%20thicke%2C%20and%20that%20gently%20with%20great",
+        "locator": "Smaragdine Table, ascent and return; digital edition, line 523"
+      }
+    ]
+  },
+  {
+    "id": "es-13-10",
+    "title": "An interpreter explains Hermes' obscurity",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Hortulanus"
+    ],
+    "concepts": [
+      "commentary",
+      "authority"
+    ],
+    "fit": "Hortulanus presents himself as an interpreter of obscure Hermetic words and ties true understanding to divine assistance.",
+    "bridge": "Comparing a gloss with its base text reveals where an interpreter contributes more specificity.",
+    "limit": "An interpreter's confidence alone cannot establish a unique original meaning.",
+    "takeaway": "Which point is clearer in the commentary than in the tablet?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=of%20Philosophie%2C%20moued%20with%20the%20loue%20of",
+        "locator": "Hortulanus's commentary, preface; digital edition, line 565"
+      }
+    ]
+  },
+  {
+    "id": "es-13-11",
+    "title": "The wind as a bearer",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Wind carrying the seed"
+    ],
+    "concepts": [
+      "generation",
+      "imagery"
+    ],
+    "fit": "Maier turns a brief Hermetic description of wind carrying something within it into an emblem with accompanying text and music.",
+    "bridge": "Different media can make different parts of a compact image salient.",
+    "limit": "The personification is part of an early modern emblem and does not explain atmospheric physics.",
+    "takeaway": "What new associations emerge when a verbal image is pictured?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 1",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem01#:~:text=Portavit%20eum%20ventus%20in%20ventre%20suo.",
+        "locator": "Atalanta fugiens I, Latin motto and emblem"
+      }
+    ]
+  },
+  {
+    "id": "es-13-12",
+    "title": "Earth pictured as a nurse",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Earth as nurse"
+    ],
+    "concepts": [
+      "nurture",
+      "materiality"
+    ],
+    "fit": "The emblem presents earth in the role of nurse, emphasizing what sustains a developing subject rather than what initiates it.",
+    "bridge": "Some work depends on conditions that support development without being its first cause.",
+    "limit": "Maier's earthly nurse is an alchemical personification, not a claim about a universal life force.",
+    "takeaway": "What supports the process after its beginning?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 2",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem02#:~:text=Nutrix%20ejus%20terra%20est.",
+        "locator": "Atalanta fugiens II, motto and image"
+      }
+    ]
+  },
+  {
+    "id": "es-13-13",
+    "title": "A washerwoman as the philosopher's teacher",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Alchemical laundry"
+    ],
+    "concepts": [
+      "work",
+      "comparison"
+    ],
+    "fit": "A familiar laundering scene becomes a model for thinking about change in the alchemical work.",
+    "bridge": "A skilled everyday task may supply a sharper comparison than an abstract definition.",
+    "limit": "The scene creates an analogy and should not be treated as technical chemical instruction.",
+    "takeaway": "Which feature of washing does the reader carry across?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 3",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem03#:~:text=Vade%20ad%20mulierem%20lavantem%20pannos%2C%20tu%20fac",
+        "locator": "Atalanta fugiens III, washing clothes"
+      }
+    ]
+  },
+  {
+    "id": "es-13-14",
+    "title": "Gold as a seed",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Metallic sowing"
+    ],
+    "concepts": [
+      "growth",
+      "time"
+    ],
+    "fit": "Maier's motto joins sowing and gold, making a substance associated with completion act like a beginning.",
+    "bridge": "What appears to be a finished result can become an input to another project.",
+    "limit": "Metals do not reproduce like seeds merely because an emblem juxtaposes them.",
+    "takeaway": "Which expected role of gold is reversed?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 6",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem06#:~:text=Seminate%20aurum%20vestrum%20in%20terram%20albam%20foliatam.",
+        "locator": "Atalanta fugiens VI, sowing gold"
+      }
+    ]
+  },
+  {
+    "id": "es-13-15",
+    "title": "A fruit that restores youth in an emblem",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Tree of rejuvenation"
+    ],
+    "concepts": [
+      "immortality",
+      "renewal"
+    ],
+    "fit": "An old man, a tree and its fruit figure a restoration of youth in Maier's emblematic language.",
+    "bridge": "Like an elixir myth, the image makes the desired outcome visible before asking what lasting life would mean.",
+    "limit": "Depicting rejuvenation supplies no evidence that any fruit or substance extends human life.",
+    "takeaway": "Does the emblem promise restored youth, endless survival, or a symbol of material renewal?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 9",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem09#:~:text=Arborem%20cum%20sene%20conclude%20in%20rorida%20domo%2C",
+        "locator": "Atalanta fugiens IX, old man and tree"
+      }
+    ]
+  },
+  {
+    "id": "es-13-16",
+    "title": "A circle drawn by a dragon",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Ouroboros"
+    ],
+    "concepts": [
+      "cycle",
+      "return"
+    ],
+    "fit": "The dragon consumes its own tail, presenting beginning and end as joined within one body.",
+    "bridge": "A circular image can make a feedback relation memorable while leaving its mechanism unspecified.",
+    "limit": "Maier's emblem cannot by itself show that a process is physically self-sustaining.",
+    "takeaway": "What must be added to turn the circle into an explanation?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 14",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem14#:~:text=Hic%20est%20Draco%20caudam%20suam%20devorans",
+        "locator": "Atalanta fugiens XIV, tail-devouring dragon"
+      }
+    ]
+  },
+  {
+    "id": "es-13-17",
+    "title": "The stone represented through changing figures",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Squaring the alchemical circle"
+    ],
+    "concepts": [
+      "geometry",
+      "union"
+    ],
+    "fit": "The motto moves from a human pair through circle, quadrangle and triangle to a circle associated with the stone.",
+    "bridge": "The sequence invites attention to what changes form and what the author means to preserve.",
+    "limit": "The text is an alchemical emblem rather than a Euclidean proof or an executable recipe.",
+    "takeaway": "Why might the final circle matter after the intervening figures?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 21",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem21#:~:text=Fac%20ex%20mare%20%26et%20f%C5%93oemina%20circulum%2C%20inde",
+        "locator": "Atalanta fugiens XXI, geometrical changes"
+      }
+    ]
+  },
+  {
+    "id": "es-13-18",
+    "title": "A garden that requires a key",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Rosarium key"
+    ],
+    "concepts": [
+      "access",
+      "interpretation"
+    ],
+    "fit": "Maier compares a reader seeking entry to the philosophers' garden without a key to someone unable to walk.",
+    "bridge": "The image makes interpretive prerequisites visible without specifying that every gatekeeper is right.",
+    "limit": "The missing key is a literary figure, not evidence that secret knowledge exists behind every difficulty.",
+    "takeaway": "What counts as a key for understanding this particular work?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 27",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem27#:~:text=Qui%20Rosarium%20intrare%20conatur%20Philosophicum%20absque%20clave%2C",
+        "locator": "Atalanta fugiens XXVII, the philosopher's rose garden"
+      }
+    ]
+  },
+  {
+    "id": "es-13-19",
+    "title": "A salamander as an image of endurance",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Salamander and stone"
+    ],
+    "concepts": [
+      "endurance",
+      "legend"
+    ],
+    "fit": "The emblem compares the stone with the salamander traditionally thought to live in fire.",
+    "bridge": "A historical comparison may depend on a premise a modern reader no longer accepts.",
+    "limit": "The legendary salamander's survival is not zoological evidence or a safe test of endurance.",
+    "takeaway": "How does the emblem read once its animal premise is recognized as lore?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 29",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem29#:~:text=Ut%20Salamandra%20vivit%20igne%20sic%20lapis%3A",
+        "locator": "Atalanta fugiens XXIX, salamander"
+      }
+    ]
+  },
+  {
+    "id": "es-13-20",
+    "title": "Coral between water and air",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Coral and the stone"
+    ],
+    "concepts": [
+      "environment",
+      "change"
+    ],
+    "fit": "Maier compares the stone with coral supposedly growing in water and hardening in air, using a change of surroundings to frame transformation.",
+    "bridge": "Asking which conditions changed can sharpen an account of an apparent change in material.",
+    "limit": "The emblem preserves a period account of coral, not a modern account of coral biology.",
+    "takeaway": "What change belongs to the surroundings and what to the represented object?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 32",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem32#:~:text=Corallus%20sub%20aquis%20ut%20crescit%20%26et%20a%C3%ABre",
+        "locator": "Atalanta fugiens XXXII, coral"
+      }
+    ]
+  },
+  {
+    "id": "es-13-21",
+    "title": "A double being from two mountains",
+    "by": "Michael Maier, Furnace and Fugue digital edition",
+    "period": "Early 17th century; Brown University digital edition",
+    "aliases": [
+      "Rebis"
+    ],
+    "concepts": [
+      "duality",
+      "union"
+    ],
+    "fit": "The emblem compares Rebis with Hermaphroditus and locates its origin in paired mountains associated with Mercury and Venus.",
+    "bridge": "A composite figure can express a union without erasing the fact that two traditions or qualities were joined.",
+    "limit": "Early modern bodily symbolism is not a taxonomy of living people.",
+    "takeaway": "Which two identities does the author want the figure to carry?",
+    "sources": [
+      {
+        "title": "Atalanta fugiens, emblem 38",
+        "url": "https://www.furnaceandfugue.org/atalanta-fugiens/emblem38#:~:text=Rebis%2C%20ut%20Hermaphroditus%2C%20nascitur%20ex%20duobus%20montibus%2C",
+        "locator": "Atalanta fugiens XXXVIII, Rebis"
+      }
+    ]
+  },
+  {
+    "id": "es-13-22",
+    "title": "The cost of deliberately obscure language",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Alchemistic language"
+    ],
+    "concepts": [
+      "secrecy",
+      "interpretation"
+    ],
+    "fit": "Redgrove notes how mystical and often obscure language complicates attempts to recover what an alchemist meant.",
+    "bridge": "A claim becomes harder to test when every unexpected result can be absorbed into a new reading.",
+    "limit": "Some ambiguity reflects genre or transmission, rather than a deliberate intention to deceive.",
+    "takeaway": "Which ambiguity could be settled by comparing another contemporary text?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D5.%3D%20In%20the%20second%20place%2C%20we",
+        "locator": "Alchemy: Ancient and Modern §5; digital edition, line 675"
+      }
+    ]
+  },
+  {
+    "id": "es-13-23",
+    "title": "Two aims read alongside one another",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Dual nature of alchemy"
+    ],
+    "concepts": [
+      "materials",
+      "spirituality"
+    ],
+    "fit": "Redgrove considers the relationship between material work and mystical aspiration instead of explaining all alchemical writing through only one aim.",
+    "bridge": "A text can pursue more than one end, and evidence for each should be identified.",
+    "limit": "His early twentieth-century synthesis is itself a historical interpretation rather than a consensus across periods.",
+    "takeaway": "Which passage supports a material aim and which a spiritual one?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D11.%3D%20For%20the%20most%20part%2C%20the",
+        "locator": "Alchemy: Ancient and Modern §11; digital edition, line 913"
+      }
+    ]
+  },
+  {
+    "id": "es-13-24",
+    "title": "Two principles extended across metals",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Sulphur–mercury theory"
+    ],
+    "concepts": [
+      "principles",
+      "classification"
+    ],
+    "fit": "Redgrove reconstructs theories treating metallic differences through principles called sulphur and mercury.",
+    "bridge": "The choice of basic categories determines which differences a model highlights.",
+    "limit": "The historical terms do not map neatly onto substances bearing the same names today.",
+    "takeaway": "Does a passage describe a supposed principle or a particular material?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D17.%3D%20Coming%20to%20the%20alchemists%2C%20we",
+        "locator": "Alchemy: Ancient and Modern §17; digital edition, line 1096"
+      }
+    ]
+  },
+  {
+    "id": "es-13-25",
+    "title": "Adding a third principle",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Tria prima"
+    ],
+    "concepts": [
+      "classification",
+      "revision"
+    ],
+    "fit": "Redgrove describes the later addition of salt to a two-principle scheme, changing how writers classified material properties.",
+    "bridge": "A revised scheme can be compared with its predecessor by asking which observations it newly distinguishes.",
+    "limit": "The three principles are not equivalent to chemical elements in the modern sense.",
+    "takeaway": "What work does the added category do?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D18.%3D%20Later%20in%20the%20history%20of",
+        "locator": "Alchemy: Ancient and Modern §18; digital edition, line 1169"
+      }
+    ]
+  },
+  {
+    "id": "es-13-26",
+    "title": "Metal growing within the earth",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Metallic maturation"
+    ],
+    "concepts": [
+      "growth",
+      "geology"
+    ],
+    "fit": "Redgrove describes an alchemical belief that metals mature in the earth, making transformation appear an acceleration of a natural process.",
+    "bridge": "A theory of origin can quietly determine what an intervention is imagined to accomplish.",
+    "limit": "This account of mineral growth is historical natural philosophy, not modern geology.",
+    "takeaway": "What has to be true for acceleration to be the right metaphor?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D20.%3D%20The%20alchemists%20regarded%20the%20metals",
+        "locator": "Alchemy: Ancient and Modern §20; digital edition, line 1243"
+      }
+    ]
+  },
+  {
+    "id": "es-13-27",
+    "title": "An elixir for renewed youth",
+    "by": "H. Stanley Redgrove",
+    "period": "Early 20th-century history of alchemy",
+    "aliases": [
+      "Elixir vitae"
+    ],
+    "concepts": [
+      "immortality",
+      "life extension"
+    ],
+    "fit": "Redgrove distinguishes restoration of youthful condition attributed to an elixir from the stronger promise of endless material life.",
+    "bridge": "Self-preservation raises more than one question: duration, function and the conditions of living well.",
+    "limit": "The passage documents claims about an elixir and offers no evidence that ingesting alchemical materials is safe or effective.",
+    "takeaway": "Which form of longevity does the historical author actually claim?",
+    "sources": [
+      {
+        "title": "Alchemy: Ancient and Modern",
+        "url": "https://www.gutenberg.org/cache/epub/43240/pg43240.txt#:~:text=%C2%A7%20%3D27.%3D%20The%20Elixir%20of%20Life%2C%20which",
+        "locator": "Alchemy: Ancient and Modern §27; digital edition, line 1573"
+      }
+    ]
+  },
+  {
+    "id": "es-13-28",
+    "title": "A narrow path before the garden",
+    "by": "Herbert Silberer, translated by Smith Ely Jelliffe",
+    "period": "Early 20th-century analytical interpretation",
+    "aliases": [
+      "Alchemical wall"
+    ],
+    "concepts": [
+      "threshold",
+      "uncertainty"
+    ],
+    "fit": "Silberer's printed parable places its traveler on a high wall before the garden becomes accessible.",
+    "bridge": "The narrative makes uncertainty and partial viewpoint conditions of the journey.",
+    "limit": "The wall is an allegorical setting and supplies no warrant for a physical ordeal.",
+    "takeaway": "What can the narrator see from this position but not yet reach?",
+    "sources": [
+      {
+        "title": "Hidden Symbolism of Alchemy and the Occult Arts",
+        "url": "https://www.gutenberg.org/cache/epub/27755/pg27755.txt#:~:text=high%20wall%2C%20whose%20height%20rose%20over%20100",
+        "locator": "Hidden Symbolism, Parabola §7, high wall; digital edition, line 273"
+      }
+    ]
+  },
+  {
+    "id": "es-13-29",
+    "title": "One open door and further locked doors",
+    "by": "Herbert Silberer, translated by Smith Ely Jelliffe",
+    "period": "Early 20th-century analytical interpretation",
+    "aliases": [
+      "Garden thresholds"
+    ],
+    "concepts": [
+      "discovery",
+      "limits"
+    ],
+    "fit": "Beyond the first opening the narrator finds further barriers, even though the garden can already be seen.",
+    "bridge": "Seeing a goal and understanding how to reach it are distinct attainments.",
+    "limit": "The image belongs to this particular literary account; secrecy alone guarantees no valuable discovery.",
+    "takeaway": "What becomes visible before it becomes accessible?",
+    "sources": [
+      {
+        "title": "Hidden Symbolism of Alchemy and the Occult Arts",
+        "url": "https://www.gutenberg.org/cache/epub/27755/pg27755.txt#:~:text=was%20inside%20the%20door%2C%20I%20found%20several",
+        "locator": "Hidden Symbolism, Parabola §10, doors; digital edition, line 333"
+      }
+    ]
+  },
+  {
+    "id": "es-13-30",
+    "title": "White and scarlet beside the roses",
+    "by": "Herbert Silberer, translated by Smith Ely Jelliffe",
+    "period": "Early 20th-century analytical interpretation",
+    "aliases": [
+      "Alchemical marriage"
+    ],
+    "concepts": [
+      "color",
+      "union"
+    ],
+    "fit": "A maiden in white and a youth in scarlet appear together carrying roses, giving the parable a paired human image for conjunction.",
+    "bridge": "Tracking colors and roles before interpreting them helps separate a description from its gloss.",
+    "limit": "Later psychological readings are interpretations of the scene, not the only meanings its original readers could have found.",
+    "takeaway": "Which details belong to the story before any alchemical explanation is added?",
+    "sources": [
+      {
+        "title": "Hidden Symbolism of Alchemy and the Occult Arts",
+        "url": "https://www.gutenberg.org/cache/epub/27755/pg27755.txt#:~:text=arrayed%20in%20white%20satin%2C%20with%20the%20most",
+        "locator": "Hidden Symbolism, Parabola §11, the couple; digital edition, line 348"
+      }
+    ]
+  }
+]
