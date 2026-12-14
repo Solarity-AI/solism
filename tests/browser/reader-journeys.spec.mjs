@@ -5,7 +5,9 @@ test.describe('the script-free Codex', () => {
 
   test('a reader can follow all eight chapters from home and continue to the Brotherhood', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'Codex', exact: true }).click();
+    const primary = page.getByRole('navigation', { name: 'Primary navigation' });
+    await primary.locator('summary').filter({ hasText: 'Teachings' }).click();
+    await primary.getByRole('link', { name: 'Codex', exact: true }).click();
     const contents = page.getByRole('main').getByRole('list').getByRole('link');
     const addresses = await contents.evaluateAll(links => links.map(link => link.href));
     expect(addresses).toHaveLength(8);
