@@ -17,6 +17,7 @@ const here = Astro.url.pathname;
         {here === '/lab/' ? <p class="lab-label">Solism · Lab</p> : <a class="lab-label" href="/lab/">← Lab overview</a>}
         <h1>{title}</h1>
         <p>{description}</p>
+        <slot name="action" />
       </div>
     </header>
     <div class="container lab-body">

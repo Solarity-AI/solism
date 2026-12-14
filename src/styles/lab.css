@@ -21,7 +21,7 @@
 .lab-reading h2:not(:first-child):not(.lab-label + h2) { margin-top: 48px; }
 .lab-work h3, .lab-reading h3 { font-size: var(--t-sub, 1.5rem); margin: 24px 0 16px; }
 .lab-intro, .lab-body > .lab-links { margin-top: var(--space-section, 64px); }
-.lab-body > .lab-reading { margin-inline: auto; }
+.lab-body > .lab-reading { margin-inline: 0; }
 .lab-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .lab-body > .lab-links { border-top: 1px solid var(--line); padding-top: 16px; }
 .lab-work { width: 100%; border: 2px solid var(--control-line, var(--line)); }
@@ -64,3 +64,12 @@
 
 .lab-jump{display:none}
 @media screen and (max-width:880px){.lab-jump{display:inline-flex;min-height:44px;align-items:center}}
+
+.lab-body:has([data-results]),.lab:has([data-results]) .lab-heading .container{max-width:calc(54rem + 2 * var(--gutter))}
+.lab-body:has([data-results]){margin-block:var(--s-8)}
+.lab [data-results] [data-status]{font:600 1.2rem/1.4 var(--font-ui)}
+@media screen and (max-width:880px){
+ .lab-heading{padding-block:var(--s-6)}
+ .lab-heading .lab-jump{color:inherit;margin-top:.5rem}
+ .lab-body{margin-block:var(--s-8)}
+}

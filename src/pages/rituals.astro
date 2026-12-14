@@ -13,7 +13,7 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
     <div class="container ritual-band-inner">
       <p class="eyebrow">Five moments of clarity</p>
       <h1 id="ritual-title">Daily Rituals</h1>
-      <p class="ritual-lead">Solism proposes five daily rituals, from waking to sleep. Give each five minutes, for twenty-five minutes across your day. Begin wherever you are.</p>
+      <p class="ritual-lead">From waking to sleep, take 5 minutes for each of 5 reflections. Begin wherever you are.</p>
       <a class="button ritual-begin" href="#timer" data-enhanced hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Begin 5 minutes</a>
     </div>
   </section>
@@ -173,6 +173,8 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
   @media (max-width: 560px) {
     .reflections ol { grid-template-columns: minmax(0, 1fr); }
     .reflections li:first-child { grid-column: auto; }
+    .ritual-band {padding-block:var(--s-6)}
+    .ritual-lead {margin-bottom:var(--s-4)}
     .ritual-begin { width: 100%; }
     .controls button { flex: 1 1 100%; }
   }

@@ -41,3 +41,20 @@
   .book-tools output{align-self:center}
   .library .page-intro{margin-bottom:1.25rem}
 }
+
+.library .book-links:is([aria-label="Concepts"],[aria-label="Jump to a letter"]){gap:.25rem;margin-block:.5rem 1.25rem}
+.library .book-links:is([aria-label="Concepts"],[aria-label="Jump to a letter"]) a{min-width:44px;justify-content:center;border:1px solid var(--line);border-radius:var(--r-control);text-decoration:none}
+.library [data-directory] h2{margin-bottom:0}
+.library [data-directory]{row-gap:.5rem}
+.library .search-results{padding-left:1.5rem}
+.library .search-results li{padding-block:var(--s-4)}
+.library .search-results a{display:inline-block;font:700 1.25rem/1.35 var(--font-ui);margin-bottom:.5rem}
+.library .search-results p{font:500 var(--t-ui)/1.5 var(--font-ui);color:var(--muted)}
+.library:has(.shelves){max-width:calc(80rem + 2 * var(--gutter))}
+@media(min-width:681px){
+  .library [data-tools]:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:1rem}
+  .library [data-tools] label:first-child{grid-column:span 2}
+  .library [data-tools] label{min-width:0}
+  .library [data-tools] :is(input,select){width:100%}
+  .library [data-tools] output{grid-column:1/-1}
+}
