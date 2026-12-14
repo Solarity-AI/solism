@@ -222,25 +222,25 @@
   },
   {
     "id": "my-09-10",
-    "title": "Demophoon smells of a goddess’s care",
-    "by": "Early Greek poets, translated by Hugh G. Evelyn-White",
-    "period": "Archaic Greek poetry; Evelyn-White translation",
+    "title": "Krishna accepts even a leaf or water",
+    "by": "Bhagavad Gita, translated by Edwin Arnold",
+    "period": "Ancient Indian epic; 1885 translation",
     "aliases": [
-      "Demophon"
+      "patram pushpam phalam toyam"
     ],
     "concepts": [
-      "ambrosia",
-      "interrupted immortality"
+      "offering",
+      "devotion"
     ],
-    "fit": "Demeter secretly tends Metaneira’s child with ambrosia. His extraordinary growth delights the household until his mother discovers the frightening hidden part of the goddess’s plan and cries out.",
-    "bridge": "Changes that look beneficial from outside can conceal a serious failure to seek consent.",
-    "limit": "The poet gives Demeter intentions a human caregiver cannot claim. The concealed action is dangerous outside the myth.",
-    "takeaway": "What did the child’s mother have a right to know?",
+    "fit": "Krishna lists inexpensive offerings that he will receive when given with devotion. He then turns to Arjuna’s own eating and giving. The simplest substances link a general teaching to ordinary acts.",
+    "bridge": "Ask whether the value of a gift lies in its price, its need or the relationship it expresses.",
+    "limit": "This is a theological teaching spoken by Krishna. It does not set one rule for offerings across Indian traditions.",
+    "takeaway": "Why include water alongside fruit and flowers?",
     "sources": [
       {
-        "title": "Hesiod, the Homeric Hymns, and Homerica",
-        "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt#:~:text=by%20day%20rich-crowned%20Demeter%20would%20anoint%20him",
-        "locator": "Homeric Hymn to Demeter 231–255, Demophoon in the palace; digital edition, line 5407"
+        "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt#:~:text=A%20leaf%2C%20a%20flower%2C%20a%20fruit%2C%20water",
+        "locator": "Bhagavad Gita 9.26–27, Krishna addresses Arjuna; digital edition, line 1633"
       }
     ]
   },
@@ -270,25 +270,26 @@
   },
   {
     "id": "my-09-12",
-    "title": "Ambrosia cannot correct Eos’s missing wish",
-    "by": "Early Greek poets, translated by Hugh G. Evelyn-White",
-    "period": "Archaic Greek poetry; Evelyn-White translation",
+    "title": "Morning dew falls from Night’s horse",
+    "by": "Snorri Sturluson, translated by Rasmus Björn Anderson",
+    "period": "Medieval Icelandic prose Edda",
     "aliases": [
-      "Tithonos"
+      "Hrímfaxi",
+      "Hrimfaxe"
     ],
     "concepts": [
-      "ambrosia",
-      "aging"
+      "dew",
+      "divine procession"
     ],
-    "fit": "Eos secures endless life for Tithonus but omits lasting youth. She feeds and clothes him even as his strength leaves him. Divine food sustains an existence he never chose.",
-    "bridge": "Before pursuing a permanent benefit, state which conditions must remain for it to be welcome.",
-    "limit": "The hymn distinguishes deathlessness from youth. Its portrait of dependence need not determine how real aging is valued.",
-    "takeaway": "What was absent from Eos’s request?",
+    "fit": "Night and Day each receive a horse and chariot. The foam from the bit of Night’s horse accounts for morning dew, while the mane of Day’s horse lights the sky. A passing procession leaves a trace on the grass.",
+    "bridge": "Observe how pairing an object close to hand with an imagined journey makes a recurring scene memorable.",
+    "limit": "Snorri offers a mythic origin for dew. Condensation belongs to a separate physical explanation.",
+    "takeaway": "What can be observed after Night’s horse has already passed?",
     "sources": [
       {
-        "title": "Hesiod, the Homeric Hymns, and Homerica",
-        "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt#:~:text=ambrosia%20and%20gave%20him%20rich%20clothing.%20But",
-        "locator": "Homeric Hymn to Aphrodite 218–238, Eos and Tithonus; digital edition, line 6929"
+        "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
+        "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt#:~:text=every%20morning%20he%20bedews%20the%20earth%20with",
+        "locator": "Gylfaginning, Night and Day, Hrimfaxe and Skinfaxe; digital edition, line 1365"
       }
     ]
   },
@@ -366,25 +367,25 @@
   },
   {
     "id": "my-09-16",
-    "title": "Lotus makes the return journey lose its claim",
-    "by": "Homeric tradition, translated by Samuel Butler",
-    "period": "Archaic Greek epic; Butler translation",
+    "title": "A horn of oil marks the overlooked son",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
     "aliases": [
-      "Lotophagi"
+      "David’s anointing"
     ],
     "concepts": [
-      "lotus",
-      "homecoming"
+      "anointing oil",
+      "designation"
     ],
-    "fit": "A scouting party encounters hosts who offer lotus without apparent aggression. Those who taste it lose the desire to report back or return home. The peril lies in a changed sense of purpose.",
-    "bridge": "Notice when an immediate attraction makes a prior commitment difficult to remember.",
-    "limit": "The poem names a mythic food. A modern plant called lotus cannot be identified from the shared name alone.",
-    "takeaway": "What disappears from the scouts’ minds before anyone notices danger?",
+    "fit": "Samuel sees Jesse’s older sons before the youngest is summoned from the flock. Oil marks David in front of his brothers, yet he does not immediately sit on the throne. The visible act precedes public rule.",
+    "bridge": "Ask who is absent when a group assumes that all the likely candidates are already in the room.",
+    "limit": "The oil establishes a designation in the biblical narrative. The story is not a general method of choosing a leader.",
+    "takeaway": "What still has to happen after the sign has been given?",
     "sources": [
       {
-        "title": "The Odyssey",
-        "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt#:~:text=Lotus-eaters%2C%20who%20did%20them%20no%20hurt%2C%20but",
-        "locator": "Odyssey IX, Odysseus describes the Lotus-eaters; digital edition, line 3874"
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=16%3A13%20Then%20Samuel%20took%20the%20horn%20of",
+        "locator": "1 Samuel 16:6–13, Samuel anoints David among his brothers; digital edition, line 25171"
       }
     ]
   },
@@ -463,25 +464,25 @@
   },
   {
     "id": "my-09-20",
-    "title": "Glaucus watches the fish escape the grass",
-    "by": "Ovid, translated by Henry T. Riley",
-    "period": "Early 1st century CE; Riley translation",
+    "title": "A worn-out prophet receives food for a journey",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
     "aliases": [
-      "Glaukos"
+      "Elijah at the broom tree"
     ],
     "concepts": [
-      "sea divinity",
-      "metamorphosis"
+      "food",
+      "divine provision"
     ],
-    "fit": "Glaucus sees landed fish leap back into the sea after touching grass. His own encounter with it draws him into the water, where the sea gods complete his transformation. Scylla still has no reason to love him.",
-    "bridge": "Consider which desire remains unfulfilled even after a sweeping personal change.",
-    "limit": "The tale presents an unknown grass and divine intervention. It provides no safe identification or human precedent.",
-    "takeaway": "How does Scylla’s freedom limit the meaning of Glaucus’s new power?",
+    "fit": "Elijah rests in the wilderness and receives food and water from a messenger. The messenger returns a second time with a reason for eating. The journey to Horeb follows the care rather than preceding it.",
+    "bridge": "Before asking someone to explain or continue their work, notice what support the next stage actually requires.",
+    "limit": "The forty-day journey is told as extraordinary divine provision. It supplies no nutritional recommendation or target.",
+    "takeaway": "What changes when the messenger speaks a second time?",
     "sources": [
       {
-        "title": "The Metamorphoses of Ovid, Books VIII-XV",
-        "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt#:~:text=plucked%20the%20grass%2C%20and%20I%20chewed%20it%2C",
-        "locator": "Ovid, Metamorphoses XIII, Glaucus tells Scylla of his change; digital edition, line 10169"
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=that%20meat%20forty%20days%20and%20forty%20nights",
+        "locator": "1 Kings 19:4–8, Elijah in the wilderness before Horeb; digital edition, line 31525"
       }
     ]
   },
