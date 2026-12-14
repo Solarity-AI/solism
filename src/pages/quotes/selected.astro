@@ -2,19 +2,23 @@
 import Layout from '../../layouts/Layout.astro';
 import Quotation from '../../components/Quotation.astro';
 import { permalink, quoteById, quotes, selectedIds } from '../../lib/quotes';
-import '../../styles/edition.css';
 
 const selection = selectedIds.map(quoteById);
+// Each selected quotation is its own hue. Every third one, from the first, is a wide feature card; no 2 cards that touch
+// share a hue at 2 columns or 1, solar never touches meadow, and no hue repeats more than twice.
+const hues = ['sky', 'solar', 'lagoon', 'forest', 'meadow', 'sky', 'tide', 'lagoon', 'solar', 'forest'] as const;
 ---
 <Layout title="Selected Quotes · Solism" description="Ten quotations chosen as a first reading of Solism, from the Solist Aphorisms and the Great Minds. Each links to its entry in the full collection.">
-  <div class="container about-edition selected-quotes">
-    <header class="about-intro">
+  <header class="quotes-band" data-hue="forest">
+    <div class="container">
       <p class="eyebrow">Quotes <span aria-hidden="true">/</span> A first reading</p>
       <h1>Selected Quotes</h1>
-      <p>Ten quotations to begin with. Each is the same record that appears in the full collection.</p>
-    </header>
+      <p class="quotes-lead">Ten quotations to begin with. Each is the same record that appears in the full collection.</p>
+    </div>
+  </header>
+  <div class="container selected-quotes">
     <ol class="selected-list">
-      {selection.map(quote => <li data-selected={quote.id}>
+      {selection.map((quote, index) => <li data-selected={quote.id} data-hue={hues[index]} data-glow={index % 3 === 0 ? '' : undefined} class:list={{ 'is-wide': index % 3 === 0 }}>
         <Quotation id={quote.id} tone="coda" />
         <a class="selected-entry" href={permalink(quote)}>Read in the collection<span class="visually-hidden"> ({quote.id})</span>&nbsp;<span aria-hidden="true">→</span></a>
       </li>)}
@@ -23,10 +27,28 @@ const selection = selectedIds.map(quoteById);
   </div>
 </Layout>
 <style>
-  .selected-list { list-style: none; max-width: 44rem; margin: 0; padding: 0; }
-  .selected-list li { padding-block: 2rem 1rem; border-bottom: 1px solid var(--line); }
+  .selected-quotes { padding-block: var(--s-16) var(--space-section); }
+  /* 2 columns: a wide feature card, then 2 cards side by side, repeated; 1 column on phones. */
+  .selected-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-card-gap); align-items: start; margin: 0; padding: 0; }
+  .selected-list li { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-4); padding: var(--space-card); border-radius: var(--r-surface); }
+  .selected-list li.is-wide { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s-4) var(--s-12); padding: var(--s-12); border-radius: var(--r-feature); }
   .selected-list li :global(.quotation--coda) { margin-top: 0; }
-  .selected-entry, .selected-more a { display: inline-flex; align-items: center; min-height: 44px; font: 500 .86rem/1.4 var(--font-ui); }
-  .selected-more { margin: 1.5rem 0 0; }
-  @media print { .selected-entry, .selected-more { display: none; } }
+  .selected-list li :global(.quotation--coda blockquote p) { max-width: 40rem; }
+  .selected-entry, .selected-more a { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--t-ui)/1.4 var(--font-ui); }
+  .selected-entry { flex: none; }
+  .selected-more { margin: var(--s-12) 0 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .selected-list li { animation: selected-fade var(--dur-base) var(--ease-out) both; }
+    @keyframes selected-fade { from { opacity: 0; } }
+  }
+  @media (max-width: 880px) {
+    .selected-quotes { padding-top: var(--s-12); }
+    .selected-list { grid-template-columns: minmax(0, 1fr); }
+    .selected-list li.is-wide { flex-direction: column; align-items: flex-start; padding: var(--space-card); }
+  }
+  @media print {
+    .selected-entry, .selected-more { display: none; }
+    .selected-list { display: block; }
+    .selected-list li, .selected-list li.is-wide { padding: 0 0 1em; }
+  }
 </style>
