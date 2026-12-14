@@ -20,6 +20,7 @@ test('catalog preserves every approved ID and explanation with independently tra
       const r=source.items[index];
       assert.equal(e.id,'pc-'+r.id.replace('.','-'));
       ids.add(e.id);
+      assert.equal(e.reachChecked,'2026-12-14');
       for(const k of ['rank','title','by','stance','theme']) assert.equal(e[k],r[k]);
       if(['fit','bridge','limit','reach','reachUrl'].some(k=>e[k]!==r[k])||e.sources[0].url!==r.url||e.sources[0].locator!==r.by||e.sources.length>1) changes.add(r.id);
     }

@@ -406,6 +406,62 @@
   "09.12": {
     "reach": "The recording received 2 Grammy nominations and won Best Rap/Sung Collaboration in 2013."
   },
+  "10.03": {
+    "locator": "Hickman and Ribić, Secret Wars (2015), issues 5 and 9 · the origin and collapse of Battleworld",
+    "url": "https://share.marvel.com/comics/discover/508/secret-wars"
+  },
+  "10.16": {
+    "locator": "Solo Leveling, episode 7 · preview of the unexpected quest reward",
+    "url": "https://www.youtube.com/watch?v=t2YPWrTwdz4"
+  },
+  "10.20": {
+    "fit": "In Dumas’s novel, Dantès spends years gathering knowledge and resources to avenge an injustice. In Villefort’s house he finally sees how far his plan has reached when he finds Édouard dead.",
+    "locator": "Alexandre Dumas, The Count of Monte Cristo · chapter 111, Expiation",
+    "reach": "The separate 2002 screen adaptation of The Count of Monte Cristo grossed over $75 million worldwide.",
+    "url": "https://www.gutenberg.org/files/1184/1184-h/1184-h.htm"
+  },
+  "10.22": {
+    "locator": "Coogler and Cole, Black Panther · screenplay, p. 119, Oakland",
+    "url": "https://assets.scriptslug.com/live/pdf/scripts/black-panther-2018.pdf#page=120"
+  },
+  "10.24": {
+    "locator": "Avatar: The Last Airbender · season 2, episode 9, Bitter Work, Iroh’s lesson on lightning",
+    "url": "https://www.paramountplus.com/shows/video/4sM_DL_jbTtHo__fqAuOxcN0Uv4t1D1N/"
+  },
+  "10.28": {
+    "fit": "To fit simultaneous classes into Hermione’s schedule, Professor McGonagall persuades the Ministry of Magic to lend her a Time-Turner. Each extra lesson still costs Hermione an hour of her own life.",
+    "locator": "Harry Potter and the Prisoner of Azkaban · chapter 21, Hermione’s Secret",
+    "url": "https://www.harrypotter.com/features/the-chapter-that-made-us-fall-in-love-with-hermione-granger"
+  },
+  "11.01": {
+    "fit": "The brothers elect their commander. Sam makes the case for Jon Snow’s leadership, but the ballots divide evenly until Maester Aemon breaks the tie.",
+    "locator": "Game of Thrones · season 5, episode 2, the election at Castle Black",
+    "url": "https://www.cbsnews.com/news/game-of-thrones-season-5-episode-2-recap-house-of-black-and-white/"
+  },
+  "11.15": {
+    "locator": "Villeneuve and Spaihts, Dune: Part Two · screenplay, p. 99, Paul declines to challenge Stilgar",
+    "url": "https://duneinfo.com/Content/files/dune-part-two-denis-villeneuve-jon-spaihts.pdf#page=100"
+  },
+  "12.01": {
+    "locator": "Knights of the Old Republic · Korriban, Yuthura Ban’s lesson at the Sith Academy",
+    "url": "https://strategywiki.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic/Sith_Academy"
+  },
+  "12.04": {
+    "reach": "Warhammer 40,000: Mechanicus has over 11,000 reviews from Steam purchasers across all languages."
+  },
+  "12.06": {
+    "reach": "BioShock (2007) has over 25,000 reviews from Steam purchasers across all languages."
+  },
+  "12.09": {
+    "locator": "Destiny, Books of Sorrow · XVI, The Sword Logic, and XXXII, Majestic. Majestic.",
+    "reach": "Destiny 2 has over 660,000 Steam reviews across all languages, as counted by SteamDB.",
+    "reachUrl": "https://steamdb.info/app/1085660/",
+    "url": "https://www.ishtar-collective.net/categories/books-of-sorrow"
+  },
+  "12.10": {
+    "locator": "Fullmetal Alchemist: Brotherhood · episode 64, Journey’s End, the brothers reconsider exchange",
+    "url": "https://www.crunchyroll.com/watch/GR4909DQ6/journeys-end"
+  },
   "12.13": {
     "bridge": "A Solist test of power begins with observation. If more effort deepens the trap, the useful move is to change the method.",
     "fit": "In episode 25 the crew pours more Spiral Power into the struggle to escape. The sea thickens in response and the ship sinks farther.",
@@ -424,5 +480,12 @@
     "fit": "The seventh emblem records how a defeat sent Jurgen Windcaller into years of meditation. In the eighth he returns in silence and withstands the voices of his challengers.",
     "locator": "The Elder Scrolls V: Skyrim · The Way of the Voice, emblems VII and VIII on the climb to High Hrothgar",
     "url": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/main-quests/act-i/the-way-of-the-voice"
+  },
+  "12.27": {
+    "locator": "Isaac Asimov, Foundation · part III, The Mayors, Hardin explains the training of Anacreon’s priests"
+  },
+  "12.30": {
+    "locator": "Runaround, Astounding Science-Fiction, March 1942, p. 100 · see also Asimov’s account of the laws",
+    "url": "https://ntrs.nasa.gov/api/citations/19850016683/downloads/19850016683.pdf#page=65"
   }
 }
