@@ -4,16 +4,18 @@ import type { Chapter } from '../lib/codex';
 import { chapterEpigraph } from '../lib/quotes';
 import Quotation from './Quotation.astro';
 
-interface Props { chapter: Chapter }
-const { chapter } = Astro.props;
+// plain: the continuous edition sets the closing question as a ruled line of type, so 8 identical cards do not repeat down one page.
+interface Props { chapter: Chapter; plain?: boolean }
+const { chapter, plain = false } = Astro.props;
+const questionCard = plain ? {} : { 'data-hue': 'tide', 'data-glow': true };
 const { Content } = await render(chapter);
 const epigraph = chapterEpigraph(chapter.data.number);
 ---
 <Quotation id={epigraph.id} tone="epigraph" />
 <div class="chapter-copy">
   <Content />
-  <aside class="closing-question" aria-label="Closing question">
-    <img src="/art/solar-mark.svg" width="34" height="34" alt="" loading="lazy" />
+  <aside class:list={['closing-question', plain && 'closing-question--plain']} aria-label="Closing question" {...questionCard}>
+    <img src="/art/solar-mark.svg" width="40" height="40" alt="" loading="lazy" />
     <p>{chapter.data.question}</p>
   </aside>
 </div>

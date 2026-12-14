@@ -22,16 +22,16 @@ const { chapter, prev, next } = Astro.props;
     <article class="book-page" id={chapter.id} itemscope itemtype="https://schema.org/Chapter" itemid={new URL(chapterUrl(chapter), Astro.site).href}>
       <link itemprop="isPartOf" href="/codex/read-all/" />
       <meta itemprop="position" content={String(chapter.data.number)} />
-      <header>
-        <p class="eyebrow">The Solist Codex <span aria-hidden="true">/</span> Chapter {chapterNumber(chapter)}</p>
+      <header class="chapter-head">
+        <p class="eyebrow chapter-kicker"><span class="chapter-chip" data-hue="solar">Chapter {chapterNumber(chapter)}</span><span>The Solist Codex</span></p>
         <h1 itemprop="name">{chapter.data.title}</h1>
       </header>
       <ChapterText chapter={chapter} />
       <nav class="chapter-turn" aria-label="Turn the page">
-        <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined}>
+        <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined} data-hue="sky" data-glow>
           <small>← Previous</small><span>{prev ? prev.data.title : 'Contents'}</span>
         </a>
-        <a href={next ? chapterUrl(next) : '/brotherhood/'} rel={next ? 'next' : undefined}>
+        <a href={next ? chapterUrl(next) : '/brotherhood/'} rel={next ? 'next' : undefined} data-hue="solar" data-glow>
           <small>{next ? 'Next' : 'Continue'} →</small><span>{next ? next.data.title : 'The Brotherhood'}</span>
         </a>
       </nav>

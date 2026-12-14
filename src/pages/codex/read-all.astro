@@ -10,7 +10,7 @@ const chapters = await getChapters();
     <header class="continuous-head">
       <p class="eyebrow">First public edition · Read all</p>
       <h1 itemprop="name">The Solist Codex</h1>
-      <nav aria-label="Jump to a chapter">
+      <nav class="continuous-contents" aria-label="Jump to a chapter" data-hue="sky" data-glow>
         <h2 id="contents">Contents</h2>
         <ol>{chapters.map(chapter => <li><a href={`#${chapter.id}`}>{chapter.data.title}</a></li>)}</ol>
       </nav>
@@ -18,11 +18,11 @@ const chapters = await getChapters();
     {chapters.map((chapter, index) => <article class="book-page continuous-chapter" id={chapter.id}
       itemprop="hasPart" itemscope itemtype="https://schema.org/Chapter" itemid={new URL(chapterUrl(chapter), Astro.site).href}>
       <meta itemprop="position" content={String(chapter.data.number)} />
-      <header>
-        <p class="eyebrow"><a href={chapterUrl(chapter)}>Chapter {chapterNumber(chapter)}</a></p>
+      <header class="chapter-head">
+        <p class="eyebrow chapter-kicker"><a class="chapter-chip" href={chapterUrl(chapter)} data-hue="solar">Chapter {chapterNumber(chapter)}</a></p>
         <h2 itemprop="name">{chapter.data.title}</h2>
       </header>
-      <ChapterText chapter={chapter}/>
+      <ChapterText chapter={chapter} plain/>
       <div class="continuous-links">
         <a href="#contents">↑ Contents</a>
         {index === chapters.length - 1 && <a href="/brotherhood/">The Brotherhood<span aria-hidden="true">&nbsp;→</span></a>}
