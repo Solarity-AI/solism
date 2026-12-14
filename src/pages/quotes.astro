@@ -23,8 +23,10 @@ const intros: Record<string, string[]> = {
       <p>20 Solist Aphorisms, 20 passages from Great Minds and 10 from Esoteric Scriptures. Each leads back to a chapter of the Codex. Begin with the <a href="/quotes/selected/">Selected Quotes</a>.</p>
     </header>
     <div class="about-grid quotes-grid">
-      <nav aria-label="Sections of the collection" class="about-nav book-rail quotes-rail">
+      <nav id="collection-index" tabindex="-1" aria-labelledby="index-title" class="about-nav book-rail quotes-rail">
+        <p id="index-title" class="eyebrow">Collection index</p>
         {sections.map(section => <a href={`#${section.id}`}>{section.title}<span class="rail-count" data-count={section.id}>{section.size}</span></a>)}
+        <a class="index-search" href="#quote-search" data-enhanced hidden>Search quotations</a>
       </nav>
       <div class="quotes-copy">
         <search class="quote-tools" data-enhanced hidden aria-label="Search the quotations">
@@ -63,6 +65,7 @@ const intros: Record<string, string[]> = {
               <p class="source-note-link"><a href={sourceNote.url}>{sourceNote.linkLabel}</a></p>
             </aside>}
           </>)}
+          <p class="section-return"><a href="#collection-index"><span aria-hidden="true">↑</span> Back to collection index</a></p>
         </section>)}
       </div>
     </div>
@@ -72,7 +75,13 @@ const intros: Record<string, string[]> = {
 <style>
   .quotes-grid { grid-template-columns: minmax(9rem, 1fr) minmax(0, 41rem) minmax(0, .65fr); }
   .quotes-rail { position: sticky; top: 1.5rem; align-self: start; }
-  .quotes-rail a { gap: .5rem; }
+  .quotes-rail { width: 100%; max-width: 15rem; border-top: 2px solid var(--copper); scroll-margin-top: 1.5rem; }
+  .quotes-rail .eyebrow { margin: 0; padding: .9rem 0 .5rem; }
+  .quotes-rail a { width: 100%; justify-content: space-between; gap: .75rem; min-height: 44px; border-bottom: 1px solid var(--line); }
+  .quotes-rail .index-search { justify-content: start; border: 0; gap: .4rem; }
+  .section-return { border-top: 1px solid var(--line); margin: 1.5rem 0 0; }
+  .section-return a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font: 500 .88rem/1.4 var(--sans); }
+  #quote-search { scroll-margin-top: 3rem; }
   .quotes-rail a:not(:hover) { text-decoration: none; }
   .rail-count { color: var(--muted); font: 500 .74rem/1 var(--sans); font-variant-numeric: tabular-nums; }
   .quotes-copy { max-width: 66ch; }
@@ -100,13 +109,13 @@ const intros: Record<string, string[]> = {
   .source-note-link a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (max-width: 820px) {
     .quotes-grid { grid-template-columns: minmax(0, 1fr); }
-    .quotes-rail { position: static; flex-direction: column; gap: 0; }
+    .quotes-rail { position: static; flex-direction: column; gap: 0; max-width: none; }
   }
   @media (max-width: 560px) {
     .quote-fields { grid-template-columns: minmax(0, 1fr); }
   }
   @media print {
-    .quote-tools, .quotes-rail { display: none !important; }
+    .quote-tools, .quotes-rail, .section-return { display: none !important; }
     .quote-section, .quote-section[hidden], .source-note[hidden], :global(.quotation[hidden]) { display: block !important; }
     .quote-section { break-before: auto; }
     .quote-section-head { break-after: avoid; }

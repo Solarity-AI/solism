@@ -21,6 +21,16 @@ test.describe('without JavaScript', () => {
     await expect(page.locator('#s03')).toBeInViewport();
   });
 
+  test('readers can reach every collection section again without scripts', async ({ page }) => {
+    await page.goto('/quotes/#e10');
+    const index = page.getByRole('navigation', { name: 'Collection index' });
+    await page.locator('#texts').getByRole('link', { name: 'Back to collection index' }).click();
+    await expect(index).toBeFocused();
+    await expect(index.getByRole('link', { name: 'Search quotations' })).toHaveCount(0);
+    await index.getByRole('link', { name: /Great Minds/ }).click();
+    await expect(page.locator('#voices h2')).toBeInViewport();
+  });
+
   test('practice readings open as native disclosures', async ({ page }) => {
     await page.goto('/rituals/');
     const reading = page.locator('details[data-reading="review"]');
@@ -170,3 +180,17 @@ for (const width of [320, 390]) {
     await expect(entries(page)).toHaveCount(50);
   });
 }
+
+test('returning from filtered results keeps the selection and focuses search', async ({ page }) => {
+  await page.goto('/quotes/');
+  await page.locator('#quote-chapter').selectOption('7');
+  const returns = page.getByRole('link', { name: 'Back to collection index' });
+  await expect(returns).toHaveCount(2);
+  await returns.last().click();
+  const index = page.getByRole('navigation', { name: 'Collection index' });
+  await expect(index).toBeFocused();
+  await index.getByRole('link', { name: 'Search quotations' }).click();
+  await expect(page.getByRole('searchbox')).toBeFocused();
+  await expect(page.locator('#quote-chapter')).toHaveValue('7');
+  await expect(visibleEntries(page)).toHaveCount(2);
+});
