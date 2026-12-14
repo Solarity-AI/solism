@@ -91,17 +91,19 @@ import Quotation from '../components/Quotation.astro';
   .rhythm li>span {color:var(--copper)}
   .rhythm h3,.reflections h3 {margin:.5rem 0 .4rem;font:400 1.65rem/1.15 var(--serif)}
   .rhythm li p,.reflections li>p:not(.eyebrow) {font:400 1.03rem/1.5 var(--reading);margin:0}
-  .reflections {display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(2.5rem,7vw,7rem)}
+  /* The heading spans the page and the five reflections sit in columns below it, like the rhythm above. */
+  .reflections {display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem}
+  .reflections ol {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));column-gap:clamp(1.6rem,3vw,2.6rem);align-items:start}
   .reflections li {padding:1.15rem 0 1.45rem}
   .reflections .eyebrow {margin:0}
   .session-reading {margin-top:-.35rem}
-  .session-reading summary {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer;color:var(--copper);font:500 .84rem/1.4 var(--sans);list-style:none}
+  .session-reading summary {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer;color:var(--muted);font:italic 400 1rem/1.4 var(--reading);list-style:none}
   .session-reading summary::-webkit-details-marker {display:none}
-  .session-reading summary::before {content:'+';display:inline-block;width:.8em;font-size:1.05rem;line-height:1}
+  .session-reading summary::before {content:'+';display:inline-block;width:.8em;color:var(--copper);font:500 1.05rem/1 var(--sans)}
   .session-reading[open] summary::before {content:'−'}
-  .session-reading summary:hover {text-decoration:underline;text-underline-offset:.22em}
+  .session-reading summary:hover {color:var(--navy);text-decoration:underline;text-underline-offset:.22em}
   .reflections button {min-height:44px;padding:0;border:0;background:none;color:var(--copper);font:600 .87rem/1.5 var(--sans);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
-  @media(max-width:760px){.timer{grid-template-columns:1fr}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{grid-template-columns:1fr;gap:1.5rem}#session{margin-bottom:1.5rem}}
+  @media(max-width:760px){.timer{grid-template-columns:1fr}.clock-panel{border-left:0;border-top:1px solid #575968}.rhythm ol{grid-template-columns:1fr 1fr}.reflections{gap:1.5rem}#session{margin-bottom:1.5rem}}
   @media(max-width:420px){.rhythm ol{column-gap:1rem}.ritual-intro h1{font-size:2.75rem}}
   @media print {.timer,.checkmarks{display:none!important}.session-reading summary::before{display:none}::details-content{display:block!important;content-visibility:visible!important}.rhythm,.reflections{break-inside:avoid}}
 </style>

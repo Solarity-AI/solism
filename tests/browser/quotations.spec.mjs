@@ -217,3 +217,30 @@ test('returning from filtered results keeps the selection and focuses search', a
   await expect(page.locator('#quote-chapter')).toHaveValue('7');
   await expect(visibleEntries(page)).toHaveCount(2);
 });
+
+for (const width of [360, 1440]) {
+  test(`featured lines keep short words with the next word and set the work under the name at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const path of ['/', '/brotherhood/', '/codex/the-universe-learns/']) {
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      const broken = await page.locator('figure.quotation--feature .quote-keep').evaluateAll(spans =>
+        spans.filter(span => span.getClientRects().length > 1).map(span => span.textContent));
+      expect(broken, path).toEqual([]);
+    }
+    const epigraph = page.locator('figure.quotation--epigraph');
+    const name = await epigraph.locator('.quote-source').boundingBox();
+    const work = await epigraph.locator('cite').boundingBox();
+    expect(work.y).toBeGreaterThanOrEqual(name.y + name.height - 1);
+    await expect(epigraph.locator('figcaption')).toHaveText(/Carl Sagan, Cosmos/);
+  });
+}
+
+test('the daily reflections fill the page width in columns, with no empty side column', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/rituals/');
+  const heading = await page.locator('#reflections-title').boundingBox();
+  const items = await page.locator('.reflections li').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().left));
+  expect(Math.abs(items[0] - heading.x)).toBeLessThan(4);
+  expect(new Set(items.map(Math.round)).size).toBeGreaterThanOrEqual(3);
+});

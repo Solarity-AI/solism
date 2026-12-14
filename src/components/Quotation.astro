@@ -1,7 +1,7 @@
 ---
 // One quotation, rendered from src/data/quotations.json.
 // "entry" is the collection version with its permanent ID; "feature" places it elsewhere and links back.
-import { aphorismLabel, anchorId, isAphorism, permalink, quoteById, runningNumber, sectionOf } from '../lib/quotes';
+import { aphorismLabel, anchorId, isAphorism, lineSegments, permalink, quoteById, runningNumber, sectionOf } from '../lib/quotes';
 import { chapterNumber, chapterUrl, type Chapter } from '../lib/codex';
 import '../styles/quotations.css';
 
@@ -36,10 +36,11 @@ if (variant === 'entry' && chapter?.data.number !== quote.chapter) throw new Err
   </figure>
 ) : (
   <figure class:list={['quotation', 'quotation--feature', `quotation--${tone}`]}>
-    <blockquote><p><span class="quote-mark" aria-hidden="true">“</span><span class="quote-text">{quote.text}</span><span class="quote-mark" aria-hidden="true">”</span></p></blockquote>
+    <blockquote><p><span class="quote-mark" aria-hidden="true">“</span><span class="quote-text">{lineSegments(quote.text).map(segment => segment.together ? <span class="quote-keep">{segment.text}</span> : segment.text)}</span><span class="quote-mark" aria-hidden="true">”</span></p></blockquote>
     <figcaption>
+      <span class="quote-dash" aria-hidden="true">—</span>
       {aphorism ? <a href={permalink(quote)} class="quote-source">{aphorismLabel(quote)}</a>
-        : <><a href={permalink(quote)} class="quote-source">{quote.author}</a>, <cite>{quote.work}</cite></>}
+        : <><a href={permalink(quote)} class="quote-source">{quote.author}</a><span class="quote-sep">, </span><cite>{quote.work}</cite></>}
     </figcaption>
   </figure>
 )}
