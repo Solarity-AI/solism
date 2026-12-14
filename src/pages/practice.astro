@@ -1,6 +1,7 @@
 ---
 // Legacy address. The daily practice moved to /rituals/. Old links, including
 // /practice/?session=review#timer, keep their query and fragment on the way.
+import '../styles/tokens.css';
 import '../styles/site.css';
 const target = new URL('/rituals/', Astro.site ?? 'https://solism.solarityai.com/');
 ---
@@ -25,4 +26,4 @@ const target = new URL('/rituals/', Astro.site ?? 'https://solism.solarityai.com
     <script>import '../scripts/legacy-practice';</script>
   </body>
 </html>
-<style>.moved{padding-block:4rem}.moved h1{font-size:clamp(2.4rem,6vw,4rem);margin:.2em 0}</style>
+<style>.moved{padding-block:var(--s-16)}.moved h1{margin:var(--s-2) 0 var(--s-4);font-size:var(--t-sec)}</style>
