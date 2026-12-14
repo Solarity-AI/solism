@@ -12,10 +12,10 @@ export type Practice = {
 export type Entry = {
   id: string; title: string; by: string; period: string; aliases: string[]; fit: string; bridge: string;
   limit: string; takeaway: string; concepts: string[]; sources: Citation[]; practice?: Practice;
-  rank?: number; theme?: string; stance?: string; reach?: string; reachUrl?: string;
+  rank?: number; theme?: string; stance?: string; reach?: string; reachUrl?: string; reachChecked?: string;
 };
 type Seed = Pick<Entry, 'id'|'title'|'by'|'fit'|'bridge'|'limit'> & {
-  section: string; rank: number; theme: string; stance: string; reach: string; reachUrl: string; url: string; locator?: string;
+  section: string; rank: number; theme: string; stance: string; reach: string; reachUrl: string; url: string; locator?: string; further?: Citation[];
 };
 type Group = typeof taxonomy.sections[number]['categories'][number];
 const read = (p: string) => JSON.parse(readFileSync(resolve(p), 'utf8'));
@@ -50,8 +50,9 @@ function category(g: Group, section: string) {
       const r={...original,...notes[original.id]};
       check(r.id===serial(data.number)+'.'+serial(idx+1) && r.rank===idx+1 && r.section===(idx<10?'original':'new') &&
         [r.theme,r.stance,r.reach].every(meaningful) && web(r.reachUrl),r.id);
-      return {...r, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
+      return {...r, reachChecked:[1,2,4].includes(data.number)?'2026-12-14':undefined, id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme],
         takeaway:question, sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
+          ...(r.further??[]),
           ...(r.id==='12.14'?[{title:'No Game No Life',url:'https://ngnl.jp/tv/story/story2.html',locator:'Official adaptation · episode 2, Tet and the Ten Covenants'}]:[])]};
     });
   } else {
@@ -104,7 +105,7 @@ export function paragraphs(e:Article): [string,string][] {
   }
   lines.push([e.rank?'The example':'The account',e.fit],['Connection to Solism',e.bridge],
     ['Where it differs',e.limit],['Consider',e.takeaway]);
-  if (e.reach) lines.push(['Cultural reach',e.reach]);
+  if (e.reach) lines.push(['Cultural reach',e.reach+(e.reachChecked?' Checked '+e.reachChecked+'.':'')]);
   return lines;
 }
 const md = (text:string) => text.replace(/([\\\x60*_[\]<>])/g,'\\$1').replace(/\r?\n/g,' ');

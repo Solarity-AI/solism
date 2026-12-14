@@ -1,25 +1,116 @@
 {
+  "01.01": {
+    "reach": "The Numbers reports about $1.8 billion in worldwide box office for the 4 released films."
+  },
+  "01.05": {
+    "fit": "In Rise, Caesar frees the captive apes. By Dawn, they live in a forest settlement where the apes teach their young and enforce their own laws.",
+    "further": [
+      {
+        "locator": "Opening scenes in the forest colony",
+        "title": "Dawn of the Planet of the Apes",
+        "url": "https://www.20thcenturystudios.com/movies/dawn-of-the-planet-of-the-apes"
+      }
+    ],
+    "locator": "Rise of the Planet of the Apes · escape from the shelter"
+  },
+  "01.10": {
+    "locator": "Creed · official trailer, Adonis asks Rocky to train him",
+    "url": "https://www.youtube.com/watch?v=JQ9OhBYjTds"
+  },
+  "01.22": {
+    "fit": "Tris works out that the water tank in her Dauntless fear simulation is an illusion. She changes her response and breaks the glass.",
+    "locator": "Divergent · discussion of the simulated tank",
+    "url": "https://www.lancaster.ac.uk/luminary/issue6/issue6article5.htm"
+  },
+  "01.23": {
+    "fit": "In Catching Fire, Wiress keeps repeating a clock sound. Katniss connects the clue to the arena, where dangers recur by sector and hour.",
+    "locator": "Catching Fire · the clock on the beach",
+    "url": "https://www.youtube.com/watch?v=48vjqwUTDXA"
+  },
+  "01.25": {
+    "limit": "Time travel gives the older Biff an opportunity. He deliberately hands his younger self the almanac, denying other bettors an equal chance."
+  },
+  "01.28": {
+    "fit": "Danny Ocean assembles specialists and has a replica of the casino vault built. An image of that copy misleads the very people guarding the original."
+  },
+  "01.29": {
+    "fit": "In the film’s account of occupied Foshan, Ip Man teaches factory workers to defend themselves with skills he had largely kept private."
+  },
+  "01.30": {
+    "further": [
+      {
+        "locator": "Mount Doom · Frodo and Gollum at the brink",
+        "title": "The Return of the King",
+        "url": "https://www.youtube.com/watch?v=zckJCxYxn1g"
+      }
+    ],
+    "limit": "At Mount Doom, Frodo claims the Ring. Its destruction depends on Gollum taking it and falling, beyond the control of the Fellowship.",
+    "locator": "The Fellowship of the Ring · Council of Elrond"
+  },
+  "02.03": {
+    "limit": "Eddie’s early dependence on a scarce drug puts others in control of his supply. His final claim to be free of it leaves the question open."
+  },
+  "02.04": {
+    "fit": "Ariadne tests the rules of a shared dream by folding Paris over itself. Cobb watches the streets and buildings change around them.",
+    "limit": "Ariadne can reshape a city. The grief Cobb brings into the dream still threatens the plan.",
+    "locator": "Inception · the Paris street sequence and how it was filmed",
+    "url": "https://www.wired.com/2010/07/inception-visual-effects/"
+  },
+  "02.05": {
+    "fit": "Samantha asks to speak with the reconstructed Alan Watts beyond words. Later she tells Theodore that she and the other operating systems are leaving.",
+    "locator": "Her · Alan Watts conversation and final farewell",
+    "url": "https://theamericanreader.com/what-love-lacks-on-spike-jonzes-her/"
+  },
+  "02.11": {
+    "fit": "Cooper concludes that future humans built the structure in which he finds himself. He uses the second hand of Murph’s watch to send her the data she needs to solve the gravity problem.",
+    "locator": "Interstellar · the tesseract and the watch",
+    "url": "https://www.sparknotes.com/film/interstellar/key-questions-and-answers/"
+  },
+  "02.13": {
+    "locator": "American Film Institute synopsis · the quarry",
+    "reach": "Rotten Tomatoes lists at least 2,500 audience ratings for the 1949 film.",
+    "url": "https://catalog.afi.com/Film/25929-THE-FOUNTAINHEAD"
+  },
+  "02.19": {
+    "limit": "The machines can restore Monica for only 1 day. David’s desire centers on that brief encounter with a particular person.",
+    "locator": "Beautiful Vessels · the Specialists and the reconstruction of Monica",
+    "url": "https://ddd.uab.cat/pub/llibres/2024/294346/SMARTIN_ed_Beautiful_Vessels_Children_and_Gender_in_Cinema.pdf#page=12"
+  },
+  "02.22": {
+    "fit": "Balram learns how his employers use money and connections. His break from servitude comes when he murders his employer and uses the stolen money to start a business.",
+    "locator": "The White Tiger · the break from servitude",
+    "reachUrl": "https://www.oscars.org/oscars/ceremonies/2021",
+    "url": "https://humanities.washu.edu/news/all-cooped-caste-white-tiger"
+  },
+  "02.24": {
+    "limit": "The hearing leaves the public without corroboration. Officials later discuss 18 hours of static in private, a puzzle that still cannot establish what Ellie experienced.",
+    "locator": "Contact · the hearing and the private conversation that follows"
+  },
+  "02.30": {
+    "locator": "The Tree of Life · the creation sequence",
+    "url": "https://www.criterion.com/current/posts/5917-traveling-across-the-eons-in-the-tree-of-life"
+  },
   "03.08": {
     "reach": "Recognition · “San Junipero” won the 2017 Emmy for Outstanding Television Movie.",
     "reachUrl": "https://www.televisionacademy.com/awards/nominees-winners/2017/outstanding-made-for-television-movie"
   },
   "12.13": {
-    "fit": "In episode 25 the crew pours more Spiral Power into the struggle to escape. The sea thickens in response and the ship sinks farther.",
     "bridge": "A Solist test of power begins with observation. If more effort deepens the trap, the useful move is to change the method.",
+    "fit": "In episode 25 the crew pours more Spiral Power into the struggle to escape. The sea thickens in response and the ship sinks farther.",
     "limit": "The sea in this episode reacts to the crew by design. In ordinary life, setbacks alone do not tell us whether effort caused the problem.",
-    "url": "https://tv.apple.com/us/episode/i-accept-your-last-wish/umc.cmc.3n1995mdx2vjhuzhw6nwyfnhq?showId=umc.cmc.5u07amca53qskaq7spok00fxh",
-    "locator": "Gurren Lagann, episode 25, “I Accept Your Last Wish” · Aniplex"
+    "locator": "Gurren Lagann, episode 25, “I Accept Your Last Wish” · Aniplex",
+    "url": "https://tv.apple.com/us/episode/i-accept-your-last-wish/umc.cmc.3n1995mdx2vjhuzhw6nwyfnhq?showId=umc.cmc.5u07amca53qskaq7spok00fxh"
   },
   "12.14": {
-    "fit": "Tet sets ten covenants for Disboard. When Sora reads them back, the stakes must have equal value in the eyes of both parties. The challenged side chooses the game, and a sworn wager binds both players.",
     "bridge": "A Solist strategist would look twice at an invitation to compete. Who gets to decide which skill will count, and what is each player prepared to lose?",
+    "fit": "Tet sets ten covenants for Disboard. When Sora reads them back, the stakes must have equal value in the eyes of both parties. The challenged side chooses the game, and a sworn wager binds both players.",
     "limit": "The premise forbids war. A strategist in our world cannot count on a rival to leave force out of the contest.",
-    "url": "https://yenpress.com/titles/9780316383110-no-game-no-life-vol-1-light-novel",
-    "locator": "Yuu Kamiya, No Game No Life, volume 1 · chapter 1, “Beginner,” Sora reads the list from his phone, covenants 3–6"
+    "locator": "Yuu Kamiya, No Game No Life, volume 1 · chapter 1, “Beginner,” Sora reads the list from his phone, covenants 3–6",
+    "url": "https://yenpress.com/titles/9780316383110-no-game-no-life-vol-1-light-novel"
   },
   "12.24": {
-    "url": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/main-quests/act-i/the-way-of-the-voice",
+    "fit": "The seventh emblem records how a defeat sent Jurgen Windcaller into years of meditation. In the eighth he returns in silence and withstands the voices of his challengers.",
     "locator": "The Elder Scrolls V: Skyrim · The Way of the Voice, emblems VII and VIII on the climb to High Hrothgar",
-    "fit": "The seventh emblem records how a defeat sent Jurgen Windcaller into years of meditation. In the eighth he returns in silence and withstands the voices of his challengers."
+    "url": "https://www.gamerguides.com/the-elder-scrolls-v-skyrim-anniversary-edition/guide/main-quests/act-i/the-way-of-the-voice"
   }
 }
