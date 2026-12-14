@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-03-01",
+    "title": "Two dreams, one forecast",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Pharaoh's cows and ears"
+    ],
+    "concepts": [
+      "interpretation",
+      "repetition"
+    ],
+    "fit": "Joseph reads two sequences of seven as one announcement of plenty followed by famine. Repetition establishes certainty within the story.",
+    "bridge": "A warning becomes consequential when it changes preparation.",
+    "limit": "Its authority is attributed to God; repeated images are not independent evidence of future events.",
+    "takeaway": "Which action follows from Joseph's reading?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=seven%20years%3A%20the%20dream%20is%20one.",
+        "locator": "Genesis 41:25–32; digital edition, line 3862"
+      }
+    ]
+  },
+  {
+    "id": "es-03-02",
+    "title": "Objects carried in the breastplate",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Urim and Thummim"
+    ],
+    "concepts": [
+      "authority",
+      "material culture"
+    ],
+    "fit": "The priestly investiture places the Urim and Thummim in the breastplate, fixing their place in an authorized role.",
+    "bridge": "A community may distinguish who can deliver a decision from how it is reached.",
+    "limit": "This verse describes placement and gives no recoverable operating principle.",
+    "takeaway": "What does the passage establish about office and what remains unknown?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=breastplate%20the%20Urim%20and%20the%20Thummim.",
+        "locator": "Leviticus 8:8; digital edition, line 9561"
+      }
+    ]
+  },
+  {
+    "id": "es-03-03",
+    "title": "The forecast that fails",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Test of a prophet"
+    ],
+    "concepts": [
+      "prediction",
+      "accountability"
+    ],
+    "fit": "The passage offers nonfulfillment as a reason to reject a prophet's claim to speak in the divine name.",
+    "bridge": "Stating an outcome in advance makes later accountability possible.",
+    "limit": "A fulfilled prediction alone does not demonstrate revelation or rule out chance.",
+    "takeaway": "What observation would count as nonfulfillment?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=the%20LORD%20hath%20not%20spoken%3F%2018%3A22%20When",
+        "locator": "Deuteronomy 18:21–22; digital edition, line 17488"
+      }
+    ]
+  },
+  {
+    "id": "es-03-04",
+    "title": "A sign that comes true can still mislead",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Test of allegiance"
+    ],
+    "concepts": [
+      "signs",
+      "values"
+    ],
+    "fit": "Even a fulfilled sign is rejected when the speaker asks the community to follow other gods.",
+    "bridge": "Accurate anticipation and authority to set values are different matters.",
+    "limit": "The text judges by covenantal allegiance, rather than by a general-purpose scoring rule.",
+    "takeaway": "What claim does the sign fail to authorize?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=13%3A1%20If%20there%20arise%20among%20you%20a",
+        "locator": "Deuteronomy 13:1–3; digital edition, line 17040"
+      }
+    ]
+  },
+  {
+    "id": "es-03-05",
+    "title": "Gideon's reversed sign",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Gideon's fleece"
+    ],
+    "concepts": [
+      "confirmation",
+      "reversal"
+    ],
+    "fit": "Gideon asks for dew on fleece and then for the reverse condition, seeking reassurance through contrasting outcomes.",
+    "bridge": "Asking whether the opposite result matters can expose the structure of an expectation.",
+    "limit": "The narrative treats the signs as divine responses, not an experimental validation of divination.",
+    "takeaway": "What changed between his first and second requests?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=as%20thou%20hast%20said%2C%206%3A37%20Behold%2C%20I",
+        "locator": "Judges 6:36–40; digital edition, line 21773"
+      }
+    ]
+  },
+  {
+    "id": "es-03-06",
+    "title": "The lot cast into the lap",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Providence and lots"
+    ],
+    "concepts": [
+      "chance",
+      "providence"
+    ],
+    "fit": "The proverb attributes the disposition of a cast lot to the Lord.",
+    "bridge": "It highlights the difference between the mechanism visible to participants and their explanation of its meaning.",
+    "limit": "Theological attribution supplies no predictive advantage for another draw.",
+    "takeaway": "What would the same event look like to an observer who sees only chance?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=16%3A33%20The%20lot%20is%20cast%20into%20the",
+        "locator": "Proverbs 16:33; digital edition, line 54538"
+      }
+    ]
+  },
+  {
+    "id": "es-03-07",
+    "title": "A lot as a way to end contention",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Lots and dispute settlement"
+    ],
+    "concepts": [
+      "procedure",
+      "conflict"
+    ],
+    "fit": "Here a lot's stated function is settling a dispute between powerful parties.",
+    "bridge": "An agreed procedure can produce closure even when it supplies no new factual evidence.",
+    "limit": "An accepted outcome need not be an accurate verdict on a disputed claim.",
+    "takeaway": "Does the procedure answer who is right or how to proceed?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=18%3A18%20The%20lot%20causeth%20contentions%20to%20cease%2C",
+        "locator": "Proverbs 18:18; digital edition, line 54672"
+      }
+    ]
+  },
+  {
+    "id": "es-03-08",
+    "title": "The branch that prompts a prophetic reading",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Almond rod vision"
+    ],
+    "concepts": [
+      "language",
+      "signs"
+    ],
+    "fit": "Jeremiah names an almond branch before the divine reply interprets the vision as watchfulness over a word.",
+    "bridge": "Writing observation before interpretation keeps two distinct stages visible.",
+    "limit": "The connection depends on this Hebrew prophetic context; an ordinary branch carries no automatic message.",
+    "takeaway": "Which part of the exchange names an object?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=what%20seest%20thou%3F%20And%20I%20said%2C%20I",
+        "locator": "Jeremiah 1:11–12; digital edition, line 61351"
+      }
+    ]
+  },
+  {
+    "id": "es-03-09",
+    "title": "A pot tilting from the north",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Boiling pot vision"
+    ],
+    "concepts": [
+      "orientation",
+      "warning"
+    ],
+    "fit": "A second vision uses a seething pot and its orientation to introduce danger from the north.",
+    "bridge": "The direction of a sign can matter more to a reading than the object considered alone.",
+    "limit": "The text itself supplies the interpretation, rather than a generally applicable code for pots.",
+    "takeaway": "Which detail turns a household object into a geographical warning?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=What%20seest%20thou%3F%20And%20I%20said%2C%20I",
+        "locator": "Jeremiah 1:13–15; digital edition, line 61357"
+      }
+    ]
+  },
+  {
+    "id": "es-03-10",
+    "title": "A potter revises the vessel",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Potter's house"
+    ],
+    "concepts": [
+      "conditionality",
+      "revision"
+    ],
+    "fit": "A spoiled vessel is reshaped. The following interpretation makes the announced fate responsive to changes of conduct.",
+    "bridge": "A forecast that changes behavior may properly lead to a different outcome.",
+    "limit": "The potter's authority in the analogy is divine, a stronger claim than revisable planning.",
+    "takeaway": "Which conditions allow the announced result to change?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=18%3A3%20Then%20I%20went%20down%20to%20the",
+        "locator": "Jeremiah 18:1–10; digital edition, line 62878"
+      }
+    ]
+  },
+  {
+    "id": "es-03-11",
+    "title": "Two baskets of figs",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Good and bad figs"
+    ],
+    "concepts": [
+      "classification",
+      "exile"
+    ],
+    "fit": "Jeremiah sees two baskets of contrasting quality. The interpretation applies them to different groups displaced or left behind.",
+    "bridge": "Before adopting an analogy, identify who is being sorted and by whose measure.",
+    "limit": "The moral judgment in this historical prophecy cannot justify classifying present peoples.",
+    "takeaway": "Who receives the unexpectedly favorable reading?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=24%3A1%20The%20LORD%20shewed%20me%2C%20and%2C%20behold%2C",
+        "locator": "Jeremiah 24:1–10; digital edition, line 63363"
+      }
+    ]
+  },
+  {
+    "id": "es-03-12",
+    "title": "Writing read as a judgment",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Mene Tekel Peres"
+    ],
+    "concepts": [
+      "authority",
+      "interpretation"
+    ],
+    "fit": "Daniel interprets the words on the wall through counting, weighing and division to announce the end of a reign.",
+    "bridge": "An interpretation gains force when it explains how each term bears on the situation.",
+    "limit": "The narrative relates a supernatural judgment; later resemblance cannot authenticate another omen.",
+    "takeaway": "How does each verbal image change the meaning of the message?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=5%3A25%20And%20this%20is%20the%20writing%20that",
+        "locator": "Daniel 5:25–28; digital edition, line 71926"
+      }
+    ]
+  },
+  {
+    "id": "es-03-13",
+    "title": "The plumb line as a standard",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Amos's plumb line"
+    ],
+    "concepts": [
+      "measure",
+      "judgment"
+    ],
+    "fit": "A builder's line becomes a prophetic image for assessing Israel.",
+    "bridge": "A visible standard makes the act of comparing more concrete.",
+    "limit": "The moral criterion in the passage is not measurable like a wall's vertical alignment.",
+    "takeaway": "Where precisely does the building analogy stop?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=a%20plumbline%2C%20with%20a%20plumbline%20in%20his",
+        "locator": "Amos 7:7–9; digital edition, line 73985"
+      }
+    ]
+  },
+  {
+    "id": "es-03-14",
+    "title": "The lot that points to Jonah",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Sailors' lots"
+    ],
+    "concepts": [
+      "blame",
+      "interpretation"
+    ],
+    "fit": "The sailors cast lots during the storm, then question the person identified rather than treating the draw as his full story.",
+    "bridge": "Identifying a candidate and understanding a cause require different evidence.",
+    "limit": "The episode cannot justify assigning real-world guilt through random selection.",
+    "takeaway": "What information does the questioning add?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=lots%2C%20and%20the%20lot%20fell%20upon%20Jonah.",
+        "locator": "Jonah 1:7–10; digital edition, line 74232"
+      }
+    ]
+  },
+  {
+    "id": "es-03-15",
+    "title": "A warning that changes its own outcome",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Nineveh's forty days"
+    ],
+    "concepts": [
+      "feedback",
+      "warning"
+    ],
+    "fit": "The announced destruction prompts collective change, and the story reports that the disaster did not occur.",
+    "bridge": "Some warnings serve their purpose by helping prevent the outcome they describe.",
+    "limit": "Jonah frames this through divine mercy, not a repeatable forecasting model.",
+    "takeaway": "How would a score based only on literal fulfillment misread this warning?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=cried%2C%20and%20said%2C%20Yet%20forty%20days%2C%20and",
+        "locator": "Jonah 3:4–10; digital edition, line 74307"
+      }
+    ]
+  },
+  {
+    "id": "es-03-16",
+    "title": "A vision written plainly",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Inscribed vision"
+    ],
+    "concepts": [
+      "records",
+      "timing"
+    ],
+    "fit": "The prophet is told to write the vision legibly and wait for its appointed time.",
+    "bridge": "A dated, readable record protects a forecast from silent revision.",
+    "limit": "The assurance of fulfillment in the passage is religious assurance, rather than demonstrated calibration.",
+    "takeaway": "Could a later reader tell what was expected and when?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=plain%20upon%20tables%2C%20that%20he%20may%20run",
+        "locator": "Habakkuk 2:2–3; digital edition, line 74988"
+      }
+    ]
+  },
+  {
+    "id": "es-03-17",
+    "title": "The lot choosing Matthias",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Apostolic lots"
+    ],
+    "concepts": [
+      "selection",
+      "eligibility"
+    ],
+    "fit": "The community first puts forward two candidates, prays and then uses a lot to choose Matthias.",
+    "bridge": "A selection procedure can include an eligibility stage distinct from the final choice.",
+    "limit": "The episode does not claim a random choice always identifies the most capable candidate.",
+    "takeaway": "Which decisions were already made before the lot was cast?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=1%3A26%20And%20they%20gave%20forth%20their%20lots%3B",
+        "locator": "Acts 1:23–26; digital edition, line 87387"
+      }
+    ]
+  },
+  {
+    "id": "es-03-18",
+    "title": "Many forms of inspired response",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Degrees of inspiration"
+    ],
+    "concepts": [
+      "variation",
+      "theurgy"
+    ],
+    "fit": "Iamblichus distinguishes different modes or degrees of participation when accounting for varied appearances of inspiration.",
+    "bridge": "Competing explanations should account for variation as well as similarities.",
+    "limit": "His categories presuppose divine agency that outward behavior alone cannot establish.",
+    "takeaway": "What observation would distinguish two proposed modes?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=inspiration%20is%20multifariously%20excited%3B%20whence%2C%20also%2C%20the",
+        "locator": "On the Mysteries III.5; digital edition, line 2865"
+      }
+    ]
+  },
+  {
+    "id": "es-03-19",
+    "title": "The body as an instrument of prophecy",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Divine instrument"
+    ],
+    "concepts": [
+      "agency",
+      "embodiment"
+    ],
+    "fit": "Iamblichus rejects bodily weakness as a sufficient explanation and assigns the prophetic work to a deity using an instrument.",
+    "bridge": "A reader can distinguish what an observer sees from the cause a writer assigns.",
+    "limit": "The theological explanation is argued, not established by eliminating all alternatives.",
+    "takeaway": "Whose action is being described in the author's account?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=debility%20of%20the%20body.%20For%20neither%20is",
+        "locator": "On the Mysteries III.7; digital edition, line 2948"
+      }
+    ]
+  },
+  {
+    "id": "es-03-20",
+    "title": "The spring at the oracle of Colophon",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Clarian oracle"
+    ],
+    "concepts": [
+      "place",
+      "causation"
+    ],
+    "fit": "Iamblichus recounts the spring associated with the oracle but argues that water alone cannot explain an inspired reply.",
+    "bridge": "An account can distinguish a setting from its proposed causal agent.",
+    "limit": "This is a philosopher's defense of oracular practice, not independent evidence of foreknowledge.",
+    "takeaway": "Which part of the description could a visitor have observed?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=It%20is%20acknowledged%20then%20by%20all%20men%2C",
+        "locator": "On the Mysteries III.11, Colophon; digital edition, line 3131"
+      }
+    ]
+  },
+  {
+    "id": "es-03-21",
+    "title": "An oracle and its seat at Delphi",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Pythian oracle"
+    ],
+    "concepts": [
+      "ritual setting",
+      "authority"
+    ],
+    "fit": "Different descriptions of the Delphic seat are considered while the author maintains that the deity supplies the revelation.",
+    "bridge": "Disagreement about a physical setting can persist beneath agreement about its significance.",
+    "limit": "The historical evidence for a seat and the theological explanation require different kinds of support.",
+    "takeaway": "What remains constant across the accounts Iamblichus compares?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=But%20the%20prophetess%20in%20Delphi%2C%20whether%20she",
+        "locator": "On the Mysteries III.11, Delphi; digital edition, line 3164"
+      }
+    ]
+  },
+  {
+    "id": "es-03-22",
+    "title": "Is foresight a property of a place?",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Local oracle problem"
+    ],
+    "concepts": [
+      "scope",
+      "place"
+    ],
+    "fit": "Iamblichus asks how a power confined to a local body could know distant things, using the problem to argue for a higher source.",
+    "bridge": "A proposed cause should be capable of reaching what it supposedly explains.",
+    "limit": "His solution relies on divine universality, not independently demonstrated range.",
+    "takeaway": "What limit does the proposed local cause face?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=It%20appears%2C%20therefore%2C%20that%20the%20divination%20of",
+        "locator": "On the Mysteries III.12; digital edition, line 3204"
+      }
+    ]
+  },
+  {
+    "id": "es-03-23",
+    "title": "Judgment from signs versus inspired knowledge",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "Conjectural divination"
+    ],
+    "concepts": [
+      "probability",
+      "signs"
+    ],
+    "fit": "The author distinguishes an interpreter reasoning from signs and probabilities from a disclosure he regards as immediate.",
+    "bridge": "A reader can classify an inference separately from a claimant's experience of certainty.",
+    "limit": "The presence of a sign does not verify its attributed supernatural origin.",
+    "takeaway": "Can the interpreter state the intermediate step?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=decides%2C%20and%20from%20certain%20probabilities%20conjecturally%20predicts.",
+        "locator": "On the Mysteries III.15; digital edition, line 3356"
+      }
+    ]
+  },
+  {
+    "id": "es-03-24",
+    "title": "Explaining an astrologer's missed prediction",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Ptolemy on failure"
+    ],
+    "concepts": [
+      "error",
+      "worldviews"
+    ],
+    "fit": "Ptolemy acknowledges failed predictions within a defense of astrology and discusses obstacles to accurate judgment.",
+    "bridge": "A failed forecast deserves an explicit accounting of what the method expected.",
+    "limit": "An explanation offered after a miss does not demonstrate that the method works prospectively.",
+    "takeaway": "Could the stated obstacle have been identified in advance?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=naturally%20follow%20that%20predictions%20are%20sometimes%20not",
+        "locator": "Tetrabiblos I, defense of astrological judgment; digital edition, line 1228"
+      }
+    ]
+  },
+  {
+    "id": "es-03-25",
+    "title": "Prediction and a change of course",
+    "by": "Claudius Ptolemy, translated by J. M. Ashmand",
+    "period": "2nd century CE; 1822 translation",
+    "aliases": [
+      "Preventable outcomes"
+    ],
+    "concepts": [
+      "agency",
+      "contingency"
+    ],
+    "fit": "Ptolemy distinguishes circumstances open to an opposing influence from events treated as unavoidable.",
+    "bridge": "Some predictions matter because action can still affect the result.",
+    "limit": "His broader celestial theory is historical astrology, rather than evidence that birth charts determine outcomes.",
+    "takeaway": "Which predicted outcome remains open to action?",
+    "sources": [
+      {
+        "title": "Ptolemy's Tetrabiblos",
+        "url": "https://www.gutenberg.org/cache/epub/70850/pg70850.txt#:~:text=absence%20of%20any%20opposing%20influence%20capable%20of",
+        "locator": "Tetrabiblos I, whether predictions are useful; digital edition, line 1427"
+      }
+    ]
+  },
+  {
+    "id": "es-03-26",
+    "title": "The High Priestess and the unrevealed",
+    "by": "Arthur Edward Waite",
+    "period": "Early 20th-century Tarot interpretation",
+    "aliases": [
+      "High Priestess as mystery"
+    ],
+    "concepts": [
+      "uncertainty",
+      "symbol"
+    ],
+    "fit": "Waite's list associates the figure with secrecy, silence and an unrevealed future, among several other meanings.",
+    "bridge": "It offers a prompt to name what remains unknown before making a decision.",
+    "limit": "A list of possible meanings does not identify which will occur.",
+    "takeaway": "What remains genuinely unknown after the card is named?",
+    "sources": [
+      {
+        "title": "The illustrated key to the Tarot",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=2.%20_The%20High%20Priestess._--Secrets%2C%20mystery%2C%20the%20future",
+        "locator": "Illustrated Key, Greater Arcana divinatory meanings, II; digital edition, line 2906"
+      }
+    ]
+  },
+  {
+    "id": "es-03-27",
+    "title": "Fortune pictured on a turning wheel",
+    "by": "Arthur Edward Waite",
+    "period": "Early 20th-century Tarot interpretation",
+    "aliases": [
+      "Wheel of Fortune"
+    ],
+    "concepts": [
+      "change",
+      "fortune"
+    ],
+    "fit": "Waite's divinatory list connects the Wheel with fortune and elevation, alongside alternative readings.",
+    "bridge": "As reflection, it raises the possibility that a favorable position is temporary.",
+    "limit": "Its symbolism supplies no measured probability of a reversal.",
+    "takeaway": "Which current advantage depends on conditions outside one's control?",
+    "sources": [
+      {
+        "title": "The illustrated key to the Tarot",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=10.%20_Wheel%20of%20Fortune._--Destiny%2C%20fortune%2C%20success%2C%20elevation%2C",
+        "locator": "Illustrated Key, Greater Arcana divinatory meanings, X; digital edition, line 2943"
+      }
+    ]
+  },
+  {
+    "id": "es-03-28",
+    "title": "Temperance as a vocabulary of management",
+    "by": "Arthur Edward Waite",
+    "period": "Early 20th-century Tarot interpretation",
+    "aliases": [
+      "Tarot Temperance"
+    ],
+    "concepts": [
+      "moderation",
+      "resources"
+    ],
+    "fit": "Waite groups economy and moderation among the meanings of Temperance.",
+    "bridge": "An abstract virtue becomes more concrete when applied to a specific resource decision.",
+    "limit": "The interpretation expresses a symbolic convention, not information about a future expense.",
+    "takeaway": "Where would moderation preserve room for a later choice?",
+    "sources": [
+      {
+        "title": "The illustrated key to the Tarot",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=14.%20_Temperance._--Economy%2C%20moderation%2C%20frugality%2C%20management%2C",
+        "locator": "Illustrated Key, Greater Arcana divinatory meanings, XIV; digital edition, line 2959"
+      }
+    ]
+  },
+  {
+    "id": "es-03-29",
+    "title": "Judgment interpreted as renewal",
+    "by": "Arthur Edward Waite",
+    "period": "Early 20th-century Tarot interpretation",
+    "aliases": [
+      "Last Judgment card"
+    ],
+    "concepts": [
+      "renewal",
+      "interpretation"
+    ],
+    "fit": "The divinatory entry associates the Last Judgment with changed position, renewal and an outcome.",
+    "bridge": "It can prompt reflection on what would count as a genuine new beginning.",
+    "limit": "The card's religious imagery and Waite's divinatory gloss serve different interpretive purposes.",
+    "takeaway": "What observable change would make renewal more than a label?",
+    "sources": [
+      {
+        "title": "The illustrated key to the Tarot",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=20.%20_The%20Last%20Judgment._--Change%20of%20position%2C%20renewal%2C",
+        "locator": "Illustrated Key, Greater Arcana divinatory meanings, XX; digital edition, line 2986"
+      }
+    ]
+  },
+  {
+    "id": "es-03-30",
+    "title": "How broadly can one sign be read?",
+    "by": "Arthur Edward Waite",
+    "period": "Early 20th-century Tarot interpretation",
+    "aliases": [
+      "Waite's contextual Fool"
+    ],
+    "concepts": [
+      "ambiguity",
+      "interpretation"
+    ],
+    "fit": "Waite explicitly allows the Fool's reading to vary widely with the surrounding cards and case.",
+    "bridge": "This flexibility makes it worth recording an interpretation before an outcome is known.",
+    "limit": "A meaning adaptable to many outcomes is difficult to test as a prediction.",
+    "takeaway": "What outcome would be incompatible with the chosen reading?",
+    "sources": [
+      {
+        "title": "The illustrated key to the Tarot",
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=Thus%2C%20the%20Fool%20may%20indicate%20the%20whole",
+        "locator": "Illustrated Key, final notes on reading the Fool; digital edition, line 3607"
+      }
+    ]
+  }
+]
