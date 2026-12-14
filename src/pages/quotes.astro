@@ -75,28 +75,28 @@ const intros: Record<string, string[]> = {
 <style>
   .quotes-grid { grid-template-columns: minmax(9rem, 1fr) minmax(0, 41rem) minmax(0, .65fr); }
   .quotes-rail { position: sticky; top: 1.5rem; align-self: start; }
-  .quotes-rail { width: 100%; max-width: 15rem; border-top: 2px solid var(--copper); scroll-margin-top: 1.5rem; }
+  .quotes-rail { width: 100%; max-width: 15rem; border-top: 2px solid var(--link); scroll-margin-top: 1.5rem; }
   .quotes-rail .eyebrow { margin: 0; padding: .9rem 0 .5rem; }
   .quotes-rail a { width: 100%; justify-content: space-between; gap: .75rem; min-height: 44px; border-bottom: 1px solid var(--line); }
   .quotes-rail .index-search { justify-content: start; border: 0; gap: .4rem; }
   .section-return { border-top: 1px solid var(--line); margin: 1.5rem 0 0; }
-  .section-return a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font: 500 .88rem/1.4 var(--sans); }
+  .section-return a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font: 500 .88rem/1.4 var(--font-ui); }
   #quote-search { scroll-margin-top: 3rem; }
   .quotes-rail a:not(:hover) { text-decoration: none; }
-  .rail-count { color: var(--muted); font: 500 .74rem/1 var(--sans); font-variant-numeric: tabular-nums; }
+  .rail-count { color: var(--muted); font: 500 .74rem/1 var(--font-ui); font-variant-numeric: tabular-nums; }
   .quotes-copy { max-width: 66ch; }
   /* The search form starts on the rail's top line, with a navy rule and sentence-case labels of its own. */
-  .quote-tools { display: block; margin-bottom: 2.4rem; padding-block: 1.05rem 1.2rem; border-top: 2px solid var(--navy); border-bottom: 1px solid var(--line); }
+  .quote-tools { display: block; margin-bottom: 2.4rem; padding-block: 1.05rem 1.2rem; border-top: 2px solid var(--control-line); border-bottom: 1px solid var(--line); }
   .quote-fields { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.5rem; }
   .quote-field { display: flex; flex-direction: column; gap: .75rem; min-width: 0; }
-  .quote-field label { font: 500 .9rem/1.4 var(--sans); color: var(--navy); }
-  .quote-field input::placeholder { color: #7a7368; }
-  .quote-field input, .quote-field select { width: 100%; min-height: 44px; padding: .55rem .7rem; border: 1px solid #aaa192; border-radius: 0; background: #fffdf8; color: var(--navy); font: 400 .95rem/1.4 var(--sans); }
+  .quote-field label { font: 500 .9rem/1.4 var(--font-ui); color: var(--ink); }
+  .quote-field input::placeholder { color: var(--muted); }
+  .quote-field input, .quote-field select { width: 100%; min-height: 44px; padding: .55rem .7rem; border: 1px solid var(--control-line); border-radius: 0; background: transparent; color: var(--ink); font: 400 .95rem/1.4 var(--font-ui); }
   .quote-status { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1rem; margin-top: .5rem; min-height: 44px; }
-  .quote-status p, .quote-empty p { margin: 0; font: 400 .86rem/1.5 var(--sans); color: var(--muted); }
-  .quote-tools button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--copper); font: 600 .86rem/1.4 var(--sans); text-decoration: underline; text-underline-offset: .22em; }
+  .quote-status p, .quote-empty p { margin: 0; font: 400 .86rem/1.5 var(--font-ui); color: var(--muted); }
+  .quote-tools button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--link); font: 600 .86rem/1.4 var(--font-ui); text-decoration: underline; text-underline-offset: .22em; }
   .quote-empty { margin-top: 1.2rem; padding: 1.2rem 0 .2rem; border-top: 1px solid var(--line); }
-  .quote-empty p { font: italic 400 1.05rem/1.5 var(--reading); color: var(--navy); }
+  .quote-empty p { font: italic 400 1.05rem/1.5 var(--font-reading); color: var(--ink); }
   @media screen {
     .quote-tools:has(#quote-clear:not([hidden])) { margin-bottom: 1.25rem; padding-bottom: .5rem; }
     .quote-tools:has(#quote-clear:not([hidden])) ~ #aphorisms .quote-section-head { padding-bottom: .5rem; }
@@ -108,12 +108,12 @@ const intros: Record<string, string[]> = {
   .quote-section + .quote-section { margin-top: clamp(3rem, 6vw, 4.5rem); }
   .quote-section-head { padding-bottom: 1.4rem; }
   .quote-section-head h2 { font-size: clamp(2.35rem, 4vw, 3.4rem); margin: 0 0 .35em; }
-  .quote-section-head p { margin: 0 0 .5rem; font: 400 1.02rem/1.6 var(--reading); color: #49464a; max-width: 60ch; }
-  .source-note { margin: .2rem 0 2.2rem; padding: .3rem 0 .1rem 1.3rem; border-left: 1px solid #c7bda9; }
+  .quote-section-head p { margin: 0 0 .5rem; font: 400 1.02rem/1.6 var(--font-reading); color: var(--muted); max-width: 60ch; }
+  .source-note { margin: .2rem 0 2.2rem; padding: .3rem 0 .1rem 1.3rem; border-left: 1px solid var(--line); }
   .source-note p { margin: 0; }
-  .source-note-label { font: 600 .66rem/1.5 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--copper); }
-  .source-note-text { margin-top: .4rem !important; font: 400 1rem/1.6 var(--reading); color: #3d3b41; }
-  .source-note-link { margin-top: .2rem !important; font: 500 .82rem/1.4 var(--sans); }
+  .source-note-label { font: 600 .66rem/1.5 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--link); }
+  .source-note-text { margin-top: .4rem !important; font: 400 1rem/1.6 var(--font-reading); color: var(--muted); }
+  .source-note-link { margin-top: .2rem !important; font: 500 .82rem/1.4 var(--font-ui); }
   .source-note-link a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (max-width: 820px) {
     .quotes-grid { grid-template-columns: minmax(0, 1fr); }
