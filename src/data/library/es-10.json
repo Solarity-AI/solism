@@ -1,0 +1,722 @@
+[
+  {
+    "id": "es-10-01",
+    "title": "The Sworn Book and its chain of custody",
+    "by": "Honorius tradition, English manuscript edited by Joseph H. Peterson",
+    "period": "Medieval work, English manuscript tradition",
+    "aliases": [
+      "Liber Juratus Honorii"
+    ],
+    "concepts": [
+      "custody",
+      "secrecy"
+    ],
+    "fit": "The prologue depicts preserve-or-lose decisions about a book, with an oath restricting its transmission to an eligible successor.",
+    "bridge": "A text's rules for custody affect what later readers can know about its circulation.",
+    "limit": "The prologue is evidence for the book's presentation of authority, not independent verification of its origin story.",
+    "takeaway": "Who is allowed to pass the book on?",
+    "sources": [
+      {
+        "title": "The Sworn Book of Honorius",
+        "url": "https://www.esotericarchives.com/juratus/juratus.htm#:~:text=Then%20the%20princes%20and%20prelates%20being%20pacified",
+        "locator": "Liber Juratus, prologue and oath"
+      }
+    ]
+  },
+  {
+    "id": "es-10-02",
+    "title": "A grimoire arranged as forty-nine aphorisms",
+    "by": "Anonymous, translated by Robert Turner",
+    "period": "Basel 1575; Turner edition 1655",
+    "aliases": [
+      "Arbatel of Magic"
+    ],
+    "concepts": [
+      "aphorism",
+      "order"
+    ],
+    "fit": "The introductory book is described as forty-nine aphorisms, giving the reader a numerical plan for its instruction.",
+    "bridge": "An explicit structure lets a reader compare promised scope with available material.",
+    "limit": "The prospectus describes a larger project without establishing that all its projected books survive.",
+    "takeaway": "Which part of the plan is actually available to read?",
+    "sources": [
+      {
+        "title": "Arbatel of Magic",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm#:~:text=The%20first%20is%20called%20Isagoge%2C%20or%2C%20A",
+        "locator": "Arbatel, Isagoge, description of the first book"
+      }
+    ]
+  },
+  {
+    "id": "es-10-03",
+    "title": "A grimoire reconstructed from divergent manuscripts",
+    "by": "Solomonic tradition, edited and translated by S. L. MacGregor Mathers",
+    "period": "1889 edition with Joseph H. Peterson annotations",
+    "aliases": [
+      "Clavicula Salomonis"
+    ],
+    "concepts": [
+      "transmission",
+      "variants"
+    ],
+    "fit": "Peterson identifies corrections to Mathers, variants in mystical names and his use of manuscript evidence. The printed Key is an editorial choice among witnesses.",
+    "bridge": "Auditing a source can matter more than repeating an impressive attribution.",
+    "limit": "Solomon's name identifies a textual tradition and does not establish authorship by the biblical king.",
+    "takeaway": "Which reading would change if another manuscript were followed?",
+    "sources": [
+      {
+        "title": "The Key of Solomon the King",
+        "url": "https://www.esotericarchives.com/solomon/ksol.htm#:~:text=The%20corrections%20to%20Mathers%27%20translation%20are%20based",
+        "locator": "Key of Solomon, Peterson's introduction, corrections and names"
+      }
+    ]
+  },
+  {
+    "id": "es-10-04",
+    "title": "A printed part mistaken for a whole",
+    "by": "Lemegeton tradition, edited by L. W. de Laurence",
+    "period": "Early modern compilation; 1916 Chicago edition",
+    "aliases": [
+      "Goetia"
+    ],
+    "concepts": [
+      "edition",
+      "compilation"
+    ],
+    "fit": "The preliminary definition identifies Goetia as the first book of the Lemegeton. The printed title invites readers to notice how part and collection relate.",
+    "bridge": "Knowing which part one has prevents false claims of completeness.",
+    "limit": "A twentieth-century printed presentation is distinct from an autograph of the attributed author.",
+    "takeaway": "Does the cited title name the volume or the larger compilation?",
+    "sources": [
+      {
+        "title": "The lesser Key of Solomon, Goetia, the book of evil spirits",
+        "url": "https://www.gutenberg.org/cache/epub/72679/pg72679.txt#:~:text=This%20translation%20of%20the%20FIRST%20BOOK%20of",
+        "locator": "Goetia, preliminary definition, first book of the Lemegeton; digital edition, line 114"
+      }
+    ]
+  },
+  {
+    "id": "es-10-05",
+    "title": "A third book with a named manuscript witness",
+    "by": "Lansdowne 1202, edited by Joseph H. Peterson and translated by Karl Niedershuh",
+    "period": "French manuscript tradition; 2004 translation",
+    "aliases": [
+      "Armadel's Livre Troisième"
+    ],
+    "concepts": [
+      "manuscript",
+      "translation"
+    ],
+    "fit": "Peterson identifies British Library Lansdowne 1202 as the witness for this French text; the edition distinguishes transcription from English translation.",
+    "bridge": "A named witness makes a claim about a written tradition easier to check.",
+    "limit": "A shared Solomonic title does not make this text interchangeable with every Key of Solomon.",
+    "takeaway": "Who copied, edited and translated the text being cited?",
+    "sources": [
+      {
+        "title": "Clavicules du Roi Salomon, par Armadel, livre troisième",
+        "url": "https://www.esotericarchives.com/solomon/ksol3.htm#:~:text=Edited%20and%20transcribed%20from%20British%20Library%20manuscript",
+        "locator": "Clavicules par Armadel III, editorial source note and opening"
+      }
+    ]
+  },
+  {
+    "id": "es-10-06",
+    "title": "An emblem argued through theorems",
+    "by": "John Dee, English translation by J. W. Hamilton-Jones",
+    "period": "1564; Hamilton-Jones translation",
+    "aliases": [
+      "Monas Hieroglyphica"
+    ],
+    "concepts": [
+      "emblem",
+      "argument"
+    ],
+    "fit": "Dee introduces a single composite sign through a sequence of theorems beginning from line and circle.",
+    "bridge": "A diagram can be read as a set of claims whose steps can be examined individually.",
+    "limit": "The use of theorem form does not grant the work's alchemical analogies mathematical proof.",
+    "takeaway": "Which step introduces interpretation beyond geometry?",
+    "sources": [
+      {
+        "title": "Monas Hieroglyphica",
+        "url": "https://www.esotericarchives.com/dee/monad.htm#:~:text=%5BDee%27s%20preface%20dedicated%20to%20Maximilian%20omitted%20by",
+        "locator": "Hieroglyphic Monad, theorem I and following propositions"
+      }
+    ]
+  },
+  {
+    "id": "es-10-07",
+    "title": "A program for three worlds",
+    "by": "Heinrich Cornelius Agrippa, J. F. translation",
+    "period": "1533 Latin work; 1651 English edition",
+    "aliases": [
+      "De occulta philosophia"
+    ],
+    "concepts": [
+      "cosmology",
+      "organization"
+    ],
+    "fit": "Agrippa opens by dividing his subject across a threefold world and asking how powers are related between its levels.",
+    "bridge": "A book's organizing map explains why otherwise dissimilar topics occur together.",
+    "limit": "The hierarchy is Agrippa's Renaissance framework, not a verified inventory of nature.",
+    "takeaway": "Which claims change if the threefold map is treated as a metaphor?",
+    "sources": [
+      {
+        "title": "Three Books of Occult Philosophy, Book I",
+        "url": "https://www.esotericarchives.com/agrippa/agrippa1.htm#:~:text=Chap.%20i.%20How%20Magicians%20Collect%20vertues%20from",
+        "locator": "Three Books of Occult Philosophy I.1"
+      }
+    ]
+  },
+  {
+    "id": "es-10-08",
+    "title": "A mirror offered to readers of obscure books",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Speculum alchemiae"
+    ],
+    "concepts": [
+      "interpretation",
+      "alchemy"
+    ],
+    "fit": "The preface says earlier philosophers wrote obscurely and presents the collection as assistance to readers facing riddling language.",
+    "bridge": "It makes a concrete editorial promise: a new account should clarify an older difficulty.",
+    "limit": "Attribution to Roger Bacon in the collection is not equivalent to secure authorship of every item.",
+    "takeaway": "Which passage becomes clearer when the explanation is applied?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=_In%20times%20past%20the%20Philosophers%20spake%20afters",
+        "locator": "Mirror of Alchimy, preface; digital edition, line 86"
+      }
+    ]
+  },
+  {
+    "id": "es-10-09",
+    "title": "A tablet transmitted inside another book",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Emerald Tablet"
+    ],
+    "concepts": [
+      "Hermetica",
+      "transmission"
+    ],
+    "fit": "The 1597 volume presents a brief text under Hermes' name and follows it with a commentary, letting readers distinguish the terse witness from its expansion.",
+    "bridge": "Checking where a quotation ends prevents the commentator's explanation becoming the original author's words.",
+    "limit": "The legendary attribution does not demonstrate that a historical tablet was recovered.",
+    "takeaway": "Which assertion occurs in the short text itself?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=The%20Smaragdine%20Table%20of%20Hermes%2C",
+        "locator": "Smaragdine Table of Hermes, separate text in the collection; digital edition, line 508"
+      }
+    ]
+  },
+  {
+    "id": "es-10-10",
+    "title": "A title page claiming a multilingual journey",
+    "by": "Early modern collection attributed in part to Roger Bacon",
+    "period": "English edition of 1597",
+    "aliases": [
+      "Secrets of Alchemy"
+    ],
+    "concepts": [
+      "translation",
+      "authority"
+    ],
+    "fit": "The collection introduces another alchemical work with a claim about transmission across languages. Its prefatory framing links instruction to a long chain of learning.",
+    "bridge": "A transmission claim becomes stronger when each intermediary can be identified.",
+    "limit": "The title page documents what an editor asserted, not the survival of every claimed original.",
+    "takeaway": "Which language stages would require separate witnesses?",
+    "sources": [
+      {
+        "title": "The Mirror of Alchimy",
+        "url": "https://www.gutenberg.org/cache/epub/58393/pg58393.txt#:~:text=translated%20out%20of%20Hebrew%20into%20Arabick%2C",
+        "locator": "Book of the Secrets of Alchemy, title and translation history; digital edition, line 858"
+      }
+    ]
+  },
+  {
+    "id": "es-10-11",
+    "title": "A sacred book inside a story about wanting one",
+    "by": "Margaret Alice Murray",
+    "period": "Early 20th-century English retellings",
+    "aliases": [
+      "Book of Thoth narrative"
+    ],
+    "concepts": [
+      "desire",
+      "ownership"
+    ],
+    "fit": "In Murray's retelling, Nefer-ka-ptah reaches the hidden book, but acquiring it binds his family to grave consequences.",
+    "bridge": "Possessing information and having the right or wisdom to use it are different questions.",
+    "limit": "The fictional book within this retelling is not a surviving manual a reader can consult.",
+    "takeaway": "Who bears the cost of the hero's pursuit?",
+    "sources": [
+      {
+        "title": "Ancient Egyptian legends",
+        "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt#:~:text=He%20opened%20the%20gold%20box%20and%20found",
+        "locator": "Ancient Egyptian Legends IV, discovery of the Book of Thoth; digital edition, line 738"
+      }
+    ]
+  },
+  {
+    "id": "es-10-12",
+    "title": "A funerary collection ordered by editors",
+    "by": "Egyptian funerary tradition, translated by P. Le Page Renouf",
+    "period": "Ancient Egypt; Renouf and Naville edition",
+    "aliases": [
+      "Book of Going Forth by Day"
+    ],
+    "concepts": [
+      "corpus",
+      "edition"
+    ],
+    "fit": "Renouf's edition explains that familiar chapter numbers follow Lepsius's arrangement based on a Turin papyrus, and uses other witnesses as well.",
+    "bridge": "A stable reference number can aid comparison without implying one original fixed book.",
+    "limit": "Surviving copies vary in selection and arrangement.",
+    "takeaway": "Which number identifies an editorial convention and which object supplied its order?",
+    "sources": [
+      {
+        "title": "The Egyptian Book of the dead",
+        "url": "https://www.gutenberg.org/cache/epub/69566/pg69566.txt#:~:text=has%20given%20a%20number%2C%20following%20the%20order",
+        "locator": "Egyptian Book of the Dead, introduction on Lepsius's numbering; digital edition, line 746"
+      }
+    ]
+  },
+  {
+    "id": "es-10-13",
+    "title": "A short Upanishad opens with renunciation and action",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Ishavasya Upanishad"
+    ],
+    "concepts": [
+      "action",
+      "renunciation"
+    ],
+    "fit": "The opening moves from renunciation and divine presence to the case of someone wishing to live while performing deeds.",
+    "bridge": "Reading adjacent verses together can complicate a slogan extracted from one line.",
+    "limit": "Paramananda's English commentary interprets the verses and should be distinguished from them.",
+    "takeaway": "How does the second verse qualify a reading of the first?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=the%20Lord.%20Having%20renounced%20%28the%20unreal%29%2C%20enjoy",
+        "locator": "Isha Upanishad I–II; digital edition, line 344"
+      }
+    ]
+  },
+  {
+    "id": "es-10-14",
+    "title": "A teaching organized around three requests",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Kathopanishad"
+    ],
+    "concepts": [
+      "dialogue",
+      "mortality"
+    ],
+    "fit": "The encounter between Nachiketa and Yama turns on three boons, with the question about death establishing the work's central challenge.",
+    "bridge": "A well-formed final question can matter more than acquiring several earlier rewards.",
+    "limit": "The encounter belongs to a religious dialogue rather than eyewitness testimony about death.",
+    "takeaway": "What makes the final request different in kind?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=therefore%20choose%20three%20boons%2C%20O%20Brahmana.",
+        "locator": "Katha Upanishad I, Yama grants three boons; digital edition, line 797"
+      }
+    ]
+  },
+  {
+    "id": "es-10-15",
+    "title": "A text named for a question",
+    "by": "Upanishadic sages, translated by Swami Paramananda",
+    "period": "Ancient Indian texts; Paramananda edition",
+    "aliases": [
+      "Kenopanishad"
+    ],
+    "concepts": [
+      "inquiry",
+      "agency"
+    ],
+    "fit": "The opening asks what directs mind, breath and the senses. Instead of naming a visible controller, the dialogue investigates the conditions of knowing.",
+    "bridge": "Beginning with a question keeps the object of inquiry visible.",
+    "limit": "The Upanishad's answer is Brahman; it does not provide a physiological account of perception.",
+    "takeaway": "Which faculties are questioned before any answer is offered?",
+    "sources": [
+      {
+        "title": "The Upanishads",
+        "url": "https://www.gutenberg.org/cache/epub/3283/pg3283.txt#:~:text=I",
+        "locator": "Kena Upanishad I.1; digital edition, line 2157"
+      }
+    ]
+  },
+  {
+    "id": "es-10-16",
+    "title": "An ethical dialogue staged between armies",
+    "by": "Bhagavad Gita, translated by Edwin Arnold",
+    "period": "Ancient Indian epic; 1885 translation",
+    "aliases": [
+      "Song Celestial"
+    ],
+    "concepts": [
+      "setting",
+      "duty"
+    ],
+    "fit": "Arnold's translation situates Arjuna between the opposing ranks before the discourse on duty unfolds. The physical position gives his uncertainty a concrete setting.",
+    "bridge": "A teaching about execution becomes more legible when the decision and its costs are specified.",
+    "limit": "Its epic conflict cannot be transferred wholesale to a reader's everyday disagreements.",
+    "takeaway": "Which relationship makes the choice difficult for Arjuna?",
+    "sources": [
+      {
+        "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+        "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt#:~:text=Between%20the%20hosts%20that%20heavenly%20Charioteer",
+        "locator": "Bhagavad Gita I, the chariot between the hosts; digital edition, line 249"
+      }
+    ]
+  },
+  {
+    "id": "es-10-17",
+    "title": "A terse opening interpreted by a commentator",
+    "by": "Patañjali, translated by Charles Johnston",
+    "period": "Classical Indian yoga; 1912 translation",
+    "aliases": [
+      "Patanjali's Yoga Sutras"
+    ],
+    "concepts": [
+      "aphorism",
+      "commentary"
+    ],
+    "fit": "Johnston prints short numbered sayings on yoga and the seer alongside longer explanations. The layout distinguishes compact teaching from his expansion.",
+    "bridge": "One can compare an interpreter's explanatory burden with the few words available in the source.",
+    "limit": "Johnston's spiritual vocabulary is a translation choice rather than a transparent equivalent in every tradition.",
+    "takeaway": "What does the commentary add to a single aphorism?",
+    "sources": [
+      {
+        "title": "The Yoga Sutras of Patanjali: The Book of the Spiritual Man",
+        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt#:~:text=1.%20OM%3A%20Here%20follows%20Instruction%20in%20Union.",
+        "locator": "Yoga Sutras I.1–4; digital edition, line 142"
+      }
+    ]
+  },
+  {
+    "id": "es-10-18",
+    "title": "A book that teaches in pairs",
+    "by": "Pali Buddhist tradition, translated by F. Max Müller",
+    "period": "Ancient Buddhist verse; Müller translation",
+    "aliases": [
+      "Dhammapada"
+    ],
+    "concepts": [
+      "contrast",
+      "verse"
+    ],
+    "fit": "The first chapter juxtaposes related verses whose differing conditions lead to differing consequences. Their arrangement is part of the instruction.",
+    "bridge": "Comparing paired cases can make the significance of one changed choice visible.",
+    "limit": "The collection addresses a Buddhist path rather than a neutral list of success techniques.",
+    "takeaway": "Which changed condition matters in the first pair?",
+    "sources": [
+      {
+        "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=Chapter%20I.%20The%20Twin-Verses",
+        "locator": "Dhammapada I, Twin-Verses; digital edition, line 92"
+      }
+    ]
+  },
+  {
+    "id": "es-10-19",
+    "title": "A book that questions the reach of naming",
+    "by": "Laozi, translated by James Legge",
+    "period": "Classical Chinese text; 1891 translation",
+    "aliases": [
+      "Daodejing"
+    ],
+    "concepts": [
+      "language",
+      "translation"
+    ],
+    "fit": "Legge's opening contrasts what can be named with an enduring Way and uses naming again to describe the contrast.",
+    "bridge": "A reader can examine how a definition shapes the thing it is meant to clarify.",
+    "limit": "Tao, Way and Course are interpretive choices rather than interchangeable technical terms in every context.",
+    "takeaway": "Which word in the translation carries the greatest interpretive load?",
+    "sources": [
+      {
+        "title": "The Tao Teh King, or the Tao and its Characteristics",
+        "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt#:~:text=2.%20%28Conceived%20of%20as%29%20having%20no%20name%2C",
+        "locator": "Tao Teh King 1.1–4; digital edition, line 61"
+      }
+    ]
+  },
+  {
+    "id": "es-10-20",
+    "title": "A dialogue that nests questions inside stories",
+    "by": "Yoga Vasistha, translated by Vihari-Lala Mitra",
+    "period": "Sanskrit philosophical narrative; Mitra translation",
+    "aliases": [
+      "Yoga Vasistha"
+    ],
+    "concepts": [
+      "dialogue",
+      "idealism"
+    ],
+    "fit": "Rama challenges an earlier account of forms; Vasistha's reply moves from the perceptible world to an account of its basis.",
+    "bridge": "A student can test a teaching by following one of its implications and asking for clarification.",
+    "limit": "The dialogue advances a particular philosophical position, not an independent test of external reality.",
+    "takeaway": "What earlier premise does Rama ask the teacher to explain?",
+    "sources": [
+      {
+        "title": "The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 2 (of 2)",
+        "url": "https://www.gutenberg.org/cache/epub/46531/pg46531.txt#:~:text=R%C3%A1ma%20said%2C%20You%20said%20sir%2C%20that%20all",
+        "locator": "Yoga Vasistha, Rama's question on formal bodies and the reply; digital edition, line 2446"
+      }
+    ]
+  },
+  {
+    "id": "es-10-21",
+    "title": "What must precede inquiry into Brahman?",
+    "by": "Śaṅkara, translated by George Thibaut",
+    "period": "Vedanta commentary; Thibaut translation",
+    "aliases": [
+      "Shankara's Brahma Sutra commentary"
+    ],
+    "concepts": [
+      "commentary",
+      "prerequisites"
+    ],
+    "fit": "Thibaut's translation opens the commentary proper by asking what the word indicating sequence presupposes before inquiry into Brahman.",
+    "bridge": "A small connective can carry a major assumption about who is ready to begin.",
+    "limit": "The argument belongs to Śaṅkara's Vedanta and should not be assigned to every commentator on the sutra.",
+    "takeaway": "What qualification does the commentator infer rather than find spelled out?",
+    "sources": [
+      {
+        "title": "The Vedanta-Sutras with the Commentary by Sankaracarya",
+        "url": "https://www.gutenberg.org/cache/epub/16295/pg16295.txt#:~:text=1.%20Then%20therefore%20the%20enquiry%20into%20Brahman.",
+        "locator": "Vedanta-Sutras with Shankara's commentary I.1.1; digital edition, line 4527"
+      }
+    ]
+  },
+  {
+    "id": "es-10-22",
+    "title": "Why systematic inquiry follows prior study",
+    "by": "Rāmānuja, translated by George Thibaut",
+    "period": "Medieval Vedanta; Thibaut translation",
+    "aliases": [
+      "Sri Bhashya"
+    ],
+    "concepts": [
+      "study",
+      "debate"
+    ],
+    "fit": "Rāmānuja's commentary considers an objection about whether a student could proceed directly to inquiry into Brahman. The exchange makes educational sequence part of the argument.",
+    "bridge": "A proposed prerequisite should answer a concrete objection about what would otherwise be missed.",
+    "limit": "Sharing the same opening sutra does not make this commentary interchangeable with Śaṅkara's.",
+    "takeaway": "What would a reader skip by going directly to the final question?",
+    "sources": [
+      {
+        "title": "The Vedanta-Sutras with the Commentary by Ramanuja",
+        "url": "https://www.gutenberg.org/cache/epub/7297/pg7297.txt#:~:text=once%20proceed%20to%20the%20enquiry%20into%20Brahman%3B",
+        "locator": "Vedanta-Sutras with Ramanuja's commentary I.1.1; digital edition, line 383"
+      }
+    ]
+  },
+  {
+    "id": "es-10-23",
+    "title": "A modern handbook presented as Hermetic teaching",
+    "by": "Three Initiates",
+    "period": "1908",
+    "aliases": [
+      "Kybalion"
+    ],
+    "concepts": [
+      "reception",
+      "principles"
+    ],
+    "fit": "The book sets out seven named principles before elaborating them in later chapters, making the list its interpretive spine.",
+    "bridge": "A short list can help a reader check whether later explanations actually serve the announced aim.",
+    "limit": "Publication under a collective pseudonym in 1908 does not authenticate an ancient Egyptian provenance.",
+    "takeaway": "Which principle is defined by the book rather than independently evidenced?",
+    "sources": [
+      {
+        "title": "The Kybalion",
+        "url": "https://www.gutenberg.org/cache/epub/14209/pg14209.txt#:~:text=THE%20SEVEN%20HERMETIC%20PRINCIPLES",
+        "locator": "The Kybalion II, the seven principles; digital edition, line 384"
+      }
+    ]
+  },
+  {
+    "id": "es-10-24",
+    "title": "A proem as a map of a Theosophical work",
+    "by": "Helena Petrovna Blavatsky",
+    "period": "Late 19th-century Theosophy",
+    "aliases": [
+      "Blavatsky's Secret Doctrine"
+    ],
+    "concepts": [
+      "cosmology",
+      "propositions"
+    ],
+    "fit": "Blavatsky announces fundamental propositions before the stanzas, giving a reader a prior framework for the ensuing cosmogenesis.",
+    "bridge": "Explicit starting assumptions make later reasoning easier to trace.",
+    "limit": "The text presents an esoteric synthesis and cannot serve as independent scientific verification of cosmic origins.",
+    "takeaway": "Which proposition does a later interpretation already assume?",
+    "sources": [
+      {
+        "title": "The Secret Doctrine, Vol. 1 of 4",
+        "url": "https://www.gutenberg.org/cache/epub/54824/pg54824.txt#:~:text=The%20Secret%20Doctrine%20then%2C%20establishes%20three%20fundamental",
+        "locator": "Secret Doctrine, Proem, three fundamental propositions; digital edition, line 1842"
+      }
+    ]
+  },
+  {
+    "id": "es-10-25",
+    "title": "A Coptic dialogue read through multiple translations",
+    "by": "Coptic Christian tradition, translated by G. R. S. Mead",
+    "period": "Late antiquity; 1921 translation",
+    "aliases": [
+      "Pistis Sophia"
+    ],
+    "concepts": [
+      "manuscript",
+      "revelation"
+    ],
+    "fit": "The edition shows the opening narrative beside a Coptic text and identifies the translation route behind Mead's English. A reader can compare witnesses to the wording of the first mystery.",
+    "bridge": "Naming each layer clarifies what a quotation actually represents.",
+    "limit": "An English rendering reached through intermediary languages is not an unmediated transcription of the manuscript.",
+    "takeaway": "Which layer would one consult to check a disputed word?",
+    "sources": [
+      {
+        "title": "Pistis Sophia, book 1",
+        "url": "https://fontes.page/texts/pistis-sophia-1/#:~:text=1%20%E2%B2%80%E2%B2%A5%CF%A3%E2%B2%B1%E2%B2%A1%E2%B2%89did%20%C2%B7%20she%20%C2%B7%20become%20%E2%B2%87%E2%B2%89but",
+        "locator": "Pistis Sophia I, opening lines in the Askew Codex edition"
+      }
+    ]
+  },
+  {
+    "id": "es-10-26",
+    "title": "An attributed verse collection and its interpreter",
+    "by": "Antoine Fabre d’Olivet, translated by Nayán Louise Redfield",
+    "period": "19th-century commentary; Redfield translation",
+    "aliases": [
+      "Pythagorean Golden Verses"
+    ],
+    "concepts": [
+      "attribution",
+      "commentary"
+    ],
+    "fit": "The injunction to honor the immortal gods appears in a work where Fabre d'Olivet subjects individual verses to extended examination.",
+    "bridge": "A compact rule and its later advocate can be evaluated on different evidence.",
+    "limit": "The Pythagorean attribution does not establish that the historical Pythagoras wrote the received wording.",
+    "takeaway": "Which idea comes from the verse and which from its interpreter?",
+    "sources": [
+      {
+        "title": "The golden verses of Pythagoras",
+        "url": "https://www.gutenberg.org/cache/epub/69174/pg69174.txt#:~:text=2.%20_Render%20to%20the%20Immortal%20Gods%20the",
+        "locator": "Golden Verses, opening injunction and Fabre d'Olivet's examination; digital edition, line 3409"
+      }
+    ]
+  },
+  {
+    "id": "es-10-27",
+    "title": "An anthology ending with discernment of spirits",
+    "by": "English mystical anthology collected by Henry Pepwell",
+    "period": "Early English works; 1521 collection",
+    "aliases": [
+      "The Cell of Self-Knowledge"
+    ],
+    "concepts": [
+      "anthology",
+      "discernment"
+    ],
+    "fit": "The contents identify a work on discerning spirits among several English mystical treatises, rather than presenting the whole collection as one continuous author's argument.",
+    "bridge": "A compiled book can preserve distinct voices with different audiences and purposes.",
+    "limit": "The selection and title of the collection do not establish a single doctrine across every item.",
+    "takeaway": "Which treatise supplies the claim being quoted?",
+    "sources": [
+      {
+        "title": "The Cell of Self-Knowledge : seven early English mystical treatises printed by Henry Pepwell in 1521",
+        "url": "https://www.gutenberg.org/cache/epub/4544/pg4544.txt#:~:text=VII.%20A%20Devout%20Treatise%20of%20Discerning%20of",
+        "locator": "Cell of Self-Knowledge, contents, seventh treatise; digital edition, line 139"
+      }
+    ]
+  },
+  {
+    "id": "es-10-28",
+    "title": "A defense of ritual constructed as an answer",
+    "by": "Iamblichus, translated by Thomas Taylor",
+    "period": "Late antiquity; Taylor translation",
+    "aliases": [
+      "De mysteriis"
+    ],
+    "concepts": [
+      "question",
+      "response"
+    ],
+    "fit": "Taylor's edition prints Porphyry's letter before Iamblichus's response, making the questions to which the defense is addressed accessible to the reader.",
+    "bridge": "Reading an objection before its reply helps judge whether the answer addresses it.",
+    "limit": "The reply's confident assertions do not mean the original questioner accepted them.",
+    "takeaway": "Whose position is expressed by a quotation framed as a question?",
+    "sources": [
+      {
+        "title": "Iamblichus on the mysteries of the Egyptians, Chaldeans, and Assyrians",
+        "url": "https://www.gutenberg.org/cache/epub/72815/pg72815.txt#:~:text=_Porphyry%20to%20the%20Prophet%20Anebo%20greeting._",
+        "locator": "On the Mysteries, Porphyry's letter to Anebo and the reply; digital edition, line 389"
+      }
+    ]
+  },
+  {
+    "id": "es-10-29",
+    "title": "A prophetic scroll produced by dictation",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Baruch's scroll"
+    ],
+    "concepts": [
+      "scribes",
+      "transmission"
+    ],
+    "fit": "Jeremiah is told to write a scroll; Baruch writes words dictated by the prophet. The narrative distinguishes origin, voice and physical inscription.",
+    "bridge": "A written record can involve several people whose contributions should be named accurately.",
+    "limit": "The passage presents a theology of prophetic authority as well as an account of writing.",
+    "takeaway": "Who speaks and who holds the pen?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=saying%2C%2036%3A2%20Take%20thee%20a%20roll%20of",
+        "locator": "Jeremiah 36:2–4 and its narrative setting; digital edition, line 64498"
+      }
+    ]
+  },
+  {
+    "id": "es-10-30",
+    "title": "A sealed book that requires an authorized opener",
+    "by": "Biblical tradition, King James translation",
+    "period": "King James Version, 17th century",
+    "aliases": [
+      "Seven-sealed scroll"
+    ],
+    "concepts": [
+      "authority",
+      "apocalypse"
+    ],
+    "fit": "John sees a scroll written on both sides and sealed. The scene turns on who is worthy to open it, rather than a reader simply decoding the writing.",
+    "bridge": "Access to information and authority to act on it can be distinct questions.",
+    "limit": "The scroll is an object in an apocalyptic vision, not a surviving historical manuscript.",
+    "takeaway": "What kind of qualification controls access in the scene?",
+    "sources": [
+      {
+        "title": "The King James Version of the Bible",
+        "url": "https://www.gutenberg.org/cache/epub/10/pg10.txt#:~:text=written%20within%20and%20on%20the%20backside%2C%20sealed",
+        "locator": "Revelation 5:1–5; digital edition, line 98475"
+      }
+    ]
+  }
+]
