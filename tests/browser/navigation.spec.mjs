@@ -84,10 +84,14 @@ test.describe('compact navigation', () => {
     test(`a Menu button opens every item at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 800 });
       await page.goto('/rituals/');
-      const menu = nav(page).getByText('Menu', { exact: true });
+      const menu = nav(page).locator('.nav-compact-toggle');
+      await expect(menu).toHaveAccessibleName('Menu');
       await expect(menu).toBeVisible();
       await expect(nav(page).getByRole('link', { name: 'Principles' })).toBeHidden();
       await menu.click();
+      await expect(nav(page).locator('.nav-compact-toggle')).toHaveAccessibleName('Close');
+      const panel = await nav(page).locator('.nav-list').boundingBox();
+      expect(Math.abs(panel.y + panel.height - 800)).toBeLessThanOrEqual(2);
       for (const name of ['Principles', 'Codex', 'Rituals', 'Brotherhood', 'Origins']) {
         await expect(nav(page).getByRole('link', { name, exact: true })).toBeVisible();
       }

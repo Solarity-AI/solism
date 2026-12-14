@@ -47,7 +47,7 @@ const current = (url: string) => path.startsWith(url) ? (path === url ? 'page' :
         </a>
         <nav aria-label="Primary navigation" class="site-nav" data-site-nav>
           <details class="nav-compact" data-nav-compact>
-            <summary class="nav-compact-toggle"><span class="nav-compact-icon" aria-hidden="true"></span>Menu</summary>
+            <summary class="nav-compact-toggle"><span class="nav-compact-icon" aria-hidden="true"></span><span class="nav-open-label">Menu</span><span class="nav-close-label">Close</span></summary>
             <ul class="nav-list">
               {navigation.map(item => item.kind === 'link' ? (
                 <li class="nav-item"><a class="nav-link" href={item.url} aria-current={current(item.url)}>{item.name}</a></li>
