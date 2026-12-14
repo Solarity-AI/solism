@@ -625,25 +625,25 @@
   },
   {
     "id": "es-09-27",
-    "title": "A ritual lexicon adjusted to its audience",
+    "title": "A question spoken before the cards are turned",
     "by": "Arthur Edward Waite",
     "period": "Early 20th-century Tarot interpretation",
     "aliases": [
-      "Contextual card meanings"
+      "Waite’s four directions"
     ],
     "concepts": [
-      "context",
-      "ambiguity"
+      "bias",
+      "ritual"
     ],
-    "fit": "Waite allows conventional meanings to be adapted to the circumstances of the person consulting the cards.",
-    "bridge": "An interpretation can become more meaningful yet less falsifiable as it adapts to context.",
-    "limit": "Personalization does not verify a claim about another person's future.",
-    "takeaway": "Which part of the reading came from information already known?",
+    "fit": "Waite tells the reader to settle on a question and repeat it aloud before shuffling. He warns that prior beliefs will color the reading and even suggests that strangers are easier to read than friends.",
+    "bridge": "A Solist can borrow the timing of the question. A written version made in advance makes it harder to change the question to fit a striking answer.",
+    "limit": "Trying to clear the mind cannot by itself remove bias or show that the cards reveal anything about a stranger.",
+    "takeaway": "Would the interpretation still fit the precise question you asked before seeing the cards?",
     "sources": [
       {
         "title": "The illustrated key to the Tarot",
-        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=all%20official%20and%20conventional%20meanings%20of%20the",
-        "locator": "Illustrated Key, conventional meanings and the case; digital edition, line 3602"
+        "url": "https://www.gutenberg.org/cache/epub/43548/pg43548.txt#:~:text=Before%20beginning%20the%20operation%2C%20formulate%20your%20question",
+        "locator": "Illustrated Key, four directions before section 9 · points 1–4"
       }
     ]
   },

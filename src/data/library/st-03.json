@@ -18,7 +18,7 @@
     "sources": [
       {
         "title": "The plateau of human mortality: Demography of longevity pioneers",
-        "url": "https://doi.org/10.1126/science.aat3119",
+        "url": "https://escholarship.org/content/qt8kz608cj/qt8kz608cj_noSplash_d35006d925cc35543836495d57d45fa4.pdf#page=1",
         "locator": "Abstract"
       }
     ]
@@ -361,7 +361,7 @@
   },
   {
     "id": "st-03-16",
-    "title": "Mapping Colombian centenarians",
+    "title": "Mapping Colombians aged 95 and over",
     "by": "Clímaco de Jesús Pérez-Molina and colleagues",
     "period": "2025",
     "aliases": [
@@ -371,7 +371,7 @@
       "geography",
       "demography"
     ],
-    "fit": "A Colombian study mapped centenarian rates by municipality and department and found geographical clusters.",
+    "fit": "The investigators mapped 43,427 Colombians aged 95 and older in the 2018 census. Their geographic clusters include people in their late nineties as well as centenarians.",
     "bridge": "A map can identify a place for further inquiry while leaving an explanation open.",
     "limit": "A cluster alone cannot separate population structure, registration practices and local living conditions.",
     "takeaway": "Check the population denominator behind a highlighted region.",
@@ -379,7 +379,7 @@
       {
         "title": "Colombian centenarians: A Geohealth approach to longevity study.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39982866/",
-        "locator": "Indexed research abstract"
+        "locator": "Methods and results · Colombian census, 2018"
       }
     ]
   },
@@ -690,7 +690,7 @@
     "sources": [
       {
         "title": "Thermotolerance of a Long-lived Mutant of Caenorhabditis elegans",
-        "url": "https://doi.org/10.1093/geronj/49.6.b270",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7963273/",
         "locator": "Abstract"
       }
     ]

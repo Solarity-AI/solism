@@ -42,7 +42,7 @@
     "sources": [
       {
         "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria",
-        "url": "https://doi.org/10.1056/nejmoa2027540",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/",
         "locator": "Abstract"
       }
     ]
@@ -59,15 +59,15 @@
       "feedback",
       "embodiment"
     ],
-    "fit": "Adding tactile sensations to robotic arm control shortened one participant's grasping time during a standardized task.",
+    "fit": "One participant completed successful trials with a robotic arm in a median 10.2 seconds with touch feedback, compared with 20.9 seconds without it. A shorter grasping phase accounted for most of the gain.",
     "bridge": "The Solist loop runs in both directions here. A touch signal changes the next action.",
     "limit": "A timed grasp measures one part of using a hand. It says little about comfort over a whole day.",
     "takeaway": "Identify the feedback that tells a person their action succeeded.",
     "sources": [
       {
         "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control",
-        "url": "https://doi.org/10.1126/science.abd0380",
-        "locator": "Abstract"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/",
+        "locator": "Table 1 and Figure 2D"
       }
     ]
   },
@@ -707,15 +707,15 @@
       "individual variation",
       "adaptation"
     ],
-    "fit": "People wearing ankle exoskeletons showed different initial metabolic response profiles.",
-    "bridge": "The average can conceal who benefits and who spends more energy while adapting.",
-    "limit": "Profiles derived from an initial response may change with time and practice.",
-    "takeaway": "Inspect individual trajectories alongside a group mean.",
+    "fit": "In 14 participants, powered assistance reduced oxygen use by 10% compared with wearing the unpowered device. The 2.5% difference from walking without the device was statistically inconclusive. The group showed no further metabolic adaptation over six sessions.",
+    "bridge": "Solist clarity starts with the comparison. Offsetting the burden of equipment is a different achievement from improving on an unaided walk.",
+    "limit": "Some gait measures changed during practice. A short treadmill study cannot predict long-term use across environments.",
+    "takeaway": "Which comparison would answer the question a new wearer actually has?",
     "sources": [
       {
         "title": "Metabolic adaptation and related biomechanics in an ankle-based exoskeleton system during six sessions of steady state walking.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39192636/",
-        "locator": "Indexed research abstract"
+        "locator": "Methods and results, six treadmill sessions"
       }
     ]
   }

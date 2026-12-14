@@ -409,25 +409,25 @@
   },
   {
     "id": "es-10-18",
-    "title": "A book that teaches in pairs",
+    "title": "How the Dhammapada counts useful words",
     "by": "Pali Buddhist tradition, translated by F. Max Müller",
     "period": "Ancient Buddhist verse; Müller translation",
     "aliases": [
-      "Dhammapada"
+      "The Thousands"
     ],
     "concepts": [
-      "contrast",
-      "verse"
+      "verse",
+      "discernment"
     ],
-    "fit": "The first chapter juxtaposes related verses whose differing conditions lead to differing consequences. Their arrangement is part of the instruction.",
-    "bridge": "Comparing paired cases can make the significance of one changed choice visible.",
-    "limit": "The collection addresses a Buddhist path rather than a neutral list of success techniques.",
-    "takeaway": "Which changed condition matters in the first pair?",
+    "fit": "A series of verses pits a long speech, a poem and a hundred recitations against one meaningful word. The test is whether hearing it brings the listener to quiet.",
+    "bridge": "For Solist clarity, the passage suggests judging a teaching by a change in the reader rather than the volume of material covered.",
+    "limit": "The verses value a quiet mind. A useful explanation of a difficult decision may instead send the reader back to investigate.",
+    "takeaway": "Which sentence from your last hour of reading changed what you did next?",
     "sources": [
       {
         "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
-        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=Chapter%20I.%20The%20Twin-Verses",
-        "locator": "Dhammapada I, Twin-Verses; digital edition, line 92"
+        "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt#:~:text=Even%20though%20a%20speech%20be%20a%20thousand",
+        "locator": "Dhammapada, chapter VIII, The Thousands, verses 100–102"
       }
     ]
   },
