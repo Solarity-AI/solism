@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import taxonomy from '../../docs/solism/taxonomy.json' with { type: 'json' };
 import introductions from '../data/library-introductions.json' with { type: 'json' };
+import reflections from '../data/pop-culture-reflections.json' with { type: 'json' };
 import corrections from '../data/source-corrections.json' with { type: 'json' };
 
 export type Citation = { title: string; locator: string; url: string };
@@ -35,6 +36,7 @@ const web = (s: string) => {
 };
 const serial = (n: number) => String(n).padStart(2, '0');
 const ids = new Set<string>(), passages = new Set<string>(), paths = new Set<string>();
+const prompts: Record<string, string> = reflections;
 const notes: Record<string, Partial<Seed>> = corrections;
 // One approved theme is preserved per supplied work. Related ideas can span several shelves.
 const relatedThemes:Record<string,string[]>={
@@ -68,7 +70,7 @@ function category(g: Group, section: string) {
       check(r.id===serial(data.number)+'.'+serial(idx+1) && r.rank===idx+1 && r.section===(idx<10?'original':'new') &&
         [r.theme,r.stance,r.reach].every(meaningful) && web(r.reachUrl),r.id);
       return {...r, reachChecked:'2026-12-14', id:'pc-'+r.id.replace('.','-'), period:'', aliases:[], concepts:[r.theme,...(relatedThemes[r.id]??[])],
-        takeaway:question, sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
+        takeaway:prompts[r.id], sources:[{title:r.title,url:r.url,locator:r.locator || r.by},
           ...(r.further??[]),
           ...(r.id==='12.14'?[{title:'No Game No Life',url:'https://ngnl.jp/tv/story/story2.html',locator:'Official adaptation · episode 2, Tet and the Ten Covenants'}]:[])]};
     });
@@ -85,7 +87,7 @@ function category(g: Group, section: string) {
     check((pop || meaningful(r.period)) && [r.title,r.by,r.fit,r.bridge,r.limit,r.takeaway].every(meaningful) &&
       Array.isArray(r.aliases) && r.aliases.every(meaningful) && r.concepts.length && r.concepts.every(meaningful) &&
       r.sources.length && r.sources.every(s=>meaningful(s.title)&&meaningful(s.locator)&&web(s.url)),r.id);
-    for (const text of [r.fit,r.bridge,r.limit]) {
+    for (const text of [r.fit,r.bridge,r.limit,r.takeaway]) {
       const key=text.toLowerCase().replace(/\W+/g,' ').trim();
       check(!passages.has(key),r.id+' repeated explanation');
       passages.add(key);

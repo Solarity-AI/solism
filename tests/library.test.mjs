@@ -97,6 +97,19 @@ test('the release refuses missing categories and counts only actual records',()=
   assert.deepEqual(sections.map(section=>section.count),[420,420,300,120,180,360]);
 });
 
+test('every reflection belongs to its entry and never repeats a category introduction',()=>{
+  const prompts=JSON.parse(readFileSync('src/data/pop-culture-reflections.json'));
+  const supplied=entries.filter(e=>e.rank);
+  const questions=new Set(groups.map(g=>normalized(g.question)));
+  assert.deepEqual(Object.keys(prompts).sort(),supplied.map(e=>e.id.slice(3).replace('-','.')).sort());
+  assert.equal(new Set(entries.map(e=>normalized(e.takeaway).toLowerCase())).size,1800);
+  for(const e of supplied){
+    assert.equal(e.takeaway,prompts[e.id.slice(3).replace('-','.')]);
+    assert.match(e.takeaway,/\?$/);
+    assert.ok(!questions.has(normalized(e.takeaway)),e.id+' repeats a category question');
+  }
+});
+
 test('the research collection keeps unique introductions and independent treatments',()=>{
   const research=entries.filter(e=>!e.rank);
   assert.equal(new Set(groups.map(g=>g.question)).size,groups.length);
