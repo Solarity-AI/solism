@@ -1,32 +1,31 @@
 [
   {
     "id": "pm-10-01",
-    "title": "Knowledge of past and future",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "Mustard after the target changed",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Siddhi",
-      "siddhis"
+      "Taste transference"
     ],
-    "fit": "The sūtra attributes knowledge of past and future to concentration on three stages of development.",
-    "bridge": "A Solist can distinguish a forecast based on visible change from a guess about an independent event.",
-    "limit": "The claimed yogic knowledge goes beyond extrapolating a pattern.",
-    "takeaway": "What information was available before your prediction?",
+    "fit": "Guthrie’s table records a response recalling mustard on a trial whose target was sugar, following two mustard trials.",
+    "bridge": "A Solist can examine recent targets as an ordinary explanation for an apparent impression.",
+    "limit": "The historical table cannot establish how the participant formed the answer.",
+    "takeaway": "Which earlier target could explain a later miss?",
     "concepts": [
-      "temporal knowledge",
-      "forecasting"
+      "carryover",
+      "sequence"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.16"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 1, Guthrie and others, September 3, 1883, trials 2–4"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Separate regularity from advance knowledge of chance events.",
-      "provenance": "Modern adaptation. Compare a paper pattern with the Lab’s independent targets.",
+      "purpose": "Recognize possible carryover between consecutive trials.",
+      "provenance": "Modern adaptation. Use printed words in place of any tasting.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -35,45 +34,44 @@
       "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Write a sequence of alternating circles and squares. Predict the next mark under that rule.",
-        "State why the rule would be irrelevant to an independently generated bit."
+        "Write mustard, mustard and sugar in a target column.",
+        "Write mustard as a mock response on the last row. Mark its relation to the present and preceding targets separately."
       ],
-      "stop": "Finish after noting the different sources of predictability.",
-      "experiences": "A structured sequence may invite a confident answer.",
-      "limitations": "A pattern you constructed gives no test of precognition.",
-      "risks": "Keep predictions outside gambling or consequential decisions.",
-      "record": "Rule, prediction and available information.",
-      "test": "Try a separate fixed Lab run. Do not use the pattern task as evidence of a power.",
-      "protocol": "psychic"
+      "stop": "Finish after scoring the last row as a miss.",
+      "experiences": "The repeated word may seem unusually available.",
+      "limitations": "A repeated answer alone cannot establish the cause of the error.",
+      "risks": "Use words only, without tasting substances or testing sensitivities.",
+      "record": "Current target, earlier target and response.",
+      "test": "Would moving sugar to the first position change the carryover explanation?"
     }
   },
   {
     "id": "pm-10-02",
-    "title": "Hearing meaning in unfamiliar sounds",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "An object suggested by the room",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Speech of all beings"
+      "Target selection"
     ],
-    "fit": "The sūtra claims that distinguishing sound, object and associated thought reveals the meaning of all beings’ utterances.",
-    "bridge": "Solism can ask which part of a supposed translation was supplied by context.",
-    "limit": "The claim extends beyond ordinary interpretation of familiar cues.",
-    "takeaway": "How many meanings can one sound support?",
+    "fit": "Podmore explains that Ochorowicz’s early trials were omitted because nearby surroundings often suggested the objects selected by the sender.",
+    "bridge": "Solist inquiry can identify shared information before treating agreement as an anomaly.",
+    "limit": "Even an arbitrary choice may reflect common habits of thought.",
+    "takeaway": "What could two people guess simply from occupying the same room?",
     "concepts": [
-      "sound",
-      "interpretation"
+      "shared context",
+      "telepathy"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.17"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 3, Ochorowicz, explanation of the omitted early experiments"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Expose context in a proposed translation.",
-      "provenance": "Modern adaptation. Use an invented syllable in two short stories.",
+      "purpose": "Identify context that makes a target unusually likely.",
+      "provenance": "Modern adaptation. Design a fictional guessing game with neutral objects.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -82,136 +80,136 @@
       "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Write a made-up syllable in a greeting and a farewell.",
-        "Give it a translation in each scene, then cover everything except the syllable."
+        "List four objects a person in a classroom might name.",
+        "Mark which ones appear in your surroundings and draft a rule for drawing a target from a fixed list instead."
       ],
-      "stop": "Stop before assigning a single definitive meaning.",
-      "experiences": "Each scene may suggest a plausible but different translation.",
-      "limitations": "Invented examples cannot test understanding of another species.",
-      "risks": "Leave actual people and animals out of the exercise.",
-      "record": "Syllable, two settings and interpretations.",
-      "test": "Can you recover the intended meaning after hiding the context?"
+      "stop": "End after writing the rule without running a test.",
+      "experiences": "Visible objects may dominate the list.",
+      "limitations": "A proposed draw still needs an independently checked random procedure.",
+      "risks": "Exclude private or identifying objects.",
+      "record": "Candidate list, visible cues and proposed draw.",
+      "test": "Would every candidate be equally likely under your rule?"
     }
   },
   {
     "id": "pm-10-03",
-    "title": "The impression of a previous life",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "From a disc to a pincushion",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Former births"
+      "Thaw’s object trial"
     ],
-    "fit": "The text associates direct perception of mental impressions with knowledge of previous births.",
-    "bridge": "A Solist can trace possible ordinary sources of a familiar image before explaining it.",
-    "limit": "Familiarity by itself cannot establish an earlier existence.",
-    "takeaway": "What known story might have supplied the image?",
+    "fit": "In the report of an apple-shaped pincushion, Thaw first suggests a disc, then answers questions about color and object identity.",
+    "bridge": "A Solist can distinguish an initial free response from information elicited by prompts.",
+    "limit": "A final match gives a different impression when earlier responses are omitted.",
+    "takeaway": "How much of the final answer came before the first question?",
     "concepts": [
-      "memory",
-      "source attribution"
+      "prompting",
+      "free response"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.18"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 4, Blair Thaw, April 28, 1892, first object"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Notice uncertainty about the origin of a memory.",
-      "provenance": "Modern adaptation. Assess a familiar fictional landscape without trying to recover memories.",
+      "purpose": "Preserve the order of a developing answer.",
+      "provenance": "Modern adaptation. Analyze the published exchange without sensory restriction.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
+      "minutes": 5,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Pick a landscape from a story you know.",
-        "List one detail you can locate in the story and one that could come from an illustration or your imagination."
+        "Write three rows for shape, color and object name. Label each as spontaneous or prompted.",
+        "Score the first reply alone, then list the details added after questions."
       ],
-      "stop": "End after labeling the uncertain detail.",
-      "experiences": "An addition may feel as familiar as the original scene.",
-      "limitations": "This exercise cannot validate memories of previous lives.",
-      "risks": "Avoid suggestive questioning or attempts to recover lost personal experiences.",
-      "record": "Known source and uncertain addition.",
-      "test": "Could an edition of the story settle either attribution?"
+      "stop": "Stop after both descriptions are visible.",
+      "experiences": "The final noun may overshadow the preliminary description.",
+      "limitations": "A prompt can guide a response without necessarily supplying the answer.",
+      "risks": "Avoid blindfolds or recreating the original restrictions.",
+      "record": "Response order, prompts and first-answer score.",
+      "test": "Would a first-answer-only rule credit the object’s identity?"
     }
   },
   {
     "id": "pm-10-04",
-    "title": "Reading a thought without its object",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "Four kinds of answer",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Mind reading"
+      "Guthrie classification"
     ],
-    "fit": "Johnston distinguishes a claimed perception of another’s thought from knowledge of the object it concerns.",
-    "bridge": "Solism can separate a guess about emotion from a claim about its cause.",
-    "limit": "The text grants a form of access to another mind that an inference cannot establish.",
-    "takeaway": "How many events could explain the same reaction?",
+    "fit": "Guthrie describes difficulty assigning 713 experiments to four categories and cautions against treating his summary as a probability calculation.",
+    "bridge": "Solism can define partial credit before classifying ambiguous reports.",
+    "limit": "A judgment of resemblance has no automatic conversion into odds.",
+    "takeaway": "Where would you draw the boundary between partial success and misdescription?",
     "concepts": [
-      "mental content",
-      "reference"
+      "partial credit",
+      "judgment"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.19–20"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 5, Malcolm Guthrie’s July 1885 summary of 713 experiments"
       }
     ],
     "practice": {
-      "level": "Beginner",
-      "purpose": "Identify an unsupported leap from expression to cause.",
-      "provenance": "Modern adaptation. Work with a fictional reaction instead of an actual person.",
-      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "level": "Intermediate",
+      "purpose": "Make a partial-credit rule explicit.",
+      "provenance": "Modern adaptation. Use a small set of invented responses to a blue circle.",
+      "prerequisites": "Choose a concrete example with shape and color.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
-      "frequency": "Once, then review your notes.",
+      "minutes": 5,
+      "frequency": "One mock classification.",
       "steps": [
-        "Write a scene in which a reader smiles at a page.",
-        "List three different reasons for the smile. Mark which are directly visible."
+        "Write a rule assigning full credit for both attributes, partial credit for one and zero for neither.",
+        "Classify blue square, red circle and green triangle. Test what happens if shape alone counts."
       ],
-      "stop": "End with the cause labeled unknown.",
-      "experiences": "One reason may spring to mind more vividly than others.",
-      "limitations": "A plausible story cannot establish mental access.",
-      "risks": "Never present an inference as knowledge of another person’s private thoughts.",
-      "record": "Visible action and possible causes.",
-      "test": "What would you need to ask the reader before choosing a cause?"
+      "stop": "End with the original rule preserved.",
+      "experiences": "Two answers may tie under one rule and diverge under another.",
+      "limitations": "The toy categories simplify Guthrie’s four-way problem.",
+      "risks": "Use printed color names so perception of color is unnecessary.",
+      "record": "Both rules and three paired scores.",
+      "test": "Which change in scoring altered the rank of the answers?"
     }
   },
   {
     "id": "pm-10-05",
-    "title": "Missing something visible",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "The blue silk square",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Invisibility"
+      "Lodge’s color experiment"
     ],
-    "fit": "The sūtra attributes invisibility to a change in the relation between bodily form and visual perception.",
-    "bridge": "A Solist can distinguish a failure of detection from a change in an object.",
-    "limit": "A missed mark does not demonstrate bodily invisibility.",
-    "takeaway": "Where was attention directed when the detail went unnoticed?",
+    "fit": "Lodge records a green guess for blue silk, a negative reply and a subsequent description between green and blue.",
+    "bridge": "A Solist can ask whether feedback changes the available answers during a trial.",
+    "limit": "The revised description follows information unavailable for the first guess.",
+    "takeaway": "How much uncertainty did a single rejection remove?",
     "concepts": [
-      "perception",
-      "attention"
+      "feedback",
+      "response revision"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.21"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 6, Oliver Lodge, first evening, blue square of silk"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Compare deliberate search with an initial overview.",
-      "provenance": "Modern adaptation. Replace the bodily claim with a paper search.",
+      "purpose": "Show why a second answer after feedback has different odds.",
+      "provenance": "Modern adaptation. Use a written three-option puzzle.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -220,138 +218,91 @@
       "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Draw a loose cluster of circles with a tiny triangle among them.",
-        "Look away briefly, then glance at the group as a whole. Search specifically for the triangle."
+        "List blue, green and yellow as equally possible targets.",
+        "Cross out green after receiving the fictional answer that green is wrong. Count the remaining possibilities."
       ],
-      "stop": "Stop when you locate it or after one short search.",
-      "experiences": "The triangle may stand out only after you look for it.",
-      "limitations": "Knowing the location can make the search unusually easy.",
-      "risks": "Avoid prolonged staring and use comfortable mark sizes.",
-      "record": "Initial impression and search result.",
-      "test": "Did the triangle physically change? The Lab separately compares perceived attention.",
-      "protocol": "consciousness"
+      "stop": "Stop before making another guess.",
+      "experiences": "The next choice may feel more confident.",
+      "limitations": "The historical color task did not restrict responses to these three labels.",
+      "risks": "Use words alone without visual restrictions.",
+      "record": "Number of alternatives before and after feedback.",
+      "test": "Compare the puzzle with the Lab’s locked guesses and delayed score. How does feedback change the puzzle?",
+      "protocol": "psychic"
     }
   },
   {
     "id": "pm-10-06",
-    "title": "The strength of an elephant",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "First or second sketch?",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Elephant power"
+      "Diagram reproduction"
     ],
-    "fit": "Johnston renders this sūtra as a claim that concentration on power may confer the power of an elephant.",
-    "bridge": "Solism can distinguish feeling strong from a measurable change in performance.",
-    "limit": "Symbolic identification cannot establish extraordinary physical capacity.",
-    "takeaway": "Which observation would distinguish confidence from strength?",
+    "fit": "Podmore shows six consecutive trials from a larger series and judges the second sketch closer in five cases.",
+    "bridge": "Solism can separate improvement over attempts from success on a first try.",
+    "limit": "A judgment of visual resemblance depends on how closeness is defined.",
+    "takeaway": "Which drawing would you have nominated before seeing both?",
     "concepts": [
-      "siddhi",
-      "operational definition"
+      "repeat attempts",
+      "selection"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.24"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 7, Max Dessoir, the six consecutive diagram trials of June 1885"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Separate a subjective impression from an objective claim.",
-      "provenance": "Modern adaptation. Design measures on paper without any exertion.",
+      "purpose": "Compare fixed-attempt scoring with choosing the best attempt.",
+      "provenance": "Modern adaptation. Use an ordinary memory drawing without claims of transmission.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
         "Pencil"
       ],
-      "minutes": 4,
+      "minutes": 5,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Draw an elephant and describe the quality it suggests.",
-        "Write separate definitions for a feeling of confidence and a measured ability. Label their units or scales."
+        "Draw a square containing three dots, cover it and draw two copies from memory.",
+        "Before uncovering the target choose the first copy as primary. Compare dot counts and positions in both."
       ],
-      "stop": "Stop at definitions without attempting a feat.",
-      "experiences": "The image may suggest calm as readily as force.",
-      "limitations": "Writing a measure produces no performance evidence.",
-      "risks": "Do not lift weights or attempt physical challenges.",
-      "record": "Two definitions and their proposed measures.",
-      "test": "Could confidence change while the other measure remained fixed?"
+      "stop": "Keep both copies even if the second looks better.",
+      "experiences": "The second attempt may feel more deliberate.",
+      "limitations": "Memory of a seen target differs from thought transference.",
+      "risks": "Do not treat an imperfect sketch as a judgment of ability.",
+      "record": "First and second drawings with the primary copy marked.",
+      "test": "Would selecting the better copy afterward improve your apparent accuracy?"
     }
   },
   {
     "id": "pm-10-07",
-    "title": "A concealed mark",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
+    "title": "A circle of senders",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
     "aliases": [
-      "Inner light"
+      "Group telepathy"
     ],
-    "fit": "The sūtra claims that directing inner light reveals subtle or concealed things.",
-    "bridge": "A Solist can require a clear target and a recorded answer before revealing it.",
-    "limit": "A single correct guess can occur by chance without inner sight.",
-    "takeaway": "Who knew the target before you answered?",
+    "fit": "Schmoll and Mabire’s arrangement placed several senders together at a table looking at one target while the receiver sat facing away.",
+    "bridge": "A Solist can ask how many independent targets a group actually contributes.",
+    "limit": "Several witnesses to the same trial do not supply independent replications.",
+    "takeaway": "How many guesses can be scored when four people view the same target?",
     "concepts": [
-      "hidden targets",
-      "blinding"
+      "observation",
+      "independence"
     ],
     "sources": [
       {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.25"
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 8, Schmoll and Mabire, opening description of seating in Paris"
       }
     ],
     "practice": {
       "level": "Beginner",
-      "purpose": "Recognize why concealment matters in a target test.",
-      "provenance": "Modern adaptation. Use harmless geometric marks rather than seeking hidden personal information.",
-      "prerequisites": "Work with a willing adult helper in a quiet place.",
-      "materials": [
-        "Paper",
-        "Pencil",
-        "Two identical folded slips"
-      ],
-      "minutes": 5,
-      "frequency": "One demonstration only.",
-      "steps": [
-        "Ask the helper to draw a circle and a square on identical slips, fold them alike and mix them out of view.",
-        "Choose one without touching it and write a guess before it is opened."
-      ],
-      "stop": "Stop after one reveal and retain any miss.",
-      "experiences": "A fold or shadow may seem informative.",
-      "limitations": "A single choice and informal mixing give weak controls.",
-      "risks": "Use plain symbols and let either person decline.",
-      "record": "Guess, target and any possible visual cue.",
-      "test": "Could a difference in the folds explain the result?"
-    }
-  },
-  {
-    "id": "pm-10-08",
-    "title": "A fixed point among moving stars",
-    "by": "Patañjali’s Yoga Sūtras",
-    "period": "Classical Indian yoga",
-    "aliases": [
-      "Pole-star meditation"
-    ],
-    "fit": "The sūtra associates contemplation of the pole star with knowledge of stellar motion.",
-    "bridge": "Solism can ask what a stable reference point contributes to an inference.",
-    "limit": "A drawn rotation only illustrates geometry and cannot establish extraordinary knowledge of stars.",
-    "takeaway": "What moves relative to the point you chose?",
-    "concepts": [
-      "reference frames",
-      "astronomy"
-    ],
-    "sources": [
-      {
-        "title": "The Yoga Sutras of Patanjali, translated by Charles Johnston",
-        "url": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt",
-        "locator": "Yoga Sūtras III.28"
-      }
-    ],
-    "practice": {
-      "level": "Beginner",
-      "purpose": "Identify a reference frame behind an apparent insight.",
-      "provenance": "Modern adaptation. Use a rotating drawing instead of sky observation.",
+      "purpose": "Distinguish participant count from trial count.",
+      "provenance": "Modern adaptation. Put an imagined group experiment on paper.",
       "prerequisites": "Choose a quiet spot. No previous training is needed.",
       "materials": [
         "Paper",
@@ -360,15 +311,61 @@
       "minutes": 4,
       "frequency": "Once, then review your notes.",
       "steps": [
-        "Draw a central dot and three outlying dots at different distances.",
-        "Turn the page around the central dot and identify which outer dot travels farthest across the desk."
+        "Draw four senders around one picture and a single receiver with one response box.",
+        "Draw a second arrangement with four separate pictures and four separate response boxes. Count the target-response pairs."
       ],
-      "stop": "Stop after a small turn.",
-      "experiences": "The outermost mark may seem to move fastest.",
-      "limitations": "A paper model omits actual celestial observations.",
-      "risks": "Stay seated and avoid rapid movement.",
-      "record": "Fixed point, predicted mark and observation.",
-      "test": "Would the same mark travel farthest if the pivot moved?"
+      "stop": "End with each count labeled.",
+      "experiences": "The crowded first drawing may look like more evidence.",
+      "limitations": "Separate drawings alone cannot ensure statistical independence.",
+      "risks": "Use diagrams without isolation or sensory restriction.",
+      "record": "People, targets and response boxes in each design.",
+      "test": "Which arrangement gives only one opportunity to be right?"
+    }
+  },
+  {
+    "id": "pm-10-08",
+    "title": "A door between two rooms",
+    "by": "Frank Podmore’s survey of telepathy experiments",
+    "period": "1894",
+    "aliases": [
+      "Spatial separation"
+    ],
+    "fit": "Podmore selects three trials in which the sender and receiver occupied adjacent rooms with the connecting door closed.",
+    "bridge": "A Solist can examine what a physical barrier controls and what it leaves unresolved.",
+    "limit": "Separation alone cannot establish that information traveled by extraordinary means.",
+    "takeaway": "Which ordinary signal could cross a closed door?",
+    "concepts": [
+      "communication",
+      "control design"
+    ],
+    "sources": [
+      {
+        "title": "Frank Podmore, Apparitions and Thought-Transference",
+        "url": "https://www.gutenberg.org/cache/epub/56489/pg56489.txt",
+        "locator": "Chapter II,no. 9, Schrenk-Notzing, three two-room trials on October 15, 1890"
+      }
+    ],
+    "practice": {
+      "level": "Beginner",
+      "purpose": "Check a proposed barrier against several kinds of cue.",
+      "provenance": "Modern adaptation. Sketch rooms without closing anyone inside.",
+      "prerequisites": "Choose a quiet spot. No previous training is needed.",
+      "materials": [
+        "Paper",
+        "Pencil"
+      ],
+      "minutes": 4,
+      "frequency": "Once, then review your notes.",
+      "steps": [
+        "Draw adjacent rooms and mark where an observer and a sender sit.",
+        "Trace a possible line of sight and a possible sound path. Note which one the door interrupts more clearly."
+      ],
+      "stop": "End at the diagram without involving other people.",
+      "experiences": "A barrier that looks complete on paper may leave an audible route.",
+      "limitations": "A possible sound path supplies no evidence that sound influenced these historical trials.",
+      "risks": "Avoid surveillance, confinement or testing others without consent.",
+      "record": "Room diagram and unresolved communication channel.",
+      "test": "Could a reviewer infer acoustic isolation from the diagram alone?"
     }
   },
   {
@@ -379,9 +376,9 @@
     "aliases": [
       "Creery reports"
     ],
-    "fit": "Panchadasi recounts guessing games in which a member of the Creery family returned to identify something chosen during an absence.",
+    "fit": "Panchadasi recounts a Creery family guessing game involving objects chosen during a participant’s absence. In 1888 two sisters’ admissions of signaling during separate card tests were reported.",
     "bridge": "Solism can test whether an ordinary clue could carry the answer.",
-    "limit": "A favorable historical account supplies no independent control for cueing.",
+    "limit": "The documented signaling undermines confidence in the case. It does not establish how this particular object guess was made.",
     "takeaway": "What could a returning guesser learn without words?",
     "concepts": [
       "telepathy",
@@ -392,6 +389,11 @@
         "title": "Clairvoyance and Occult Powers, Swami Panchadasi",
         "url": "https://www.gutenberg.org/cache/epub/12480/pg12480.txt",
         "locator": "Lesson IV, the Creery household guessing game"
+      },
+      {
+        "title": "Society for Psychical Research, Psi Encyclopedia, Creery Telepathy Experiments",
+        "url": "https://psi-encyclopedia.spr.ac.uk/articles/creery-telepathy-experiments/",
+        "locator": "Cheating, account of Gurney’s 1888 note"
       }
     ],
     "practice": {
@@ -1041,7 +1043,7 @@
       {
         "title": "Failing the Future, PLOS ONE 7, e33423",
         "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0033423",
-        "locator": "Materials, analysis of unrecognized responses, two blind raters and a third adjudicator"
+        "locator": "Data Analysis, Coding of unrecognised words"
       }
     ],
     "practice": {
