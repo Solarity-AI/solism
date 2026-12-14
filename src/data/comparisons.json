@@ -1,0 +1,818 @@
+{
+  "closest-philosophies": {
+    "title": "Closest Philosophies",
+    "intro": "These ten philosophies share the most with Solism’s themes of cosmic self-knowledge, the individual, self-mastery, knowledge and power, freedom and eternal creative play. The ranking is an editorial judgment, and each entry names the point where the two part ways.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Friedrich Nietzsche’s master morality",
+        "idea": "In On the Genealogy of Morals, Nietzsche contrasts a noble morality that begins by affirming itself with a slave morality born of resentment, whose first creative act is to say no to what lies outside it.",
+        "agreement": "Solism accepts master morality and rejects slave morality. It begins with self-love, refuses compulsory self-sacrifice and treats rank as something earned.",
+        "disagreement": "Nietzsche writes that people will even seek out suffering if they are shown a meaning for it. Solism grants pain no special worth and aims to eliminate suffering altogether.",
+        "chapter": 5,
+        "source": {
+          "title": "On the Genealogy of Morals, translated by Horace B. Samuel (1913)",
+          "locator": "First Essay, §10; Third Essay, §28",
+          "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "G. W. F. Hegel’s philosophy of spirit",
+        "idea": "Hegel describes spirit coming to know itself through history, from the ethical life of a people to absolute spirit in art, religion and philosophy.",
+        "agreement": "Solism also pictures reality coming to know itself through conscious beings, so that each discovery belongs to the universe’s own self-understanding.",
+        "disagreement": "Hegel places freedom inside an ethical order built on the family, civil society and the state. Solism would replace the family as an institution and looks toward a single supreme individual.",
+        "chapter": 1,
+        "source": {
+          "title": "“Georg Wilhelm Friedrich Hegel,” Stanford Encyclopedia of Philosophy",
+          "locator": "§3.1.1 Phenomenology of Spirit; §3.2.3 Philosophy of Absolute Spirit",
+          "url": "https://plato.stanford.edu/entries/hegel/"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Henri Bergson’s creative evolution",
+        "idea": "Bergson describes life as a vital impetus that keeps producing genuinely new forms, so that evolution is invention rather than the unrolling of a plan.",
+        "agreement": "Solism shares the picture of a universe whose future holds forms that have never existed, with creation as its highest activity.",
+        "disagreement": "Bergson rejects radical finalism, the view that the world carries out a program fixed in advance. Solism names a direction for existence: toward knowledge, mastery and a supreme conscious individual.",
+        "chapter": 1,
+        "source": {
+          "title": "Creative Evolution, translated by Arthur Mitchell (1911)",
+          "locator": "Chapter 1, on mechanism and radical finalism",
+          "url": "https://www.gutenberg.org/files/26163/26163-h/26163-h.htm"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Baruch Spinoza’s freedom through understanding",
+        "idea": "In the Ethics, the mind becomes free and blessed to the degree that it understands, because adequate knowledge turns passive emotions into actions.",
+        "agreement": "Solism likewise ties knowledge to effective power and treats understanding one’s own impulses as the root of self-mastery.",
+        "disagreement": "Spinoza argues that nature has no goal and that belief in free will comes from ignorance of causes. Solism describes a universe developing toward godhood and leaves determinism an open question.",
+        "chapter": 3,
+        "source": {
+          "title": "The Ethics, translated by R. H. M. Elwes",
+          "locator": "Part 1, Appendix; Part 5, Preface and Proposition 42",
+          "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Ayn Rand’s ethics of rational self-interest",
+        "idea": "Rand holds that each person’s own life is their ultimate value and condemns altruism, which makes self-sacrifice the highest moral duty.",
+        "agreement": "Solism shares the rejection of compulsory self-sacrifice and counts loved ones as part of a person’s long-term interest rather than a claim against it.",
+        "disagreement": "Rand makes the non-initiation of force the basic principle of ethics and politics and counts honesty a virtue. Solism entertains deception or cruelty for a perceived lasting gain and calls revenge necessary for deterrence.",
+        "chapter": 5,
+        "source": {
+          "title": "“Ayn Rand,” Stanford Encyclopedia of Philosophy",
+          "locator": "§3 Ethics (altruism, virtues) and §4 Political Philosophy (non-initiation of force)",
+          "url": "https://plato.stanford.edu/entries/ayn-rand/"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Giovanni Pico della Mirandola’s speech on human self-transformation",
+        "idea": "In the speech later titled the Oration on the Dignity of Man, Pico argues that humans can choose to change what they are.",
+        "agreement": "Solism shares the conviction that a person’s place among beings is not fixed and can rise through effort toward the divine.",
+        "disagreement": "For Pico, choosing well means changing into angels by imitating the Cherubim, within a Christian ascent. Solism recognizes no outside maker and makes the summit an office earned by an individual.",
+        "chapter": 8,
+        "source": {
+          "title": "“Giovanni Pico della Mirandola,” Stanford Encyclopedia of Philosophy",
+          "locator": "§2.1 Conclusions and Oration",
+          "url": "https://plato.stanford.edu/entries/pico-della-mirandola/"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Max Stirner’s egoism",
+        "idea": "In The Ego and His Own, Stirner treats the unique individual as the owner of every idea and cause and refuses to serve anything held sacred above the self.",
+        "agreement": "Solism shares the refusal to subordinate a person to duties that require giving up the self.",
+        "disagreement": "Stirner treats truth itself as a master that individuals wrongly serve. Solism puts truth above loyalty and asks every judgment to survive public testing.",
+        "chapter": 2,
+        "source": {
+          "title": "“Max Stirner,” Stanford Encyclopedia of Philosophy",
+          "locator": "§2 The Ego and Its Own; discussion of truth and egoism",
+          "url": "https://plato.stanford.edu/entries/max-stirner/"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Alfred North Whitehead’s process philosophy",
+        "idea": "Whitehead builds reality out of momentary occasions of experience, makes creativity the ultimate category and gives God a consequent nature that grows as it takes in the world.",
+        "agreement": "Solism shares a world in which experience runs through nature and the divine can grow with what the world achieves.",
+        "disagreement": "Whitehead’s God saves the world as it passes, with a tenderness that loses nothing, rather than ruling it by force. Solism imagines a supreme individual who earns the highest office through mastery.",
+        "chapter": 1,
+        "source": {
+          "title": "“Alfred North Whitehead,” Stanford Encyclopedia of Philosophy",
+          "locator": "Sections on process metaphysics and natural theology (the consequent nature of God)",
+          "url": "https://plato.stanford.edu/entries/whitehead/"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Ralph Waldo Emerson’s self-reliance",
+        "idea": "Emerson urges each person to trust their own thought over conformity, tradition and the opinions of others.",
+        "agreement": "Solism shares the call to judge for oneself rather than defer to the standing of any speaker.",
+        "disagreement": "Emerson grounds self-trust in intuition flowing from an “aboriginal Self” shared with all things. Solism asks that a judgment rest on observations and reasoning another person can follow and refute.",
+        "chapter": 2,
+        "source": {
+          "title": "Essays, First Series (1841)",
+          "locator": "Essay 2, “Self-Reliance”",
+          "url": "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Aristotle’s account of happiness",
+        "idea": "Aristotle holds that happiness is activity in accordance with virtue, that its highest form is contemplation, and that amusement is only relaxation for the sake of serious work.",
+        "agreement": "Solism shares the view that understanding is worth having for its own sake and that a good life is built through practiced activity.",
+        "disagreement": "Aristotle calls it silly and childish to work for the sake of amusement. Solism makes creative play the final aim of all mastery.",
+        "chapter": 8,
+        "source": {
+          "title": "Nicomachean Ethics, translated by W. D. Ross",
+          "locator": "Book 10, chapters 6–8",
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html"
+        }
+      }
+    ]
+  },
+  "closest-religions": {
+    "title": "Closest Religions",
+    "intro": "These ten religious traditions come nearest to Solism on cosmic self-knowledge, the individual, self-mastery, knowledge and power, freedom and eternal creative play. The order is an editorial judgment about overlap, and no tradition here endorses Solism.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Integral Yoga (Sri Aurobindo)",
+        "idea": "In The Life Divine, matter is veiled life and life veiled consciousness, and humanity may be the laboratory in which nature works out the superman, the god.",
+        "agreement": "Solism shares a ladder of consciousness rising from matter to mind and the hope that human beings take conscious part in producing godhood.",
+        "disagreement": "Aurobindo reads evolution as the manifestation of a divine reality already involved in matter. Solism starts from chaos with power but no knowledge and treats God as something existence may yet produce.",
+        "chapter": 1,
+        "source": {
+          "title": "The Life Divine, Complete Works of Sri Aurobindo, vols. 21–22",
+          "locator": "Book 1, chapter 1, “The Human Aspiration”",
+          "url": "https://search.motherandsriaurobindo.in/_StaticContent/SriAurobindoAshram/-09%20E-Library/-01%20Works%20of%20Sri%20Aurobindo/-01%20English/-03_CWSA/-21-22_The%20Life%20Divine/-01_The%20Human%20Aspiration.htm"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Jainism",
+        "idea": "Jainism denies a creator god, holds that souls and matter are uncreated, and teaches that a perfected soul attains kevala, complete knowledge.",
+        "agreement": "Solism shares an uncreated universe and the hope that an individual can reach complete knowledge through their own discipline.",
+        "disagreement": "Jain discipline centers on ahimsa, non-violence toward all living beings. Solism calls revenge for harm justified and necessary for deterrence.",
+        "chapter": 3,
+        "source": {
+          "title": "“Jain Philosophy,” Internet Encyclopedia of Philosophy",
+          "locator": "Sections on metaphysics (no creator god), epistemology (kevala) and ethics (ahimsa)",
+          "url": "https://iep.utm.edu/jain/"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Latter-day Saint doctrine of exaltation",
+        "idea": "The Church of Jesus Christ of Latter-day Saints teaches that men and women have the potential to be exalted to a state of godliness.",
+        "agreement": "Solism shares the belief that a human being may grow into godhood.",
+        "disagreement": "In this teaching, exaltation comes through the Atonement of Jesus Christ and obedience to gospel ordinances, and it is linked to the covenant of eternal marriage. Solism makes godhood an office earned by mastery and would replace the family with common upbringing.",
+        "chapter": 8,
+        "source": {
+          "title": "“Becoming Like God,” Gospel Topics Essays, The Church of Jesus Christ of Latter-day Saints",
+          "locator": "Whole essay",
+          "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/becoming-like-god"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Hermeticism (Corpus Hermeticum)",
+        "idea": "In the treatise “Mind unto Hermes,” the reader is told that no one can know God without becoming like God, growing beyond every body and all time.",
+        "agreement": "Solism shares the idea that knowing the divine requires becoming divine in capacity.",
+        "disagreement": "The Hermetic God holds the whole cosmos within himself as thought and is its maker. Solism recognizes no outside maker and begins with a universe that lacks knowledge.",
+        "chapter": 8,
+        "source": {
+          "title": "Thrice-Greatest Hermes, vol. 2, translated by G. R. S. Mead (1906)",
+          "locator": "Corpus Hermeticum XI (XII), “Mind unto Hermes,” §20",
+          "url": "https://sacred-texts.com/chr/herm/hermes11.htm"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Kashmir Shaivism",
+        "idea": "Monistic Kashmir Shaivism holds that reality is the consciousness of Shiva, who emanates the universe as a kind of play, and that liberation is recognition of one’s identity with him.",
+        "agreement": "Solism shares consciousness as the fabric of reality and creation pictured as play.",
+        "disagreement": "In this tradition the self already is Shiva and needs only to recognize it. Solism treats godhood as a future achievement that must be earned and can be lost.",
+        "chapter": 1,
+        "source": {
+          "title": "“Kashmir Shaivism,” Internet Encyclopedia of Philosophy",
+          "locator": "Sections on the Pratyabhijñā school and the Shaiva myth of play",
+          "url": "https://iep.utm.edu/kashmir/"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Thelema",
+        "idea": "The Book of the Law, Thelema’s founding text, declares that every man and every woman is a star and that each has no right but to do their will.",
+        "agreement": "Solism shares a teaching centered on the individual and its rejection of self-denial as a duty.",
+        "disagreement": "The Book of the Law presents itself as revealed by a being named Aiwass. Solism holds that the standing of a speaker cannot settle a disagreement; only observations and reasoning can.",
+        "chapter": 4,
+        "source": {
+          "title": "Liber AL vel Legis (The Book of the Law), 1904",
+          "locator": "Chapter 1, verses 3, 7 and 42",
+          "url": "https://sacred-texts.com/oto/engccxx.htm"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Haṭha Yoga (Haṭha Yoga Pradīpikā)",
+        "idea": "Svātmārāma’s manual describes a method of samādhi that destroys death and salutes the yogi who has conquered it.",
+        "agreement": "Solism shares the pursuit of immortality and extraordinary capacities through disciplined practice.",
+        "disagreement": "The text’s highest state is one in which the yogi is no longer conscious of his own self. Solism wants consciousness extended, with the same person still present to experience it.",
+        "chapter": 8,
+        "source": {
+          "title": "Haṭha Yoga Pradīpikā, translated by Pancham Sinh (1914)",
+          "locator": "Chapter 4, “On Samâdhi,” verses 2, 13 and 108",
+          "url": "https://sacred-texts.com/hin/hyp/hyp06.htm"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Gnosticism",
+        "idea": "Ancient Gnostic groups taught salvation through knowledge (gnosis) of a divine element in the self, trapped in a material cosmos formed by an ignorant craftsman, the Demiurge.",
+        "agreement": "Solism shares the view that knowledge, not obedience, is the way upward.",
+        "disagreement": "Gnostics trace the material cosmos to the Demiurge’s ignorant act and seek to return beyond it. Solism treats the universe itself as the place where existence learns.",
+        "chapter": 2,
+        "source": {
+          "title": "“Gnosticism,” Internet Encyclopedia of Philosophy",
+          "locator": "Sections on Gnostic myth (the Demiurge) and salvation",
+          "url": "https://iep.utm.edu/gnostic/"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Viśiṣṭādvaita Vedānta on divine play (līlā)",
+        "idea": "Brahma Sūtra 2.1.33, read by Rāmānuja, says that Brahman, all of whose wishes are fulfilled, creates the world as mere sport, as in ordinary life.",
+        "agreement": "Solism shares the image of creation undertaken for its own sake, like play.",
+        "disagreement": "Rāmānuja’s Brahman is perfect before creation begins. In Solism, play comes at the end, after existence has learned and mastered itself.",
+        "chapter": 8,
+        "source": {
+          "title": "Vedānta-Sūtras with the commentary of Rāmānuja, translated by George Thibaut",
+          "locator": "Adhyāya 2, Pāda 1, Sūtra 33",
+          "url": "https://www.wisdomlib.org/hinduism/book/brahma-sutras-ramanuja/d/doc1083849.html"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Zoroastrianism",
+        "idea": "The Yasna honors those who will labor to complete the progress and renovation of the world, in a struggle that sets truth against the Lie.",
+        "agreement": "Solism shares the call to side with truth and to treat the world as unfinished work.",
+        "disagreement": "Zoroastrian worship is addressed to Ahura Mazda as Creator. Solism recognizes no outside maker of existence.",
+        "chapter": 2,
+        "source": {
+          "title": "Avesta: Yasna, translated by L. H. Mills (Sacred Books of the East)",
+          "locator": "Yasna, worship of the saints and the renovation of the world",
+          "url": "https://avesta.org/yasna/yasna.htm"
+        }
+      }
+    ]
+  },
+  "closest-historical-figures": {
+    "title": "Closest Historical Figures",
+    "intro": "These ten people, by what they wrote and how they lived, come closest to Solism’s themes. The ranking is an editorial judgment; none of them knew of Solism, and each is described by their own documented words and deeds.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Konstantin Tsiolkovsky (1857–1935)",
+        "idea": "The Russian rocket pioneer called his philosophical writing Cosmic Philosophy. In late notes he concluded that the cosmos gives birth to minds higher than human beings and that reason should end the agony of evolution and fill the universe with perfect beings.",
+        "agreement": "Solism shares his picture of minds and technology carrying consciousness outward and his aim of a universe without suffering.",
+        "disagreement": "Tsiolkovsky found comfort in the idea that every particle’s brief lives merge into one continuous happy life. Solism holds that a merger or a copy is not survival unless the same person awakens in it.",
+        "chapter": 1,
+        "source": {
+          "title": "The Cosmic Philosophy (a selection of works), translated by Oleksandra Hamanenko, Radiant Humanity Project",
+          "locator": "“Conclusions from my ‘monism’ and ‘ethics,’” pp. 31–32",
+          "url": "https://www.tsiolkovsky.org/wp-content/uploads/2024/09/58-tsiolkovsky-cosmic-philosophy-compilation-of-works-english.pdf"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Meher Baba (1894–1969)",
+        "idea": "The Indian spiritual teacher set out, in God Speaks, a journey in which the soul gathers consciousness by identifying in turn with stone, metal, vegetable, worm, fish, bird, animal and human forms.",
+        "agreement": "Solism imagines a similar ascent from stone through plant and animal to human as stages of reality coming to know itself.",
+        "disagreement": "For Meher Baba the soul is eternally in the Over-Soul and its destiny is God-realization, the discovery that it was always God. Solism expects a supreme individual to be produced by existence and keeps that individual distinct at the summit.",
+        "chapter": 1,
+        "source": {
+          "title": "God Speaks: The Theme of Creation and Its Purpose (1955)",
+          "locator": "Part 1, “States of Consciousness” (PDF p. 42)",
+          "url": "https://avatarmeherbabatrust.org/wp-content/uploads/2019/11/godspeaks_p1.pdf"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Swami Vivekananda (1863–1902)",
+        "idea": "The monk who carried Vedānta and yoga to Western audiences opened his book Raja-Yoga (1896) with the teaching that each soul is potentially divine and that the goal is to manifest that divinity by controlling nature, outer and inner.",
+        "agreement": "Solism shares the view of divinity as a potential realized through command of oneself and of nature.",
+        "disagreement": "Vivekananda treated doctrines and forms as secondary and offered work, worship, psychic control or philosophy as equal roads to freedom. Solism names one path of earned mastery and ranks those who walk it.",
+        "chapter": 3,
+        "source": {
+          "title": "The Complete Works of Swami Vivekananda, vol. 1, Raja-Yoga",
+          "locator": "Preface",
+          "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Preface"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Julian Huxley (1887–1975)",
+        "idea": "In the essay that made the word transhumanism popular, the biologist wrote that through evolution the universe is becoming conscious of itself in human beings, who now act as managing director of evolution.",
+        "agreement": "Solism shares his picture of the universe gaining self-awareness through us and of humans steering further development.",
+        "disagreement": "Huxley wanted the species to transcend itself in its entirety, as humanity, rather than through individuals here and there. Solism ranks individuals and places one supreme individual at the summit.",
+        "chapter": 1,
+        "source": {
+          "title": "“Transhumanism,” in New Bottles for New Wine (1957), reprinted in Ethics in Progress 6 (2015)",
+          "locator": "pp. 12–16",
+          "url": "https://pressto.amu.edu.pl/index.php/eip/article/download/9303/9014"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Francis Bacon (1561–1626)",
+        "idea": "The English statesman and philosopher argued in the Novum Organum (1620) that human knowledge and human power are synonymous, because ignorance of the cause frustrates the effect.",
+        "agreement": "Solism shares his treatment of knowledge as the source of effective power and of science as the road to command over nature.",
+        "disagreement": "Bacon taught that nature is subdued only by submission and that mankind regains rights over nature assigned by the gift of God. Solism seeks godhood for the knower and recognizes no outside giver.",
+        "chapter": 4,
+        "source": {
+          "title": "Novum Organum, translated by William Wood (1831)",
+          "locator": "Book 1, aphorisms 3 and 129",
+          "url": "https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Wood)"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Frederick Douglass (c. 1818–1895)",
+        "idea": "Born into slavery, Douglass heard his enslaver forbid his reading lessons, understood from it the pathway from slavery to freedom, taught himself to read and write, and later escaped.",
+        "agreement": "Solism shares his discovery that knowledge is power and the precondition of freedom.",
+        "disagreement": "Douglass professed love for the peaceable and impartial Christianity of Christ. Solism rejects that ethic’s meekness and treats revenge for harm as justified.",
+        "chapter": 4,
+        "source": {
+          "title": "Narrative of the Life of Frederick Douglass, an American Slave (1845)",
+          "locator": "Chapters 6–7 and Appendix",
+          "url": "https://www.gutenberg.org/files/23/23-h/23-h.htm"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Benjamin Franklin (1706–1790)",
+        "idea": "Franklin set out to arrive at moral perfection: he listed thirteen virtues, worked on one at a time and kept a little book in which he marked each day’s faults.",
+        "agreement": "Solism’s self-mastery likewise relies on deliberate arrangements and records rather than good intentions.",
+        "disagreement": "Franklin’s thirteenth virtue was humility, with the rule to imitate Jesus and Socrates. Solism invites every capable person to pursue godhood and the highest rank.",
+        "chapter": 3,
+        "source": {
+          "title": "Autobiography of Benjamin Franklin",
+          "locator": "Part 2, the plan for moral perfection",
+          "url": "https://www.gutenberg.org/files/20203/20203-h/20203-h.htm"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Giordano Bruno (1548–1600)",
+        "idea": "The Italian philosopher taught an infinite universe animated by a world soul, and in 1600 the Inquisition had him burned alive in Rome.",
+        "agreement": "Solism shares his picture of a living, ensouled universe and his refusal to let authority decide what is true.",
+        "disagreement": "Bruno described the infinite universe as a coincidence of opposites in which all distinctions meet. Solism looks toward a hierarchy of mastery with a single summit.",
+        "chapter": 1,
+        "source": {
+          "title": "“Giordano Bruno,” Stanford Encyclopedia of Philosophy",
+          "locator": "§1 Life; §2 The Wisdom of the Ancients",
+          "url": "https://plato.stanford.edu/entries/bruno/"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Marcus Aurelius (121–180)",
+        "idea": "The Roman emperor wrote his Meditations to himself as he tried to live a Stoic life, in which only virtue is good and only vice is bad.",
+        "agreement": "Solism shares his daily practice of examining impulses and choosing actions deliberately.",
+        "disagreement": "For the Stoics, the things people usually pursue, power included, are indifferent to happiness. Solism treats power as the widening of real freedom and seeks it.",
+        "chapter": 4,
+        "source": {
+          "title": "“Marcus Aurelius,” Stanford Encyclopedia of Philosophy",
+          "locator": "Introduction and §2 Stoic ethics in the Meditations",
+          "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Alexander the Great (356–323 BCE)",
+        "idea": "Taught by Aristotle, Alexander conquered the Persian Empire. Plutarch reports that he prayed to the gods as one who might truly be the son of Jupiter and that he killed his friend Clitus in his wine.",
+        "agreement": "Solism shares his union of learning with command and his aspiration to more than human standing.",
+        "disagreement": "Alexander succeeded to his father’s kingdom at twenty and lost command of himself in anger. Solism forbids inherited office and makes mastery of one’s own impulses the first condition of rule.",
+        "chapter": 6,
+        "source": {
+          "title": "Plutarch, Lives, “Alexander,” Dryden translation revised by A. H. Clough",
+          "locator": "Chapters 7–8 (Aristotle), 11 (succession), 33 (prayer), 50–51 (Clitus)",
+          "url": "https://en.wikisource.org/wiki/Lives_(Dryden_translation)/Alexander"
+        }
+      }
+    ]
+  },
+  "opposing-philosophies": {
+    "title": "Opposing Philosophies",
+    "intro": "These ten philosophies disagree most with Solism on cosmic self-knowledge, the individual, self-mastery, knowledge and power, freedom and eternal creative play. The ranking is an editorial judgment, and each entry also notes what Solism shares with it.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Arthur Schopenhauer’s denial of the will",
+        "idea": "Schopenhauer argues that all striving springs from lack, so life swings like a pendulum between pain and boredom, and that release comes through the denial of the will in asceticism.",
+        "agreement": "Solism shares his view that suffering is the central problem a teaching must answer.",
+        "disagreement": "Schopenhauer counsels quieting the will to live. Solism makes self-preservation the foundation of value and seeks ever-growing power, joy and creative play.",
+        "chapter": 4,
+        "source": {
+          "title": "The World as Will and Idea, vol. 1, translated by R. B. Haldane and J. Kemp",
+          "locator": "Book 4, §§57 and 68",
+          "url": "https://www.gutenberg.org/cache/epub/38427/pg38427-images.html"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Pyrrhonian skepticism",
+        "idea": "The Pyrrhonists suspended judgment on every question and found that tranquility followed.",
+        "agreement": "Solism shares their habit of asking what could show a confident belief mistaken.",
+        "disagreement": "Pyrrhonism gives up the pursuit of settled knowledge for the sake of calm. Solism treats knowledge as the source of power and the road to godhood.",
+        "chapter": 2,
+        "source": {
+          "title": "“Ancient Skepticism,” Stanford Encyclopedia of Philosophy",
+          "locator": "§4 Pyrrhonian Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Emmanuel Levinas’s ethics of the other",
+        "idea": "Levinas locates the beginning of ethics in the encounter with the face of the other, which calls me to a responsibility that comes before my concern for myself.",
+        "agreement": "Solism shares his recognition that another person’s experience can only be inferred and never simply possessed.",
+        "disagreement": "For Levinas, the other’s claim comes before my own interest. Solism begins with self-preservation and self-love and counts others within a person’s long-term interest.",
+        "chapter": 5,
+        "source": {
+          "title": "“Emmanuel Levinas,” Stanford Encyclopedia of Philosophy",
+          "locator": "Sections on Totality and Infinity and the face of the other",
+          "url": "https://plato.stanford.edu/entries/levinas/"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "John Stuart Mill’s utilitarianism",
+        "idea": "Mill makes the happiness of all concerned the standard of right and asks the agent to be as strictly impartial between their own happiness and others’ as a disinterested and benevolent spectator.",
+        "agreement": "Solism also judges actions by their outcomes.",
+        "disagreement": "Mill honors the power of sacrificing one’s own greatest good for the good of others. Solism rejects compulsory self-sacrifice and puts the person’s own long-term interest first.",
+        "chapter": 5,
+        "source": {
+          "title": "Utilitarianism (1863)",
+          "locator": "Chapter 2, “What Utilitarianism Is”",
+          "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Epicureanism",
+        "idea": "Epicurus taught that the point of action is pleasure understood as tranquility, gained by limiting one’s desires and banishing fear of the gods and of death.",
+        "agreement": "Solism shares his aim of joy and his trust that understanding can free a person from fear.",
+        "disagreement": "Epicurus counsels limiting desire. Solism treats ambition without limit, toward immortality and godhood, as the way forward.",
+        "chapter": 4,
+        "source": {
+          "title": "“Epicurus,” Internet Encyclopedia of Philosophy",
+          "locator": "Sections on ethics and on the fear of death",
+          "url": "https://iep.utm.edu/epicur/"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "David Hume’s bundle self and the rule of passion",
+        "idea": "Hume argues that the self is nothing but a bundle or collection of different perceptions and that reason is, and ought only to be, the slave of the passions.",
+        "agreement": "Solism shares his starting point in experience rather than in authority.",
+        "disagreement": "Hume denies an enduring self and gives reason no authority over passion. Solism calls the experiencing self a soul with continuity, and its self-mastery asks reason to question what an impulse commands.",
+        "chapter": 3,
+        "source": {
+          "title": "A Treatise of Human Nature (1739–40)",
+          "locator": "Book 1, Part 4, §6; Book 2, Part 3, §3",
+          "url": "https://www.gutenberg.org/files/4705/4705-h/4705-h.htm"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Immanuel Kant’s moral law",
+        "idea": "Kant holds that one must treat humanity, in oneself and in others, always as an end and never as means only, because rational beings have dignity rather than a price.",
+        "agreement": "Solism shares his view that acting on a considered principle rather than an impulse is the core of self-command.",
+        "disagreement": "Kant’s moral law binds regardless of consequences. Solism judges by outcomes and entertains deception or cruelty for a perceived lasting gain.",
+        "chapter": 5,
+        "source": {
+          "title": "Fundamental Principles of the Metaphysic of Morals, translated by T. K. Abbott",
+          "locator": "Second Section",
+          "url": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Jean-Jacques Rousseau’s critique of inequality",
+        "idea": "In his Discourse on Inequality, Rousseau finds in natural man a self-love moderated by an innate abhorrence of seeing others suffer, and traces most inequality to property and the growth of society.",
+        "agreement": "Solism shares his starting point in self-preservation.",
+        "disagreement": "Rousseau sees the rise of social rank as the corruption of natural man. Solism builds its brotherhood and empire on rank earned through continuous challenge.",
+        "chapter": 6,
+        "source": {
+          "title": "A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind (1755)",
+          "locator": "Preface and Part 2",
+          "url": "https://www.gutenberg.org/cache/epub/11136/pg11136-images.html"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Albert Camus’s philosophy of the absurd",
+        "idea": "Camus held that the human demand for meaning meets a silent world, and that we should live in lucid revolt without appeal to God or eternity.",
+        "agreement": "Solism shares his refusal of comforting illusions.",
+        "disagreement": "Camus finds no purpose in the cosmos and no happiness beyond the days of a life. Solism reads the universe as learning through its beings toward godhood and immortality.",
+        "chapter": 1,
+        "source": {
+          "title": "“Albert Camus,” Stanford Encyclopedia of Philosophy",
+          "locator": "Sections on the absurd and revolt",
+          "url": "https://plato.stanford.edu/entries/camus/"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Marx and Engels’s communism",
+        "idea": "The Communist Manifesto calls for abolishing the right of inheritance and the bourgeois family, ending class rule and giving free public education to all children.",
+        "agreement": "Solism likewise proposes ending inheritance, replacing the family with common upbringing and giving every child an equal start.",
+        "disagreement": "Marx and Engels aim at a classless society with no ruling rank. Solism grants higher rank greater discretion and rewards individual contribution.",
+        "chapter": 7,
+        "source": {
+          "title": "Manifesto of the Communist Party (1848)",
+          "locator": "Chapter 2, “Proletarians and Communists”",
+          "url": "https://www.gutenberg.org/files/61/61-h/61-h.htm"
+        }
+      }
+    ]
+  },
+  "opposing-religions": {
+    "title": "Opposing Religions",
+    "intro": "These ten religious traditions stand furthest from Solism on its six themes, ranked by the depth of disagreement. The ranking is an editorial judgment about teachings, not about the people who hold them.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Early Buddhism (Pāli Canon)",
+        "idea": "In the Discourse on the Not-self Characteristic, the Buddha teaches that every part of a person should be seen as “not mine, not I, not my self.”",
+        "agreement": "Solism shares the practice of examining one’s own experience closely before trusting it.",
+        "disagreement": "Early Buddhism denies the abiding self that Solism calls the soul and seeks release from craving rather than endless growth.",
+        "chapter": 2,
+        "source": {
+          "title": "Anattalakkhaṇa Sutta (Saṃyutta Nikāya 22.59), translated by N. K. G. Mendis",
+          "locator": "Whole discourse",
+          "url": "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.mend.html"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Christianity’s ethic of nonretaliation",
+        "idea": "In the Sermon on the Mount, Jesus blesses the meek, tells his followers to offer no resistance to one who is evil and to turn the other cheek, and commands love of enemies.",
+        "agreement": "Solism shares the counsel of restraint where retaliation would imperil a future or a loved one.",
+        "disagreement": "This ethic forbids retaliation. Solism calls revenge for harm justified and necessary for deterrence.",
+        "chapter": 5,
+        "source": {
+          "title": "Gospel of Matthew, New American Bible, Revised Edition",
+          "locator": "Matthew 5:5 and 5:38–48",
+          "url": "https://bible.usccb.org/bible/matthew/5"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Pure Land Buddhism (Hōnen and Shinran)",
+        "idea": "Japanese Pure Land teachers held that practices relying on self-power can no longer bring awakening, and turned instead to the nembutsu as the working of Amida Buddha’s Other Power.",
+        "agreement": "Solism shares the frank admission that knowing what is right does not ensure the will to do it.",
+        "disagreement": "Pure Land faith gives up reliance on one’s own effort. Solism makes self-mastery the condition of every advance.",
+        "chapter": 3,
+        "source": {
+          "title": "“Japanese Pure Land Philosophy,” Stanford Encyclopedia of Philosophy",
+          "locator": "Sections on Hōnen and Shinran",
+          "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Islam’s doctrine of God’s oneness (tawḥīd)",
+        "idea": "Sūrat al-Ikhlāṣ declares that God is One and that none is comparable to him.",
+        "agreement": "Solism likewise allows only one supreme being at the summit of any pantheon.",
+        "disagreement": "In Islam no creature can share God’s rank. Solism holds that anyone may pursue godhood and reads the Mahdi as an office earned by mastery.",
+        "chapter": 8,
+        "source": {
+          "title": "The Qur’an, Sūrah 112 (al-Ikhlāṣ), translated by Mustafa Khattab",
+          "locator": "Verses 1–4",
+          "url": "https://quran.com/112"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Advaita Vedānta",
+        "idea": "Advaita teaches that Brahman alone is real, that plurality comes from error and ignorance, and that knowledge of Brahman liberates the self from transmigration.",
+        "agreement": "Solism shares the view that consciousness belongs to the fabric of reality.",
+        "disagreement": "Liberation in Advaita dissolves the experience of a separate individual. Solism wants the individual to persist and rise to the summit.",
+        "chapter": 1,
+        "source": {
+          "title": "“Advaita Vedānta,” Internet Encyclopedia of Philosophy",
+          "locator": "§§ on Brahman, Jīva, Īśvara and Māyā",
+          "url": "https://iep.utm.edu/advaita-vedanta/"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Sikhism",
+        "idea": "The Japji, which opens the Guru Granth Sahib, asks how one can become truthful and answers: by obeying the Hukam, God’s command, and walking in the way of his will; one who understands the Hukam does not speak in ego.",
+        "agreement": "Solism shares the Japji’s high place for truthfulness.",
+        "disagreement": "Sikhism treats ego as the obstacle and submission to God’s will as the path. Solism aims at a self strong enough to command the universe.",
+        "chapter": 4,
+        "source": {
+          "title": "Sri Guru Granth Sahib, English translation by Sant Singh Khalsa",
+          "locator": "Ang 1, Japji Sahib, pauris 1–2",
+          "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Calvinism (Reformed predestination)",
+        "idea": "Calvin defines predestination as God’s eternal decree by which some are preordained to eternal life and others to eternal damnation.",
+        "agreement": "Solism also leaves open whether each choice follows inevitably from earlier conditions.",
+        "disagreement": "For Calvin, salvation rests on God’s choice, not human merit. Solism holds that the highest station is earned by mastery and lost without it.",
+        "chapter": 3,
+        "source": {
+          "title": "Institutes of the Christian Religion, translated by Henry Beveridge",
+          "locator": "Book 3, chapter 21, §5",
+          "url": "https://www.ccel.org/ccel/calvin/institutes.v.xxii.html"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Daoism (Daodejing)",
+        "idea": "The Daodejing advises rulers not to exalt people of superior ability, so that the people will not compete, and praises the sage who does nothing on purpose and lets the people transform themselves.",
+        "agreement": "Solism shares its respect for what is deliberately left untouched.",
+        "disagreement": "The Daodejing removes contests for rank to keep the people at peace. Solism builds its brotherhood on continuous challenge for leadership.",
+        "chapter": 6,
+        "source": {
+          "title": "Tao Te Ching, translated by James Legge",
+          "locator": "Chapters 3 and 57",
+          "url": "https://www.gutenberg.org/files/216/216-h/216-h.htm"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Confucianism",
+        "idea": "The Analects call filial piety and fraternal submission the root of all benevolent actions.",
+        "agreement": "Solism shares the Confucian high regard for learning and the cultivation of character.",
+        "disagreement": "Confucian ethics roots virtue in the family. Solism would replace the family as an institution with common upbringing.",
+        "chapter": 7,
+        "source": {
+          "title": "The Analects of Confucius, translated by James Legge",
+          "locator": "Book 1, chapter 2; Book 2, chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Old Order Amish",
+        "idea": "In Wisconsin v. Yoder (1972), the U.S. Supreme Court recorded the Amish belief that salvation requires life apart from the world and that high-school attendance would endanger their children’s salvation.",
+        "agreement": "Solism shares their concern that upbringing shapes the whole of a life.",
+        "disagreement": "The Amish limit schooling to protect a simple life separate from the world. Solism treats knowledge and technology as the road to power and freedom.",
+        "chapter": 4,
+        "source": {
+          "title": "Wisconsin v. Yoder, 406 U.S. 205 (1972)",
+          "locator": "Opinion of the Court, Part I",
+          "url": "https://www.law.cornell.edu/supremecourt/text/406/205"
+        }
+      }
+    ]
+  },
+  "opposing-historical-figures": {
+    "title": "Opposing Historical Figures",
+    "intro": "These ten people lived by ideals furthest from Solism’s themes. The ranking is an editorial judgment; none of them knew of Solism, and each is described by their own documented words and deeds.",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "Thomas à Kempis (c. 1380–1471)",
+        "idea": "The author of The Imitation of Christ urged readers to love to be unknown and counted for nothing, and to judge lowly of themselves.",
+        "agreement": "Solism shares his warning that deep words mean little without a life that carries them out.",
+        "disagreement": "Self-abasement is his highest lesson. Solism begins with self-love and asks the capable to seek the highest rank.",
+        "chapter": 5,
+        "source": {
+          "title": "The Imitation of Christ, translated by William Benham",
+          "locator": "Book 1, chapters 1–2",
+          "url": "https://www.gutenberg.org/files/1653/1653-h/1653-h.htm"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Simone Weil (1909–1943)",
+        "idea": "The French philosopher and activist called for “decreation,” renouncing the ego in attention so as to receive the world without its interference.",
+        "agreement": "Solism shares her discipline of attending to what is actually there.",
+        "disagreement": "Weil sought the stripping away of the “I.” Solism wants the experiencing self to grow in power and endure.",
+        "chapter": 8,
+        "source": {
+          "title": "“Simone Weil,” Stanford Encyclopedia of Philosophy",
+          "locator": "Sections on attention and decreation",
+          "url": "https://plato.stanford.edu/entries/simone-weil/"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Antony the Great (c. 251–356)",
+        "idea": "According to Athanasius, Antony heard the Gospel read in church, gave away the land of his forefathers, and withdrew to the desert to wage an ascetic struggle against demons.",
+        "agreement": "Solism shares his lifelong rigor of self-discipline.",
+        "disagreement": "Antony’s discipline served the renunciation of property and the world. Solism uses discipline to gain power, knowledge and freedom.",
+        "chapter": 3,
+        "source": {
+          "title": "Athanasius, Life of St. Antony, Nicene and Post-Nicene Fathers, 2nd series, vol. 4",
+          "locator": "§§2–3 and following",
+          "url": "https://www.newadvent.org/fathers/2811.htm"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Francis of Assisi (1181/82–1226)",
+        "idea": "Francis wedded himself to “Lady Poverty,” founded the Friars Minor on poverty, humility and obedience, and late in life composed the Canticle of the Sun.",
+        "agreement": "Solism shares his delight in the created world as a source of joy.",
+        "disagreement": "Francis chose poverty and obedience. Solism seeks power and holds that rank is to be earned, not renounced.",
+        "chapter": 4,
+        "source": {
+          "title": "“St. Francis of Assisi,” Catholic Encyclopedia (1909)",
+          "locator": "Whole article",
+          "url": "https://www.newadvent.org/cathen/06221a.htm"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Leo Tolstoy (1828–1910)",
+        "idea": "In The Kingdom of God Is Within You (1894), the novelist argued from the Sermon on the Mount for non-resistance to evil by force.",
+        "agreement": "Solism shares his willingness to follow an argument against the customs of his own society.",
+        "disagreement": "Tolstoy rejected the use of force even against evil. Solism calls revenge for harm justified and necessary for deterrence.",
+        "chapter": 5,
+        "source": {
+          "title": "The Kingdom of God Is Within You, translated by Constance Garnett",
+          "locator": "Chapters 1–2",
+          "url": "https://www.gutenberg.org/cache/epub/4602/pg4602-images.html"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Mohandas K. Gandhi (1869–1948)",
+        "idea": "In Hind Swaraj (1909), Gandhi defined passive resistance as securing rights by personal suffering, and asked resisters to observe chastity, poverty, truth and fearlessness.",
+        "agreement": "Solism shares his demand for strict self-discipline and his place for truth.",
+        "disagreement": "Gandhi sought to win by accepting suffering rather than inflicting it. Solism treats retaliation as deterrence and seeks to abolish suffering rather than use it.",
+        "chapter": 5,
+        "source": {
+          "title": "Hind Swaraj or Indian Home Rule (1909)",
+          "locator": "Chapter 17, “Passive Resistance”",
+          "url": "https://www.mkgandhi.org/hindswaraj/chap17_passiveresistance.php"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Martin Luther King Jr. (1929–1968)",
+        "idea": "In the sermon “Loving Your Enemies” (1957), King taught that hate for hate only intensifies hate and that love has a redemptive power to transform an enemy.",
+        "agreement": "Solism shares his concern with whether retaliation ends a chain of injury or extends it.",
+        "disagreement": "King answered injury with love. Solism interprets hatred as defensive and revenge as deterrence.",
+        "chapter": 5,
+        "source": {
+          "title": "“Loving Your Enemies,” sermon at Dexter Avenue Baptist Church, 17 November 1957, Martin Luther King, Jr. Research and Education Institute",
+          "locator": "Whole sermon",
+          "url": "https://kinginstitute.stanford.edu/king-papers/documents/loving-your-enemies-sermon-delivered-dexter-avenue-baptist-church"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Mother Teresa (1910–1997)",
+        "idea": "Accepting the 1979 Nobel Peace Prize, the founder of a congregation serving the poor told her audience that we must give each other until it hurts.",
+        "agreement": "Solism shares her conviction that caring for those close to us belongs to a good life.",
+        "disagreement": "She made costly self-giving the measure of love. Solism rejects compulsory self-sacrifice and finds no special worth in pain.",
+        "chapter": 5,
+        "source": {
+          "title": "Nobel Lecture, 11 December 1979, NobelPrize.org",
+          "locator": "Whole lecture",
+          "url": "https://www.nobelprize.org/prizes/peace/1979/teresa/lecture/"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Ashoka (reigned c. 268–232 BCE)",
+        "idea": "After conquering Kalinga, the Mauryan emperor recorded deep remorse in his Rock Edict 13 and declared conquest by Dhamma the best conquest, desiring non-injury and restraint toward all beings even where wrong has been done.",
+        "agreement": "Solism shares his readiness to change course after seeing what his actions cost.",
+        "disagreement": "Ashoka chose restraint even toward wrongdoers. Solism justifies revenge for harm as deterrence.",
+        "chapter": 6,
+        "source": {
+          "title": "The Edicts of King Asoka, translated by Ven. S. Dhammika",
+          "locator": "Rock Edict 13",
+          "url": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "Diogenes of Sinope (c. 412–323 BCE)",
+        "idea": "The Cynic lived in a tub with almost nothing, set nature against convention, and, when Alexander offered him any boon, asked only that he stand out of his light.",
+        "agreement": "Solism shares his self-sufficiency and his indifference to the standing of whoever speaks.",
+        "disagreement": "Diogenes refused the power a king offered. Solism seeks power as the widening of freedom.",
+        "chapter": 4,
+        "source": {
+          "title": "Diogenes Laertius, Lives of the Eminent Philosophers, translated by R. D. Hicks",
+          "locator": "Book 6, chapter 2 (Diogenes), §38",
+          "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+        }
+      }
+    ]
+  }
+}
