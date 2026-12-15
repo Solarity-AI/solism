@@ -17,6 +17,8 @@ Solism is a static Astro edition. Preserve its title, subtitle, teaching, anonym
 
 A chapter filename is its permanent address. Edit each chapter in place. The chapter page and the continuous edition share its Markdown and renderer.
 
+Data pages: a page whose list or table can grow past about 20 items ships with every data operation that fits its data: search, filters, sorting, grouping, paging or "show more", a count ("12 of 340"), bulk actions and filter state kept in the address; check this whenever such a page is built or changed.
+
 ## Verify locally
 
 Use Node.js 24 and install the locked dependencies with `npm ci`. Browser checks need Chromium. Follow the [README setup](README.md#develop-and-verify) on a fresh machine.
