@@ -16,36 +16,45 @@ const filters=[
 ---
 <Layout title={g.title+' · '+s.name+' · Solism'} description={g.title+' · '+g.question}>
   <div class="container library">
-    <header class="page-intro">
-      <p class="eyebrow"><a href="/library/">Library</a> / <a href={s.path}>{s.name}</a></p>
-      <h1>{g.title}</h1><p>{g.question}</p><a href={mdPath(g)}>Read this category in Markdown</a>
+    <header class="page-intro ne-head">
+      <p class="eyebrow eyebrow--accent"><a href="/library/">Library</a> / <a href={s.path}>{s.name}</a></p>
+      <h1>{g.title}</h1>
+      <p class="ne-lede">{g.question}</p>
+      <div class="ne-head-actions"><a class="button secondary" href={mdPath(g)}>Read this category in Markdown</a></div>
     </header>
-    <div class="book-tools" data-tools hidden>
-      <label>Find an entry<input type="search" autocomplete="off" data-entry-search /></label>
-      {g.section==='pop-culture' && <label>Medium or subject<select data-medium>{s.groups.map(x=><option value={x.path} selected={x.code===g.code}>{x.title}</option>)}</select></label>}
-      {filters.map(([label,key,values])=>values.length>0 && <label>{label}<select data-filter={key}><option value="">All</option>{values.map(v=><option>{v}</option>)}</select></label>)}
-      <button type="button" data-reset>Clear</button>
+    <div class="book-tools ne-panel" data-tools hidden>
+      <label>Find an entry<input type="search" autocomplete="off" placeholder="Filter entries…" data-entry-search /></label>
+      {g.section==='pop-culture' && <label>Medium or subject<span class="select-wrap"><select data-medium>{s.groups.map(x=><option value={x.path} selected={x.code===g.code}>{x.title}</option>)}</select></span></label>}
+      {filters.map(([label,key,values])=>values.length>0 && <label>{label}<span class="select-wrap"><select data-filter={key}><option value="">All</option>{values.map(v=><option>{v}</option>)}</select></span></label>)}
+      <button type="button" class="button secondary" data-reset>Clear</button>
       <output aria-live="polite" data-count>{g.entries.length} entries</output>
     </div>
     <div class="articles">
       {g.entries.map((e,i)=><article id={e.id} data-entry data-theme={e.theme} data-stance={e.stance}
           data-level={e.practice?.level} data-minutes={e.practice?.minutes} data-material={e.practice?.materials.join('|')}>
-        <p class="eyebrow">{String(i+1).padStart(2,'0')} · {[e.theme,e.stance,e.practice?.level].filter(Boolean).join(' · ')||g.title}</p>
-        <h2><a href={'#'+e.id}>{e.title}</a></h2>
-        <p class="credit">{[e.by,e.period].filter(Boolean).join(' · ')}</p>
-        <p>{e.practice?.purpose??e.fit}</p>
-        <details><summary>{e.practice?'Follow the practice':'Read the comparison'} <span class="visually-hidden">for {e.title}</span></summary>
-          {paragraphs(e).filter(([label])=>label!==(e.practice?'Purpose':e.rank?'The example':'The account')).map(([label,body])=>
-            <div><h3>{label}</h3><p>{body}</p></div>)}
-          {e.reachUrl && <a href={e.reachUrl} rel="noreferrer">Source for cultural reach</a>}
-          <h3>Sources</h3>
-          <ul>{e.sources.map(source=><li><a href={source.url} rel="noreferrer">{source.title} · {source.locator}</a></li>)}</ul>
-          {e.practice && <p><a href={practiceLink(e.practice)[1]}>Lab · {practiceLink(e.practice)[0]}</a></p>}
-          <nav aria-label="Related concepts" class="book-links">{e.concepts.map(c=><a href={'/library/concepts/#'+conceptId(c)}>{c}</a>)}</nav>
-          <nav aria-label="Adjacent entries" class="book-links">
-            {i>0 && <a href={g.entries[i-1].url}>Previous · {g.entries[i-1].title}</a>}
-            {i<g.entries.length-1 && <a href={g.entries[i+1].url}>Next · {g.entries[i+1].title}</a>}
-          </nav>
+        <div class="entry-head">
+          <span class="entry-rank">{String(i+1).padStart(2,'0')}</span>
+          <div class="entry-title-block">
+            <p class="eyebrow">{[e.theme,e.stance,e.practice?.level].filter(Boolean).join(' · ')||g.title}</p>
+            <h2><a href={'#'+e.id}>{e.title}</a></h2>
+            {[e.by,e.period].filter(Boolean).length > 0 && <p class="credit">{[e.by,e.period].filter(Boolean).join(' · ')}</p>}
+            <p class="entry-verdict">{e.practice?.purpose??e.fit}</p>
+          </div>
+        </div>
+        <details class="ne-disclosure"><summary>{e.practice?'Follow the practice':'Read the comparison'} <span class="visually-hidden">for {e.title}</span></summary>
+          <div class="entry-body">
+            {paragraphs(e).filter(([label])=>label!==(e.practice?'Purpose':e.rank?'The example':'The account')).map(([label,body])=>
+              <div><h3>{label}</h3><p>{body}</p></div>)}
+            {e.reachUrl && <p><a href={e.reachUrl} rel="noreferrer">Source for cultural reach</a></p>}
+            <h3>Sources</h3>
+            <ul>{e.sources.map(source=><li><a href={source.url} rel="noreferrer">{source.title} · {source.locator}</a></li>)}</ul>
+            {e.practice && <p><a href={practiceLink(e.practice)[1]}>Lab · {practiceLink(e.practice)[0]}</a></p>}
+            <nav aria-label="Related concepts" class="book-links">{e.concepts.map(c=><a href={'/library/concepts/#'+conceptId(c)}>{c}</a>)}</nav>
+            <nav aria-label="Adjacent entries" class="book-links">
+              {i>0 && <a href={g.entries[i-1].url}>Previous · {g.entries[i-1].title}</a>}
+              {i<g.entries.length-1 && <a href={g.entries[i+1].url}>Next · {g.entries[i+1].title}</a>}
+            </nav>
+          </div>
         </details>
       </article>)}
     </div>

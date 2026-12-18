@@ -10,24 +10,26 @@ const initial=(title:string)=>title.toUpperCase().normalize('NFD').match(/^[A-Z]
 ---
 <Layout title="Search · Solism" description="Search the public edition on this device or browse the alphabetical directory of readings, quotations, experiments and entries.">
   <div class="container library">
-    <header class="page-intro"><p class="eyebrow">The public edition</p><h1>Search</h1>
-      <p>Your search stays in this tab. Saved rituals and personal results stay outside the index.</p>
+    <header class="page-intro ne-head">
+      <p class="eyebrow eyebrow--accent">The public edition</p>
+      <h1>Search</h1>
+      <p class="ne-lede">Your search stays in this tab. Saved rituals and personal results stay outside the index.</p>
     </header>
-    <div class="book-tools" data-search-tools hidden>
-      <label>Search this edition<input type="search" autocomplete="off" spellcheck="false" aria-controls="matches" /></label>
-      <label>Section<select><option value="">All sections</option>{areas.map(area=><option>{area}</option>)}</select></label>
-      <button type="button" data-clear>Clear</button>
+    <div class="book-tools ne-panel search-panel" data-search-tools hidden>
+      <label>Search this edition<input type="search" autocomplete="off" spellcheck="false" placeholder="Search titles, topics…" aria-controls="matches" /></label>
+      <label>Section<span class="select-wrap"><select><option value="">All sections</option>{areas.map(area=><option>{area}</option>)}</select></span></label>
+      <button type="button" class="button secondary" data-clear>Clear</button>
       <output aria-live="polite"></output>
     </div>
     <ol id="matches" class="search-results"></ol>
     <button type="button" class="button" data-more hidden>Show more</button>
     <section data-directory>
       <h2>Browse by title</h2>
-      <nav class="book-links" aria-label="Jump to a letter">{letters.map((l,i)=>sorted.some(h=>initial(h.title)===l)&&<a href={'#letter-'+i}>{l}</a>)}</nav>
+      <nav class="book-links letter-bar" aria-label="Jump to a letter">{letters.map((l,i)=>sorted.some(h=>initial(h.title)===l)&&<a href={'#letter-'+i}>{l}</a>)}</nav>
       {letters.map((l,i)=>{
         const rows=sorted.filter(h=>initial(h.title)===l);
-        return rows.length>0 && <details id={'letter-'+i}><summary>{l} · {rows.length}</summary>
-          <ul>{rows.map(h=><li><a href={h.url}>{h.title}</a> · {h.area}</li>)}</ul>
+        return rows.length>0 && <details class="ne-disclosure" id={'letter-'+i}><summary>{l} · {rows.length}</summary>
+          <ul>{rows.map(h=><li><a href={h.url}>{h.title}</a> <span class="eyebrow">· {h.area}</span></li>)}</ul>
         </details>;
       })}
     </section>

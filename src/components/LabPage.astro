@@ -4,19 +4,18 @@ import '../styles/lab.css';
 interface Props {
   title: string;
   description: string;
-  hue: 'sky' | 'solar' | 'lagoon' | 'meadow' | 'forest' | 'tide';
   noindex?: boolean;
 }
-const { title, description, hue, noindex = false } = Astro.props;
+const { title, description, noindex = false } = Astro.props;
 const here = Astro.url.pathname;
 ---
 <Layout title={`${title} · Solism`} description={description} {...{ noindex }}>
   <div class="lab">
-    <header class="lab-heading" data-hue={hue}>
+    <header class="lab-heading ne-head">
       <div class="container">
-        {here === '/lab/' ? <p class="lab-label">Solism · Lab</p> : <a class="lab-label" href="/lab/">← Lab overview</a>}
+        {here === '/lab/' ? <p class="lab-label eyebrow eyebrow--accent">Solism · Lab</p> : <a class="lab-label eyebrow" href="/lab/">← Lab overview</a>}
         <h1>{title}</h1>
-        <p>{description}</p>
+        <p class="ne-lede">{description}</p>
         <slot name="action" />
       </div>
     </header>

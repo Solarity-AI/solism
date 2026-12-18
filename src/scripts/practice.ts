@@ -8,6 +8,7 @@ const moment = document.querySelector<HTMLElement>('#session-moment')!;
 const reflection = document.querySelector<HTMLElement>('#reflection')!;
 const output = document.querySelector<HTMLElement>('#session-output')!;
 const clock = document.querySelector<HTMLElement>('#clock')!;
+const clockProgress = document.querySelector<HTMLProgressElement>('#clock-progress');
 const phaseLabel = document.querySelector<HTMLElement>('#phase-name')!;
 const phasePrompt = document.querySelector<HTMLElement>('#phase-prompt')!;
 const toggle = document.querySelector<HTMLButtonElement>('#timer-toggle')!;
@@ -73,6 +74,7 @@ function render() {
   const state = timer.sample(performance.now());
   const complete = timer.status === 'complete';
   setText(clock, String(Math.floor(state.secondsLeft / 60)).padStart(2, '0') + ':' + String(state.secondsLeft % 60).padStart(2, '0'));
+  if (clockProgress) clockProgress.value = Math.max(0, 300 - state.secondsLeft);
   const phaseNumber = phases.findIndex(phase => phase.name === state.phase.name) + 1;
   const phaseText = `Phase ${phaseNumber} of ${phases.length} · ${state.phase.name}`;
   const label = complete ? 'Session complete' : timer.status === 'paused' ? `Paused · ${phaseText}` : phaseText;

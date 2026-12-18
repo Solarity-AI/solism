@@ -14,7 +14,7 @@ blockquote,figure{margin-inline:0}
 a{color:var(--link);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:1px}
 a:hover{color:var(--accent);text-decoration-color:var(--accent-hover)}
 button,select,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}
-input[type="checkbox"]{border-radius:var(--r-control)}
+input[type="checkbox"]{border-radius:var(--r-control);color:var(--ink)}
 :focus-visible{outline:2px solid var(--focus);outline-offset:3px}
 [hidden]{display:none!important}
 img,svg{max-width:100%;height:auto}img{display:block}
@@ -166,7 +166,7 @@ a.ne-row:hover .ne-row-arrow{color:var(--accent-hover)}
 @media(max-width:600px){.masthead-inner{min-height:64px;gap:var(--s-3)}.wordmark{gap:var(--s-2);font-size:1.5rem}.wordmark img{width:26px;height:26px}.footer-inner{padding-block:var(--s-8)}}
 @media(prefers-reduced-motion:no-preference){a,.button,.nav-link,.ne-row-title,.ne-row-arrow{transition:color var(--dur-fast),background-color var(--dur-fast),border-color var(--dur-fast)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-@media print{@page{margin:1.8cm}html,body{background:white;color:black}body{font-size:11pt;line-height:1.5}[data-hue]{background:none!important;color:black!important;box-shadow:none!important;border-color:black!important}body *{color:inherit!important;text-shadow:none!important}.button{background:none!important;border:1px solid black!important;box-shadow:none!important}.masthead,.site-footer,.skip,button,select{display:none!important}.container{width:100%}.page-intro,.ne-head{margin:0 0 1em;padding:0;border:0}a{color:inherit}details::details-content{content-visibility:visible;display:block}h1,h2,h3{break-after:avoid}p{orphans:3;widows:3}}
+@media print{@page{margin:1.8cm}html,body{background:white;color:black}body{font-size:11pt;line-height:1.5}body *{color:inherit!important;text-shadow:none!important}.button{background:none!important;border:1px solid black!important;box-shadow:none!important}.masthead,.site-footer,.skip,button,select{display:none!important}.container{width:100%}.page-intro,.ne-head{margin:0 0 1em;padding:0;border:0}a{color:inherit}details::details-content{content-visibility:visible;display:block}h1,h2,h3{break-after:avoid}p{orphans:3;widows:3}}
 
 /* Search stays within reach when the disclosure is closed. */
 .masthead-inner .site-nav{margin-left:auto}
