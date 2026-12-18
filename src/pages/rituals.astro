@@ -96,31 +96,30 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
   #clock { margin-block: var(--s-6) var(--s-4); font: 700 var(--t-hero)/1.2 var(--font-display); letter-spacing: -.03em; font-variant-numeric: lining-nums tabular-nums; }
   #phase-prompt { max-width: 36ch; min-height: 3em; margin: 0 0 var(--s-8); font: 400 var(--t-ui)/1.5 var(--font-reading); }
   .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-4); }
-  .controls button { min-width: 160px; min-height: 56px; padding: var(--s-3) var(--s-8); border: 2px solid var(--on-hue); border-radius: var(--r-control); font: 700 var(--t-body)/1.3 var(--font-ui); }
-  #timer-toggle { background: var(--on-hue); color: var(--hue); }
-  #timer-toggle:hover { text-decoration: underline; text-underline-offset: .2em; }
-  #timer-reset { background: transparent; color: var(--on-hue); }
-  #timer-reset:not(:disabled):hover { text-decoration: underline; text-underline-offset: .2em; }
+  .controls button { min-width: 160px; min-height: 48px; padding: 14px 24px; border: 1px solid var(--control-line); border-radius: var(--r-control); font: 500 var(--t-ui)/1.2 var(--font-ui); }
+  #timer-toggle { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  #timer-toggle:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); text-decoration: none; }
+  #timer-reset { background: transparent; color: var(--ink); }
+  #timer-reset:not(:disabled):hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
   /* Unavailable until a session starts: a dashed edge, never dimmed text. */
   #timer-reset:disabled { border-style: dashed; }
 
   .checkmarks { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-8); margin-top: var(--s-8); font: 500 var(--t-ui)/1.5 var(--font-ui); }
   .checkmarks label { display: flex; align-items: center; gap: var(--s-3); min-height: 44px; cursor: pointer; }
-  .checkmarks input { width: 20px; height: 20px; margin: 0; accent-color: var(--sky); }
-  .checkmarks button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; text-underline-offset: .2em; }
+  .checkmarks input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+  .checkmarks button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; }
   .checkmarks button:disabled { color: var(--muted); text-decoration: none; }
   .checkmarks p { flex-basis: 100%; margin: 0; font-size: var(--t-meta); color: var(--muted); }
 
-  /* The rhythm: 4 phases as a timeline on the canvas; the running phase takes a sky rule. */
+  /* The rhythm: 4 phases as a timeline on the canvas; the running phase takes an accent dot. */
   .rhythm, .reflections { margin-top: var(--space-section); }
   .rhythm h2, .reflections h2 { margin: 0 0 var(--s-8); }
   .rhythm ol, .reflections ol { list-style: none; margin: 0; padding: 0; }
-  /* One timeline rule for the 4 phases, a node on it for each; the running phase's node fills with sky. */
-  .rhythm ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-8); border-top: 2px solid var(--line); }
+  .rhythm ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-8); border-top: 1px solid var(--line); }
   .rhythm li { position: relative; padding-top: var(--s-8); }
-  .rhythm li::before { content: ""; position: absolute; top: -10px; left: 0; width: 18px; height: 18px; box-sizing: border-box; border: 2px solid var(--control-line); border-radius: 50%; background: var(--canvas); }
-  .rhythm li > span { font: 700 var(--t-ui)/1.4 var(--font-display); color: var(--sky); }
-  .rhythm li[aria-current="step"]::before { border-color: var(--sky); background: var(--sky); }
+  .rhythm li::before { content: ""; position: absolute; top: -9px; left: 0; width: 16px; height: 16px; box-sizing: border-box; border: 1px solid var(--control-line); border-radius: 0; background: var(--canvas); }
+  .rhythm li > span { font: 500 var(--t-meta)/1.4 var(--font-ui); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+  .rhythm li[aria-current="step"]::before { border-color: var(--accent); background: var(--accent); }
   .rhythm h3 { margin: var(--s-2) 0 var(--s-2); font-size: var(--t-sub); font-weight: 700; }
   .rhythm li p { margin: 0; font: 400 var(--t-ui)/1.5 var(--font-reading); }
 
@@ -135,8 +134,8 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
   .mark-chip { display: inline-flex; align-items: center; gap: var(--s-1); padding: var(--s-1) var(--s-2); border: 2px solid var(--line); border-radius: var(--r-control); font-weight: 700; }
   .reflections h3 { margin: 0; font-size: var(--t-sub); font-weight: 700; }
   .session-text { margin: 0; font: 400 var(--t-ui)/1.5 var(--font-reading); }
-  .session-choose { min-height: 44px; margin-top: var(--s-2); padding: var(--s-2) var(--s-4); border: 2px solid var(--on-hue); border-radius: var(--r-control); background: transparent; color: var(--on-hue); font: 700 var(--t-ui)/1.3 var(--font-ui); }
-  .session-choose:hover { background: var(--on-hue); color: var(--hue); }
+  .session-choose { min-height: 44px; margin-top: var(--s-2); padding: var(--s-2) var(--s-4); border: 1px solid var(--control-line); border-radius: var(--r-control); background: transparent; color: var(--ink); font: 500 var(--t-ui)/1.3 var(--font-ui); }
+  .session-choose:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
   .session-reading { align-self: stretch; }
   .session-reading summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 44px; cursor: pointer; list-style: none; font: 700 var(--t-ui)/1.3 var(--font-ui); }
   .session-reading summary::-webkit-details-marker { display: none; }
@@ -146,11 +145,8 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
 
   @media (prefers-reduced-motion: no-preference) {
     .reflections li { animation: ritual-fade var(--dur-base) var(--ease-out) both; }
-    /* A script reveals the timer after load: a late opacity fade would leave its text low-contrast for a few frames, so only its glow blooms. */
-    .clock-panel { animation: ritual-glow var(--dur-base) var(--ease-out) both; }
-    .session-choose { transition: background-color var(--dur-fast), color var(--dur-fast); }
+    .session-choose { transition: background-color var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast); }
     @keyframes ritual-fade { from { opacity: 0; } }
-    @keyframes ritual-glow { from { box-shadow: 0 0 0 0 transparent; } }
   }
   @media (min-width: 2000px) {
     .reflections ol { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -175,8 +171,6 @@ const sessionHues = ['solar', 'sky', 'lagoon', 'tide', 'meadow'] as const;
     .reflections li:first-child { grid-column: auto; }
     .ritual-band {padding-block:var(--s-6)}
     .ritual-lead {margin-bottom:var(--s-4)}
-    .ritual-begin { width: 100%; }
-    .controls button { flex: 1 1 100%; }
   }
   @media print {
     .timer, .checkmarks, .ritual-begin { display: none !important; }

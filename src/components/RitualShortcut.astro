@@ -1,10 +1,7 @@
 ---
 interface Props { class?: string }
 ---
-<a {...Astro.props} class={Astro.props.class ?? 'button secondary'} href="/rituals/#reflections-title" data-ritual-shortcut>
-  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 7v4l2 1.3M8 2h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-  Begin a Ritual
-</a>
+<a {...Astro.props} class={Astro.props.class ?? 'button secondary'} href="/rituals/#reflections-title" data-ritual-shortcut>Begin a Ritual</a>
 <script>
   import { readTimer, sessions, suggestedSession, localDay } from '../lib/practice';
   const link = document.querySelector<HTMLAnchorElement>('[data-ritual-shortcut]');

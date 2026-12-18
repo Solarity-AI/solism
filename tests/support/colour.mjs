@@ -58,18 +58,21 @@ function oklch([r, g, b]) {
   return [L, Math.hypot(A, B), hue];
 }
 
-/** Names the banned family a colour belongs to (red, brown, olive, pink, magenta), or null when the palette allows it. */
-export function bannedFamily(colour) {
-  const [L, C, hue] = oklch(colour);
-  if (C < 0.035) return null;
-  if (hue >= 300 || hue < 20) return 'pink, magenta or red';
-  if (hue < 75) return 'red, orange or brown';
-  if (hue < 105 && L < 0.6) return 'brown or olive';
-  return null;
+function rgbToHsv(r, g, b) {
+  const rf = r / 255, gf = g / 255, bf = b / 255;
+  const max = Math.max(rf, gf, bf), min = Math.min(rf, gf, bf), d = max - min;
+  const s = max === 0 ? 0 : d / max;
+  let h = 0;
+  if (d !== 0) {
+    if (max === rf) h = 60 * (((gf - bf) / d) % 6);
+    else if (max === gf) h = 60 * ((bf - rf) / d + 2);
+    else h = 60 * ((rf - gf) / d + 4);
+    if (h < 0) h += 360;
+  }
+  return [h, s, max];
 }
 
-/** Share of a PNG screenshot's pixels (0–100) that are near-white (OKLCH lightness over 0.92) or in a banned family. */
-export function screenshotShares(png) {
+function decodePng(png) {
   let offset = 8, width = 0, height = 0, type = 0;
   const chunks = [];
   while (offset < png.length) {
@@ -92,6 +95,22 @@ export function screenshotShares(png) {
       pixels[target + x] = value & 255;
     }
   }
+  return { width, height, bpp, pixels };
+}
+
+/** Names the banned family a colour belongs to (red, brown, olive, pink, magenta), or null when the palette allows it. */
+export function bannedFamily(colour) {
+  const [L, C, hue] = oklch(colour);
+  if (C < 0.035) return null;
+  if (hue >= 300 || hue < 20) return 'pink, magenta or red';
+  if (hue < 75) return 'red, orange or brown';
+  if (hue < 105 && L < 0.6) return 'brown or olive';
+  return null;
+}
+
+/** Share of a PNG screenshot's pixels (0–100) that are near-white (OKLCH lightness over 0.92) or in a banned family. */
+export function screenshotShares(png) {
+  const { width, height, bpp, pixels } = decodePng(png);
   let white = 0, banned = 0;
   const total = width * height;
   for (let i = 0; i < total; i++) {
@@ -100,4 +119,23 @@ export function screenshotShares(png) {
     if (C > 0.06 && (hue >= 300 || hue < 75 || (hue < 105 && L < 0.6))) banned++;
   }
   return { nearWhite: 100 * white / total, banned: 100 * banned / total };
+}
+
+/** Saturated pixel share (HSV S > 0.45 and V > 0.45) and 12 hue bins of 30 degrees (bin 0 = 345-15 deg). */
+export function saturatedShare(png) {
+  const { width, height, bpp, pixels } = decodePng(png);
+  let saturated = 0;
+  const counts = new Uint32Array(12);
+  const total = width * height;
+  for (let i = 0; i < total; i++) {
+    const [h, s, v] = rgbToHsv(pixels[i * bpp], pixels[i * bpp + 1], pixels[i * bpp + 2]);
+    if (s > 0.45 && v > 0.45) {
+      saturated++;
+      counts[Math.floor(((h + 15) % 360) / 30)]++;
+    }
+  }
+  return {
+    share: 100 * saturated / total,
+    bins: Array.from(counts, count => 100 * count / total),
+  };
 }
