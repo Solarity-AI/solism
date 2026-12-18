@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import { entries, concepts, conceptId } from '../../lib/library';
 import '../../styles/library.css';
 const initial=(name:string)=>name.toUpperCase().normalize('NFD').match(/^[A-Z]/)?.[0]??'#';
-const letters=[...new Set(concepts.map(initial))].sort();
+const letters=[...new Set(concepts.map(initial))].sort((a,b)=>a==='#'?1:b==='#'?-1:a.localeCompare(b));
 const related=new Map<string, typeof entries>();
 for(const e of entries) for(const name of new Set(e.concepts.map(c=>c.toLowerCase()))) {
   const list=related.get(name)??[];
@@ -13,19 +13,21 @@ for(const e of entries) for(const name of new Set(e.concepts.map(c=>c.toLowerCas
 ---
 <Layout title="Concept Index · Solism Library" description="Compare the same idea in accounts from different periods, traditions and works of fiction.">
   <div class="container library">
-    <header class="page-intro"><a href="/library/">Library</a><h1>Concept Index</h1>
-      <p>Choose a theme to compare how different authors understand it. Each link leads back to the original entry and its sources.</p>
+    <header class="page-intro ne-head">
+      <p class="eyebrow eyebrow--accent"><a href="/library/">Library</a> / {concepts.length.toLocaleString('en')} concepts</p>
+      <h1>Concept Index</h1>
+      <p class="ne-lede">Choose a theme to compare how different authors understand it. Each link leads back to the original entry and its sources.</p>
     </header>
-    <nav class="book-links" aria-label="Concepts">{letters.map((l,i)=><a href={'#concepts-'+i}>{l}</a>)}</nav>
+    <nav class="book-links letter-bar" aria-label="Concepts">{letters.map((l,i)=><a href={'#concepts-'+i}>{l}</a>)}</nav>
     <div class="topic-directory">
       {letters.map((l,i)=><section id={'concepts-'+i}>
-        <h2>{l}</h2>
+        <h2 class="eyebrow eyebrow--accent">{l}</h2>
         <ul>{concepts.filter(c=>initial(c)===l).map(c=><li><a href={'#'+conceptId(c)}>{c}</a></li>)}</ul>
       </section>)}
     </div>
     {concepts.map(c=><section id={conceptId(c)} class="concept">
       <h2>{c}</h2>
-      <ul>{(related.get(c.toLowerCase())??[]).map(e=><li><a href={e.url}>{e.title}</a> · {e.category}<p>{e.bridge}</p></li>)}</ul>
+      <ul>{(related.get(c.toLowerCase())??[]).map(e=><li><a href={e.url}>{e.title}</a> <span class="eyebrow">· {e.category}</span><p>{e.bridge}</p></li>)}</ul>
     </section>)}
   </div>
 </Layout>

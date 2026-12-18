@@ -1,18 +1,24 @@
 ---
 import LabPage from '../../components/LabPage.astro';
 import { protocols } from '../../lib/lab';
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
-<LabPage title="Lab Overview" description="Make a prediction, compare two experiences or measure a response. Choose a question before looking at the result." hue="lagoon">
-  <div class="lab-directory">
+<LabPage title="Lab Overview" description="Make a prediction, compare two experiences or measure a response. Choose a question before looking at the result.">
+  <ol class="lab-directory ne-rows">
     {Object.values(protocols).map((protocol, i) => (
-      <article data-hue={protocol.hue}>
-        <p class="lab-label">0{i + 1} · {protocol.duration}</p>
-        <h2><a href={protocol.path}>{protocol.title}</a></h2>
-        <p>{protocol.question}</p>
-        <p>{protocol.outcome}</p>
-      </article>
+      <li>
+        <a class="ne-row" href={protocol.path}>
+          <span class="ne-row-num">{pad(i + 1)}</span>
+          <div class="lab-dir-title">
+            <h2 class="ne-row-title">{protocol.title}</h2>
+            <span class="eyebrow">{protocol.duration}</span>
+          </div>
+          <span class="ne-row-text">{protocol.question}</span>
+          <span class="ne-row-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
     ))}
-  </div>
+  </ol>
   <section class="lab-reading lab-intro" aria-labelledby="lab-guide">
     <h2 id="lab-guide">Read the evidence</h2>
     <p>A report of sharper attention describes an experience. A speed difference measures a response on one device. Only the prediction task asks whether a choice anticipates a future random event.</p>

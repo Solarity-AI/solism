@@ -5,16 +5,16 @@ interface Props { id: ProtocolId }
 const { id } = Astro.props;
 const protocol = protocols[id];
 ---
-<LabPage title={protocol.title} description={protocol.question} hue={protocol.hue}>
-  <a slot="action" class="lab-jump" href="#run">Go to the experiment ↓</a>
+<LabPage title={protocol.title} description={protocol.question}>
+  <a slot="action" class="lab-jump button secondary" href="#run">Go to the experiment ↓</a>
   <div class="lab-columns">
     <section class="lab-reading" aria-labelledby="method">
-      <p class="lab-label">{protocol.version} · {protocol.duration}</p>
+      <p class="lab-label eyebrow">{protocol.version} · {protocol.duration}</p>
       <h2 id="method">What counts</h2>
       <p><strong>{protocol.outcome}</strong></p>
       <slot />
     </section>
-    <section class="lab-work" aria-labelledby="run" data-protocol={id}>
+    <section class="lab-work ne-panel" aria-labelledby="run" data-protocol={id}>
       <h2 id="run">Try the experiment</h2>
       <p>Only this page holds your attempt unless you choose to save it. Leaving the page ends the run.</p>
       <noscript>

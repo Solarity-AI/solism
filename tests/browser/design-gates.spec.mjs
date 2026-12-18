@@ -13,11 +13,7 @@ const allPages = [
   '/search/',
 ];
 const pages = process.env.SOLISM_GATE_PAGES?.split(',') ?? allPages;
-const strictList = [
-  '/', '/principles/', '/codex/', '/codex/the-universe-learns/', '/codex/read-all/',
-  '/brotherhood/', '/about/', '/quotes/', '/quotes/selected/',
-  '/comparisons/closest-philosophies/', '/missing-page/',
-];
+const strictList = allPages;
 const strictPages = process.env.SOLISM_GATE_PAGES ? pages.filter(p => strictList.includes(p)) : strictList;
 const views = [{ width: 1536, height: 960 }, { width: 2560, height: 1440 }, { width: 360, height: 780 }];
 

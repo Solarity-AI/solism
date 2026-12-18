@@ -1,19 +1,41 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { sections, entries } from '../../lib/library';
+import { sections, groups, entries } from '../../lib/library';
 import '../../styles/library.css';
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <Layout title="Library · Solism" description="Read primary accounts alongside Solist interpretations, trace a concept across disciplines and find a practice to try.">
   <div class="container library">
-    <header class="page-intro"><p class="eyebrow">Study · {entries.length.toLocaleString('en')} entries</p>
-      <h1>Library</h1>
-      <p>Start with an account in its own setting. Follow the connection to Solism, then ask where the comparison breaks down.</p>
-      <nav aria-label="Ways to explore" class="book-links"><a href="/library/concepts/">Concept Index</a><a href="/library/practical-magic/">Find a practice</a><a href="/library/markdown/index.md">Markdown edition</a></nav>
+    <header class="page-intro ne-head library-front">
+      <div class="ne-head-grid">
+        <div class="ne-head-main">
+          <p class="eyebrow eyebrow--accent">Study · {entries.length.toLocaleString('en')} entries</p>
+          <h1>Library</h1>
+          <p class="ne-lede">Start with an account in its own setting. Follow the connection to Solism, then ask where the comparison breaks down.</p>
+          <nav aria-label="Ways to explore" class="book-links ne-head-actions">
+            <a class="button secondary" href="/library/concepts/">Concept Index</a>
+            <a class="button secondary" href="/library/practical-magic/">Find a practice</a>
+            <a class="button secondary" href="/library/markdown/index.md">Markdown edition</a>
+          </nav>
+        </div>
+        <dl class="ne-colophon" aria-label="Library contents">
+          <div class="ne-colophon-row"><dt>Sections</dt><dd>{sections.length}</dd></div>
+          <div class="ne-colophon-row"><dt>Categories</dt><dd>{groups.length}</dd></div>
+          <div class="ne-colophon-row"><dt>Entries</dt><dd>{entries.length.toLocaleString('en')}</dd></div>
+        </dl>
+      </div>
     </header>
-    <ol class="shelves">
-      {sections.map((s,i)=><li data-hue={['tide','solar','lagoon','forest','sky','meadow'][i]}>
-        <p class="eyebrow">{s.groups.length} {s.groups.length===1?"category":"categories"} · {s.count} entries</p>
-        <h2><a href={s.path}>{s.name}</a></h2><p>{s.purpose}</p>
+    <ol class="shelves ne-rows">
+      {sections.map((s, i) => <li>
+        <a class="ne-row" href={s.path}>
+          <span class="ne-row-num">{pad(i + 1)}</span>
+          <div class="shelf-title-col">
+            <h2 class="ne-row-title">{s.name}</h2>
+            <span class="eyebrow">{s.groups.length} {s.groups.length === 1 ? 'category' : 'categories'} · {s.count} entries</span>
+          </div>
+          <span class="ne-row-text">{s.purpose}</span>
+          <span class="ne-row-arrow" aria-hidden="true">→</span>
+        </a>
       </li>)}
     </ol>
   </div>
