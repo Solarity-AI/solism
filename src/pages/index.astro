@@ -13,192 +13,180 @@ const [firstChapter] = chapters;
 const pad = (n: number) => String(n).padStart(2, '0');
 const ritualMinutes = phases.reduce((total, phase) => total + parseInt(phase.duration, 10), 0);
 
-// The 4 ways into the edition, each its own hue (brief: solar, sky, forest, lagoon in this order).
 const routes = [
-  { hue: 'solar', href: '/codex/', figure: pad(chapters.length), unit: '', title: 'Codex chapters', line: 'The whole teaching, each chapter closing with a question.', glyph: 'book' },
-  { hue: 'sky', href: '/rituals/', figure: String(ritualMinutes), unit: 'min', title: 'Daily rituals', line: 'Five pauses a day, each with its own timer.', glyph: 'clock' },
-  { hue: 'forest', href: '/quotes/', figure: pad(quotes.length), unit: '', title: 'Paired quotes', line: 'Great minds and scriptures beside each chapter.', glyph: 'quote' },
-  { hue: 'lagoon', href: comparisonPages[0].url, figure: pad(comparisonPages.length), unit: '', title: 'Comparisons', line: 'Where Solism meets and parts from other traditions.', glyph: 'scale' },
+  { href: '/codex/', figure: pad(chapters.length), unit: '', title: 'Codex chapters', line: 'The whole teaching, each chapter closing with a question.' },
+  { href: '/rituals/', figure: String(ritualMinutes), unit: 'min', title: 'Daily rituals', line: 'Five pauses a day, each with its own timer.' },
+  { href: '/quotes/', figure: pad(quotes.length), unit: '', title: 'Paired quotes', line: 'Great minds and scriptures beside each chapter.' },
+  { href: comparisonPages[0].url, figure: pad(comparisonPages.length), unit: '', title: 'Comparisons', line: 'Where Solism meets and parts from other traditions.' },
+  { href: '/library/', figure: '', unit: '', title: 'Explore the Library', line: 'Read primary accounts alongside Solist interpretations.' },
+  { href: '/lab/', figure: '', unit: '', title: 'Try an experiment', line: 'Make a prediction, compare two experiences or measure a response.' },
 ] as const;
-
-// Stage hues in path order: 5 distinct hues, each neighbour pair 20 or more apart (CIEDE2000).
-const stageHues = ['forest', 'sky', 'lagoon', 'meadow', 'solar'] as const;
 ---
 <Layout title="Solism · Clarity. Mastery. Ascension." description="Solism imagines a universe that learns through us. Read The Solist Codex and begin a five-minute daily ritual.">
   <section class="opening" aria-labelledby="home-title">
-    <figure class="frontispiece">
-      <img src="/art/horizon.svg" width="3200" height="1000" fetchpriority="high" alt="A solar-yellow sun rises behind green hills, lighting a night-blue sky that turns bright blue at the horizon."/>
-    </figure>
-    <div class="container opening-text">
-      <h1 id="home-title">Solism</h1>
-      <p class="subtitle">Clarity. Mastery. Ascension.</p>
-      <p class="lead">What if the universe began with limitless power and no understanding of how to use it? Solism imagines a universe that learns through us. Its ultimate aim is the freedom to create and play without suffering.</p>
-      <div class="actions">
-        <a class="button primary" href={chapterUrl(firstChapter)}>Read the Codex <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <RitualShortcut class="button secondary" />
+    <div class="container opening-grid">
+      <div class="opening-text">
+        <p class="eyebrow eyebrow--accent">A philosophy of becoming</p>
+        <h1 id="home-title">Solism</h1>
+        <p class="subtitle">Clarity. Mastery. Ascension.</p>
+        <p class="lead">What if the universe began with limitless power and no understanding of how to use it? Solism imagines a universe that learns through us. Its ultimate aim is the freedom to create and play without suffering.</p>
+        <div class="actions">
+          <a class="button primary" href={chapterUrl(firstChapter)}>Read the Codex</a>
+          <RitualShortcut class="button secondary" />
+        </div>
       </div>
+      <figure class="plate ne-plate">
+        <div class="ne-plate-frame">
+          <img src="/art/sunrise.svg" width="640" height="472" alt="A golden sun rises between engraved mountains over a midnight lake." fetchpriority="high" />
+        </div>
+        <figcaption>
+          <span class="ne-plate-label">Frontispiece</span>
+          <span class="ne-plate-title">The learning universe</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
-  <section class="routes container" aria-label="Explore the edition">
-    <ul class="route-list">
-      {routes.map(route => <li>
-        <a class="route" href={route.href} data-hue={route.hue} data-glow>
-          <svg class="route-glyph" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            {route.glyph === 'book' && <path d="M16 8c-3-2-7-3-12-3v20c5 0 9 1 12 3m0-20c3-2 7-3 12-3v20c-5 0-9 1-12 3m0-20v20"/>}
-            {route.glyph === 'clock' && <><circle cx="16" cy="18" r="11"/><path d="M16 11v7l4 3M12 3h8"/></>}
-            {route.glyph === 'quote' && <><path d="M12 16H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5M6 16v4l4-4"/><path d="M15 11h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-1v4l-4-4h-7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3Z"/></>}
-            {route.glyph === 'scale' && <path d="M16 5v22m-8 0h16M6 9h20M6 9l-4 9a4 4 0 0 0 8 0Zm20 0-4 9a4 4 0 0 0 8 0Z"/>}
-          </svg>
-          <span class="route-figure">{route.figure}{route.unit && <span class="route-unit"> {route.unit}</span>}</span>
-          <h2 class="route-title">{route.title}</h2>
-          <span class="route-line">{route.line}</span>
-        </a>
-      </li>)}
-    </ul>
-  </section>
-  <nav class="container onward" aria-label="Study and experiment">
-    <a href="/library/">Explore the Library <span aria-hidden="true">↗</span></a>
-    <a href="/lab/">Try an experiment <span aria-hidden="true">↗</span></a>
-  </nav>
+
   <section class="journey" aria-labelledby="journey-title">
-    <div class="journey-band" data-hue="forest">
-      <div class="container">
-        <h2 id="journey-title">The path to lasting joy</h2>
-        <p class="journey-lede">Clarity shows what is true. Self-mastery keeps that truth in view. Execution puts it to work.</p>
-        <p class="doctrine" id="commitment"><strong>{commitment}</strong> <a href="/principles/#master-morality">Read the principles&nbsp;<span aria-hidden="true">→</span></a></p>
-        <details class="values">
-          <summary>How values are formed</summary>
-          <table class="values-table">
-            <thead><tr><th scope="col">Master morality</th><th scope="col">Slave morality</th></tr></thead>
-            <tbody>{moralities.map(([master, slave]) => <tr><td>{master}</td><td>{slave}</td></tr>)}</tbody>
-          </table>
-        </details>
+    <div class="container">
+      <div class="journey-head">
+        <div class="journey-title-col">
+          <p class="eyebrow">The teaching</p>
+          <h2 id="journey-title">The path to lasting joy</h2>
+        </div>
+        <div class="journey-copy-col">
+          <p class="journey-lede">Clarity shows what is true. Self-mastery keeps that truth in view. Execution puts it to work.</p>
+          <p class="doctrine" id="commitment"><strong>{commitment}</strong> <a href="/principles/#master-morality">Read the principles&nbsp;<span aria-hidden="true">→</span></a></p>
+        </div>
       </div>
+      <ol class="stages ne-cols">
+        {path.map((stage, index) => <li>
+          <span class="stage-n" aria-hidden="true">{pad(index + 1)}</span>
+          <h3>{stage.title}</h3>
+          <p>{stage.text}</p>
+        </li>)}
+      </ol>
+      <details class="values ne-disclosure">
+        <summary>How values are formed</summary>
+        <table class="values-table ne-table">
+          <thead><tr><th scope="col">Master morality</th><th scope="col">Slave morality</th></tr></thead>
+          <tbody>{moralities.map(([master, slave]) => <tr><td>{master}</td><td>{slave}</td></tr>)}</tbody>
+        </table>
+      </details>
     </div>
-    <ol class="stages container">
-      {path.map((stage, index) => <li data-hue={stageHues[index]}>
-        <span class="stage-n" aria-hidden="true">{pad(index + 1)}</span>
-        <svg class="stage-glyph" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="66" height="45" viewBox="0 0 66 45" aria-hidden="true"><use href={'/art/path.svg#'+stage.art}/></svg>
-        <h3>{stage.title}</h3>
-        <p>{stage.text}</p>
-      </li>)}
-    </ol>
   </section>
-  <section class="inscription" data-hue="tide" aria-label="Closing inscription">
+
+  <section class="inscription" aria-label="Closing inscription">
     <div class="container inscription-inner">
-      <img src="/art/solar-mark.svg" width="40" height="40" alt="" loading="lazy" />
+      <span class="inscription-rule" aria-hidden="true"></span>
       <Quotation id={featured.home} tone="inscription" />
       <a class="inscription-more" href="/quotes/">Explore all {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="routes" aria-labelledby="edition-title">
+    <div class="container routes-grid">
+      <div class="routes-side">
+        <h2 class="eyebrow" id="edition-title">The edition</h2>
+      </div>
+      <ul class="route-list ne-rows">
+        {routes.map(route => <li>
+          <a class="route ne-row" href={route.href}>
+            <span class="ne-row-num" aria-hidden={route.figure ? undefined : 'true'}>{route.figure}{route.unit ? ` ${route.unit}` : ''}</span>
+            <h3 class="ne-row-title">{route.title}</h3>
+            <span class="ne-row-text">{route.line}</span>
+            <span class="ne-row-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>)}
+      </ul>
     </div>
   </section>
 </Layout>
 
 <style>
-.onward{display:flex;flex-wrap:wrap;gap:1rem 2rem;padding-bottom:2rem}.onward a{display:flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600}
-/* Hero: the illustrated sky spans the viewport and ends where the hills end. The sky is night blue outside the sun's glow,
-   so the text keeps 7:1 or more; the sun sits right of the text column. */
-.opening{position:relative;isolation:isolate;min-height:clamp(540px,36.5vw,940px);padding-block:var(--s-16) var(--s-24)}
-.frontispiece{position:absolute;inset:0;z-index:-1;margin:0;overflow:hidden}
-.frontispiece img{width:100%;height:100%;object-fit:cover;object-position:35% 100%}
-.opening-text{position:relative}
-.opening h1{margin:0 0 var(--s-2)}
-.subtitle{margin:0;font:500 var(--t-sub)/1.3 var(--font-display);color:var(--solar)}
-.lead{max-width:52ch;margin:var(--s-6) 0 var(--s-8);color:var(--ink)}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4)}
+  /* Hero: 12-column grid, editorial typography at left, framed engraved frontispiece at right. */
+  .opening { padding-block: 80px 72px; }
+  .opening-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s-8); align-items: start; }
+  .opening-text { grid-column: 1 / span 5; }
+  .opening .eyebrow { margin: 0 0 var(--s-6); }
+  .opening h1 { margin: 0 0 var(--s-6) -.04em; font-size: var(--t-hero); line-height: .95; letter-spacing: -.015em; }
+  .subtitle { margin: 0 0 var(--s-8); font: italic 500 2.375rem/1.15 var(--font-voice); color: var(--accent); }
+  .lead { max-width: 25em; margin: 0 0 var(--s-8); font: 400 var(--t-lede)/1.55 var(--font-reading); color: var(--ink); }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-8); }
+  .plate { grid-column: 7 / span 6; margin-left: var(--s-6); }
+  @media (min-width: 2000px) {
+    .opening { padding-block: 96px 88px; }
+    .opening-grid { align-items: center; }
+    .opening-text { grid-column: 1 / span 6; }
+    .subtitle { font-size: 2.625rem; }
+    .lead { max-width: 30em; font-size: 1.375rem; }
+    .plate { grid-column: 7 / span 6; margin-left: var(--s-6); }
+  }
 
-/* 4 route cards on the canvas, just below the hills. */
-.routes{margin-top:var(--s-6)}
-.route-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-card-gap)}
-.route-list li{display:flex}
-.route{flex:1;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"glyph figure" "title title" "line line";grid-template-rows:auto auto 1fr;align-items:center;gap:var(--s-2) var(--s-4);padding:var(--s-6);border-radius:var(--r-feature);background:linear-gradient(160deg,var(--hue-sheen),var(--hue) 70%);color:var(--ink);text-decoration:none}
-.route-glyph{grid-area:glyph;width:32px;height:32px;color:var(--ink)}
-.route-figure{grid-area:figure;justify-self:end;white-space:nowrap;font:700 var(--t-sec)/1.2 var(--font-display);font-variant-numeric:lining-nums tabular-nums}
-.route-unit{font-size:var(--t-sub)}
-.route-title{grid-area:title;align-self:end;margin:var(--s-2) 0 0;font-size:var(--t-sub);font-weight:700}
-.route-line{grid-area:line;align-self:start;color:var(--ink);font:400 var(--t-ui)/1.5 var(--font-reading)}
-.route:hover .route-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
-.route:focus-visible{outline-offset:4px;outline-color:var(--solar)}
+  /* Section 2: The teaching — 1 px hairline, 2-column intro, 5 ruled stage columns, hairline values disclosure. */
+  .journey { border-top: 1px solid var(--line); padding-block: 48px 80px; }
+  .journey-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s-6) var(--s-8); align-items: start; }
+  .journey-title-col { grid-column: 1 / span 6; }
+  .journey-title-col .eyebrow { margin: 0 0 var(--s-4); }
+  .journey-title-col h2 { margin: 0; }
+  .journey-copy-col { grid-column: 7 / span 6; padding-top: var(--s-6); padding-left: var(--s-6); }
+  .journey-lede { max-width: 44ch; margin: 0 0 var(--s-6); font: 400 var(--t-body)/1.55 var(--font-reading); color: var(--muted); }
+  .doctrine { max-width: 48ch; margin: 0; font: 400 var(--t-body)/1.55 var(--font-reading); color: var(--ink); }
+  .doctrine strong { display: block; font-weight: 400; color: var(--ink); }
+  .doctrine a { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--s-2); font: 500 var(--t-ui)/1.4 var(--font-ui); }
 
-/* The teaching: a forest band with the commitment set wide, then the 5 stages on the canvas below it. */
-.journey{margin-top:var(--space-section)}
-.journey-band{padding-block:var(--s-16)}
-.journey-band h2{margin:0}
-.journey-lede{max-width:64ch;margin:var(--s-3) 0 0}
-.doctrine{margin:var(--s-8) 0 0}
-.doctrine strong{display:block;max-width:44em;text-wrap:balance;font:500 var(--t-sec)/1.5 var(--font-display);letter-spacing:-.01em}
-.doctrine a{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--s-2);font:700 var(--t-ui)/1.4 var(--font-ui)}
-.values{margin-top:var(--s-6);max-width:48rem}
-.values summary{display:inline-flex;align-items:center;gap:var(--s-3);min-height:44px;cursor:pointer;font:700 var(--t-ui)/1.4 var(--font-ui);list-style:none}
-.values summary::-webkit-details-marker{display:none}
-.values summary::after{content:"";width:8px;height:8px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.values[open] summary::after{margin-top:4px;transform:rotate(-135deg)}
-.values summary:hover{text-decoration:underline;text-underline-offset:.25em}
-.values-table{width:100%;margin-top:var(--s-4);border-collapse:collapse}
-.values-table th{padding:var(--s-2) var(--s-4) var(--s-2) 0;border-bottom:2px solid var(--line);text-align:left;font:700 var(--t-body)/1.4 var(--font-display)}
-.values-table td{width:50%;padding:var(--s-2) var(--s-4) var(--s-2) 0;border-bottom:1px solid var(--line);vertical-align:top}
-/* Wide screens: the title and lede sit left, the commitment and the values card right, so the band is filled by its own words. */
-@media(min-width:1200px){
-  .journey-band .container{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--s-16);align-items:start}
-  .journey-band h2,.journey-lede{grid-column:1}
-  .doctrine{grid-column:2;grid-row:1 / span 2;margin-top:0}
-  .values{grid-column:2;grid-row:3}
-}
-.stages{list-style:none;margin-top:var(--s-16);margin-bottom:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-card-gap)}
-.stages li{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-2);padding:var(--s-6);border-radius:var(--r-surface)}
-.stage-n{font:700 var(--t-ui)/1.4 var(--font-display);font-variant-numeric:tabular-nums}
-.stage-glyph{width:64px;height:44px}
-.stages h3{margin:0;font-size:var(--t-sub);font-weight:700}
-.stages p{margin:0;font:400 var(--t-ui)/1.5 var(--font-reading)}
+  .stages { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-8); margin-top: 56px; }
+  .stages li { display: flex; flex-direction: column; gap: var(--s-3); }
+  .stage-n { font: 500 var(--t-ui)/1.4 var(--font-ui); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .stages h3 { margin: 0; font: 500 1.75rem/1.15 var(--font-display); color: var(--ink); }
+  .stages p { margin: 0; font: 400 1.0625rem/1.55 var(--font-reading); color: var(--muted); }
 
-/* Closing inscription: a full-width tide band, the quotation in the voice face, the link to all quotes. */
-.inscription{margin-top:var(--s-16);padding-block:var(--space-section)}
-.inscription-inner{display:flex;flex-direction:column;align-items:center;text-align:center}
-.inscription img{width:40px;height:40px;margin-bottom:var(--s-6)}
-.inscription-more{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--s-6);font:700 var(--t-ui)/1.4 var(--font-ui)}
+  .values { margin-top: var(--s-12); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .values-table { max-width: 56rem; margin-bottom: var(--s-6); }
+  .values-table td { width: 50%; }
 
-@media(prefers-reduced-motion:no-preference){
-  .frontispiece img,.route{animation:fade-in var(--dur-base) var(--ease-out) both}
-  .route{transition:box-shadow var(--dur-fast)}
-  @keyframes fade-in{from{opacity:0}}
-}
-@media(min-width:2000px){
-  .opening{padding-top:var(--s-24)}
-  .opening h1{font-size:var(--t-display)}
-  .subtitle{font-size:var(--t-sec)}
-  .lead{max-width:44ch;font-size:var(--t-sub);line-height:1.5}
-}
-@media(min-width:881px) and (max-width:1300px){
-  /* Narrower desktops: the sun keeps to the right so its glow stays clear of the text column. */
-  .frontispiece img{object-position:0 100%}
-  .lead{max-width:40ch}
-}
-@media(max-width:1199px){
-  .route-list{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stages{grid-template-columns:minmax(0,1fr);gap:var(--s-4)}
-  .stages li{display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-areas:"n glyph title" "n glyph text";align-items:center;gap:0 var(--s-4)}
-  .stage-n{grid-area:n}.stage-glyph{grid-area:glyph}.stages h3{grid-area:title;align-self:end}.stages p{grid-area:text;align-self:start}
-}
-@media(max-width:880px){
-  /* Narrow screens: the text on the canvas, then the art as a band whose sun is centred. */
-  .opening{display:flex;flex-direction:column;min-height:0;padding-block:var(--s-8) 0}
-  .lead{margin:var(--s-4) 0 var(--s-6)}
-  .frontispiece{order:1;position:relative;inset:auto;z-index:auto;height:var(--band-h);margin-top:var(--s-4)}
-  .opening{--band-h:320px}
-  .frontispiece img{object-position:calc(50vw - 576px) 100%}
-  .doctrine strong{font-size:var(--t-sub)}
-}
-@media(max-width:560px){
-  /* Phones: a shorter art band so the sun and the horizon sit inside the first screen; the sun stays centred. */
-  .opening{--band-h:240px}
-  .frontispiece img{object-position:calc(50vw - 432px) 100%}
-  .route-list{grid-template-columns:minmax(0,1fr);gap:var(--s-3)}
-  .route{grid-template-columns:4rem minmax(0,1fr);grid-template-areas:"glyph title" "figure line";grid-template-rows:auto 1fr;gap:var(--s-1) var(--s-4);padding:var(--s-4)}
-  .route-figure{justify-self:start;align-self:start;font-size:var(--t-sub)}
-  .route-unit{font-size:var(--t-ui)}
-  .route-title{margin:0;font-size:var(--t-body)}
-  .actions .button{flex:1 1 100%}
-  .stages li{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"n title" "glyph text";align-items:start;gap:var(--s-1) var(--s-4);padding:var(--s-4)}
-  .stage-glyph{width:44px;height:30px}
-}
-@media print{.inscription{padding-block:1em}.inscription img{display:none}.opening,.journey-band{display:block;padding-block:1em;min-height:0}.actions,.frontispiece,.routes,.stage-glyph,.values summary::after{display:none}.stages{display:block}.stages li{display:block;padding:0;break-inside:avoid}}
+  /* Section 3: Closing inscription — centred Cormorant italic under a 64 px gold rule. */
+  .inscription { border-top: 1px solid var(--line); padding-block: 80px 96px; }
+  .inscription-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .inscription-rule { display: block; width: 64px; height: 1px; margin-bottom: 48px; background: var(--accent); }
+  .inscription-more { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--s-8); font: 500 var(--t-ui)/1.4 var(--font-ui); }
+
+  /* Section 4: The edition — side label + 6 ruled rows. */
+  .routes { border-top: 1px solid var(--line); padding-block: 96px; }
+  .routes-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s-8); align-items: start; }
+  .routes-side { grid-column: 1 / span 3; padding-top: var(--s-2); }
+  .route-list { grid-column: 4 / span 9; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .plate { animation: fade-in var(--dur-base) var(--ease-out) both; }
+    @keyframes fade-in { from { opacity: 0; } }
+  }
+  @media (max-width: 900px) {
+    .opening { padding-block: 44px 56px; }
+    .opening-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-12); }
+    .opening-text, .plate { grid-column: 1; margin-left: 0; }
+    .opening .eyebrow { margin-bottom: var(--s-4); }
+    .opening h1 { margin-bottom: var(--s-4); }
+    .subtitle { font-size: 1.625rem; margin-bottom: var(--s-6); }
+    .lead { max-width: none; margin-bottom: var(--s-6); }
+    .actions { gap: var(--s-4) var(--s-6); }
+
+    .journey { padding-block: 48px 64px; }
+    .journey-head { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
+    .journey-title-col, .journey-copy-col { grid-column: 1; padding-top: 0; padding-left: 0; }
+    .stages { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); margin-top: var(--s-12); }
+
+    .inscription { padding-block: 64px; }
+    .inscription-rule { margin-bottom: var(--s-8); }
+
+    .routes { padding-block: 64px; }
+    .routes-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
+    .routes-side, .route-list { grid-column: 1; padding-top: 0; }
+  }
+  @media print {
+    .opening, .journey, .inscription, .routes { padding-block: 1em; border-color: black; }
+    .opening-grid, .journey-head, .routes-grid, .stages { display: block; }
+    .plate, .actions, .routes { display: none; }
+    .stages li { padding-block: .5em; break-inside: avoid; }
+  }
 </style>

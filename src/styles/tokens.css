@@ -1,78 +1,64 @@
-/* Solism design tokens · Solar Horizon v2. Every colour, size and gap on the site comes from here.
-   Measured pairs (WCAG contrast, CIEDE2000 distances) are recorded in DESIGN.md. No raw hex outside this file and @media print. */
+/* Solism design tokens · Night Edition. Every colour, size and gap on the site comes from here.
+   Measured pairs (WCAG contrast) are recorded in DESIGN.md. No raw hex outside this file and @media print. */
 @font-face{font-family:'Bricolage Grotesque';src:url('/fonts/bricolage-grotesque-latin-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:'Bricolage Grotesque';src:url('/fonts/bricolage-grotesque-latin-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url('/fonts/source-serif-4-latin-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url('/fonts/source-serif-4-latin-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url('/fonts/source-serif-4-latin-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:Cormorant;src:url('/fonts/cormorant-medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:Cormorant;src:url('/fonts/cormorant-italic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
 
 :root{
   color-scheme:dark;
 
-  /* Night base: the page canvas. Nothing else may use this blue. */
+  /* Night Edition palette: deep night blue, quiet hairlines, pale ink, 1 gold accent. */
   --canvas:#0A1230;
-  --ink-light:#F2F7FF;      /* 17.09:1 on canvas, 7.71:1 on forest, 7.87:1 on tide */
-  --ink:var(--ink-light);
-  --muted:#C9D6F0;          /* 12.57:1 on canvas; canvas only, never on a hue surface */
-  --ink-dark:#07112B;       /* text on every bright hue surface */
-  --ink-solar:#0B2A80;      /* text on solar: 8.58:1, and its anti-aliased edges blend through blue, never olive */
-  --line:#2A3A75;           /* decorative hairlines on canvas */
-  --control-line:#7F95D6;   /* field and control edges, 5.62:1 on canvas */
+  --surface:#0E1838;        /* panels only: timer, forms, experiment panels, open menus */
+  --line:#24315F;           /* 1 px decorative hairlines */
+  --line-strong:#3A4A85;    /* border of an open menu, chip or panel */
+  --control-line:#7F95D6;   /* input and control borders, 6.28:1 on canvas */
+  --ink-light:#EEF2FB;      /* 16.40:1 on canvas */
+  --ink:#EEF2FB;
+  --muted:#A9B6D6;          /* 9.06:1 on canvas, 8.58:1 on surface */
+  --accent:#F0C068;         /* 10.90:1 on canvas, 10.32:1 on surface */
+  --accent-hover:#F6D08A;   /* primary button hover */
+  --on-accent:#0A1230;      /* 10.90:1 on accent */
 
-  /* Bright hue surfaces: text on them is --ink-dark (8.00–12.65:1). */
-  --sky:#46B1FF;
-  --solar:#FFCF33;
-  --lagoon:#22D3C0;
-  --meadow:#A6E22E;
-  /* Deep hue surfaces: text on them is --ink (7.5:1 or more). */
-  --forest:#0F5A34;
-  --tide:#0A5560;
-  /* Same-hue sheens for card gradients (added for variant B): a lighter tint of each bright hue and a deeper shade of each
-     deep hue, so text on the gradient keeps at least the contrast measured on the flat hue. */
-  --sky-sheen:#74C7FF;
-  --solar-sheen:#FFDC66;
-  --lagoon-sheen:#5EE3D3;
-  --meadow-sheen:#BEEC5E;
-  --forest-sheen:#0A4429;
-  --tide-sheen:#073F48;
+  /* Experiment stimulus colours only (.lab .lab-word). */
+  --stim-blue:#46B1FF;
+  --stim-yellow:#FFCF33;
 
-  /* Roles */
-  --link:#74C7FF;           /* 9.94:1 on canvas */
-  --action:var(--solar);
-  --action-hover:#FFDC66;
-  --on-action:var(--ink-dark);
-  --focus:var(--solar);
-  --raised:var(--tide);     /* menus and other floating layers */
-  --on-raised:var(--ink-light);
-  --success:var(--meadow);
-  --warning:var(--solar);
-  --error:var(--solar);     /* no red on this site: an error is solar yellow plus an icon and a word */
-  --info:var(--sky);
+  /* Role aliases */
+  --ink-dark:#0A1230;
+  --ink-solar:#0A1230;
+  --on-action:#0A1230;
+  --solar:var(--accent);
+  --action:var(--accent);
+  --action-hover:var(--accent-hover);
+  --focus:var(--accent);
+  --warning:var(--accent);
+  --error:var(--accent);
+  --success:var(--accent);
+  --info:var(--accent);
+  --link:var(--ink);        /* 16.40:1; links are ink with a 1 px --accent underline */
+  --raised:var(--surface);  /* menus */
+  --on-raised:var(--ink);
 
-  /* Soft glow per hue (owner taste: coloured cards with a soft glow) */
-  --glow-sky:0 16px 48px -16px rgba(70,177,255,.55);
-  --glow-solar:0 8px 24px -12px rgba(255,220,110,.6); /* tight: dim yellow over night blue turns olive, so keep its halo small */
-  --glow-lagoon:0 16px 48px -16px rgba(34,211,192,.5);
-  --glow-meadow:0 16px 48px -16px rgba(166,226,46,.45);
-  --glow-forest:0 16px 48px -16px rgba(31,170,98,.5);
-  --glow-tide:0 16px 48px -16px rgba(20,160,180,.5);
-  --shadow-float:0 24px 48px -16px rgba(2,6,20,.7);
-
-  /* Type: modern sans headings, readable serif body, Cormorant italic only for quoted inscriptions */
-  --font-display:'Bricolage Grotesque','Avenir Next',sans-serif;
+  /* Type: Cormorant titles and voice, Bricolage Grotesque labels and controls, Source Serif 4 body */
+  --font-display:Cormorant,'Source Serif 4',Georgia,serif;
   --font-ui:'Bricolage Grotesque','Avenir Next',sans-serif;
   --font-reading:'Source Serif 4',Georgia,serif;
   --font-voice:Cormorant,'Source Serif 4',Georgia,serif;
-  --t-meta:.875rem;   /* 14 px */
-  --t-ui:1rem;        /* 16 px */
+  --t-meta:.875rem;   /* 14 px: smallest size on the site */
+  --t-ui:.9375rem;    /* 15 px */
   --t-body:1.125rem;  /* 18 px */
-  --t-sub:1.5rem;     /* 24 px */
-  --t-sec:2.25rem;    /* 36 px */
-  --t-hero:5rem;      /* 80 px */
-  --t-display:8rem;   /* 128 px: the home title on wide monitors only */
-  --lh-heading:1.2;
-  --lh-body:1.6;
+  --t-lede:1.25rem;   /* 20 px: lede paragraph under a page title */
+  --t-sub:1.75rem;    /* 28 px */
+  --t-sec:3rem;       /* 48 px */
+  --t-hero:8rem;      /* 128 px: Home title at every desktop width */
+  --t-page:6rem;      /* 96 px: inner page title */
+  --lh-heading:1.05;
+  --lh-body:1.55;
   --measure:64ch;
 
   /* Spacing: strict 4/8 px scale */
@@ -83,10 +69,10 @@
   --space-card-gap:var(--s-6);
   --space-section:var(--s-24);
 
-  /* Radius: 3 tiers */
-  --r-control:8px;
-  --r-surface:16px;
-  --r-feature:28px;
+  /* Radius: square surfaces, 2 px controls */
+  --r-control:2px;
+  --r-surface:0px;
+  --r-feature:0px;
 
   /* Motion: subtle hover and fade-in only */
   --dur-fast:150ms;
@@ -96,17 +82,11 @@
   --container-max:1360px;
   --gutter:32px;
 }
-@media(min-width:2000px){:root{--container-max:1840px;--gutter:80px;--t-hero:6rem}}
-@media(max-width:880px){:root{--t-sec:1.75rem;--t-hero:3.25rem;--space-card:var(--s-6);--space-card-gap:var(--s-4);--space-section:var(--s-16);--gutter:16px}}
-@media(max-width:359px){:root{--t-hero:2.75rem}} /* the narrowest phones: long title words still fit */
+@media(min-width:2000px){:root{--container-max:1840px;--gutter:80px}}
+@media(max-width:880px){:root{--space-card:var(--s-6);--space-card-gap:var(--s-4);--space-section:var(--s-16);--gutter:16px}}
+@media(max-width:600px){:root{--t-body:1.0625rem;--t-lede:1.0625rem;--t-sec:2.375rem;--t-hero:4.5rem;--t-page:3.5rem}}
+@media(max-width:359px){:root{--t-hero:3.5rem;--t-page:2.75rem}}
 
-/* Hue surfaces. An element with data-hue is a coloured card or band: it sets its fill, its text colour, its glow, and
-   re-points the text roles so links, muted text and focus rings inside it stay readable (7:1 or more). */
-[data-hue]{background:var(--hue);color:var(--on-hue);--ink:var(--on-hue);--muted:var(--on-hue);--link:var(--on-hue);--focus:var(--on-hue);--line:var(--on-hue);--control-line:var(--on-hue)}
-[data-hue][data-glow]{box-shadow:var(--hue-glow)}
-[data-hue=sky]{--hue:var(--sky);--hue-sheen:var(--sky-sheen);--on-hue:var(--ink-dark);--hue-glow:var(--glow-sky)}
-[data-hue=solar]{--hue:var(--solar);--hue-sheen:var(--solar-sheen);--on-hue:var(--ink-solar);--hue-glow:var(--glow-solar)}
-[data-hue=lagoon]{--hue:var(--lagoon);--hue-sheen:var(--lagoon-sheen);--on-hue:var(--ink-dark);--hue-glow:var(--glow-lagoon)}
-[data-hue=meadow]{--hue:var(--meadow);--hue-sheen:var(--meadow-sheen);--on-hue:var(--ink-dark);--hue-glow:var(--glow-meadow)}
-[data-hue=forest]{--hue:var(--forest);--hue-sheen:var(--forest-sheen);--on-hue:var(--ink-light);--hue-glow:var(--glow-forest)}
-[data-hue=tide]{--hue:var(--tide);--hue-sheen:var(--tide-sheen);--on-hue:var(--ink-light);--hue-glow:var(--glow-tide)}
+/* Night Edition: a data-hue element is a quiet ruled box. The attribute no longer selects a colour. */
+[data-hue]{--hue:transparent;--hue-sheen:transparent;--on-hue:var(--ink);--hue-glow:none;background:transparent;color:var(--ink);border-top:1px solid var(--line);border-radius:0;box-shadow:none}
+[data-hue][data-glow]{box-shadow:none}

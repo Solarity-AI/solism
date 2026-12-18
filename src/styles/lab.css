@@ -48,8 +48,8 @@
   font: 700 var(--t-sec, 2.25rem)/1.2 var(--font-display);
   font-variant-numeric: tabular-nums;
 }
-.lab .lab-word { color: var(--sky); background: var(--canvas); padding: 16px; border-radius: var(--r-control, 8px); }
-.lab .lab-word[data-ink="Yellow"] { color: var(--solar); }
+.lab .lab-word { color: var(--stim-blue); background: var(--canvas); padding: 16px; border-radius: var(--r-control, 8px); }
+.lab .lab-word[data-ink="Yellow"] { color: var(--stim-yellow); }
 .lab .lab-word span:not(.visually-hidden) { display: block; font-size: var(--t-sub, 1.5rem); margin-top: 8px; }
 @media (min-width: 960px) {
   .lab-columns { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--s-12, 48px); }

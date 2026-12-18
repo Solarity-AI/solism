@@ -26,12 +26,16 @@
 /* Chapter epigraph: flush with the text, below the title. */
 .quotation--epigraph { max-width: 34rem; margin: 0 0 var(--s-12); }
 
-/* Home: the closing inscription after the journey, centred without a rule. */
+/* Home: the closing inscription after the journey, centred under a 64 px accent rule. */
 .quotation--inscription { padding: 0; border: 0; text-align: center; }
-/* rem, not ch: a ch width changes when the web font loads, which starts a transition under reduced motion. */
-.quotation--inscription blockquote p { font-size: var(--t-sec); line-height: 1.3; max-width: 36rem; margin-inline: auto; }
-.quotation--inscription figcaption { margin-inline: auto; margin-top: var(--s-4); }
-.quotation--inscription .quote-mark { color: var(--solar); }
+.quotation--inscription blockquote p { font: italic 500 2.5rem/1.25 var(--font-voice); max-width: 22em; margin-inline: auto; color: var(--ink); }
+.quotation--inscription figcaption { margin-inline: auto; margin-top: var(--s-6); font: 500 var(--t-meta)/1.5 var(--font-ui); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.quotation--inscription .quote-source { font: 500 var(--t-meta)/1.5 var(--font-ui); color: var(--muted); text-decoration: none; }
+.quotation--inscription .quote-source:hover { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent); }
+.quotation--inscription .quote-mark { color: var(--accent); }
+@media (max-width: 600px) {
+  .quotation--inscription blockquote p { font-size: 1.75rem; }
+}
 
 /* Rituals: a reading inside a disclosure on a ritual card. */
 .quotation--reading { margin-block: var(--s-2); padding-left: var(--s-4); }
@@ -46,7 +50,7 @@
 /* The collection: each paired quotation is a brief entry with 2 edges. The sky edge runs beside the quotation and its
    credit; the solar edge marks its paired chapter. */
 .quotation--entry { position: relative; padding-left: var(--s-6); scroll-margin-top: var(--s-12); }
-.quotation--entry::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 4px; border-radius: 2px; background: var(--sky); }
+.quotation--entry::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 2px; border-radius: 0; background: var(--line-strong); }
 .quotation--entry:target::before { width: 8px; }
 .quote-meta { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: baseline; margin: 0 0 var(--s-3); font: 500 var(--t-meta)/1.5 var(--font-ui); color: var(--muted); }
 .quote-n { font-variant-numeric: tabular-nums; }

@@ -104,7 +104,7 @@ const method = [
   .principles-path li { position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: var(--s-6); padding-block: var(--s-3) var(--s-6); }
   /* The line runs from below one disc to just above the next. */
   .principles-path li:not(:last-child)::after { content: ""; position: absolute; left: 23px; top: calc(var(--s-3) + 48px + var(--s-2)); bottom: calc(-1 * var(--s-1)); width: 2px; border-radius: 2px; background: var(--control-line); }
-  .stage-disc { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; font: 700 var(--t-body)/1 var(--font-display); }
+  .stage-disc { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 0; color: var(--accent); font: 500 var(--t-body)/1 var(--font-ui); font-variant-numeric: tabular-nums; }
   .principles-path h3 { margin: var(--s-2) 0 var(--s-1); font-weight: 700; }
   .principles-path p { margin: 0; }
 
