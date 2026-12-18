@@ -1,16 +1,16 @@
 /* Reading pages: the Codex contents, chapters, the continuous edition, Principles and Origins.
-   The Quotes pages load this file too and use .about-edition, .about-intro, .about-grid, .about-nav and .book-rail:
-   keep those base rules working. Colours, sizes, gaps and radii come from tokens.css; no raw colour outside @media print. */
+   Colours, sizes, gaps and radii come from tokens.css; no raw colour outside @media print. */
 
-/* ---------- Shared editorial frame (also Quotes) ---------- */
+/* ---------- Shared editorial frame ---------- */
 .about-edition { padding-bottom: var(--space-section); }
-.about-intro { max-width: 51rem; padding-block: var(--s-16) var(--s-8); border-bottom: 1px solid var(--line); }
-.about-intro h1 { margin: var(--s-2) 0 var(--s-4); }
-.about-intro > p:last-child { max-width: 42ch; margin-bottom: 0; font: 500 var(--t-sub)/1.5 var(--font-display); }
+.about-intro { max-width: 51rem; padding-block: 72px 48px; border-bottom: 1px solid var(--line); }
+.about-intro h1 { margin: var(--s-4) 0 var(--s-6); }
+.about-intro > p:last-child { max-width: 30em; margin-bottom: 0; font: 400 var(--t-lede)/1.55 var(--font-reading); color: var(--ink); }
 .about-grid { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 41rem) minmax(0, .65fr); gap: var(--s-12); padding-block: var(--s-12) 0; }
 .about-copy { max-width: var(--measure); }
 .book-rail { display: flex; flex-direction: column; align-items: start; font: 500 var(--t-ui)/1.4 var(--font-ui); }
-.book-rail a { display: inline-flex; align-items: center; min-height: 44px; }
+.book-rail a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--muted); }
+.book-rail a:hover { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent); }
 
 /* Rail and reading measure travel together as one centred spread; a header above it takes the same width. */
 @media screen and (min-width: 881px) {
@@ -18,136 +18,133 @@
   .about-grid:not(.quotes-grid) .about-copy { max-width: none; }
 }
 .spread-head { max-width: calc(14rem + var(--s-16) + var(--measure)); margin-inline: auto; }
-/* Selected quotations keep their centred intro; once a spread collapses, its intro, grid and band share one 41rem column.
-   The Quotes pages keep their own layout down to 820px. */
-@media screen and (min-width: 821px) {
-  .selected-quotes > .about-intro { max-width: 62rem; margin-inline: auto; }
-}
 @media (max-width: 880px) {
   .origins > .about-intro, .about-grid:not(.quotes-grid) { max-width: 41rem; margin-inline: auto; }
   .spread-head { max-width: 41rem; }
 }
 @media (max-width: 820px) {
-  .about-edition > .about-intro, .quotes-grid { max-width: 41rem; margin-inline: auto; }
-  .quotes-grid { gap: var(--s-6); }
+  .about-edition > .about-intro { max-width: 41rem; margin-inline: auto; }
 }
 
-/* Section header band */
-.page-band { margin-top: var(--s-8); padding: var(--s-12) 0; border-radius: 0; }
-.page-band .eyebrow { margin: 0; color: var(--muted); font-weight: 500; }
-.band-kicker { margin: var(--s-8) 0 var(--s-2); font-size: var(--t-meta); color: var(--accent); }
-.band-kicker + .page-band { margin-top: 0; }
-.page-band > h1:first-child { margin-top: 0; }
-.page-band h1 { margin: var(--s-3) 0 var(--s-4); }
-.band-lead { max-width: 52ch; margin: 0; font: 400 var(--t-lede)/1.55 var(--font-reading); }
+/* Section header */
+.page-band { margin-top: 0; padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
+.page-band .eyebrow { margin: 0; }
+.page-band h1 { margin: var(--s-4) 0 var(--s-6); }
+.band-lead { max-width: 30em; margin: 0; font: 400 var(--t-lede)/1.55 var(--font-reading); color: var(--ink); }
 
 /* Glossary lists and reference lists (Principles and Origins) */
 .edition-glossary { margin: 0; }
-.edition-glossary dt { padding-top: var(--s-4); border-top: 1px solid var(--line); font: 700 var(--t-sub)/1.3 var(--font-display); }
-.edition-glossary dd { margin: var(--s-2) 0 var(--s-6); }
+.edition-glossary dt { padding-top: var(--s-6); border-top: 1px solid var(--line); font: 500 var(--t-sub)/1.25 var(--font-display); color: var(--ink); }
+.edition-glossary dd { margin: var(--s-2) 0 var(--s-6); color: var(--muted); }
 .edition-refs { list-style: none; margin: 0; padding: 0; }
 .edition-refs li { padding-block: var(--s-4); border-top: 1px solid var(--line); }
-.edition-refs li > a { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--t-body)/1.3 var(--font-display); }
-.edition-refs p { max-width: var(--measure); margin: var(--s-1) 0 0; font-size: var(--t-ui); }
+.edition-refs li > a { display: inline-flex; align-items: center; min-height: 44px; font: 500 1.5rem/1.25 var(--font-display); }
+.edition-refs p { max-width: var(--measure); margin: var(--s-1) 0 0; font-size: var(--t-ui); color: var(--muted); }
 
 /* ---------- Codex contents ---------- */
 .edition-contents { padding-bottom: var(--space-section); }
-.edition-front h1 { font-size: var(--t-page); }
-.edition-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-8); margin-top: var(--s-8); }
+.edition-front { padding-block: 72px 48px; border-bottom: 0; }
+.edition-front h1 { font-size: var(--t-page); margin: var(--s-6) 0 var(--s-6); }
+.edition-actions { margin-top: var(--s-8); }
 
-.edition-index { margin-top: var(--s-12); }
-.edition-index > h2 { margin: 0 0 var(--s-8); }
-.chapter-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-card-gap); }
-/* Cards in one row share one height. */
-.chapter-list > li { display: grid; }
-.chapter-card { display: flex; flex-direction: column; overflow: hidden; border-radius: 0; padding-top: var(--s-6); color: var(--ink); text-decoration: none; }
-.chapter-n { padding: 0 0 var(--s-2); background: transparent; color: var(--accent); font: 500 var(--t-ui)/1.4 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; }
-.chapter-title { margin: 0 0 var(--s-2); font-size: var(--t-sub); font-weight: 500; }
-.chapter-line { padding: 0 0 var(--s-4); color: var(--muted); font: 400 var(--t-ui)/1.5 var(--font-reading); }
-.chapter-card:hover .chapter-title { color: var(--accent); text-decoration: none; }
+.edition-index { margin-top: var(--s-8); }
+.edition-index > h2 { margin: 0 0 var(--s-6); }
+.chapter-list { display: block; }
+.chapter-list > li { display: block; }
+@media (min-width: 881px) {
+  .edition-index .ne-row { grid-template-columns: 4.5rem minmax(17rem, 1.15fr) minmax(0, 1.35fr) auto; }
+}
 .chapter-card:focus-visible { outline-color: var(--accent); outline-offset: 4px; }
-/* The companion row after the eight chapters: the solar mark, the quotations link and its count. */
 .contents-more { display: flex; align-items: center; gap: var(--s-4); margin: var(--s-12) 0 0; }
-.contents-more img { flex: none; width: 32px; height: 32px; }
-.contents-more span { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-4); }
-.contents-more a { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--t-sub)/1.3 var(--font-display); }
+.contents-more img { flex: none; width: 30px; height: 30px; }
+.contents-more span { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-4); }
+.contents-more a { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--t-sub)/1.2 var(--font-display); }
 .contents-more small { color: var(--muted); font: 400 var(--t-ui)/1.5 var(--font-reading); }
 
-@media (min-width: 2000px) { .chapter-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-/* 4, 3 then 1 column: the card hues are ordered so that no 2 touching cards share a hue in any of those layouts. */
-@media (max-width: 700px) { .chapter-list { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 880px) { .page-band { margin-top: var(--s-6); padding: var(--s-12) var(--s-6); } .band-kicker { margin-top: var(--s-6); } }
+@media (max-width: 880px) {
+  .page-band, .edition-front { padding-block: 44px 40px; }
+}
 
 /* ---------- Chapter page ---------- */
 /* One centred column at the reading measure: rail, title, epigraph, text and page turn share 1 left edge. */
 .chapter-frame { display: grid; grid-template-columns: minmax(0, var(--measure)); justify-content: center; padding-block: var(--s-12) var(--space-section); }
-.chapter-frame > .book-rail { flex-direction: row; flex-wrap: wrap; gap: 0 var(--s-8); margin-bottom: var(--s-8); }
+.chapter-frame > .book-rail { flex-direction: row; flex-wrap: wrap; gap: 0 var(--s-8); margin-bottom: var(--s-6); }
 .chapter-head { margin-bottom: var(--s-8); padding-bottom: var(--s-8); border-bottom: 1px solid var(--line); }
-.book-page .chapter-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); margin: 0 0 var(--s-6); font: 500 var(--t-ui)/1.4 var(--font-ui); color: var(--muted); }
-.chapter-chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); border-radius: var(--r-control); font: 700 var(--t-ui)/1.2 var(--font-display); font-variant-numeric: tabular-nums; text-decoration: none; }
-a.chapter-chip:hover { text-decoration: underline; text-underline-offset: .2em; }
-.book-page h1 { margin: 0; font-size: var(--t-page); }
-.book-page h2 { margin: 0; font-size: var(--t-sec); }
-/* The epigraph (Quotation component) always spans the full reading column, so every chapter opens alike. */
+.book-page .chapter-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); margin: 0 0 var(--s-4); }
+.chapter-chip { display: inline-flex; align-items: center; font: 500 var(--t-meta)/1.4 var(--font-ui); text-transform: uppercase; letter-spacing: .14em; color: var(--accent); font-variant-numeric: tabular-nums; text-decoration: none; }
+a.chapter-chip { min-height: 44px; }
+a.chapter-chip:hover { color: var(--accent-hover); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; }
+.book-page h1 { margin: 0; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.02; }
+.book-page h2 { margin: 0; font-size: var(--t-sec); line-height: 1.05; }
 .book-page > .quotation--epigraph { max-width: none; margin: 0 0 var(--s-12); }
-.chapter-copy { font: 400 var(--t-body)/var(--lh-body) var(--font-reading); }
+.chapter-copy { font: 400 var(--t-body)/1.6 var(--font-reading); }
 .chapter-copy > p { margin-block: 0 var(--s-6); }
-.chapter-copy > p:first-of-type::first-letter { float: left; margin: var(--s-1) var(--s-3) 0 0; color: var(--solar); font: 600 var(--t-hero)/.8 var(--font-reading); }
-.closing-question { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: var(--s-6); margin-block: var(--s-12) 0; padding: var(--space-card); border-radius: var(--r-surface); }
-.closing-question img { width: 40px; height: 40px; }
-.closing-question--plain { padding: 0 0 0 var(--s-6); border-left: 1px solid var(--accent); border-radius: 0; }
-.closing-question p { margin: 0; font: italic 500 var(--t-sub)/1.4 var(--font-voice); }
+.chapter-copy > p:first-of-type::first-letter { float: left; margin: 2px var(--s-1) 0 0; color: var(--accent); font: 500 3.25rem/.84 var(--font-display); }
+.chapter-copy h2 { margin: var(--s-12) 0 var(--s-4); font: 500 2.25rem/1.1 var(--font-display); }
+
+/* Closing question as C8 quotation without centring. */
+.closing-question { margin-block: var(--s-12) 0; padding-top: var(--s-8); border-top: 1px solid var(--line); }
+.closing-rule { display: block; width: 64px; height: 1px; margin-bottom: var(--s-6); background: var(--accent); }
+.closing-question--plain { border-top: 0; padding-top: var(--s-4); }
+.closing-question p { margin: 0; font: italic 500 1.875rem/1.35 var(--font-voice); color: var(--ink); }
+
 .chapter-turn { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-card-gap); margin-top: var(--s-12); }
-.chapter-turn a { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-6) 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink); text-decoration: none; }
+.chapter-turn a { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-6) 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
 .chapter-turn a:last-child { align-items: flex-end; text-align: right; }
-.chapter-turn small { font: 700 var(--t-ui)/1.4 var(--font-ui); }
-.chapter-turn a > span { font: 700 var(--t-sub)/1.3 var(--font-display); }
-.chapter-turn a:hover > span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
-.chapter-turn a:focus-visible { outline-color: var(--solar); outline-offset: 4px; }
+.chapter-turn small { font: 500 var(--t-meta)/1.4 var(--font-ui); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.chapter-turn a > span { font: 500 var(--t-sub)/1.2 var(--font-display); color: var(--ink); }
+.chapter-turn a:hover > span { color: var(--accent); }
+.chapter-turn a:focus-visible { outline-color: var(--accent); outline-offset: 4px; }
 @media (max-width: 880px) {
   .book-page h1 { font-size: var(--t-sec); }
   .chapter-frame { padding-top: var(--s-6); }
 }
 @media (max-width: 560px) {
+  .chapter-copy > p:first-of-type::first-letter { font-size: 2.75rem; line-height: .88; }
   .chapter-turn { grid-template-columns: minmax(0, 1fr); }
   .chapter-turn a:last-child { align-items: flex-start; text-align: left; }
-  .closing-question { grid-template-columns: minmax(0, 1fr); gap: var(--s-4); }
+  .closing-question p { font-size: 1.5rem; }
 }
 
 /* ---------- Continuous edition ---------- */
-.continuous { max-width: var(--measure); padding-block: var(--s-16) var(--space-section); }
-.continuous-head h1 { margin: var(--s-2) 0 var(--s-12); }
-.continuous-contents { padding: var(--space-card); border-radius: var(--r-feature); }
-.continuous-contents h2 { margin: 0 0 var(--s-4); font-size: var(--t-sub); }
-.continuous-contents ol { margin: 0; padding-left: var(--s-8); font: 500 var(--t-ui)/1.4 var(--font-ui); }
-.continuous-contents li::marker { font-variant-numeric: tabular-nums; }
-.continuous-contents a { display: inline-flex; align-items: center; min-height: 44px; }
+.continuous { max-width: var(--measure); padding-block: 48px var(--space-section); }
+.continuous-head .eyebrow { margin-bottom: var(--s-3); }
+.continuous-head h1 { margin: 0 0 var(--s-8); font-size: clamp(2.5rem, 4.6vw, 4.75rem); }
+.continuous-back { margin: 0 0 var(--s-6); font: 500 var(--t-ui)/1.4 var(--font-ui); }
+.continuous-back a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--muted); }
+.continuous-back a:hover { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent); }
+.continuous-contents { padding: var(--s-4) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.continuous-contents h2 { margin: 0 0 var(--s-3); }
+.continuous-contents ol { list-style: none; margin: 0; padding: 0; }
+.continuous-contents li { border-top: 1px solid var(--line); }
+.continuous-contents a { display: grid; grid-template-columns: 3rem minmax(0, 1fr); align-items: baseline; gap: var(--s-4); min-height: 44px; padding-block: var(--s-2); text-decoration: none; font: 500 1.25rem/1.25 var(--font-display); color: var(--ink); }
+.continuous-contents a:hover { color: var(--accent); }
+.continuous-n { font: 500 var(--t-ui)/1.4 var(--font-ui); color: var(--accent); font-variant-numeric: tabular-nums; }
 .continuous-chapter { padding-top: var(--s-16); scroll-margin-top: var(--s-6); }
 .continuous-chapter + .continuous-chapter { margin-top: var(--s-12); border-top: 1px solid var(--line); }
 .continuous-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--s-6); margin-top: var(--s-8); }
-.continuous-links a { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--t-ui)/1.4 var(--font-ui); }
+.continuous-links a { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--t-ui)/1.4 var(--font-ui); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .chapter-card, .page-band { animation: edition-fade-in var(--dur-base) var(--ease-out) both; }
-  .chapter-card, .chapter-turn a { transition: color var(--dur-fast); }
-  @keyframes edition-fade-in { from { opacity: 0; } }
+  .chapter-turn a > span { transition: color var(--dur-fast); }
 }
 
 @media (max-width: 880px) {
+  .continuous { padding-top: 44px; }
   .about-grid:not(.quotes-grid) { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
   .about-grid:not(.quotes-grid) > .about-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 0 var(--s-4); }
-  .about-grid:not(.quotes-grid) > .about-nav a { padding-block: var(--s-1); border-top: 1px solid var(--line); }
+  .about-grid:not(.quotes-grid) > .about-nav a { padding-block: var(--s-1); border-bottom: 1px solid var(--line); }
 }
 
 @media print {
   .edition-contents, .chapter-frame, .about-grid { display: block; padding: 0; }
-  .page-band, .closing-question, .continuous-contents, .chapter-card { padding: 0; border-radius: 0; background: none; }
+  .page-band, .closing-question, .continuous-contents, .chapter-card { padding: 0; border-radius: 0; background: none; border-color: black; }
   .edition-front h1 { font-size: 36pt; }
   .chapter-list { display: block; }
   .chapter-card { display: block; padding-block: .4em; }
   .chapter-n { padding: 0; background: none; font-size: 14pt; }
   .chapter-copy > p:first-of-type::first-letter { color: black; float: none; font: inherit; margin: 0; }
-  .contents-more, .edition-actions, .chapter-turn, .book-rail, .continuous-links, .closing-question img { display: none; }
+  .contents-more, .edition-actions, .chapter-turn, .book-rail, .continuous-back, .continuous-links, .closing-rule { display: none; }
   .chapter-copy { font-size: 11pt; line-height: 1.5; }
   .book-page :is(h1, h2), .continuous h1 { font-size: 31pt; }
   .chapter-head { margin-bottom: 1em; }

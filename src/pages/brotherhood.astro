@@ -28,19 +28,19 @@ const code = [
 ];
 ---
 <Layout title="The Brotherhood · A proposed fellowship · Solism" description="Solism proposes a voluntary fellowship of men who study together, test each other’s judgment and help each other grow. Read its story, its code and how a leader earns office.">
-  <section class="bh-opening" data-hue="tide" aria-labelledby="bh-title">
+  <section class="bh-opening" aria-labelledby="bh-title">
     <div class="container bh-opening-inner">
       <div class="bh-opening-text">
-        <p class="eyebrow bh-pretitle"><span aria-hidden="true"></span>Solism <span aria-hidden="true" class="bh-slash">/</span> A proposed fellowship</p>
+        <p class="eyebrow eyebrow--accent bh-pretitle">Solism <span aria-hidden="true" class="bh-slash">/</span> A proposed fellowship</p>
         <h1 id="bh-title">The <em>Brotherhood</em></h1>
-        <p class="bh-lead">A teacher holds back the last part of his craft. His pupil may never surpass him. What, then, has the teacher’s rank come to measure?</p>
+        <p class="bh-lead ne-lede">A teacher holds back the last part of his craft. His pupil may never surpass him. What, then, has the teacher’s rank come to measure?</p>
         <div class="bh-actions">
-          <a class="button" href="#code">Read the code <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v13m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="button" href="#code">Read the code</a>
           <a class="button secondary" href={chapterSix}>Read Chapter 6</a>
         </div>
       </div>
-      <div class="bh-plate" data-hue="lagoon" data-glow>
-        <div class="bh-plate-art"><img src="/art/sunrise.svg" width="640" height="472" alt="" fetchpriority="high" /></div>
+      <div class="bh-plate">
+        <div class="ne-plate-frame"><img src="/art/sunrise.svg" width="640" height="472" alt="" fetchpriority="high" /></div>
         <div class="bh-plate-quote" data-citation={citation.id}>
           <Quotation id={citation.id} tone="plate" />
         </div>
@@ -55,7 +55,7 @@ const code = [
         <h2 id="story-title">The pupil surpasses the teacher</h2>
         <p>A pupil finds a quicker way to finish a piece of work. His teacher has spent years perfecting the old method. They agree to test both under the same conditions.</p>
       </div>
-      <div class="bh-perspectives" data-perspectives data-hue="sky">
+      <div class="bh-perspectives ne-panel" data-perspectives>
         <nav class="bh-switcher" aria-label="Choose a perspective">
           <ul>
             {perspectives.map(p => <li><a href={`#${p.id}`} aria-controls={p.id} data-perspective-link={p.id}>{p.name}</a></li>)}
@@ -82,9 +82,14 @@ const code = [
   </section>
 
   <section class="container bh-group" aria-labelledby="bh-group-title">
-    <h2 id="bh-group-title">Solarity Brotherhood</h2>
-    <p>Bring a question, a skill you can teach or a result others can test. Give credit for the work you draw on, share the evidence behind a correction, and hear a challenge before answering it.</p>
-    {group && <a class="button" href={group.href}>{group.action}</a>}
+    <div class="bh-group-head">
+      <p class="eyebrow">Fellowship</p>
+      <h2 id="bh-group-title">Solarity Brotherhood</h2>
+    </div>
+    <div class="bh-group-body">
+      <p>Bring a question, a skill you can teach or a result others can test. Give credit for the work you draw on, share the evidence behind a correction, and hear a challenge before answering it.</p>
+      {group && <a class="button" href={group.href}>{group.action}</a>}
+    </div>
   </section>
 
   <section class="bh-leads" aria-labelledby="leads-title">
@@ -95,15 +100,15 @@ const code = [
         <p>Credit for a discovery belongs to whoever made it. Eligibility to lead is a separate question with a stricter answer. A brother can improve a method without earning the right to direct others.</p>
       </div>
       <div class="bh-details">
-        <details open data-hue="solar">
+        <details open class="ne-disclosure">
           <summary>How a leader earns the office</summary>
           <p>Chapter 6 requires leadership on every measure, continuous challenge and 100% transparency in office. If no candidate satisfies this, the office remains unfilled.</p>
         </details>
-        <details data-hue="sky">
+        <details class="ne-disclosure">
           <summary>How a challenge works</summary>
           <p>A brother identifies a disputed decision, shares his evidence and receives a reasoned answer. The same standard applies to a challenger who becomes the leader. Accountability covers decisions made in office, never a member’s private life.</p>
         </details>
-        <details data-hue="meadow">
+        <details class="ne-disclosure">
           <summary>Who may take part</summary>
           <p>The proposed fellowship is voluntary and male. Anyone can read the Codex or try the rituals. Members may leave freely. Neither a person’s sex nor his membership establishes his ability to reason.</p>
         </details>
@@ -114,98 +119,84 @@ const code = [
 </Layout>
 <script>import '../scripts/perspectives';</script>
 <style>
-  .bh-group { padding-block-end: clamp(3rem, 6vw, 5rem); }
-  .bh-group p { max-width: 58ch; }
-  .bh-group a {margin-top:var(--s-4)}
-  /* Opening spread: the tide band of the Brotherhood, as on the Home card. Title and actions first, the plate beside them. */
-  .bh-opening { padding-block: var(--s-16); }
-  .bh-opening-inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: var(--s-12); }
-  .bh-pretitle { display: flex; align-items: center; gap: var(--s-2); margin: 0; }
-  .bh-pretitle > span:first-child { display: block; width: 32px; height: 2px; margin-right: var(--s-1); background: currentColor; }
-  .bh-opening h1 { margin: var(--s-2) 0 var(--s-4); }
-  /* Solar on tide only at the hero size (24 px or more), as the palette allows. */
-  .bh-opening h1 em { display: block; font-style: normal; color: var(--solar); }
-  .bh-lead { max-width: 40ch; margin: 0 0 var(--s-8); font: 500 var(--t-sub)/1.5 var(--font-display); }
-  .bh-actions { display: flex; flex-wrap: wrap; gap: var(--s-4); }
-  /* The plate: a lagoon surface with the same padding on every side around the sunrise and its citation. */
-  .bh-plate { padding: var(--s-8); border-radius: var(--r-feature); }
-  .bh-plate-art { overflow: hidden; border-radius: var(--r-surface); }
-  .bh-plate img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: 50% 70%; }
+  .bh-opening { padding-block: 72px 64px; border-bottom: 1px solid var(--line); }
+  .bh-opening-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: start; gap: var(--s-12); }
+  .bh-pretitle { margin: 0 0 var(--s-6); }
+  .bh-opening h1 { margin: 0 0 var(--s-6); font-size: var(--t-page); line-height: .98; }
+  .bh-opening h1 em { display: block; font-style: italic; color: var(--accent); }
+  .bh-lead { max-width: 28em; margin: 0 0 var(--s-8); color: var(--ink); }
+  .bh-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-8); }
   .bh-plate-quote { padding-top: var(--s-6); }
+  @media (min-width: 2000px) {
+    .bh-plate { max-width: 720px; width: 100%; justify-self: end; }
+  }
 
-  /* The story: the scene on the canvas, the 3 perspectives on a sky card. */
   .bh-story { padding-block: var(--space-section) 0; }
-  .bh-story-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); align-items: center; }
-  .bh-scene h2, .bh-code h2, .bh-leads h2 { margin: var(--s-1) 0 var(--s-4); }
+  .bh-story-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); align-items: start; }
+  .bh-scene h2, .bh-code h2, .bh-leads h2 { margin: var(--s-3) 0 var(--s-4); }
   .bh-scene .eyebrow, .bh-code .eyebrow, .bh-leads .eyebrow { margin: 0; }
-  .bh-scene > p:last-child { max-width: 44ch; margin: 0; }
-  .bh-perspectives { padding: var(--space-card); border-radius: var(--r-feature); }
-  .bh-switcher ul { display: flex; flex-wrap: wrap; gap: 0 var(--s-6); list-style: none; margin: 0 0 var(--s-4); padding: 0; border-bottom: 2px solid var(--line); font: 700 var(--t-ui)/1.3 var(--font-ui); }
-  .bh-switcher a { position: relative; display: inline-flex; align-items: center; min-height: 48px; color: var(--ink); text-decoration: none; }
-  .bh-switcher a:hover { text-decoration: underline; text-underline-offset: .25em; }
-  .bh-switcher a[aria-current="true"]::after { content: ""; position: absolute; inset: auto 0 -2px; height: 4px; border-radius: 2px; background: currentColor; }
+  .bh-scene > p:last-child { max-width: 44ch; margin: 0; color: var(--muted); }
+  .bh-switcher ul { display: flex; flex-wrap: wrap; gap: 0 var(--s-6); list-style: none; margin: 0 0 var(--s-4); padding: 0; border-bottom: 1px solid var(--line); font: 500 var(--t-ui)/1.3 var(--font-ui); }
+  .bh-switcher a { position: relative; display: inline-flex; align-items: center; min-height: 48px; color: var(--muted); text-decoration: none; }
+  .bh-switcher a:hover { color: var(--accent); }
+  .bh-switcher a[aria-current="true"] { color: var(--ink); }
+  .bh-switcher a[aria-current="true"]::after { content: ""; position: absolute; inset: auto 0 -1px; height: 2px; background: var(--accent); }
   .bh-perspective { padding-block: var(--s-4); scroll-margin-top: var(--s-6); }
-  .bh-perspective + .bh-perspective { border-top: 2px solid var(--line); }
+  .bh-perspective + .bh-perspective { border-top: 1px solid var(--line); }
   .bh-perspective:focus { outline: none; }
-  .bh-perspective .eyebrow { margin: 0; color: var(--ink); }
-  .bh-perspective h3 { margin: var(--s-1) 0 var(--s-3); font-weight: 700; }
-  .bh-perspective > p:last-child { max-width: 48ch; margin: 0; }
-  /* Only the script adds this class, so readers without JavaScript and print always see all three. */
+  .bh-perspective .eyebrow { margin: 0; color: var(--accent); }
+  .bh-perspective h3 { margin: var(--s-2) 0 var(--s-3); font-weight: 500; }
+  .bh-perspective > p:last-child { max-width: 48ch; margin: 0; color: var(--muted); }
   .bh-perspectives.is-switching .bh-perspective:not(.is-active) { display: none; }
   .bh-perspectives.is-switching .bh-perspective { border-top: 0; padding-bottom: 0; }
 
-  /* The code: 5 numbered rules on the canvas, their numerals in solar. */
-  .bh-code { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); padding-block: var(--space-section) 0; scroll-margin-top: var(--s-6); }
-  .bh-code-intro > p:last-child { max-width: 44ch; margin: 0; }
+  .bh-code { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); margin-top: var(--space-section); padding-top: var(--space-section); border-top: 1px solid var(--line); scroll-margin-top: var(--s-6); }
+  .bh-code-intro > p:last-child { max-width: 44ch; margin: 0; color: var(--muted); }
   .bh-code-list { list-style: none; counter-reset: code; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-  .bh-code-list li { counter-increment: code; display: grid; grid-template-columns: var(--s-16) minmax(0, 1fr); align-items: baseline; padding-block: var(--s-4); border-bottom: 1px solid var(--line); }
-  .bh-code-list li::before { content: counter(code, decimal-leading-zero); font: 700 var(--t-sub)/1.3 var(--font-display); color: var(--solar); font-variant-numeric: tabular-nums; }
+  .bh-code-list li { counter-increment: code; display: grid; grid-template-columns: var(--s-12) minmax(0, 1fr); align-items: baseline; padding-block: var(--s-6); border-bottom: 1px solid var(--line); }
+  .bh-code-list li::before { content: counter(code, decimal-leading-zero); font: 500 var(--t-ui)/1.4 var(--font-ui); color: var(--accent); font-variant-numeric: tabular-nums; }
   .bh-code-list p { margin: 0; }
-  .bh-code-list strong { display: block; font: 700 var(--t-sub)/1.3 var(--font-display); }
-  .bh-code-list span { display: block; margin-top: var(--s-1); }
+  .bh-code-list strong { display: block; font: 500 var(--t-sub)/1.2 var(--font-display); color: var(--ink); }
+  .bh-code-list span { display: block; margin-top: var(--s-2); color: var(--muted); }
 
-  /* Who leads: the 3 answers as hue cards, the first open. */
-  .bh-leads { padding-block: var(--space-section); }
+  .bh-group { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); align-items: start; margin-top: var(--space-section); padding-top: var(--space-section); border-top: 1px solid var(--line); }
+  .bh-group-head .eyebrow { margin: 0; }
+  .bh-group-head h2 { margin: var(--s-3) 0 0; }
+  .bh-group-body p { max-width: 58ch; margin: 0; color: var(--muted); }
+  .bh-group-body a { margin-top: var(--s-6); }
+
+  .bh-leads { margin-top: var(--space-section); padding-block: var(--space-section); border-top: 1px solid var(--line); }
   .bh-leads-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-12); align-items: start; }
-  .bh-leads-intro > p:last-child { max-width: 44ch; margin: 0; }
-  .bh-details { display: flex; flex-direction: column; gap: var(--space-card-gap); }
-  .bh-details details { border-radius: var(--r-surface); }
-  .bh-details summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); min-height: 44px; padding: var(--s-6) var(--space-card); cursor: pointer; list-style: none; font: 700 var(--t-sub)/1.3 var(--font-display); border-radius: var(--r-surface); }
-  .bh-details summary::-webkit-details-marker { display: none; }
-  .bh-details summary::after { content: ""; flex: none; width: 10px; height: 10px; margin-right: var(--s-1); border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
-  .bh-details details[open] summary::after { transform: rotate(-135deg); }
-  .bh-details summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
-  .bh-details p { max-width: 52ch; margin: 0; padding: 0 var(--space-card) var(--space-card); }
-  .bh-close { margin-block: var(--s-12) 0; font: 700 var(--t-ui)/1.4 var(--font-ui); }
-  /* inline-block keeps the words' spaces (a flex row drops the one before the last span); the padding keeps a 44 px target. */
+  .bh-leads-intro > p:last-child { max-width: 44ch; margin: 0; color: var(--muted); }
+  .bh-details { border-top: 1px solid var(--line); }
+  .bh-details details { border-bottom: 1px solid var(--line); }
+  .bh-details summary { font: 500 var(--t-sub)/1.25 var(--font-display); padding-block: var(--s-6); }
+  .bh-details p { max-width: 56ch; margin: 0 0 var(--s-6); color: var(--muted); }
+  .bh-close { margin-block: var(--s-12) 0 0; font: 500 var(--t-ui)/1.4 var(--font-ui); }
   .bh-close a { display: inline-block; padding-block: var(--s-3); }
   .bh-close-end { white-space: nowrap; }
 
   @media (prefers-reduced-motion: no-preference) {
-    .bh-plate, .bh-perspectives { animation: bh-fade var(--dur-base) var(--ease-out) both; }
+    .bh-plate { animation: bh-fade var(--dur-base) var(--ease-out) both; }
     @keyframes bh-fade { from { opacity: 0; } }
   }
-  /* Narrow desktops: the plate narrows so the hero-size title keeps its column. */
   @media (min-width: 861px) and (max-width: 1099px) {
-    .bh-opening-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .6fr); gap: var(--s-8); }
-    .bh-plate { padding: var(--s-6); }
+    .bh-opening-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: var(--s-8); }
   }
   @media (max-width: 860px) {
-    .bh-opening-inner, .bh-story-inner, .bh-code, .bh-leads-inner { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
-    .bh-opening { padding-block: var(--s-12); }
-    .bh-plate { padding: var(--s-6); }
-    .bh-plate-quote { padding-top: var(--s-6); }
+    .bh-opening-inner, .bh-story-inner, .bh-code, .bh-group, .bh-leads-inner { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
+    .bh-opening { padding-block: 44px 48px; }
   }
   @media (max-width: 420px) {
     .bh-switcher ul { gap: 0 var(--s-3); font-size: var(--t-meta); }
-    .bh-code-list li { grid-template-columns: var(--s-12) minmax(0, 1fr); }
+    .bh-code-list li { grid-template-columns: 2.5rem minmax(0, 1fr); }
   }
   @media print {
     .bh-actions, .bh-switcher, .bh-plate img { display: none !important; }
     .bh-perspectives .bh-perspective { display: block !important; }
     .bh-opening-inner, .bh-story-inner, .bh-code, .bh-leads-inner { display: block; padding-block: 1em; }
-    .bh-opening, .bh-story, .bh-leads { padding-block: 0; }
-    .bh-plate, .bh-perspectives { padding: 0; }
+    .bh-opening, .bh-story, .bh-leads, .bh-group { padding-block: 0; margin-top: 1em; border: 0; }
+    .bh-perspectives { padding: 0; border: 0; background: none; }
     .bh-details details > :not(summary) { display: block; }
     .bh-details summary, .bh-details p { padding: 0; }
     .bh-code-list li::before { color: black; }
