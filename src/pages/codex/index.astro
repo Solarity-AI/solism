@@ -4,34 +4,40 @@ import { getChapters, chapterUrl, chapterNumber } from '../../lib/codex';
 import { quotes } from '../../lib/quotes';
 import '../../styles/edition.css';
 const chapters = await getChapters();
-
-// Each chapter card is its own hue. No 2 cards that touch share a hue at 4, 3, 2 or 1 columns,
-// and forest never sits beside tide, solar never beside meadow (brief: palette rules).
-const cardHues = ['sky', 'lagoon', 'solar', 'forest', 'meadow', 'tide', 'sky', 'lagoon'] as const;
 ---
 <Layout title="The Solist Codex · Solism" description="Read the first public edition of the Solist Codex. Eight chapters trace a path from a universe learning to know itself to creation as a child’s play.">
   <div class="container edition-contents">
-    <p class="eyebrow band-kicker">The sacred text · First public edition</p>
-    <header class="page-band edition-front" data-hue="solar" data-glow>
-      <h1>The Solist Codex</h1>
-      <p class="band-lead">Eight chapters on what a universe might become once it learns what to do with its power.</p>
-      <div class="edition-actions">
-        <a class="button" href={chapterUrl(chapters[0])}>Begin chapter 1</a>
-        <a class="button secondary" href="/codex/read-all/">Read all</a>
+    <header class="edition-front ne-head">
+      <div class="ne-head-grid">
+        <div class="ne-head-main">
+          <p class="eyebrow eyebrow--accent">The sacred text · First public edition</p>
+          <h1>The Solist Codex</h1>
+          <p class="band-lead ne-lede">Eight chapters on what a universe might become once it learns what to do with its power.</p>
+          <div class="edition-actions ne-head-actions">
+            <a class="button" href={chapterUrl(chapters[0])}>Begin chapter 1</a>
+            <a class="button secondary" href="/codex/read-all/">Read all</a>
+          </div>
+        </div>
+        <dl class="ne-colophon" aria-label="Edition details">
+          <div class="ne-colophon-row"><dt>Chapters</dt><dd>{chapters.length}</dd></div>
+          <div class="ne-colophon-row"><dt>Quotations</dt><dd>{quotes.length}</dd></div>
+          <div class="ne-colophon-row"><dt>Edition</dt><dd>First public</dd></div>
+        </dl>
       </div>
     </header>
     <section class="edition-index" aria-labelledby="contents">
-      <h2 id="contents">Contents</h2>
-      <ol class="chapter-list">
-        {chapters.map((chapter, index) => <li>
-          <a class="chapter-card" href={chapterUrl(chapter)} data-hue={cardHues[index % cardHues.length]}>
-            <span class="chapter-n">{chapterNumber(chapter)}</span>
-            <h3 class="chapter-title">{chapter.data.title}</h3>
-            <span class="chapter-line">{chapter.data.description}</span>
+      <h2 id="contents" class="eyebrow">Contents</h2>
+      <ol class="chapter-list ne-rows">
+        {chapters.map((chapter) => <li>
+          <a class="chapter-card ne-row" href={chapterUrl(chapter)}>
+            <span class="chapter-n ne-row-num">{chapterNumber(chapter)}</span>
+            <h3 class="chapter-title ne-row-title">{chapter.data.title}</h3>
+            <span class="chapter-line ne-row-text">{chapter.data.description}</span>
+            <span class="ne-row-arrow" aria-hidden="true">→</span>
           </a>
         </li>)}
       </ol>
-      <p class="contents-more"><img src="/art/solar-mark.svg" width="32" height="32" alt="" loading="lazy" /><span><a href="/quotes/">Quotations</a><small>{quotes.length} passages, each paired with one of these chapters</small></span></p>
+      <p class="contents-more"><img src="/art/solar-mark.svg" width="30" height="30" alt="" loading="lazy" /><span><a href="/quotes/">Quotations</a><small>{quotes.length} passages, each paired with one of these chapters</small></span></p>
     </section>
   </div>
 </Layout>

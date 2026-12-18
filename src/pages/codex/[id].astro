@@ -23,15 +23,15 @@ const { chapter, prev, next } = Astro.props;
       <link itemprop="isPartOf" href="/codex/read-all/" />
       <meta itemprop="position" content={String(chapter.data.number)} />
       <header class="chapter-head">
-        <p class="eyebrow chapter-kicker"><span class="chapter-chip" data-hue="solar">Chapter {chapterNumber(chapter)}</span><span>The Solist Codex</span></p>
+        <p class="eyebrow chapter-kicker"><span class="chapter-chip">Chapter {chapterNumber(chapter)}</span><span aria-hidden="true">·</span><span>The Solist Codex</span></p>
         <h1 itemprop="name">{chapter.data.title}</h1>
       </header>
       <ChapterText chapter={chapter} />
       <nav class="chapter-turn" aria-label="Turn the page">
-        <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined} data-hue="sky" data-glow>
+        <a href={prev ? chapterUrl(prev) : '/codex/#contents'} rel={prev ? 'prev' : undefined}>
           <small>← Previous</small><span>{prev ? prev.data.title : 'Contents'}</span>
         </a>
-        <a href={next ? chapterUrl(next) : '/brotherhood/'} rel={next ? 'next' : undefined} data-hue="solar" data-glow>
+        <a href={next ? chapterUrl(next) : '/brotherhood/'} rel={next ? 'next' : undefined}>
           <small>{next ? 'Next' : 'Continue'} →</small><span>{next ? next.data.title : 'The Brotherhood'}</span>
         </a>
       </nav>

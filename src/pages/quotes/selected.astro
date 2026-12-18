@@ -4,51 +4,63 @@ import Quotation from '../../components/Quotation.astro';
 import { permalink, quoteById, quotes, selectedIds } from '../../lib/quotes';
 
 const selection = selectedIds.map(quoteById);
-// Each selected quotation is its own hue. Every third one, from the first, is a wide feature card; no 2 cards that touch
-// share a hue at 2 columns or 1, solar never touches meadow, and no hue repeats more than twice.
-const hues = ['sky', 'solar', 'lagoon', 'forest', 'meadow', 'sky', 'tide', 'lagoon', 'solar', 'forest'] as const;
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <Layout title="Selected Quotes · Solism" description="Ten quotations chosen as a first reading of Solism, from the Solist Aphorisms and the Great Minds. Each links to its entry in the full collection.">
-  <header class="quotes-band" data-hue="forest">
+  <header class="quotes-band ne-head">
     <div class="container">
-      <p class="eyebrow">Quotes <span aria-hidden="true">/</span> A first reading</p>
+      <p class="eyebrow eyebrow--accent">Quotes <span aria-hidden="true">/</span> A first reading</p>
       <h1>Selected Quotes</h1>
-      <p class="quotes-lead">Ten quotations to begin with. Each is the same record that appears in the full collection.</p>
+      <p class="quotes-lead ne-lede">Ten quotations to begin with. Each is the same record that appears in the full collection.</p>
     </div>
   </header>
   <div class="container selected-quotes">
+    <aside class="selected-rail" aria-label="About this selection">
+      <p class="eyebrow eyebrow--accent">10 passages</p>
+      <p class="selected-note">Drawn from the Solist Aphorisms and Great Minds. Follow any entry into the full collection of {quotes.length} quotations.</p>
+      <p class="selected-more"><a href="/quotes/">All {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a></p>
+    </aside>
     <ol class="selected-list">
-      {selection.map((quote, index) => <li data-selected={quote.id} data-hue={hues[index]} data-glow={index % 3 === 0 ? '' : undefined} class:list={{ 'is-wide': index % 3 === 0 }}>
-        <Quotation id={quote.id} tone="coda" />
-        <a class="selected-entry" href={permalink(quote)}>Read in the collection<span class="visually-hidden"> ({quote.id})</span>&nbsp;<span aria-hidden="true">→</span></a>
+      {selection.map((quote, index) => <li data-selected={quote.id}>
+        <span class="selected-num" aria-hidden="true">{pad(index + 1)}</span>
+        <div class="selected-body">
+          <Quotation id={quote.id} tone="coda" />
+          <a class="selected-entry" href={permalink(quote)}>Read in the collection<span class="visually-hidden"> ({quote.id})</span>&nbsp;<span aria-hidden="true">→</span></a>
+        </div>
       </li>)}
     </ol>
-    <p class="selected-more"><a href="/quotes/">All {quotes.length} quotes&nbsp;<span aria-hidden="true">→</span></a></p>
   </div>
 </Layout>
 <style>
-  .selected-quotes { padding-block: var(--s-16) var(--space-section); }
-  /* 2 columns: a wide feature card, then 2 cards side by side, repeated; 1 column on phones. */
-  .selected-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-card-gap); align-items: start; margin: 0; padding: 0; }
-  .selected-list li { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-4); padding: var(--space-card); border-radius: var(--r-surface); }
-  .selected-list li.is-wide { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s-4) var(--s-12); padding: var(--s-12); border-radius: var(--r-feature); }
+  .selected-quotes { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--s-16); align-items: start; padding-block: var(--s-12) var(--space-section); }
+  .selected-rail { position: sticky; top: var(--s-6); }
+  .selected-rail .eyebrow { margin: 0 0 var(--s-4); }
+  .selected-note { margin: 0; font: 400 var(--t-ui)/1.55 var(--font-reading); color: var(--muted); }
+  /* 1-column list of C8 quotations up to 1999 px; 2 columns at 2560 px. */
+  .selected-list { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin: 0; padding: 0; }
+  .selected-list li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: var(--s-4) var(--s-6); align-items: start; padding-block: var(--s-8); border-bottom: 1px solid var(--line); }
+  .selected-list li:first-child { padding-top: 0; }
+  .selected-num { padding-top: 6px; font: 500 var(--t-ui)/1.4 var(--font-ui); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .selected-body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-4); height: 100%; min-width: 0; }
   .selected-list li :global(.quotation--coda) { margin-top: 0; }
-  .selected-list li :global(.quotation--coda blockquote p) { max-width: 40rem; }
-  .selected-entry, .selected-more a { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--t-ui)/1.4 var(--font-ui); }
-  .selected-entry { flex: none; }
-  .selected-more { margin: var(--s-12) 0 0; }
-  @media (prefers-reduced-motion: no-preference) {
-    .selected-list li { animation: selected-fade var(--dur-base) var(--ease-out) both; }
-    @keyframes selected-fade { from { opacity: 0; } }
+  .selected-list li :global(.quotation--coda blockquote p) { max-width: 44rem; }
+  .selected-entry { margin-top: auto; }
+  .selected-entry, .selected-more a { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--t-ui)/1.4 var(--font-ui); }
+  .selected-more { margin: var(--s-6) 0 0; }
+  @media (min-width: 2000px) {
+    .selected-quotes { grid-template-columns: 260px minmax(0, 1fr); }
+    .selected-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-16); align-items: stretch; }
+    .selected-list li { align-items: stretch; }
+    .selected-list li:first-child, .selected-list li:nth-child(2) { padding-top: 0; }
   }
   @media (max-width: 880px) {
-    .selected-quotes { padding-top: var(--s-12); }
-    .selected-list { grid-template-columns: minmax(0, 1fr); }
-    .selected-list li.is-wide { flex-direction: column; align-items: flex-start; padding: var(--space-card); }
+    .selected-quotes { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); padding-top: var(--s-8); }
+    .selected-rail { position: static; }
+    .selected-list li { grid-template-columns: minmax(0, 1fr); gap: var(--s-3); padding-block: var(--s-6); }
   }
   @media print {
-    .selected-entry, .selected-more { display: none; }
-    .selected-list { display: block; }
-    .selected-list li, .selected-list li.is-wide { padding: 0 0 1em; }
+    .selected-entry, .selected-more, .selected-rail { display: none; }
+    .selected-quotes, .selected-list { display: block; max-width: none; border: 0; }
+    .selected-list li { display: block; padding: 0 0 1em; border: 0; }
   }
 </style>
