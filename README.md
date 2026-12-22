@@ -2,6 +2,8 @@
 
 # Solism
 
+**Live demo:** https://solism.solarityai.com/
+
 <!-- solarity-loc:start -->
 ![~1,700 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
@@ -9,6 +11,16 @@
 Clarity. Mastery. Ascension.
 
 Read [the public edition](https://solism.solarityai.com/), explore [The Solist Codex](https://solism.solarityai.com/codex/) or [begin a five-minute ritual](https://solism.solarityai.com/rituals/?session=plan#timer).
+
+## Start with 1 command
+
+```
+./start.sh
+```
+
+On a fresh clone it installs the packages, builds the edition and serves it at http://127.0.0.1:4321/. It needs Node.js 24. `./start.sh --check` builds it, runs the tests and stops.
+
+[What is proven](docs/what-is-proven.md) lists each claim with its test, and what has no proof yet.
 
 ## Explore the edition
 
